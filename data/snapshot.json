@@ -1503,6 +1503,17 @@
       "ihsg": 5338.457,
       "usdidr": 18295.0,
       "ust10": 4.936
+    },
+    {
+      "t": "2026-11-28T21:58:01Z",
+      "risk": 75,
+      "btc": 59214.83,
+      "gold": 3668.5,
+      "brent": 90.84,
+      "spx": 7297.49,
+      "ihsg": 5338.457,
+      "usdidr": 18295.0,
+      "ust10": 4.936
     }
   ],
   "horizons": [
@@ -1949,6 +1960,22 @@
   },
   "news": [
     {
+      "t": "AS membantah klaim angkatan laut Iran; ketegangan Selat Hormuz kembali menahan harga minyak",
+      "src": "Beinsure",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYXJtdXVuUWVLSzhFWklHcXdKZERSOF94a3hZRm1odVhSMF9iNUNqLUJmNnpqV2xOcF9CQUhobnZMa2w1STNxaEpNV0JKSERhYjNRaXVFUzRIU3hzdWluT0k2Tld2NVRJVDJxd01hcEhuc2xPLUlfa3BoOFFuTDQzM2FMYWtWb0pxWmxGR0RUNGZSdVJYcWNXMDRRR0ZYY0Nic2c?oc=5",
+      "time": "2026-11-28T20:59:31Z",
+      "impact": "naik",
+      "assets": "Brent, emas, rupiah"
+    },
+    {
+      "t": "Trump mengusulkan putaran tarif baru; waktunya dinilai membebani Wall Street",
+      "src": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLVQxUXk5ZEw4dlJrRy03Qk43TEg3NGlyOHBVMEFlcUpaRE9VM1pCZklQTENBSGsyMGlEUUJOR1JYTmNZa21FLVVPckJNQXRXSDFYYm1yRU5OVHZHZmhtejc3WDBlOWtGX1pHSkxGMEVvaW1USFVjZ0g0cGpHYjZubzR1TWhaUG9EYnZ2cTVYVmFBZzJCLVlrbGZYNWhJOWFVMUkxTXhRY20yLS1wc2t6Q19HVDJLTWRPdjN2QTVwa3ZOQ1BuMkJxV3lMeVdrM0dzNFE?oc=5",
+      "time": "2026-11-28T19:12:17Z",
+      "impact": "turun",
+      "assets": "Saham global, IHSG, rupiah"
+    },
+    {
       "t": "Bitcoin menuju bulan terburuk sejak 2022, turun sekitar 23% sepanjang November",
       "src": "Opening Bell Daily",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Ic0NnZ1VTUWwzZWl6RU1UN084MFFhazNGc3pUNXZ4RUZ1NXRySGdKTl9PSDFzOE02clhGREt5OWFXYUl6ZVVIX1hWWTFtM3dKZk1xN3ltUXpZYkNyVW9lcFphcjdVLUs5bWVyMDVILXBaUQ?oc=5",
@@ -1973,14 +2000,6 @@
       "assets": "Saham global, IHSG"
     },
     {
-      "t": "AS dilaporkan bersiap menaikkan tarif atas barang dari China, Uni Eropa dan negara lain",
-      "src": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNHNFWGIyeFl0TVd2ZnBtNHdUWFlsQlI3YWM2akphOUVMS1dXVElaazBic2FsVkt5ci1tUk81b0VWM3BRYXdCamY3QktKNEYwOVlLMTR0T2xORjgzNWU2NDFPb1VfQjZSd1JwN3hlTkVYU1Y1V0VkZzJHekVGRXZidHJ0Ukw2MWsxZGFVd2VRcmdab3dP?oc=5",
-      "time": "2026-11-27T16:49:56Z",
-      "impact": "naik",
-      "assets": "Saham global, dolar, rupiah"
-    },
-    {
       "t": "Garda Revolusi Iran: tanker meledak setelah terkena ranjau dekat Selat Hormuz",
       "src": "NewsCord",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSk9NTlFNdnZKaTNNMG1Za3QxelVZVzdINElXWm1NLXFaT1I3b2w1eGhLOUYyUTA4Qy1BN2ZZM1RTQWJWSmdDRlY0OG9IeURFeElLUlhQYWlJd3ljbEg0SHpEUzlMXzdLbWF6bEJvWVVLbE5BLXVjWXFOeGFPRy1kNUMzVDZzaTdjUWhyWFhkR0RhZjFVVXRjLVB3dzkzNlUyR3BqTWcyYWVocXBNYW82TmJRQk1Tb195UzBhR2NSU0Y5Q1haUTRTbjYwODZ2WW5PcWxaY2FKQmwwYnpsUGgwMGpGWUV3VVQyb1E?oc=5",
@@ -1989,26 +2008,18 @@
       "assets": "Brent, emas, rupiah"
     },
     {
+      "t": "AS dilaporkan bersiap menaikkan tarif atas barang dari China, Uni Eropa dan negara lain",
+      "src": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNHNFWGIyeFl0TVd2ZnBtNHdUWFlsQlI3YWM2akphOUVMS1dXVElaazBic2FsVkt5ci1tUk81b0VWM3BRYXdCamY3QktKNEYwOVlLMTR0T2xORjgzNWU2NDFPb1VfQjZSd1JwN3hlTkVYU1Y1V0VkZzJHekVGRXZidHJ0Ukw2MWsxZGFVd2VRcmdab3dP?oc=5",
+      "time": "2026-11-27T16:49:56Z",
+      "impact": "naik",
+      "assets": "Saham global, dolar, rupiah"
+    },
+    {
       "t": "BI tegaskan jaga stabilitas rupiah dan kecukupan cadangan devisa pada 2027",
       "src": "CNN Indonesia",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQd19EWVBzc2JSeEIyV21MZjFRaFlSMHE2VkpIRm5hZGtScUZzMGdBU2FaVGZIaHlCd3FIWGNwd0hKT2FaZ192Q053eEpxTENwQlZrX1F2Z3I5ZzJlWm55NVVVUmZpSFlsaXhRVWNmMG4xekFRSmFVdFVVWGRFM2tGZGVjY3R5LTVFaWl6TFZxWG8zMnRYSE1VUEJVWFlOZ2FVTXE2NFVqbU5pYnc0WTZiTzdWV0ZuWlZWeVQzOV95M0dCdmJSTDJfVXN2am_SAdIBQVVfeXFMTjZtVFNKZzdTX0xoMjhUWENhM1pLU0t0YUEtZkxxOUdSMUtzR25sUG9EUlZNU3RTMUdUeWZ3eFhlMjM4V1pwRTFNSWg2Z0ZiUWNfci14bW9PWWk5dktXMlVqR3B6MjVEOTI4aHlONEpxWEI2YkEtTFk2bnFaMFJFcDc4R2FPa0tLdVdBUjdzU3hjS1J3NHdPc1MyV0hLMjI3Q3hEYmVueWQ0eW9nQkZrWjdlczluT3VYLTRqN3Q0dXNidjlWc01NcXY2RmJpTWZvX2dR?oc=5",
       "time": "2026-11-27T13:55:05Z",
-      "impact": "netral",
-      "assets": "Rupiah, SBN"
-    },
-    {
-      "t": "Irak dapat persetujuan AS untuk melanjutkan ekspor minyak lewat Selat Hormuz",
-      "src": "EnergyNow.com",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdS1Ea1puUkR4MDZodjZmbVhxVktINGk0c0M1WURZZ3UwMDlhOUZvZHpOaXFfQVBzQlZGR2Z5YVlpbjNCWEtfSS1MWHVxRUJBU0RnejEzaVZMbkhpWlNObzJwdE9SOFQwVHZaajVXX01QWTh6Y0tfa29ucG5xOXlvcFEwWDNfVzBEdHYxc0J1SmJPdnJzVzNkaEhKdVhqeTR3YWpEQkI4UlR3eHA4a2s3MUljRTdHd1BZeU9ZUEFtTnd1aURocEZiaU9EeFB5Q1dJ?oc=5",
-      "time": "2026-11-27T06:31:29Z",
-      "impact": "turun",
-      "assets": "Brent"
-    },
-    {
-      "t": "DPR dan BI sepakati asumsi kurs rupiah 2027 di Rp17.800–Rp18.200",
-      "src": "CNBC Indonesia",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd200blhuOGRQYU5fYkpIQVBtNnl1NEpHd1h2YU1pRFg0dzRhZzg0b21xXzNTZGZMUjRSdm1xOWlaMUpSMGJXLWVXaEY3NnVSbDV1LXJsVU9sNWxOU25yeEhyNDgwVTFSRG9TS25iay16a0tDUDg0U0QzZ291dGlxdzZBWjRwenBXdVFtME9DUkNwSWh1S19aUUQta1FxOG5lY0k0S3VXTzIwVlBZdkMwaGJOMVB5QVpMOG5Ta1pnc3AxbDhFME5WVg?oc=5",
-      "time": "2026-11-27T07:40:54Z",
       "impact": "netral",
       "assets": "Rupiah, SBN"
     },
@@ -2021,28 +2032,28 @@
       "assets": "Brent, rupiah"
     },
     {
+      "t": "DPR dan BI sepakati asumsi kurs rupiah 2027 di Rp17.800–Rp18.200",
+      "src": "CNBC Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd200blhuOGRQYU5fYkpIQVBtNnl1NEpHd1h2YU1pRFg0dzRhZzg0b21xXzNTZGZMUjRSdm1xOWlaMUpSMGJXLWVXaEY3NnVSbDV1LXJsVU9sNWxOU25yeEhyNDgwVTFSRG9TS25iay16a0tDUDg0U0QzZ291dGlxdzZBWjRwenBXdVFtME9DUkNwSWh1S19aUUQta1FxOG5lY0k0S3VXTzIwVlBZdkMwaGJOMVB5QVpMOG5Ta1pnc3AxbDhFME5WVg?oc=5",
+      "time": "2026-11-27T07:40:54Z",
+      "impact": "netral",
+      "assets": "Rupiah, SBN"
+    },
+    {
+      "t": "Irak dapat persetujuan AS untuk melanjutkan ekspor minyak lewat Selat Hormuz",
+      "src": "EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdS1Ea1puUkR4MDZodjZmbVhxVktINGk0c0M1WURZZ3UwMDlhOUZvZHpOaXFfQVBzQlZGR2Z5YVlpbjNCWEtfSS1MWHVxRUJBU0RnejEzaVZMbkhpWlNObzJwdE9SOFQwVHZaajVXX01QWTh6Y0tfa29ucG5xOXlvcFEwWDNfVzBEdHYxc0J1SmJPdnJzVzNkaEhKdVhqeTR3YWpEQkI4UlR3eHA4a2s3MUljRTdHd1BZeU9ZUEFtTnd1aURocEZiaU9EeFB5Q1dJ?oc=5",
+      "time": "2026-11-27T06:31:29Z",
+      "impact": "turun",
+      "assets": "Brent"
+    },
+    {
       "t": "Emas rebound dari level terendah setahun saat kekhawatiran saham AI mereda",
       "src": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYW55b1BZTkM4emFaZmljMEIzZlBhd2duLWJnRlpMaVA1UnBMaXpEQTdYU0JQUF93QWRkMEV0ZHlaUFhJM3JwTkVLSFNQcDhJSW43VEJ3ME9uQmVvaXpaVkV6eG1CWnBISXFncTVTQjI0NElBcUZDTXlNZEw0S0RCSGxFa25EX29sYzJVZHJmREFnckNW?oc=5",
       "time": "2026-11-27T03:28:00Z",
       "impact": "naik",
       "assets": "Emas"
-    },
-    {
-      "t": "OECD memperkirakan BI-Rate mulai turun pada 2027",
-      "src": "CNBC Indonesia",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOclpCSmt2X19jQ3JKLXE5TnE2WDBuYVM1UkNWZTQ5TkZ1VWxrMVFwWFF4YnVqQ0NkZVNQc3ExZGN4T1YyRXVzMkJ2ZnBMaUFmOFNqMWVTUkwzemtsUG45LW5uMmdDWHoxWkU0c3otYzRfSDl5ZF85b2xhZHBtdXNRRXM2aWQwdFBwSUdlOW9IR201c0JJbXh0Qjh4NHBZUdIBowFBVV95cUxNbmRrN21TWk5UdTlacC1XN2lLeENCTjRhdkllOG1ZTjBzNnhrTVdiZ29ZQXZpMnlKekY3Uy1fVVlUOVphWEVpVzZMMUl2dDR6QktsZFpNYlVFVFVLbkhqMXdKTm9mX1p6aXl2R3dQQ2s0bGZtd0pyNENpT1pvZ1JQcE4yTDFkb3duYUNzMHZ2YzhmVHA3WmhhWHliRmpUMW1YV2dr?oc=5",
-      "time": "2026-11-27T03:10:10Z",
-      "impact": "netral",
-      "assets": "SBN, rupiah, IHSG"
-    },
-    {
-      "t": "Dolar AS sempat tembus Rp18.400; penyebabnya diulas detikFinance",
-      "src": "detikFinance",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcUNFOFdmSFpFZ0ZIeVcxdkllUHRTVjhtRGx1cjUybjZYSEVJa3p0VEhzZEJpYnQxSU5uTXhud0d2YnQxTUVoNmRQNlJpd0ZXWmJfSlBkUnZtMnVDbWFReEVtcGxZdjBxbU1WMEZkYVdWYUFId1BjUUhKNEhUajVjVndlakd3Nl9aTmpDbFlDSDhXX1FlcW53cVI0X0rSAaIBQVVfeXFMTnBvei1hc2VfUjMzakNISWZCdnpDN2p3ZTRFQUVySkNOV0trdGhNNnhTRXo2OC15MmhSUHY3UGNteGJTb21veVgzQjBNYm1MQTB2MEZHd29VVDdfQ1NrLUdjSUZMTG5IajZqNm91QXJCOGpmNk1qcDVMcUxkSnJSam1ROVhRdEwyNEQ0TjB5U05fcEpuRExoNi1tWS1uTUNqaEZR?oc=5",
-      "time": "2026-11-26T22:55:00Z",
-      "impact": "turun",
-      "assets": "Rupiah, SBN"
     }
   ],
   "readings": [
@@ -2081,10 +2092,10 @@
     },
     {
       "c": "neu",
-      "d": "-0,72% hari ini",
+      "d": "-1,09% hari ini",
       "h": "btc",
       "k": "Bitcoin",
-      "v": "$59.432"
+      "v": "$59.215"
     },
     {
       "c": "neu",
@@ -2118,7 +2129,7 @@
   "regimeTitle": "Saham AI goyah, rupiah tertekan, Fed condong naik",
   "risk": 75,
   "riskNote": "Risiko tinggi: yield AS naik, rupiah melemah, Hormuz belum tenang; IHSG rebound dan Brent turun meredam.",
-  "updatedAt": "2026-11-28T18:58:10Z",
+  "updatedAt": "2026-11-28T21:58:01Z",
   "cycles": [
     {
       "id": "ekonomi",
@@ -2439,7 +2450,7 @@
       "Wall Street menutup pekan dengan rebound saham AI (S&P 500 ~7.297, pekan terbaik dalam 19 bulan); IHSG naik 3,73% sepekan ke ~5.338.",
       "Rupiah melemah ke sekitar Rp18.300–18.400 per dolar AS; BI menyiapkan intervensi pasar dan transaksi mata uang lokal untuk menjaga rupiah pada 2027.",
       "Imbal hasil obligasi AS 10 tahun ~4,94% dan peluang kenaikan bunga Fed Desember masih tinggi; tarif baru AS atas China dan Uni Eropa dilaporkan disiapkan.",
-      "Ketegangan Selat Hormuz berlanjut; Brent ~$91, emas ~$3.668. Bitcoin ~$59,4 ribu dan menuju bulan terburuk sejak 2022 (turun ~23% di November).",
+      "Ketegangan Selat Hormuz berlanjut (AS bantah klaim Iran); Brent ~$91, emas ~$3.668. Bitcoin ~$59,2 ribu menuju bulan terburuk sejak 2022.",
       "Pantau OPEC+ 29/11, MSCI 30/11, data tenaga kerja AS 4/12 dan rapat Fed 8–9 Des."
     ]
   },
@@ -2559,6 +2570,18 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNUdlenhjamNKTzFaUG9EMVdzb0wwbmlNd1dYLU15Q2xDWDVuYVN6cWtrZlUyRTMxeGdKbVMzaXh0SXNRS1RGUUd1bnhIS3dtYXpLTi1BQkJjSm5SaUhWcENBTlRyZ2dlNEFnbUFOWkdxYlBYUC1sN2NUR0pDc2hDNjR3SF91ODVpOHRCUw?oc=5"
     },
     {
+      "t": "Myanmar: sedikitnya 30 tewas dalam serangan udara di lokasi pesta pernikahan dan tempat lain",
+      "what": "Serangan udara di Myanmar dilaporkan menewaskan sedikitnya 30 orang, termasuk di sebuah tempat pernikahan.",
+      "impact": "Dampak ke pasar dan rupiah sangat kecil; hanya menambah sentimen geopolitik regional.",
+      "assets": "Tidak signifikan",
+      "sev": "rendah",
+      "status": "berlangsung",
+      "cat": "perang",
+      "time": "2026-11-28T12:03:00Z",
+      "src": "Media internasional",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Pb0Zqdkp3Mk5SalBHQWRsMzVBYU0yTVhzZ0tZaEQyODVWaDJ2Mll2cmNCcXA1UFVBcTFFR0RxdkIzMllyeGFjMkxFNm5Sa2VOMGxn?oc=5"
+    },
+    {
       "t": "Spanyol gelar pemilu dadakan; pasar menimbang dampak politik",
       "what": "Spanyol akan menggelar pemilu dini dan media keuangan membahas implikasinya bagi pasar; dilaporkan oleh sedikitnya 7 media.",
       "impact": "Dampak ke Rupiah kecil dan tidak langsung; bisa menambah volatilitas euro dan obligasi Eropa.",
@@ -2653,18 +2676,6 @@
       "time": "2026-11-25T03:05:00Z",
       "src": "Media Indonesia",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbWZzdGJud0x2MHFNaUhzS3M0UWlGVl93aFVRQW9qTDhsNkRFMy1QZFpPUXhwSUdwSjQwSHRHaGROazVkc3lxc3QyUHgwZWVmMG9wSnYtTDZ6VUlVeHpfbmEzRlhRZnB1ZlNXS19tMFp6WTVmQ2Z1UXpEOTU3cmdXZHR3eDNaZndBRVdJZnVCUk40X3pHUWhHbW1qTHpZc3ZJWDJFUHBSQmtfaXNFdnkzakZ3WXY0c2otZGt0MHNYdmJRTlJUTVRmZzBPbmo?oc=5"
-    },
-    {
-      "t": "Microsoft nyatakan 'Code Red' setelah gangguan layanan besar",
-      "what": "Microsoft menetapkan status darurat internal setelah pemadaman layanan yang disebut bersejarah; pemadaman teknologi besar lain juga diperingatkan pejabat intelijen AS.",
-      "impact": "Dampak pasar kecil sejauh ini; risiko siber menambah tekanan pada saham teknologi.",
-      "assets": "Saham teknologi AS",
-      "sev": "rendah",
-      "status": "mereda",
-      "cat": "siber",
-      "time": "2026-11-24T19:47:00Z",
-      "src": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbW9wWFhnQm14VndiZmlkZGJEYUpCdS1QcWdEYUx2ckk3Tm03eG9Xdk1mZFRDcHpjcXFFanJvUjNKaVBabHVfX0drZTlMX1V6ZXp1cml4UUpnUDFadjBHZkRzWjQ5TkNhTTBaMFVvT000bllTUEhybkdCWGt1UmxMRVF5TGHSAYoBQVVfeXFMT1ZtQUhlWnlVQjVvVEh5UnM4bGNmTFJQZ2wyN2xxUTlQMXZtUzdwX1ZZR1g1OTEzX0U1a2Ytc0dKcHJ4YlY3N19VTjFBSy10VTFzRk0xbHFyNkxrUU1ZS0sxYmdGTE03MmtUbWt3WWs1bVIwVGFvck04WFFKQmNrN0dJS0IwYjBuR0p3?oc=5"
     }
   ]
 }
