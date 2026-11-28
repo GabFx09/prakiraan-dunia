@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T21:14:38Z",
+ "updatedAt": "2026-11-28T21:27:27Z",
  "source": "Yahoo Finance (data dapat tertunda hingga 15 menit)",
  "quotes": {
   "spx": {
@@ -3119,10 +3119,10 @@
    "ok": true
   },
   "btc": {
-   "price": 59272.06,
+   "price": 59247.57,
    "prev": 59866.3711,
-   "chg": -0.99,
-   "time": "2026-11-28T21:14:29Z",
+   "chg": -1.03,
+   "time": "2026-11-28T21:27:21Z",
    "series": [
     [
      "2026-07-22",
@@ -3642,7 +3642,7 @@
     ],
     [
      "2026-11-28",
-     59272.0586
+     59247.5703
     ]
    ],
    "currency": "USD",
