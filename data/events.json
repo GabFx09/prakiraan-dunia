@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T15:58:15Z",
+ "updatedAt": "2026-11-28T16:05:33Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -10,9 +10,9 @@
    "title": "Polda DIY Tetapkan 8 Tersangka Demo Ricuh, Ada Mahasiswa dan Tukang Parkir",
    "src": "tvOneNews",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYmI0b0VPSm5wcHEzdWVQV3M3X25IdGZRV3p4WHRCNWtSaVQzYTdVZENULUFQMTBvYjF0M01TSDU4TkRoN09FYUdKNzlOYWNvMnI3WjlXRkFVOGwzQVo0MXQwaGpsbXdqa3U2eWNDand5bVA3WFU5bTZUVnlxQlV4ajVGSUtPRFF4TTdtMVhVc19HQ3gxdkxMUnJaWm9RNFRDOFlEbGFWbmhJUm45cUZwSXMxcU1Kc1B5X0F1RXktdXpsQdIBxwFBVV95cUxQM0hhaGVhV0RzNFl3bHVjRVg0dmJmYUExMzMzdUp5RnFjWlpYWk1HUXpKUWVKMm1NMUJ2UXRidk5pNS1OWTFEVUZUUU1uZ3JrMFZGdTdtNlE5ak5QMWNkTWI1WUljdVBiZjB4aGFuckMzdjI5OWdvNEZVNV82YXdUelZEN1lKY0VSQXEzNXl5b2o2M1Z2MjhkWlRXdTA1RDV4RW4xVzhCT3N2U0FuY1N6blV3OVQxRVpIV2ZxOVNDM3YyTVU3Qkd3?oc=5",
-   "sources": 12,
+   "sources": 11,
    "recent6h": 4,
-   "score": 14.0,
+   "score": 13.0,
    "level": "besar",
    "first": "2026-11-28T07:24:13Z",
    "last": "2026-11-28T11:54:00Z",
@@ -84,6 +84,37 @@
    "title_id": "Virginia mengumumkan keadaan darurat saat DMV pulih dari kerusakan akibat Thanksgiving atau Paskah"
   },
   {
+   "id": "politik-202611271302-bcd5",
+   "cat": "politik",
+   "label": "Guncangan politik",
+   "lang": "en",
+   "title": "Spain's Snap Election One Day Away: Sánchez Seeks to Extend His Eight-Year Rule; Conservatives and Far Right Seek First Change of Government in 51 Years",
+   "src": "파이낸셜뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BbVBleWd5S0UtRmxCYzRmTDQwSlRlOGZWcERFTGRuYzBJRjg1T2JqbUw3b0FZajM1dG1jdEpqNVhscWRrdnBIMy0tNDRDY0xOaXBjYlVhdFA?oc=5",
+   "sources": 3,
+   "recent6h": 2,
+   "score": 4.0,
+   "level": "sedang",
+   "first": "2026-11-27T13:02:05Z",
+   "last": "2026-11-28T14:47:47Z",
+   "assets": "Mata uang & obligasi negara terkait",
+   "more": [
+    {
+     "t": "Spain snap election: Will right-wing coalition oust Sánchez government?",
+     "src": "وكالة سوا الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSG1BY3Q4RW1qV3hVMFNmcnlWTnlxZ19EbjJtSVZqVVR6UzFvTklCMnctekpOSDlrWWpGd2ctMGlQbnZGOE1vZ0hXcFFQeGRnUnBtQ21KTGEyOHBfMVk2S3A5eWdoUGtMTHVLanZCNkhjV3hqN1VPYkZaQnREUlpHT3RHR1lpQUpIVTBCYXhIbHE4YnpkZEZpLVBhbGY2dTJKZ0VUeXNud3VXaERNRDJORUNId2tSMWE1?oc=5",
+     "t_id": "Pemilu sela Spanyol: Akankah koalisi sayap kanan menggulingkan pemerintahan Sánchez?"
+    },
+    {
+     "t": "Spain’s Snap Election Could End Eight Years Of Socialist Government",
+     "src": "VINnews",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc3NxZG9NaTBiMjMxb3FvT2V5YVFvOS1PeTRXbUJ1a2g0akd3WlNERXV2ZVJjb1ZCSU1Pa2NvMzV0b2FJVWhUUHNOLVpZLWYyM2J6T1Y3bzJhVS00WWZVVG9QNjJ5aXVoRmh4X1RwSVVodDRpWnJxaVRZSW5KVEZtZTdVT05SMGhKTkhFS1R6OW0yNXFIcTdnQm5qQ1NBaFE?oc=5",
+     "t_id": "Pemilu Cepat Spanyol Bisa Mengakhiri Delapan Tahun Pemerintahan Sosialis"
+    }
+   ],
+   "title_id": "Pemilu Sebentar Lagi di Spanyol: Sánchez Berusaha Memperpanjang Kekuasaannya yang Sudah Delapan Tahun; Kaum Konservatif dan Kanan Jauh Mengupayakan Perubahan Pemerintahan Pertama dalam 51 Tahun"
+  },
+  {
    "id": "perang-202611280313-98c2",
    "cat": "perang",
    "label": "Perang & serangan militer",
@@ -102,7 +133,7 @@
     {
      "t": "Saudi-Led Coalition Intercepts Houthi Ballistic Missile Targeting Southern Saudi Arabia Amid Rising Yemen Conflict Tensions",
      "src": "The Sunday Guardian",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZ2lGdjFxeW1PZ3RBT2hnRlUwWnQwR1ppa0ZMeWNBVnhweGFXU1Y2bmNBR2JkR1RuemEyUUZzZlVZWHRxSzVVbzhhMjE2UWp5V2MxclA2dVEtdWU5MWFxcEFEellCQUp0Zlp0Rm16TUlNNEpnWTFXcVlLVWRTb0R3UU1uZ1VqTTFhd1dJN2tfbnYwSHdwekplZjZNU0VrMmlPVXBmcndzT09mYUNNLVZuZ1F2ZzExNGtIMVozc1AtcndsdEU4ckpCT0JaOHdXeTVwa0dkUnhrYVZZeHJSQng5VjJHR2taN3NpTHlPUG9jQnU2LUJ5SjRQZnhTOFfSAYICQVVfeXFMTnZEeDJOcUltV002U3FUa3gxWG1vZVk5NE1BVmFsUDMxMHd0U1FPQ18wSjJoR2RhYzN3aG5wT3JYNzU5ZXlsVzBSb1VicXRQR3A0N0JoSTlld001eTFyWnZfaTBZcEQ4aC1LT29Odk5Sclh6TnJXbE9nMWg0aUtqZHUyNk1HcHNYaFBoOVYtWG5qU3F3S0J1d2N6OUJmaWVqdXNWTW9pRmdQUXljVi1qVldFVVllMjdFQi15N2Vidm9fUGM2aVE0UlFuMkpPV2x1RS01TVBwMXR5YUdfZHJ0cnRwOHQ4V3lFTnItc0NyVWlPdEt5cW94c0gxNVpTand1UkJ3?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOdkR4Mk5xSW1XTTZTcVRreDFYbW9lWTk0TUFWYWxQMzEwd3RTUU9DXzBKMmhHZGFjM3dobnBPclg3NTlleWxXMFJvVWJxdFBHcDQ3QmhJOWV3TTV5MXJadl9pMFlwRDhoLUtPb052TlJyWHpOcldsT2cxaDRpS2pkdTI2TUdwc1hoUGg5Vi1YbmpTcXdLQnV3Y3o5QmZpZWp1c1ZNb2lGZ1BReWNWLWpWV0VVWWUyN0VCLXk3ZWJ2b19QYzZpUTRSUW4ySk9XbHVFLTVNUHAxdHlhR19kcnRydHA4dDhXeUVOci1zQ3JVaU90S3lxb3hzSDE1WlNqd3VSQnfSAYICQVVfeXFMTnZEeDJOcUltV002U3FUa3gxWG1vZVk5NE1BVmFsUDMxMHd0U1FPQ18wSjJoR2RhYzN3aG5wT3JYNzU5ZXlsVzBSb1VicXRQR3A0N0JoSTlld001eTFyWnZfaTBZcEQ4aC1LT29Odk5Sclh6TnJXbE9nMWg0aUtqZHUyNk1HcHNYaFBoOVYtWG5qU3F3S0J1d2N6OUJmaWVqdXNWTW9pRmdQUXljVi1qVldFVVllMjdFQi15N2Vidm9fUGM2aVE0UlFuMkpPV2x1RS01TVBwMXR5YUdfZHJ0cnRwOHQ4V3lFTnItc0NyVWlPdEt5cW94c0gxNVpTand1UkJ3?oc=5",
      "t_id": "Koalisi Pimpinan Saudi Cegat Rudal Balistik Houthi yang Menargetkan Arab Saudi Selatan di Tengah Meningkatnya Ketegangan Konflik Yaman"
     },
     {
@@ -177,31 +208,6 @@
    "title_id": "Ukraina Menyerang Depot Bahan Bakar dan Pabrik Rudal Rusia saat Ledakan Mengguncang St"
   },
   {
-   "id": "politik-202611271302-bcd5",
-   "cat": "politik",
-   "label": "Guncangan politik",
-   "lang": "en",
-   "title": "Spain's Snap Election One Day Away: Sánchez Seeks to Extend His Eight-Year Rule; Conservatives and Far Right Seek First Change of Government in 51 Years",
-   "src": "파이낸셜뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BbVBleWd5S0UtRmxCYzRmTDQwSlRlOGZWcERFTGRuYzBJRjg1T2JqbUw3b0FZajM1dG1jdEpqNVhscWRrdnBIMy0tNDRDY0xOaXBjYlVhdFA?oc=5",
-   "sources": 2,
-   "recent6h": 1,
-   "score": 2.5,
-   "level": "kecil",
-   "first": "2026-11-27T13:02:05Z",
-   "last": "2026-11-28T14:47:47Z",
-   "assets": "Mata uang & obligasi negara terkait",
-   "more": [
-    {
-     "t": "Spain’s Snap Election Could End Eight Years Of Socialist Government",
-     "src": "VINnews",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc3NxZG9NaTBiMjMxb3FvT2V5YVFvOS1PeTRXbUJ1a2g0akd3WlNERXV2ZVJjb1ZCSU1Pa2NvMzV0b2FJVWhUUHNOLVpZLWYyM2J6T1Y3bzJhVS00WWZVVG9QNjJ5aXVoRmh4X1RwSVVodDRpWnJxaVRZSW5KVEZtZTdVT05SMGhKTkhFS1R6OW0yNXFIcTdnQm5qQ1NBaFE?oc=5",
-     "t_id": "Pemilu Cepat Spanyol Bisa Mengakhiri Delapan Tahun Pemerintahan Sosialis"
-    }
-   ],
-   "title_id": "Pemilu Sebentar Lagi di Spanyol: Sánchez Berusaha Memperpanjang Kekuasaannya yang Sudah Delapan Tahun; Kaum Konservatif dan Kanan Jauh Mengupayakan Perubahan Pemerintahan Pertama dalam 51 Tahun"
-  },
-  {
    "id": "kesehatan-202611271109-1f47",
    "cat": "kesehatan",
    "label": "Wabah & darurat kesehatan",
@@ -232,14 +238,14 @@
    "label": "Wabah & darurat kesehatan",
    "lang": "en",
    "title": "Canada extends Ebola travel rules for 90 days as outbreak rages on",
-   "src": "CFJC Today Kamloops",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZDVENkwwWnV2dWQyMzNBU1JINGh6UVgzc2sxVERXaTlmWV9UM0xpcnlwZ0VUcnpiQU5WQUd2SFpOYUJNSlhpbFV6bVVYeFpDWkpNNlh1b0RFRUpWbTM1TzAwQVI1cElxWml3Z3dLbEhzZVdFcUMtYk9JSU9lTnJWUUtZakNiR0pDTjkwcXdMT24wczUtMWl5NlZHRlFYNXpOLUE?oc=5",
+   "src": "Penticton Herald",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUHRyU282NzVpZzZXeGo0Zjk0TTR6Zy1mTlVBN3FIRGhMTzN3Skp4b3hDeDJBdWdoa3E5dllvZHVXeWNtR1FIbHBiUHM2UXhOS0stdnIwVWJEZGJHdHRyZDdoc0E1MVVIVzI0OW9TRk1qc0FnSUZEUTBPNzFvMmNvbmFBdHJXQk1HdnloV0NJaS1sUy00T1o3LTdHVEJDVVRU?oc=5",
    "sources": 2,
    "recent6h": 0,
    "score": 2.0,
    "level": "kecil",
    "first": "2026-11-27T16:27:12Z",
-   "last": "2026-11-27T19:53:35Z",
+   "last": "2026-11-27T16:31:20Z",
    "assets": "Saham farmasi, maskapai, pasar luas",
    "more": [
     {
