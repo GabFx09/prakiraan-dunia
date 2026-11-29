@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T21:41:53Z",
+ "updatedAt": "2026-11-29T21:56:33Z",
  "source": "Google News RSS",
  "items": [
   {
@@ -44,7 +44,7 @@
    "t": "Opinion | Huang 2.0, AI Stocks Yo-Yo, Oh My",
    "src": "WSJ",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzdlhETXluXzBZV0ttaHUzb0QtTk9SV3IzT1ItMGpha1hwb1c5Nl9kMjBHTmotX2otQ01GeGM0OXRaelBhNFpOakRuNEl1MndaWGlEWGJ5ZkxJNFZod3JmZ3RNaDFLdkZQRl9wUGZsMFlTS0FjQWhz?oc=5",
-   "time": "2026-11-29T20:27:00Z",
+   "time": "2026-11-29T20:31:35Z",
    "t_id": "Opini | Huang 2.0, Saham AI Yo-Yo, Astaga"
   },
   {
@@ -161,15 +161,6 @@
    "t_id": "Harga Bitcoin Rebound Menuju $60,000 karena Investor Menunggu Laporan Pekerjaan AS"
   },
   {
-   "topic": "china",
-   "lang": "en",
-   "t": "Trump Tariffs: Breaking News on Reciprocal Tariffs, Economic Impact, Policies & More",
-   "src": "NBC News",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDUWNXLWZ4WllPV1ptVGh2YUs5M1laTUNsVjRVMWo5Zmp0aWI2UnBBcEIyZDVDdG9IWk9wTmJXZFhNc3lzSWNyOTJWQnNxZWNIQ3UtMmtOdWFwUQ?oc=5",
-   "time": "2026-11-29T16:35:40Z",
-   "t_id": "Tarif Trump: Berita Terkini tentang Tarif Timbal Balik, Dampak Ekonomi, Kebijakan & Lainnya"
-  },
-  {
    "topic": "indonesia",
    "lang": "id",
    "t": "Kenaikan BI Rate Dinilai Hanya Mengerek Bunga KPR Secara Terbatas",
@@ -210,6 +201,15 @@
    "src": "lensaindonesia",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdGFqUlBxWS1reHdsQUlWQ3pJN3paeERCSHo5cGhYMlhPN0dMZm5wdnlNcG1UZEtrNTlEMHFiSm5RaHB1QlRaQWk1RHFhdFg5bG80TDFuMnNxeVRzZkNXeDREVkVvSlJyaXNSYkRqaVlzRVRWaHktcGxGbWphMXJXNnVJcElGcjBnS0xsRm5aY1NLdmRaM0lURVlmaDAwRDRURnFCRUVMcw?oc=5",
    "time": "2026-11-29T14:21:58Z"
+  },
+  {
+   "topic": "geopolitik",
+   "lang": "en",
+   "t": "UKMTO warns of further tanker attacks in Strait of Hormuz",
+   "src": "Iran International",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB2b010SDdUT0hRVGZ6VnRpU2Mzcmh3aVZuS1ZqVUVvb0FZU0p5ZFV6bjFyRlVzRUp5RFFZdDNKYld4aWlZaTdTcTdFZ0o?oc=5",
+   "time": "2026-11-29T14:15:08Z",
+   "t_id": "UKMTO memperingatkan akan adanya serangan kapal tanker lebih lanjut di Selat Hormuz"
   },
   {
    "topic": "bank-sentral",
@@ -299,15 +299,6 @@
    "t_id": "Saham Crocs Mengalahkan Bitcoin, Nvidia, dan Emas Dengan Reli 89%."
   },
   {
-   "topic": "china",
-   "lang": "en",
-   "t": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
-   "src": "FreightWaves",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc0QtaDV6THNMbGV2WnBrRG92VHNnT2JieGxkT3paeWFaTER4STBtc2FtSUxGTlZaWVRiX29kMFp1SzlTQUVMZWRUR1h3ZFRucUQ2T2Z5a1pRc0I2dkxWWl9nWmo4bUEtamhpc0xVUTFCZlVrWjNNdlU4ZHo1SDZkUFhBQW9uM2dqYlpTcGpZcUVRRmUxS1RCMDR6VzZRcnRlbDVHTHVtaWtIRFpiRmN2SnNXRWdmZndQNFBCa19USF9VQQ?oc=5",
-   "time": "2026-11-29T12:00:00Z",
-   "t_id": "Borderlands Mexico: Tarif menekan produsen mobil Amerika Utara seiring dengan semakin kuatnya pesaing asal Tiongkok"
-  },
-  {
    "topic": "kripto",
    "lang": "en",
    "t": "Bitcoin price falls below $59K as WLFI crashes 65%, BTW surges 77%: Market watch",
@@ -315,15 +306,6 @@
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5hWGR3bTBqUnNVOFdnMW55UjFFM3prWl96TXVZZzItTVN2SHhib29vaUt6dTdHRmpSaUJjMmRYcnpkbGxLeXJJUkRSRU9aa1F2ekVMR0cwazVGZ0dRM1ctbFlRLVVoUjkyVnhhX1AwOFdwUXM?oc=5",
    "time": "2026-11-29T11:50:00Z",
    "t_id": "Harga Bitcoin turun di bawah $59K karena WLFI anjlok 65%, BTW melonjak 77%: Pengamatan pasar"
-  },
-  {
-   "topic": "emas",
-   "lang": "en",
-   "t": "Price of gold in total freefall, $22.5t vanishes",
-   "src": "News.com.au",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRm5rbGxNOVBWZS1FTThGbjNTa0k5RXlwZDFtS1VaSWtCZllUR0g4Um1BZWt4c0dRZW1GZEt2RkNxSkViZjNNcF9EeVBGUTRQUkFzdndJNDlSTzVWR0RfLXdGazlvR0daYVc1Sk82YnYzTkJyS0Q2dzV2aEFwamtuSC1SWlZWemFNWkN4TWRsVnZlcXpBRTFKNlotU2psZmxiYk4za3lTd1cyeFVxeGI2aVlKUmc5SlFYSWhXcEo4TmZMaUlLQ1psRUdnUTdLdjVIU3ZQN2JRejNsT0dPWFdiMWhhMjQwUURVa01JNF9xZHJSejRPb2FB0gH8AUFVX3lxTE1hY3lSWFViR2pTN3NtaE5JM29odVRaMTZCMmVtUDUzV3lwOW0zWXRwSlowY1dvM1NTMXZoRDFoZVQ1eEI0dmtmdkxYVFV0aHhoWG10ajEzeDNfdkZESjdybVp2NUJfejhxSWE4WVRkSkJfejZvcFhqNm5mdnFfQTNRY1B2dzkxbVJUaDlwelpQXzNLRUtnR2ZMSE5TMEVoeDFYVm5LeDgxQ3dfTzRhQWtlY2hTajVjdUlHekJKbjVKWExfMGFHNEc1Ukx0bWQtc05hSDJ3eG1qRkZOVjh0bFB5dHB3NnFXOE51TXVDSFFaeEhmLWQ0SWdhaEdhZA?oc=5",
-   "time": "2026-11-29T11:48:54Z",
-   "t_id": "Harga emas terjun bebas total, $22,5t lenyap"
   },
   {
    "topic": "indonesia",
@@ -386,13 +368,13 @@
    "t_id": "Federal Reserve Baru Saja Mengungkap Masalah Besar Terkait Boom AI. Apakah Ini Pukulan Knock-Out yang Ditakuti Wall Street?"
   },
   {
-   "topic": "geopolitik",
+   "topic": "emas",
    "lang": "en",
-   "t": "Iran says two tankers hit naval mines in Strait of Hormuz",
-   "src": "Middle East Eye",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcHNSS1JqejZPU3VuRUt2Y0VubHNiQnRmVGJlUTF2VE8weFlPcm91NnY3Tmk2RnhsVHk1cmZDek1STUdfZ3lXMm1GaXZ1ZHE4THpDYzBXYnNFVmhLdzEwMVlsdnNERXpwQllQQnUyNF9adVpTRlVwWHZFMUxLdVhqbURJSFpKN2RlN3J5bDZZZHU2c2RwT0pwWGR2a3RWRVJzcVdRd0EyZERqa0pL?oc=5",
-   "time": "2026-11-29T10:07:00Z",
-   "t_id": "Iran mengatakan dua kapal tanker menabrak ranjau laut di Selat Hormuz"
+   "t": "Gold Price Forecast: XAU/USD Breaks Multi-Year Uptrend in Worst Week Since March",
+   "src": "StoneX",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS0V0aXctMHhmVjRnZXFxRnZyVzRBMUxVUklISmhWTEEtNlk2RWYzbFcxd3kxOXpFUGJZNU15YlN1MkpPOXd4d1EtRVpfeHByTkVhOVNrcGROWnh6WEhWQ2xLSW53QXZVdXdialViRWl2WXFHcUxET1N6cDRkR0hHZnZXLVBJbndPSV9mbkhRZWtsN1ZLWUx0LWFWTkJRNXhwYndoeEZXVmN1MkI5NDNFbWk2QzJzU3VwMVdaLVV2QTd5Sk9hNGc?oc=5",
+   "time": "2026-11-29T10:07:34Z",
+   "t_id": "Perkiraan Harga Emas: XAU/USD Menembus Tren Naik Multi-Tahun di Minggu Terburuk Sejak Maret"
   },
   {
    "topic": "emas",
@@ -412,13 +394,13 @@
    "time": "2026-11-29T09:50:42Z"
   },
   {
-   "topic": "china",
+   "topic": "saham-as",
    "lang": "en",
-   "t": "EU Inks Trade Deal With Indonesia to Cut Tariffs, Catalyze Investment",
-   "src": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMmw2LTRaWkhrekF4b0RUY0J3djVhQzk3V2REZkVTRHFEaWZVUk9scjBpb3lMU0JtNlE5d1NnNk1kbTd3TlUwNWJ1YUs0ZXI3WmZWblNpOWIxWmlFNzhmaTUxclVFYllJcDJjall3YlctdkNpWDBZZXNHNWpMZnlrOHBHcjViN0JpTGhyV1pJLU5peEpuZWttM3UwTDdhdE1BdzhfbnhGZTN1RVlidUpaeQ?oc=5",
-   "time": "2026-11-29T09:39:28Z",
-   "t_id": "UE Menandatangani Kesepakatan Dagang dengan Indonesia untuk Memangkas Tarif dan Mengkatalisasi Investasi"
+   "t": "The Stock Market Is Doing Something for Only the 2nd Time in 145 Years, and History Says It's Clear What Happens Next",
+   "src": "The Motley Fool",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVl9HRTRpS2lJOHhWOGxrSmVndEhOMW1KRVp6X3ZwUHg4Mk5rbU9oVTNlQ0I3TzJHemJkeGJ6cHdTX283TkZnNmhEZzVCc2gtVWtDWmhxcFlaRnFSLWFLeGt5bi1XVTZ5NUY5c256NlduVnBaZVJoRTJIckE2OE5yaDRXUG9fOXdqVmNFWmJJS1JEOVl5SnZ3?oc=5",
+   "time": "2026-11-29T09:48:01Z",
+   "t_id": "Pasar Saham Melakukan Sesuatu Hanya untuk Kedua Kalinya dalam 145 Tahun, dan Sejarah Mengatakan Sudah Jelas Apa Yang Terjadi Selanjutnya"
   },
   {
    "topic": "indonesia",
@@ -427,6 +409,15 @@
    "src": "gesuri.id",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOVlDZm1Bc0NXN2FTbWptcHlBRjdESGtDUEFQWVVENTNpeHFueGk1eFlYU0ZiZW84RUs3b2ZUUUxtNXQya1V5Mnp6bXpmZU11TE5vMldDR3VtRVVvQVZtTm1pMlJJbGFXOUd2TDdqMWxXeTNWTHRaR3lWckI1cENia1RGYkZJalZERWhGdklTUkdiZGJIcGlhaVh2cTFFbG5YSmZYMy1LNmc0cHFNU0UzNDZYdk5TRXoteWRoUGZiY0vSAcABQVVfeXFMTzlZQ2ZtQXNDVzdhU21qbXB5QUY3REhrQ1BBUFlVRDUzaXhxbnhpNXhZWFNGYmVvOEVLN29mVFFMbTV0MmtVeTJ6em16ZmVNdUxObzJXQ0d1bUVVb0FWbU5taTJSSWxhVzlHdkw3ajFsV3kzVkx0Wkd5VnJCNXBDYmtURmJGSWpWREVoRnZJU1JHYmRiSHBpYWlYdnExRWxuWEpmWDMtSzZnNHBxTVNFMzQ2WHZOU0V6LXlkaFBmYmNL?oc=5",
    "time": "2026-11-29T09:11:00Z"
+  },
+  {
+   "topic": "geopolitik",
+   "lang": "en",
+   "t": "Oil Prices Rebound as Shipping Risks Persist",
+   "src": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMkpRNmtac0F4dkZ2QTRqVEhSc2piS0Vpd1JNaHVScnZZYmRfdzBEbWZXOUFjb0dhR29XZURYZnRUcTVkQW41Y3pOT1plS0ZDOU5NTm1Qel9OUWRMNU53Y2ZoUjBWU045YUczZFRfZGswa0UtY2hVMVJMS2g0b29qUmw3YjN4VHF0aGVTYjVZdl94WjcwdXkxZ3diaVNXSWZwcE9tM2V3b3JLcTRTU0o0aw?oc=5",
+   "time": "2026-11-29T09:10:42Z",
+   "t_id": "Harga Minyak Melonjak karena Resiko Pengiriman Masih Ada"
   },
   {
    "topic": "kripto",
@@ -447,30 +438,12 @@
    "t_id": "Pemulihan minyak Teluk menutupi meningkatnya krisis lingkungan di Selat Hormuz"
   },
   {
-   "topic": "china",
-   "lang": "en",
-   "t": "Vietnam's US trade gap outgrows China's as Washington readies overcapacity tariffs",
-   "src": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd1NLUmVvendhd0JGWFN0N3pqVGQ1STY4SHlFdVFNWmFIbEoyVjlPaU9RazloSlY2LXJDSDlFNWJoaXU2UXhHM09QSDdHS29LNGhYLTc2OFBRQnc3U3dIT0lLcEZ3Q0NRWmpHanFudzZGazN5RkVMQkJPaHpfWHRzTGRpOHFkVmVlUjF1c2RaRmxrazdKMmxoRG9naw?oc=5",
-   "time": "2026-11-29T08:36:15Z",
-   "t_id": "Kesenjangan perdagangan Vietnam dengan AS semakin besar dibandingkan dengan Tiongkok ketika Washington menyiapkan tarif yang kelebihan kapasitas"
-  },
-  {
-   "topic": "saham-as",
-   "lang": "en",
-   "t": "Stock Market Rally May Not Last, Warns Wall Street Strategist, Sees S&P 500 Retesting 7,000 — ‘I Don’t Think We’re Out Of The Woods’",
-   "src": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPYnN4UldhUnd3Ym1kWDNWMy05c2xfalRCWTl6c00zbGZfTGtjMk1QcE42akFFekpTRmZFa1JTaTg3dDRaM0JYLUhwajZyVV9tSEIxM1V4V1k5MnFqUlMweTBJMWl4b1FIUnI0bmZYUTRNbnZpWmpRSUpWamlWdDdWcDYyRnB6b1pjTEdWM19lS0RpRTlENXFFdUNuWVJhQTc5MFNPcy1ZbjZPYmhyd0JVN2F2VHJUX2RONDdqaDhxeUREb2Q1Tjl6b3dHS21pR1VHaTlsQXQxNE9zQmc2OEFGeUNUUk1MYk9zSFROcGR4UFBJMHlTWmdFQlNyU21KUnRrdDE5TkVZSTJGSm1QZjlSTmdhNFVIdm5nTnBfdVVWVjB2Mjk5aENBR1NJVmk2Zw?oc=5",
-   "time": "2026-11-29T08:18:54Z",
-   "t_id": "Reli Pasar Saham Mungkin Tidak Bertahan Lama, Ahli Strategi Wall Street Memperingatkan, S&P 500 Menguji Ulang 7,000 — 'Saya Tidak Berpikir Kita Keluar Dari Masalah'"
-  },
-  {
    "topic": "indonesia",
    "lang": "id",
-   "t": "IHSG Sepekan, Kapitalisasi Meningkat, Volume Transaksi Justru Menurun",
-   "src": "republika.co.id",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR1BkUGRXY05sUTRPYzMzTG41WXhDeGZ2MGNmbUdKbExfTlRzeWEwb0FHem43ZjVHVEp1UGxaaTJrd0NtZG1FSnMxZ0h0emU2ZnJNWG90LXY2NUlUWXVORlVmc3llQllYWklqZTZfaHUtRmpOclQ3eXlfbTNZc1VsRjY3MXJDdVpNd0lpR3o2eUdFb3lMbXJzaGFQMkVzeThCUUFMMnVaTjFNVF8wbkJmM0FWSWVQM2c?oc=5",
-   "time": "2026-11-29T08:14:49Z"
+   "t": "Menakar Arah IHSG di Pengujung 2026, Seberapa Tinggi Potensi Penguatannya?",
+   "src": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZVnRlTVdMYmR6Y2ljTC16amFodnVLNkhHeGFfSS1kWkZDVm4zNmJFZ2U2eHdjaUY0MzZReWg4am0xNUhEN1Vna1RoRjMtdmc0eGowZHN1YWQxM2R0Y0lHWnZWSjJZQTA?oc=5",
+   "time": "2026-11-29T08:05:13Z"
   },
   {
    "topic": "emas",
@@ -499,6 +472,15 @@
    "time": "2026-11-29T07:00:00Z"
   },
   {
+   "topic": "ai-teknologi",
+   "lang": "en",
+   "t": "AI trade selloff: Nasdaq down 2.1%, Ticker reports",
+   "src": "Digg",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZZ09jOGQ5QTdvQzlwcUpHbkstTzI2WEhIaFR6clRkVVd1YWtOczh4N1Z5Nm51Sm0tVGFMcWlWb3FYRms1UG01YzlFZ01zaVpZM3c?oc=5",
+   "time": "2026-11-29T06:25:12Z",
+   "t_id": "Aksi jual perdagangan AI: Nasdaq turun 2,1%, Ticker melaporkan"
+  },
+  {
    "topic": "indonesia",
    "lang": "id",
    "t": "BI Rate Jadi 6,00 Persen, OJK Minta Perbankan Berhati-hati Merespon Kenaikan Suku Bunga Acuan",
@@ -520,9 +502,28 @@
    "lang": "id",
    "t": "Ekonom Prediksi BI Kerek Suku Bunga Acuan Jadi 6,25%, Meski Inflasi November Melandai",
    "src": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzWkptSG5FZmJFYlZvLXVzX1JiTFBYTTBxMUpfdUlncWJnN2c4RkNWQjVndUV4Sl9NSHpjR1lvWVE4YkJHWGhZU1RhQkZONTI0RktQazB3SWlYQVRCeEdzQnc5enREQTQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMZXhQSWhYelZKTnU0NnJCbERwSVhwUTMzNWY2NC16b3BJamM4ZHJUc1NCcGhVUElkQUlBRFRuTUwyTGtCWEE2TXRxeUs0dVBWX0ttMnJWMXRGcGFNRS1DY1BqdDZWZw?oc=5",
    "time": "2026-11-29T05:42:00Z"
+  },
+  {
+   "topic": "ai-teknologi",
+   "lang": "en",
+   "t": "Stocks rebound as Nvidia sparks AI rally: Weekly Market Recap",
+   "src": "Beansprout - Singapore’s Leading Financial Insights Platform - Growbeansprout.com",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90dU9XQm1ld1dKcFpqN0c0VTBDOTdfTlFndHNCenplUFlSN0ZXR092SGlVeUd6enFXZlhxT1VzZHF5Y1ZVQVhzM0k4eDJSQ2JaY1hPLWRqTmpaUTh2YmNCSFhn?oc=5",
+   "time": "2026-11-29T05:38:25Z",
+   "t_id": "Saham rebound karena Nvidia memicu reli AI: Rekap Pasar Mingguan"
+  },
+  {
+   "topic": "indonesia",
+   "lang": "id",
+   "t": "Saham-Saham ini Banyak Dijual Asing Sepekan Terakhir Saat IHSG Menguat ke 5.338",
+   "src": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5waF9yUVVoMUlxcnU5NEx2ZEd4VHFwaWJRQVlvMERXaVRkSEJiYVA5UXZXcG5XdlROeV9GVUZ0Z29uWUk3bDNDWU12bmlkX2M0RWYzaXc5bUdMSU5BM2pibDhKR25jZw?oc=5",
+   "time": "2026-11-29T05:09:00Z"
   }
  ],
- "errors": []
+ "errors": [
+  "China economy trade tariffs: HTTP Error 429: Too Many Requests"
+ ]
 }
