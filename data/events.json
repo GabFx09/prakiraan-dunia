@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T16:40:54Z",
+ "updatedAt": "2026-11-29T16:55:30Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -53,14 +53,20 @@
    "title": "Saudi Houthi Missile Attack: Missiles Aimed at Riyadh",
    "src": "theopenpress.in",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XWE4xbHhtSlpQNHZXZDRINWRmUWFEa1ViU0tRaUpmeUhjQmlxYjEwc2g4aENoYkFsZTI5ZXZJaUN2TXlId1JId1phckp0cDJ1WGdmNThKTkZoRXJlZlRjSzZhRi1qSGJVTkItZVdwQUJ0MW1DMWhGV1Jn?oc=5",
-   "sources": 6,
-   "recent6h": 2,
-   "score": 7.0,
+   "sources": 15,
+   "recent6h": 3,
+   "score": 16.5,
    "level": "besar",
    "first": "2026-11-28T16:37:56Z",
    "last": "2026-11-29T15:06:17Z",
    "assets": "Minyak, emas, dolar AS, saham pertahanan",
    "more": [
+    {
+     "t": "Pakistan Troops to Saudi Arabia: What We Know About the Deployment",
+     "src": "Around Prague",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa3BTbS13YzgwbmxQaHdZY2JlemhGQ281MGlMMTRwQnNpTmpuR18xTzBWeVVxTmsxencyRjlvdzdrZmlSVXA4SVRqbWQtNEY4Q055cGtZeEIxNnRfbGZZMTBVNnRNVjhTVG1SVWw4bG1oekI5SDNvWGdaZXY5RHZveGNWbm10SjhnMXdxRlhvMk5Db1BocWxma25LUUV2OEFxM0d6ZWdR?oc=5",
+     "t_id": "Pasukan Pakistan ke Arab Saudi: Apa yang Kami Ketahui Tentang Pengerahan"
+    },
     {
      "t": "Saudi Arabia Intercepts Cruise Missile, Multiple Projectiles Amid Houthi Attacks",
      "src": "News Mobile",
@@ -68,22 +74,16 @@
      "t_id": "Arab Saudi Mencegat Rudal Jelajah, Berbagai Proyektil Di Tengah Serangan Houthi"
     },
     {
-     "t": "Houthis Claim Riyadh Missile Attacks, Saudi Intercepts",
-     "src": "News Karnataka",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU1BpWXJIeDRGRWFVZHNxMjNsWXJPTGpfc2M3TTNTRGtxemhGVHRzaUlETC00SWhpTnlFWl9ONEdSQ0E2eERUSzBIajZZSmdtb3ZoREp3Vk1JWG5LSm9jOWkyd0tNaDhjNG4ySWRmdVNYS2ctZFVkRkNkXzBvLUo0VkVoTVhWdmQ4eXRUbWFLZEFIS0Niek05dmt3Yw?oc=5",
-     "t_id": "Houthi Klaim Serangan Rudal Riyadh, Saudi Pencegat"
+     "t": "Pakistan to Deploy Troops in Saudi Arabia to Bolster Defences Amid Houthi Missile and Drone Attacks",
+     "src": "Republic World",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdW9NZGFLZHNSU0p6SFZNQzdkVUV2M3RmOERvQ1JkczVaSXpGcThjUF9SMDNFem9sLUNSZnNFLWpDbFhteFd6YVVVUGdBNnNCcVNEdUp3TGNQU0FhX1RSbl8wbWNCMlVGRS1rdzBTdkFXRHB0T1hhNDU4S1ZNMVAzbFpveXFFT19fNlItLUVRWjNpLUZ5SWdZTTNoYWtGT0ZfTmxNeFZGX2RrYXl4ZVRKN1EzMHpSem5ETW5rYVZueHBxQjhMY1NCY2VVSXlPZEsyX3ZmX0cxbWt5Qk41MVHSAeMBQVVfeXFMUFN4YXg3WFQxLWFNcHQ5dkZEdGJPTmN2MnVQd0RRaUVWTERsOTFRNEgyWFhxbGN1TTZtZk9nT1BHSzR0aDExdXdFWnJrbHFjTzdmV25PMEZpaF9Hal9BMDRxU0ZWR0JTUUd0dmhPZHZRREdFdEI2M0ViQnFaclAzQ25nUndLMF9NR0o0QmhSWHZOUEEwdzhMa2FrdUIxb2YzTFRfamxjY0hoLThqY0VSQkR6VW9oclYxMTh0OVY2cmswUjktRkE3cGZsVUY5S0FnQWYtREdJV3owSHBERjU5OEVQVlk?oc=5",
+     "t_id": "Pakistan Akan Kerahkan Pasukan di Arab Saudi untuk Meningkatkan Pertahanan di Tengah Serangan Rudal dan Drone Houthi"
     },
     {
-     "t": "Saudi Arabia downs Riyadh cruise missile as Houthis claim airport strike",
-     "src": "MLQ.ai",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaGxRbWJuLUpzUXNSUGZ3UGpfSkJLYWJ1SHpBVlV3SE9ISlNnOTRFTlFHbF9pZzZjc21tQmc2M05UdGUwaXN1eFc5bkVRWXYwMVBFTVpZWXZ6cGhCeWRJbE94MmpiS3czMGg1X0FvcTVJMjQxeHBzZ0tvR2tTemdZS1ZEZkVrYlFIc3FnZUtBZ1NhNWQ2ZlRaUg?oc=5",
-     "t_id": "Arab Saudi menjatuhkan rudal jelajah Riyadh ketika Houthi mengklaim serangan bandara"
-    },
-    {
-     "t": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites",
-     "src": "Internazionale",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTHZMenpXT0lMWmhIMHcxN3gtZ1dHMURCM2VIdjBKcnNQSGZNanVqeEU4bV9PWkFVQmd4dDVlTV90bEdhZ2cwbEVhSjJ5MHcwdThiRnYwWHFYRmdfSDl3d0xiUUJwZllGVzl4T2hwRHQxdmN1dEdqTW9OWUFHQWNNc2FDR2w0N1lVajBtclJJUGdmdU4xVFlOcTc2WGVuTTk0bUlINjczTE5VSVhRNkdISFNCbEx1Z1J0alVWMVRnX20wd0VieTJVdFRZc0lQNGVSdUxXMV9VSzRtYmZjd0lIQkh2WmtRMVk?oc=5",
-     "t_id": "Arab Saudi mencegat rudal ketika Houthi mengklaim serangan di bandara Riyadh, lokasi energi"
+     "t": "Saudi-Led Coalition Strikes Houthi Assets After Missile, Drone Attacks",
+     "src": "MENAFN.com",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVnFobWFoVXgtM0pzb1ZGRzM3dnc3Y09YNThsUzVBT0xVemFUcnJHeEZxeXJMWjBLRTFOWkJYT1N0REZEMGdFNXFZWkxlR24zVk1BVzRYZWphTW5ScGk2QWFKRXRxUWMxT21mVlQ3dEJLb0V1Q3FBeF9saWYtd1dhMVlPZVJLcDU4ZHQ3aS1HNmRzOHZYUmlqQ25ZUkprWkM5?oc=5",
+     "t_id": "Koalisi Pimpinan Saudi Menyerang Aset Houthi Setelah Serangan Rudal dan Drone"
     }
    ],
    "title_id": "Serangan Rudal Houthi Saudi: Rudal Ditujukan ke Riyadh"
@@ -96,9 +96,9 @@
    "title": "Myanmar military airstrikes on wedding and market kill at least 30",
    "src": "The Guardian",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWDY1YlhSNElzQ3VGZjlQeVZQY0E4Y1hUTVJENU5oRWRYVGx2cC1XcnFDSldfbW00T0hqNXhFd1c4WldfNzgxVFBMS001OXA1Q25Ba2JRSk9KS3pZQkhOZlJxZlVhYmdZZGFhZ2lMMmd6ZmZ6RVpwRFQ4VXQ5WkhfcFF2NnpydWlFSldKelEzR2ZVQnRZUUJYU0c0c2lsVmp1X3NkMUZPLUY5V0E?oc=5",
-   "sources": 4,
+   "sources": 5,
    "recent6h": 1,
-   "score": 4.5,
+   "score": 5.5,
    "level": "sedang",
    "first": "2026-11-28T21:45:33Z",
    "last": "2026-11-29T12:33:20Z",
@@ -121,6 +121,12 @@
      "src": "The New Indian Express",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYnljaU5mbko1NzRpWE9ZbTlyVUxuRS1KVkVpMVpmRTVnQjZDZWg5dXlEaGhUbGdnWElQdUo5YVZybXNYN0ZYeXNVWkpubWlMUmZ5T2l3S09BSE9FVHVQUDZrRXpzWFF4NmZaZ1A3dDZuYUdMMkY5U09tODdBZ0VrUXVJTE41aGhNVUhUMjFidTgzZGxfY3J4M3BZbmIxU1BUUmh6SElzNmJiWHpqVkVkSlU1c2V5SENEaGQ1YWgyMTlMRGtp0gHSAUFVX3lxTE9RXzlhS3lvYmwxZ1Z4Rjd5QlpSbXlXN1lDWkhmQjJvdjY2RkxMY2JKYUVjSE9jLU9MLW0tVjBiNl9kTWp6R213NTBPLVFNM29YSWRlN3llX0tkUnpybGp1Tmh4VmJ6cWhXNlljQ0JNVERKVTRueUU1TGx4VVh2RVpuc3o2YlB4bHc3akRmM2Vra2JfVmFuNmUybXJ5dkxhYlhacm5nUFpNbGNXVEh4YjloNEpNM1dRVWpWRUF6Y21falFJd1dyWmZOQU9yaHpXa1hpUQ?oc=5",
      "t_id": "Kelompok oposisi Myanmar melaporkan lebih dari 70 orang tewas dalam serangan udara militer"
+    },
+    {
+     "t": "Myanmar: At least 30 killed in airstrikes on wedding venue, other sites",
+     "src": "سانا",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Pb0Zqdkp3Mk5SalBHQWRsMzVBYU0yTVhzZ0tZaEQyODVWaDJ2Mll2cmNCcXA1UFVBcTFFR0RxdkIzMllyeGFjMkxFNm5Sa2VOMGxn?oc=5",
+     "t_id": "Myanmar: Sedikitnya 30 orang tewas dalam serangan udara di tempat pernikahan dan tempat lainnya"
     }
    ],
    "title_id": "Serangan udara militer Myanmar di pesta pernikahan dan pasar menewaskan sedikitnya 30 orang"
@@ -263,31 +269,6 @@
     }
    ],
    "title_id": "Rekor Harga Emas Memicu Wabah Penyakit Mematikan"
-  },
-  {
-   "id": "perang-202611282210-e081",
-   "cat": "perang",
-   "label": "Perang & serangan militer",
-   "lang": "en",
-   "title": "Pakistan to Deploy Troops in Saudi Arabia to Bolster Defences Amid Houthi Missile and Drone Attacks",
-   "src": "Republic World",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdW9NZGFLZHNSU0p6SFZNQzdkVUV2M3RmOERvQ1JkczVaSXpGcThjUF9SMDNFem9sLUNSZnNFLWpDbFhteFd6YVVVUGdBNnNCcVNEdUp3TGNQU0FhX1RSbl8wbWNCMlVGRS1rdzBTdkFXRHB0T1hhNDU4S1ZNMVAzbFpveXFFT19fNlItLUVRWjNpLUZ5SWdZTTNoYWtGT0ZfTmxNeFZGX2RrYXl4ZVRKN1EzMHpSem5ETW5rYVZueHBxQjhMY1NCY2VVSXlPZEsyX3ZmX0cxbWt5Qk41MVHSAeMBQVVfeXFMUFN4YXg3WFQxLWFNcHQ5dkZEdGJPTmN2MnVQd0RRaUVWTERsOTFRNEgyWFhxbGN1TTZtZk9nT1BHSzR0aDExdXdFWnJrbHFjTzdmV25PMEZpaF9Hal9BMDRxU0ZWR0JTUUd0dmhPZHZRREdFdEI2M0ViQnFaclAzQ25nUndLMF9NR0o0QmhSWHZOUEEwdzhMa2FrdUIxb2YzTFRfamxjY0hoLThqY0VSQkR6VW9oclYxMTh0OVY2cmswUjktRkE3cGZsVUY5S0FnQWYtREdJV3owSHBERjU5OEVQVlk?oc=5",
-   "sources": 2,
-   "recent6h": 0,
-   "score": 2.0,
-   "level": "kecil",
-   "first": "2026-11-28T16:37:56Z",
-   "last": "2026-11-29T10:04:10Z",
-   "assets": "Minyak, emas, dolar AS, saham pertahanan",
-   "more": [
-    {
-     "t": "Saudi-Led Coalition Strikes Houthi Assets After Missile, Drone Attacks",
-     "src": "MENAFN.com",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVnFobWFoVXgtM0pzb1ZGRzM3dnc3Y09YNThsUzVBT0xVemFUcnJHeEZxeXJMWjBLRTFOWkJYT1N0REZEMGdFNXFZWkxlR24zVk1BVzRYZWphTW5ScGk2QWFKRXRxUWMxT21mVlQ3dEJLb0V1Q3FBeF9saWYtd1dhMVlPZVJLcDU4ZHQ3aS1HNmRzOHZYUmlqQ25ZUkprWkM5?oc=5",
-     "t_id": "Koalisi Pimpinan Saudi Menyerang Aset Houthi Setelah Serangan Rudal dan Drone"
-    }
-   ],
-   "title_id": "Pakistan Akan Kerahkan Pasukan di Arab Saudi untuk Meningkatkan Pertahanan di Tengah Serangan Rudal dan Drone Houthi"
   }
  ],
  "errors": []
