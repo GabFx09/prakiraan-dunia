@@ -1,7 +1,34 @@
 {
- "updatedAt": "2026-11-29T20:20:27Z",
+ "updatedAt": "2026-11-29T20:35:04Z",
  "source": "Google News RSS",
  "items": [
+  {
+   "topic": "ai-teknologi",
+   "lang": "en",
+   "t": "Opinion | Huang 2.0, AI Stocks Yo-Yo, Oh My",
+   "src": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzdlhETXluXzBZV0ttaHUzb0QtTk9SV3IzT1ItMGpha1hwb1c5Nl9kMjBHTmotX2otQ01GeGM0OXRaelBhNFpOakRuNEl1MndaWGlEWGJ5ZkxJNFZod3JmZ3RNaDFLdkZQRl9wUGZsMFlTS0FjQWhz?oc=5",
+   "time": "2026-11-29T20:25:44Z",
+   "t_id": "Opini | Huang 2.0, Saham AI Yo-Yo, Astaga"
+  },
+  {
+   "topic": "emas",
+   "lang": "en",
+   "t": "Gold (XAUUSD) Price Forecast: Rebound Faces $3,689.87 Test as Dollar Holds Firm",
+   "src": "FXEmpire",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON0p3R2tjRkNEcl9UMjE5c3hiUk1nYkFVMEoyWjZsVTF1TUFsZkdFbGFsVjFBeTNFdXJ3YmtSakM4d0tZVGxnM1ZNTE5NM0ZGMU8ySmJmZnVCdGdDVFFZQkg3ZkEtVV80cEd1MG1WUFFTMFRKdFdPTVRhSjdtdkhwM0N6ZThpcEtsYkdRejU0TlBXTlhYTGFXTEcycW5MRkk2MFpSV2piR0xVbVYtZUV4NXExNmY3Q1hCUFIyTzhSUnExTUk?oc=5",
+   "time": "2026-11-29T20:25:39Z",
+   "t_id": "Perkiraan Harga Emas (XAUUSD): Rebound Menghadapi Ujian $3,689.87 karena Dolar Tetap Kuat"
+  },
+  {
+   "topic": "ai-teknologi",
+   "lang": "en",
+   "t": "Crocs Stock Beats Bitcoin, Nvidia and Gold With an 89% Rally",
+   "src": "BeInCrypto",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UTkIwQ1RaLV90Y0FmenlTQTFIUGU5aFNtYkVneDhDVEZOdWU0YXRyOEtIX3ZhUTVBbk5rOWR0X3gyWk84bENLQUtlZWJkeDRpRkY2enFJTnBLY2d3RHhMTXUwNUVCQnVmTl9wVEdB?oc=5",
+   "time": "2026-11-29T19:51:00Z",
+   "t_id": "Saham Crocs Mengalahkan Bitcoin, Nvidia, dan Emas Dengan Reli 89%."
+  },
   {
    "topic": "ai-teknologi",
    "lang": "en",
@@ -12,13 +39,13 @@
    "t_id": "Dow Jones Futures: Apakah Reli Pasar Memiliki Kekuatan? CEO Nvidia Jensen Huang Menuju Kongres."
   },
   {
-   "topic": "emas",
+   "topic": "kripto",
    "lang": "en",
-   "t": "Gold (XAUUSD) Price Forecast: Rebound Faces $3,689.87 Test as Dollar Holds Firm",
-   "src": "FXEmpire",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON0p3R2tjRkNEcl9UMjE5c3hiUk1nYkFVMEoyWjZsVTF1TUFsZkdFbGFsVjFBeTNFdXJ3YmtSakM4d0tZVGxnM1ZNTE5NM0ZGMU8ySmJmZnVCdGdDVFFZQkg3ZkEtVV80cEd1MG1WUFFTMFRKdFdPTVRhSjdtdkhwM0N6ZThpcEtsYkdRejU0TlBXTlhYTGFXTEcycW5MRkk2MFpSV2piR0xVbVYtZUV4NXExNmY3Q1hCUFIyTzhSUnExTUk?oc=5",
-   "time": "2026-11-29T19:14:21Z",
-   "t_id": "Perkiraan Harga Emas (XAUUSD): Rebound Menghadapi Ujian $3,689.87 karena Dolar Tetap Kuat"
+   "t": "Ethereum vs Bitcoin: Which Could Recover Faster in 2027?",
+   "src": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc08zOUV3Zml1NmhxSk81QWRNVFJNT1V2V3FzR3p5U2N6aE9DVGRoaVZNbkZTbHl2UkU2WGpKWHczbnV1NnQ0OG1JWXJfNlF1eFNUZm5DeDI1bE9mSTRNTEQ4UHc2S1FyZkgzam1sTVNOSHZ0UGdua09adDBlaDl6Y2lDdlVUV19yQmF3N0Q1U09CclJDa2tmd2duamxwRXM?oc=5",
+   "time": "2026-11-29T19:13:53Z",
+   "t_id": "Ethereum vs Bitcoin: Mana yang Bisa Pulih Lebih Cepat di Tahun 2027?"
   },
   {
    "topic": "emas",
@@ -173,7 +200,7 @@
    "t": "BI rate naik 6 persen, Fraksi PDIP DPRD Jatim desak Pemprov lindungi UMKM",
    "src": "lensaindonesia",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdGFqUlBxWS1reHdsQUlWQ3pJN3paeERCSHo5cGhYMlhPN0dMZm5wdnlNcG1UZEtrNTlEMHFiSm5RaHB1QlRaQWk1RHFhdFg5bG80TDFuMnNxeVRzZkNXeDREVkVvSlJyaXNSYkRqaVlzRVRWaHktcGxGbWphMXJXNnVJcElGcjBnS0xsRm5aY1NLdmRaM0lURVlmaDAwRDRURnFCRUVMcw?oc=5",
-   "time": "2026-11-29T14:21:09Z"
+   "time": "2026-11-29T14:21:58Z"
   },
   {
    "topic": "bank-sentral",
@@ -271,15 +298,6 @@
    "t_id": "Hegseth mengatakan jangan 'khawatir' tentang Selat Hormuz, tapi AS perlu waktu untuk melawan cengkeraman Iran"
   },
   {
-   "topic": "ai-teknologi",
-   "lang": "en",
-   "t": "Crocs Stock Beats Bitcoin, Nvidia and Gold With an 89% Rally",
-   "src": "BeInCrypto",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UTkIwQ1RaLV90Y0FmenlTQTFIUGU5aFNtYkVneDhDVEZOdWU0YXRyOEtIX3ZhUTVBbk5rOWR0X3gyWk84bENLQUtlZWJkeDRpRkY2enFJTnBLY2d3RHhMTXUwNUVCQnVmTl9wVEdB?oc=5",
-   "time": "2026-11-29T12:09:33Z",
-   "t_id": "Saham Crocs Mengalahkan Bitcoin, Nvidia, dan Emas Dengan Reli 89%."
-  },
-  {
    "topic": "china",
    "lang": "en",
    "t": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
@@ -367,14 +385,6 @@
    "t_id": "Federal Reserve Baru Saja Mengungkap Masalah Besar Terkait Boom AI. Apakah Ini Pukulan Knock-Out yang Ditakuti Wall Street?"
   },
   {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "BI-Rate Naik 6 Persen, Fraksi PDI Perjuangan DPRD Jatim Desak Pemprov Lindungi 999 Ribu Debitur UMKM",
-   "src": "TIMES Surabaya",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSFFlYjBTUDZoZTBjYXRyYXBCeFVnQmVzZzBCamt4NVo1dXpia29URTBnemo5cDRQUzJsdHZrZnZEbUVlR2lqaUJuZWdQbHpscnBENkNtenlUSV9kdlRkdnJBNVdJdldhMmJkTXluWmRsTzIyR3dpR1JrZHc5bUwwbHE4akUyNTNMRDhhRnI5NmxYcloxeHR4Vm1QTTNYNHhwRDd1Nm5OR0lsWlhPOGJ2OHlUTW9sbnk2eE96Z19uZUVqQTJEWHF1ck1lM0dxaTNBNVQ3bVQwdmtSU2NhclJJaWh3azFHRDA?oc=5",
-   "time": "2026-11-29T10:22:00Z"
-  },
-  {
    "topic": "emas",
    "lang": "en",
    "t": "Gold Price Forecast: XAU/USD Breaks Multi-Year Uptrend in Worst Week Since March",
@@ -399,15 +409,6 @@
    "src": "kontan.co.id",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdXl6WEJ0ekpNa1BqVkdGcEN6ZmFPZzlzMkJJclQtaTgxLVRXLW15WHpmdmJrcXZsb3p6NDkzWlpjS3g4NmJCck1MYXVXeUI3OTJrSk41UVhhSFJVWm5LMUlTSXFfSEQzOVRPVF9iSFBuNUhWYkdEckRsc2VMT3FkbWZSeDBNNFZIdGfSAYMBQVVfeXFMT3RaVW1PZzFwcWNtcU41WGdLUzkzZDR5ZnI1OVlRZkVRdUJ0TXg4LW9YWVY2Y3pvcVg5aWRQaUtVTXpwRV85dWlydm1tZ2VneXFNeFBKUHd6aGR6WHhueEhwTGdwNFFOMkJWS0JUcVhlbHdJcnVCcURLeEM2TWRPMi1NUEk?oc=5",
    "time": "2026-11-29T09:50:42Z"
-  },
-  {
-   "topic": "saham-as",
-   "lang": "en",
-   "t": "The Stock Market Is Doing Something for Only the 2nd Time in 145 Years, and History Says It's Clear What Happens Next",
-   "src": "The Motley Fool",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVl9HRTRpS2lJOHhWOGxrSmVndEhOMW1KRVp6X3ZwUHg4Mk5rbU9oVTNlQ0I3TzJHemJkeGJ6cHdTX283TkZnNmhEZzVCc2gtVWtDWmhxcFlaRnFSLWFLeGt5bi1XVTZ5NUY5c256NlduVnBaZVJoRTJIckE2OE5yaDRXUG9fOXdqVmNFWmJJS1JEOVl5SnZ3?oc=5",
-   "time": "2026-11-29T09:48:01Z",
-   "t_id": "Pasar Saham Melakukan Sesuatu Hanya untuk Kedua Kalinya dalam 145 Tahun, dan Sejarah Mengatakan Sudah Jelas Apa Yang Terjadi Selanjutnya"
   },
   {
    "topic": "china",
