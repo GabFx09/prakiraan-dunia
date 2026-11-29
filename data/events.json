@@ -1,23 +1,73 @@
 {
- "updatedAt": "2026-11-29T09:21:20Z",
+ "updatedAt": "2026-11-29T09:36:03Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
+  {
+   "id": "indonesia-202611280724-01f0",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Dosen FH UGM Datangi Polda DIY, Minta Empat Mahasiswa Tersangka Demo Tetap Bisa Ikuti Ujian",
+   "src": "Seputar Cibubur",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcHBjck9HaG1NdFV3X3Y0MDh3eTlsNWd6TUtiSzlWNTd4Wm9wTk8tbjlBalFFMC12YTNkUEdPdVRuS2c3MXQyc3BuWHJlMTMzVEVDQlZUcVVZNzRmb1lqQm1mdjlzUmlPRjZ5YjFDOVNOY18zOXJsOVVZc2NySGxpLXZDc3RCcFFYam1SZV9kOUpFeFVudHcwMDh1M05HdjMzWTJfMUNCY091b0NQdGpUWjdwNGtqQ3RFel9SVUo0YWw4MjBnVXRRYmdxdGZ6a1hmMERudGZieVRWMzhQdXpuVFNrdkZCbzF4V1gyWA?oc=5",
+   "sources": 13,
+   "recent6h": 1,
+   "score": 13.5,
+   "level": "besar",
+   "first": "2026-11-28T06:47:46Z",
+   "last": "2026-11-29T04:28:52Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Dosen FH UGM Minta 4 Mahasiswa Tersangka Demo Bisa Ikut Ujian",
+     "src": "gadget.qoo10.co.id",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMUlhSGgtUE5qTHBBNnRXRFg3NTk1MG1kczJ3czdBTGNtUjg5bnZZRHZ4eGp1U3RoLXVoaUtZU2VyMmlDQ1ZXNTNTVTBfR1JXTW9oQUxyQmJpdENRYjFsUVhMVHlOSmxhOVpTTTVkemJza0kwX2V5T1BCc2lKM3d3eV92Mk5Fcjl4c2dkMmhhcXA2Tlk?oc=5"
+    },
+    {
+     "t": "UGM Minta Mahasiswa Tersangka Demo Jadi Tahanan Kota",
+     "src": "detikcom",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZWdtbmh5eGxabFVDeTh5SlVkVUtjanVha2JYdjhESktBZ3B5UnhhVGhac2pxRnR3SjlRWmw1eVlua1ZqSVFucjduZUtMSkJxZjFsb0o4c0FKb003ZVl2b2JrRjQwYkdYTGVHNW5TeXlLTkxibzBWV2RMSW9VaEpEYjRYQS12QlRsRVlOb1kzTjZxUW5PZDJ4MUIwakRybXpDSTN30gGjAUFVX3lxTFBlZ21uaHl4bFpsVUN5OHlKVWRVS2NqdWFrYlh2OERKS0FncHlSeGFUaFpzanFGdHdKOVFabDV5WW5rVmpJUW5yN25lS0xKQnFmMWxvSjhzQUpvTTdlWXZvYmtGNDBiR1hMZUc1blN5eUtOTGJvMFZXZExJb1VoSkRiNFhBLXZCVGxFWU5vWTNONnFRbk9kMngxQjBqRHJtekNJM3c?oc=5"
+    },
+    {
+     "t": "55 Dosen UGM Siap Jamin Mahasiswa Tersangka Kericuhan",
+     "src": "Lensa Hukum",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1naWk4ZzRhZ0ZSWGVWeWtUY0pTNHJLWXV6c3dHR1NIaDNlRW1kQ3d5ZHhnTjR3d1lLYjRyTTNncy1XcEtpaDBXSkFpZlpXRXdUWm81ZGZkMDBncW9GLWR2NUFIRkw3SERlNDRWZA?oc=5"
+    },
+    {
+     "t": "55 Dosen UGM Siap Jamin Lima Mahasiswa dalam Kasus Demo",
+     "src": "Peradaban.id",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tUzhXY05qQ21oU2E4TmNFSG5qYXN0NmY5MUZJWFdETHZxYVNSTkVyLUdPcVdlNF8xV0x3cmYwNkpac1JIV1p4aTdVSGgwUE1nSjRlUTZxMnJ6Q3VaWXc?oc=5"
+    }
+   ]
+  },
   {
    "id": "politik-202611272325-a93f",
    "cat": "politik",
    "label": "Guncangan politik",
    "lang": "en",
-   "title": "Spain Votes in Snap Election That Could End Sánchez’s 8 Years in Power",
-   "src": "NTD News",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWjEwU2JQNUNDTFJ6dC1GZ0J1dS1ZQzV2QTVELXAtOElxYlloWFFIYktHM3ZvMlVGSWdMd0ZlbDBYc0tIRm9Sczd3WHFpZVVwa1Y2WjlMNUdIV2xMYzRCUkRGbjc4RnpTVVd0dFNjSU9ZQTRHX0luZnJNQkMtZm9nMTIxbWRwMXgzTU1LQVk0RjRTZWhqS1lRYmFKanNxSnpTTGJJMA?oc=5",
+   "title": "Spain votes in snap election dominated by housing and immigration issues",
+   "src": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNWVSRWR1RW4wY0czY1NNQUxSQVM4dFVfd3kwYTFzWkFvWGplV3psZndoek1PR2g4MkZKWEpoZld4Vl9RU3JzR05kVlRVdXF5QTRMU2dBUm9qSjV5WmIyNzF3RlpoYldkbW9JLW0wVE13ZFhuOHc1MFFQTUJkU3Z4UXJyd3JVVV8wTER0TGZxUndWRzViNU9sQUNsRVZLZ2d6WGNpaE1wOEhBZlh3cmhrSms5cXjSAboBQVVfeXFMUEEwUWxJejRJa2NTcF9aME9kaDRfUkNfc0VaTzBOV0VSejhscFNhOFRxa3RlNjVyYXZCcEhmcTBOLU54UHpOWHdWNWF5ZWQzUVB0TDU2VkREdGNaVDFSakxfNkwtWTZjdGRTLWhYUGhfRzF2X3Z5RkJBMHJ1Uk5UT1BiWEZYbUMtanFZQ2RmVGM3ZmxqV1IydUpDNTFxLWszREprTXVGSklxeDZxRFVpYlh1ZEpEbWtpZHR3?oc=5",
    "sources": 9,
-   "recent6h": 3,
-   "score": 10.5,
+   "recent6h": 5,
+   "score": 11.5,
    "level": "besar",
    "first": "2026-11-27T23:25:05Z",
-   "last": "2026-11-29T08:48:17Z",
+   "last": "2026-11-29T09:11:00Z",
    "assets": "Mata uang & obligasi negara terkait",
    "more": [
+    {
+     "t": "Spain votes in snap election as far-right eyes path to government",
+     "src": "MaltaToday",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM2ZyWmx6TmRVOW5qRnFnQTlDQVlqai1BdGoyREMxZ19qZzhhN1FkYWw4dlZxcnpBT3dMT2VsNU9zbVE1MFVkOU1JcVlQNmZpUHZYY1lydWZpUWRaOW53LThpa1lZOC1qelREeWtFTFI5ZXR6VFdwUXNsZGdmZGF2RlVOdzZSZWpNT0hoVjAxWmFWdHF3clhYRmVIVXRHcTQ3LUp1cVB2VVFwT2JlNmlFQXF3cw?oc=5",
+     "t_id": "Spanyol memberikan suara dalam pemilu sela karena kelompok sayap kanan mengincar pemerintahan"
+    },
+    {
+     "t": "Spain Votes in Snap Election That Could End Sánchez’s 8 Years in Power",
+     "src": "NTD News",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWjEwU2JQNUNDTFJ6dC1GZ0J1dS1ZQzV2QTVELXAtOElxYlloWFFIYktHM3ZvMlVGSWdMd0ZlbDBYc0tIRm9Sczd3WHFpZVVwa1Y2WjlMNUdIV2xMYzRCUkRGbjc4RnpTVVd0dFNjSU9ZQTRHX0luZnJNQkMtZm9nMTIxbWRwMXgzTU1LQVk0RjRTZWhqS1lRYmFKanNxSnpTTGJJMA?oc=5",
+     "t_id": "Spanyol Memberikan Suara dalam Pemilu Cepat yang Dapat Mengakhiri 8 Tahun Kekuasaan Sánchez"
+    },
     {
      "t": "Spain votes in snap election as Sánchez faces challenge from right",
      "src": "Chosunbiz",
@@ -25,232 +75,72 @@
      "t_id": "Spanyol memberikan suara dalam pemilu sela saat Sánchez menghadapi tantangan dari sayap kanan"
     },
     {
-     "t": "Spain Heads to Polls in Snap Election as Pedro Sanchez Faces Challenge from Opposition",
-     "src": "Deshabhimani",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQXY4cm1WZWtfdE5OMi1fU05YQ0NQbnRBdzl5b3RUQ3ZoTXZseFFZTHE3S2FCR21tY2VOUGZzMXg4SE1UWTdHcDNRVDlWOHJHcElnWU1YUHU0MGdMOVR2MFUySk5IazdKWHgwOExGUWZNTmhrS1Bwb0NqNjFzRUdpVkVUazJBUXMzWHdUa2w5TVlCLVQ1Z04tQXh1WmFBcldXd05WVUc3WVh4dGNyZldndlQzc2Q0YlRDSUtmZmFNTkZndjFkN1ZlMExXaFg?oc=5",
-     "t_id": "Spanyol Menuju Tempat Pemungutan Suara dalam Pemilu Sebentar saat Pedro Sanchez Menghadapi Tantangan dari Oposisi"
-    },
-    {
-     "t": "Spain’s Snap Election Puts Far‑Right Vox on the Brink of National Power",
-     "src": "Forth.News",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4VzdKT2tFM0xUbVNZRzdraTlJUmlqTHJ1a3kwdWJhaVU0aExORlBWbDBseVU3MHJvY0VwdkZNVDB2d0RSaWJMS0p2MnUyeEx4YlRjYmNqX1NoNHY5LV84WUdR?oc=5",
-     "t_id": "Pemilu Cepat di Spanyol Menempatkan Vox Kanan Jauh di Ambang Kekuasaan Nasional"
-    },
-    {
-     "t": "Spain's Snap Election: Could Vox Enter Government for the First Time Since Franco?",
-     "src": "POLITIS - To the point",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUnNwYUhBWEFKRjhnZzJiZnR0V0pINFlSZEw3T0d2S0pGbnhMT3otd2UwcURvVDl3NWZUUk5OWDlzXzNpNF8yNnFaWktpQ2Nlay12NE9PV240OVVsanY3TGhqOVoxSGJKXzZHazh5bE1tbFlkNzRhNU93YW8xU0NPYWstQTVzWWJ1SXhaNUNQM2JQZjB1VEpFNnFxNFJCbGZpVW45bmdsOXM4bUptazJ3V2tJWHBVWk5rSGc?oc=5",
-     "t_id": "Pemilu Cepat Spanyol: Bisakah Vox Masuk Pemerintahan untuk Pertama Kalinya Sejak Franco?"
+     "t": "The housing crisis that forced a snap election – today Spain votes",
+     "src": "Metro Mode",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZE04X3FMdFRobXdPT1F2UzBBOWU1Snk1LU9TdWpqRURxRWgtR0ZlZTllZDlBNEVSRTlON1VEODlSTzF1bl9hUm9CUGlaWlR2SjZQMDI2WnFIWG5uV0RtM0xicDJlNzdILWNNOTd4YzhiUXRZYUp0b2dSTDlOUkt0SW55X3hYZEY5NW5sODBUM196WXc?oc=5",
+     "t_id": "Krisis perumahan yang memaksa pemilu dipercepat – hari ini Spanyol melakukan pemungutan suara"
     }
    ],
-   "title_id": "Spanyol Memberikan Suara dalam Pemilu Cepat yang Dapat Mengakhiri 8 Tahun Kekuasaan Sánchez"
-  },
-  {
-   "id": "indonesia-202611280724-01f0",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
-   "title": "UGM Minta Mahasiswa Tersangka Demo Jadi Tahanan Kota",
-   "src": "detikcom",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS2NTRUZoYUZZc25NTUN3VXFaWmhJNG9ubGRxSVZyWnR5bUtFaUhjRE5GOFdiTXhZTU93RUFnaW1ieWlHUVk3cERucFBxa3dBemlmcFoxSWZJcS1lX2psTEx3aVVhMVFwVld2U1pTeXlxeGtxWk1WSVdKd3E5bHlqVkNRVnB1ckt6T1RXcl9jRG92bmV3aU84OHFKd0FBd9IBowFBVV95cUxQZWdtbmh5eGxabFVDeTh5SlVkVUtjanVha2JYdjhESktBZ3B5UnhhVGhac2pxRnR3SjlRWmw1eVlua1ZqSVFucjduZUtMSkJxZjFsb0o4c0FKb003ZVl2b2JrRjQwYkdYTGVHNW5TeXlLTkxibzBWV2RMSW9VaEpEYjRYQS12QlRsRVlOb1kzTjZxUW5PZDJ4MUIwakRybXpDSTN3?oc=5",
-   "sources": 10,
-   "recent6h": 0,
-   "score": 10.0,
-   "level": "besar",
-   "first": "2026-11-28T06:47:46Z",
-   "last": "2026-11-29T00:30:22Z",
-   "assets": "IHSG, rupiah, SBN",
-   "more": [
-    {
-     "t": "55 Dosen UGM Siap Jamin Lima Mahasiswa dalam Kasus Demo",
-     "src": "Peradaban.id",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tUzhXY05qQ21oU2E4TmNFSG5qYXN0NmY5MUZJWFdETHZxYVNSTkVyLUdPcVdlNF8xV0x3cmYwNkpac1JIV1p4aTdVSGgwUE1nSjRlUTZxMnJ6Q3VaWXc?oc=5"
-    },
-    {
-     "t": "Polda DIY Tetapkan 8 Tersangka Demo Ricuh, Ada Mahasiswa dan Tukang Parkir",
-     "src": "tvOneNews",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYmI0b0VPSm5wcHEzdWVQV3M3X25IdGZRV3p4WHRCNWtSaVQzYTdVZENULUFQMTBvYjF0M01TSDU4TkRoN09FYUdKNzlOYWNvMnI3WjlXRkFVOGwzQVo0MXQwaGpsbXdqa3U2eWNDand5bVA3WFU5bTZUVnlxQlV4ajVGSUtPRFF4TTdtMVhVc19HQ3gxdkxMUnJaWm9RNFRDOFlEbGFWbmhJUm45cUZwSXMxcU1Kc1B5X0F1RXktdXpsQdIBxwFBVV95cUxQM0hhaGVhV0RzNFl3bHVjRVg0dmJmYUExMzMzdUp5RnFjWlpYWk1HUXpKUWVKMm1NMUJ2UXRidk5pNS1OWTFEVUZUUU1uZ3JrMFZGdTdtNlE5ak5QMWNkTWI1WUljdVBiZjB4aGFuckMzdjI5OWdvNEZVNV82YXdUelZEN1lKY0VSQXEzNXl5b2o2M1Z2MjhkWlRXdTA1RDV4RW4xVzhCT3N2U0FuY1N6blV3OVQxRVpIV2ZxOVNDM3YyTVU3Qkd3?oc=5"
-    },
-    {
-     "t": "Puluhan Dosen UGM Datangi Polda DIY, Minta Mahasiswa Tersangka Demo Tetap Bisa Kuliah",
-     "src": "Kabar Terdepan",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQamtrMkxwbWpINHdMZzlaRUVFSXNEVGlUMUtZd3VhblFLUHA2ZWZDQkFJY2d4SExPNWp4OW9YeHJUSnZrT0lQWHgyYmFaZGkya2dYX0pqcE9iSFdwdE5CeXBLemY3UVRVOWtPOGlFR3EwOUx1UFlmdjhqNWhQemVibHdUNFhBc0VwdWdPSV91dy1Wcm5fcE5qZk5ONUtEZnpxS3lNMU8tUVNsaEdVbTlWRw?oc=5"
-    },
-    {
-     "t": "55 Dosen UGM Ajukan Diri Jadi Penjamin 4 Mahasiswa yang Ditahan Kasus Demo Ricuh - Sinar Harapan",
-     "src": "Sinar Harapan",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdWl3NllLWUJzZ3JYUmRycE9fZHhyMW1ZY2Q4ZU1weXMtbFZVRDhqQnpsZnNsMXJoc3d4ZXZXajlWNGhqMUJHUExCNUhrQ0JzOVRKS282QzZmWXJEVzlQT2ZlNkduRXpLVk95eG5lbnk0QktudWRFZk5ybDBsZ3JWX3hCR2M0d2lSUU1KOGlKdmplSk1rdTVQNUN3bHRDTFc0cVZtRnEwd1NyZnB0T0E5VkF6V2ZaNTdYMnRPTmh6QmkzLTN00gHKAUFVX3lxTE8xR3VwY1hlN0ZtWVFxQmMwSmRqSVRtbm1wMVhIVzBRanYwX2xTemxUNnF1QW5IOEhDT2pPM1VLM1ZndUh2bC1Ud0tFVEtSR3dTNTliMHd4MFdPTzhjMnJoZ0JzVFNpZWhBZVA1QVlXVWpRSEZVQW1rVmh6M0dpbGNfLTZoUFdtcWhxeWJyOHhORXhLS0FJWmc1aTB5RDBXZnhGX0VKRFI5TGR4V3d4eVVZaG9fUkRXTnB4R3d1X0xwdEJqOTRwWFNyb0E?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "perang-202611280327-4d18",
-   "cat": "perang",
-   "label": "Perang & serangan militer",
-   "lang": "en",
-   "title": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdFJJZFV6OVpvVUVSUTJKRkYySFFhV3VQU3FsNGtBQVF3NG5LMUlfS0VPMXl1d2U1eU9uN1lMclhvVlozWjl1bkNiY3UxQ1ZOT2l0ZzJMS1pEOWFUay1jbEdOUFdVaWZFSFZCTkFYd20yMVRSdDZMZVpXcXRDYkpLaFhqZGoyMHhyUHB3Q0FQOS1qeTYxSzU0M1ZqNlBNREhJSzNUQVA2UUZPWU1OWmRyeG5VNFdCLVJkN0dhbG9JTEZXR0lYV29Zd253?oc=5",
-   "sources": 8,
-   "recent6h": 3,
-   "score": 9.5,
-   "level": "besar",
-   "first": "2026-11-28T03:18:29Z",
-   "last": "2026-11-29T07:28:00Z",
-   "assets": "Minyak, emas, dolar AS, saham pertahanan",
-   "more": [
-    {
-     "t": "Saudi Houthi Missile Attack: Missiles Aimed at Riyadh",
-     "src": "theopenpress.in",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XWE4xbHhtSlpQNHZXZDRINWRmUWFEa1ViU0tRaUpmeUhjQmlxYjEwc2g4aENoYkFsZTI5ZXZJaUN2TXlId1JId1phckp0cDJ1WGdmNThKTkZoRXJlZlRjSzZhRi1qSGJVTkItZVdwQUJ0MW1DMWhGV1Jn?oc=5",
-     "t_id": "Serangan Rudal Houthi Saudi: Rudal Ditujukan ke Riyadh"
-    },
-    {
-     "t": "Houthis Claim Riyadh Missile Attacks, Saudi Intercepts",
-     "src": "News Karnataka",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU1BpWXJIeDRGRWFVZHNxMjNsWXJPTGpfc2M3TTNTRGtxemhGVHRzaUlETC00SWhpTnlFWl9ONEdSQ0E2eERUSzBIajZZSmdtb3ZoREp3Vk1JWG5LSm9jOWkyd0tNaDhjNG4ySWRmdVNYS2ctZFVkRkNkXzBvLUo0VkVoTVhWdmQ4eXRUbWFLZEFIS0Niek05dmt3Yw?oc=5",
-     "t_id": "Houthi Klaim Serangan Rudal Riyadh, Saudi Pencegat"
-    },
-    {
-     "t": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites",
-     "src": "News9live",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdWNaWFFtMXpvU3ZqVFVmbDVMRGpuR0tpc2RUbGNnU1ZFS09fdVF3a1pGNmpQalZhZDF4VWJ3dmlQcW91c0VsUl9XdklrcnZKMF9wclhkM1U2b0FHRzBLaWREZjlZcjVaZlRkeWIzU3hlNGhLdndMdEltVkVkUmtab0FnYXB2bEZfQkpHV3pJVzhFS0F0Z1ZKRHRwOHhUd1BiM2lpZUZaWDc0ZWg3aGJrSmZzWVRTSkJ5dG04bEJLZjUzOEo3VDFZYzAzSV_SAcwBQVVfeXFMUHVjWlhRbTF6b1N2alRVZmw1TERqbkdLaXNkVGxjZ1NWRUtPX3VRd2taRjZqUGpWYWQxeFVid3ZpUHFvdXNFbFJfV3ZJa3J2SjBfcHJYZDNVNm9BR0cwS2lkRGY5WXI1WmZUZHliM1N4ZTRoS3Z3THRJbVZFZFJrWm9BZ2FwdmxGX0JKR1d6SVc4RUtBdGdWSkR0cDh4VHdQYjNpaWVGWlg3NGVoN2hia0pmc1lUU0pCeXRtOGxCS2Y1MzhKN1QxWWMwM0lf?oc=5",
-     "t_id": "Arab Saudi mencegat rudal ketika Houthi mengklaim serangan di bandara Riyadh, lokasi energi"
-    },
-    {
-     "t": "Saudi Arabia Intercepts Missiles Amid Houthi Claims of Attacks on Capital",
-     "src": "Udaipur Kiran",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdjdrRC13S1BSS2VJdVRUblN6MDhOb0RnVWFhWmdhSk9idlNHMmhTZjVfX3VKSlNQd0VxdkdMNl82NUI4ZmtwWEdkcHFkcGlaRW1xcEczT0hLUDU0RXZYOG80VlEzT290dGdwckRxZU85NldDdzhoNUZESGJ1ekhhcWptTUFsOVhkdVhrMkNDYkZwS0tRVWJZcW1HU19EV1Vz?oc=5",
-     "t_id": "Arab Saudi mencegat rudal di tengah klaim serangan Houthi terhadap ibu kota"
-    }
-   ],
-   "title_id": "Arab Saudi mencegat rudal ketika Houthi mengklaim serangan di bandara Riyadh, lokasi energi"
-  },
-  {
-   "id": "perang-202611282145-0222",
-   "cat": "perang",
-   "label": "Perang & serangan militer",
-   "lang": "en",
-   "title": "Myanmar military airstrikes on wedding and market kill at least 30",
-   "src": "The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWDY1YlhSNElzQ3VGZjlQeVZQY0E4Y1hUTVJENU5oRWRYVGx2cC1XcnFDSldfbW00T0hqNXhFd1c4WldfNzgxVFBMS001OXA1Q25Ba2JRSk9KS3pZQkhOZlJxZlVhYmdZZGFhZ2lMMmd6ZmZ6RVpwRFQ4VXQ5WkhfcFF2NnpydWlFSldKelEzR2ZVQnRZUUJYU0c0c2lsVmp1X3NkMUZPLUY5V0E?oc=5",
-   "sources": 4,
-   "recent6h": 2,
-   "score": 5.0,
-   "level": "sedang",
-   "first": "2026-11-28T21:45:33Z",
-   "last": "2026-11-29T08:06:13Z",
-   "assets": "Minyak, emas, dolar AS, saham pertahanan",
-   "more": [
-    {
-     "t": "Myanmar Airstrikes on Wedding and Market Kill at Least 30",
-     "src": "Daily Voice Of Asia",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTWFQN0JNY2lLZlJkLXRPMkFMMlYtczVLZzdPaEFnMHkxalBRbnRZRkwyWGxDTS1MT3FpVGo4NWZFdjFZa3FLNGhEZnJ1SzNFOERid3lacFNJdzBMNXN6bldGNFZYeUF2dk1mTVJjUENXQW5LM1J5NHRZWHVESXE0T3phaHVPZUhEQUlsUzE1b1RRQQ?oc=5",
-     "t_id": "Serangan Udara Myanmar di Pernikahan dan Pasar Membunuh Sedikitnya 30 Orang"
-    },
-    {
-     "t": "Myanmar military airstrikes kill over 70 people, including children",
-     "src": "OrissaPOST",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdFh4OUU4Y1hCWnFHYUhyQlltUnhtOWV3MUxKS3RkcEF4Mzk2UkhtZU4tU25WZjJkbnA1TkYtSFQtYkM5ZW9obmdBNWUtSWJzYXRSWHhGMzFReEVaNEdRR3NXMzFjUFV4dVFBQkhyWmUxNC0yMjhWM2dFYTVqbmVyR0lIN3BsWWU1dDRWbV9nTHIxOEFadU83ajRB0gGfAUFVX3lxTE1lR1lzMXlyRjgzYkEwMVR2cThHQUxuNndEOExUd19Cczc4NDFFOFN3blNiMG9WN25DNTI5RnJIdWxFSm5jWldSYmlDU2JRMFhNa0JhLXIzYnptV19SNFhFYUE1c3lqSjFIVFFwWEMxSTgtUGw4eGF4dVd3SERFV0s3Q0VzdVdya1l4NlBpblFQRWZFVTl1MjdadUJBdFFVMA?oc=5",
-     "t_id": "Serangan udara militer Myanmar menewaskan lebih dari 70 orang, termasuk anak-anak"
-    },
-    {
-     "t": "Myanmar: At least 30 killed in airstrikes on wedding venue, other sites",
-     "src": "سانا",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Pb0Zqdkp3Mk5SalBHQWRsMzVBYU0yTVhzZ0tZaEQyODVWaDJ2Mll2cmNCcXA1UFVBcTFFR0RxdkIzMllyeGFjMkxFNm5Sa2VOMGxn?oc=5",
-     "t_id": "Myanmar: Sedikitnya 30 orang tewas dalam serangan udara di tempat pernikahan dan tempat lainnya"
-    }
-   ],
-   "title_id": "Serangan udara militer Myanmar di pesta pernikahan dan pasar menewaskan sedikitnya 30 orang"
-  },
-  {
-   "id": "perang-202611280938-b09e",
-   "cat": "perang",
-   "label": "Perang & serangan militer",
-   "lang": "en",
-   "title": "Saudi-led coalition says it intercepted three Houthi missiles, vows response",
-   "src": "The Express Tribune",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRk9yeFVKb25wczFFeEo0RENoYXk5Nk5sSXhuNEYxOElhRHE3VXQxZ19ycllpdW1TY2ctaFFJSzJJeXpUNVJXOVB3SXBHWWowaElWek9xb3JyTVBsUzJMZ0dpdUZuMk9OeFRHb1pRdXpnZmlWQWE0azJyZFNxbHQ0U3J1eFdhdEFheXcyQnR0WjJ4Q3NzMEtmRHhmVGwyVHlJLU80dUJLSmM5NmFCaDJjYV9B0gG6AUFVX3lxTFBkZ0NJa1ZsOGVTRUN5TkdtcG84M3N3cUJYSVYzeGZRU0NaNHRpNXFncXlzTmdmVldLT1BiaGQ1ZjlNWWZYRWcwVnF6VlpjME9sOFhzcmd3dVNPQ0lQanp3U0xhaThkblFKV2xHTnhOUFBFNTR0NENjSFZLeXo5WkkwRnJwUVVnVnV2LVd5bmNNcmlSeU0tclg5cWFFaElScEZvbWhXTzFUR3dzUmNPOE9fQ1VUVHNmSlFZQQ?oc=5",
-   "sources": 4,
-   "recent6h": 1,
-   "score": 4.5,
-   "level": "sedang",
-   "first": "2026-11-28T09:38:22Z",
-   "last": "2026-11-29T06:51:14Z",
-   "assets": "Minyak, emas, dolar AS, saham pertahanan",
-   "more": [
-    {
-     "t": "Saudi-Led Coalition Intercepts Houthi Ballistic Missile Targeting Southern Saudi Arabia Amid Rising Yemen Conflict Tensions",
-     "src": "The Sunday Guardian",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOdkR4Mk5xSW1XTTZTcVRreDFYbW9lWTk0TUFWYWxQMzEwd3RTUU9DXzBKMmhHZGFjM3dobnBPclg3NTlleWxXMFJvVWJxdFBHcDQ3QmhJOWV3TTV5MXJadl9pMFlwRDhoLUtPb052TlJyWHpOcldsT2cxaDRpS2pkdTI2TUdwc1hoUGg5Vi1YbmpTcXdLQnV3Y3o5QmZpZWp1c1ZNb2lGZ1BReWNWLWpWV0VVWWUyN0VCLXk3ZWJ2b19QYzZpUTRSUW4ySk9XbHVFLTVNUHAxdHlhR19kcnRydHA4dDhXeUVOci1zQ3JVaU90S3lxb3hzSDE1WlNqd3VSQnfSAYICQVVfeXFMTnZEeDJOcUltV002U3FUa3gxWG1vZVk5NE1BVmFsUDMxMHd0U1FPQ18wSjJoR2RhYzN3aG5wT3JYNzU5ZXlsVzBSb1VicXRQR3A0N0JoSTlld001eTFyWnZfaTBZcEQ4aC1LT29Odk5Sclh6TnJXbE9nMWg0aUtqZHUyNk1HcHNYaFBoOVYtWG5qU3F3S0J1d2N6OUJmaWVqdXNWTW9pRmdQUXljVi1qVldFVVllMjdFQi15N2Vidm9fUGM2aVE0UlFuMkpPV2x1RS01TVBwMXR5YUdfZHJ0cnRwOHQ4V3lFTnItc0NyVWlPdEt5cW94c0gxNVpTand1UkJ3?oc=5",
-     "t_id": "Koalisi Pimpinan Saudi Cegat Rudal Balistik Houthi yang Menargetkan Arab Saudi Selatan di Tengah Meningkatnya Ketegangan Konflik Yaman"
-    },
-    {
-     "t": "Air defenses intercept Houthi ballistic missile targeting Saudi Arabia’s southern region",
-     "src": "Arab News",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUmRDVXQzS2ZBQjM5NUtnVzhxOXFKcVF5ZC1zZ2c4R1dvU2xjaG9vbFNYZm9UanNJUHZJQlhsYW5mUWRmdzE4aE56WXR1ZW4wbnlvaFZvNmdiUUZUdHNXMm5aRkszX3loTlVkZ0daclA5Uk5yVTFWODBHYWgzX2xZaklCTlVENlpkb0g1YWdkcGRCcV9rSDNKb1JtN3hYMFFCcW5FSVE3STRWcW84RTE2WVluQTBldnZOdjJDRnNUMUstWlJmUXAzOWRQQWRwUQ?oc=5",
-     "t_id": "Pertahanan udara mencegat rudal balistik Houthi yang menargetkan wilayah selatan Arab Saudi"
-    },
-    {
-     "t": "Saudi-led coalition says it destroyed Houthi ballistic missile targeting southern region",
-     "src": "US Muslims",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNktLaEszSWVrZE1CMXR1U09EX3pYQ3RTc3lIYzgxOWc5MWU4MnRsUXlJZnBsOWNqR0tHTl9NTExOajh2eG9LUjk0d0NsamhzRWJFWHdMemtxQW51ZTF3Nms1M21SM0VjQ0dHWkxVUGNhX3hsaWJuenJPNkFzbkQwN3VmLUFva29JeElrZjJqU2UyOHdwQ2xDYzUzejZYTUhlX2tMMlFXRm40eTQ3aXY5cEg1Y2pRZzdBT25J0gHLAUFVX3lxTE84Xy1CUmlrTjUySWxSUUx0OXdwdHo2ODVfd0RaN2RIQWpLYVhjNFl3dVFIWjVQUE9ES2twU1NPd2ZHMGsxMElfVUZXWWN4M0ZKSWk3dDhDRzZxRTdSUGQtcjA2Qm1PZ0x1T1kwQ1Q0cGc3WUl3WjA4cThyUHAweXRFSlNwNFVJanJxRzFHN0dzb0NORjE3OHBxaTZ2aTlVRmVucTV5SjBtMk1MU2dLVGFXZ19lSFJZTkJsdEtvcy1HeWZyX3EwTmVaY0Rn?oc=5",
-     "t_id": "Koalisi pimpinan Saudi mengatakan mereka menghancurkan rudal balistik Houthi yang menargetkan wilayah selatan"
-    }
-   ],
-   "title_id": "Koalisi yang dipimpin Arab Saudi menyatakan pihaknya berhasil mencegat tiga rudal Houthi dan berjanji akan memberikan tanggapan"
-  },
-  {
-   "id": "perang-202611281559-f738",
-   "cat": "perang",
-   "label": "Perang & serangan militer",
-   "lang": "en",
-   "title": "Russian daytime drone attack on Kyiv kills a woman and injures a 5-year-old",
-   "src": "The Insight International",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZTYwdTJPZWQ3SzFwS3NKNV81NFB3aFFrLW9lbTNwemZ1ZDZuWVZON095cElFRkdzem5HYXZfdkFGVHZoejNHQjFGcjlaejJMdHJlcmhqd2cxYU91TUhYV1h4Qi1KSG5JeTFnMk5JaXdtb1BUUVZoTmRPWlA5b3F2dTg5N2FXemgxU1BNR0l1WlhiMy10eXNwN2RUZmFod1dScjhhSUw4dVRkZFFzVUluUzZvZUxyd1E?oc=5",
-   "sources": 3,
-   "recent6h": 0,
-   "score": 3.0,
-   "level": "sedang",
-   "first": "2026-11-28T07:02:12Z",
-   "last": "2026-11-28T19:16:49Z",
-   "assets": "Minyak, emas, dolar AS, saham pertahanan",
-   "more": [
-    {
-     "t": "Drone attack on Kyiv kills woman, injures five-year-old boy",
-     "src": "BurgasMedia",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdmx1M295NFloYUtmcW5QX3AzTzItR3hVODhKdnJWTHJrTkJ6aEtjNDU1eFlIM0FfcnJtNDBUNWdoTTNZRkVfQW0xYTd3VVJzMWFZTC1Pd0VtYWdsQkQzQXZielR5eGl5ZDJmU2RMWHp6UjU4VWlYQ0FyTGZoeTdYYUZkc29zOXdVVkYxRkZvTVgtNlA0VkxjTVh3WDNsLWpiRkFxOE83WXQ1LWRHQzQyTTJxeTJZd9IBuwFBVV95cUxQbEx6QVpTek5VTnQyV3c3emg4d05YSUoyWDdzc2xLVktQcmJYMWRLRGhNOGpvemlWUmtDVjJ0a0toM25lZGQ0b0M4T1I5TW1VQUxOSUg4b3hSZGtjMjloRHNOZkpleG01TjV6VkVRT1d5OVp4anNKb1dZWmZJbGI1STBxWml1eGxvbGFrbTZrVnNRcU1WVnl4YlZGbG93Qm8tcUZRVkJ5NmZjbGRNYVpxQUk4Z2FBNlV4cVB3?oc=5",
-     "t_id": "Serangan drone di Kyiv membunuh seorang wanita dan melukai seorang anak laki-laki berusia lima tahun"
-    },
-    {
-     "t": "Russian Drone Attack on Kyiv Kills Woman, Injures 5-Year-Old Boy and Damages Kindergarten",
-     "src": "UNITED24 Media",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQzdmelBydWhkM1VOT0VlZ2tlVUgtOUFRRUlpM2F6Q0syeTMyc1l4Mk15RV9ZQlVkMGJlY2RKWExDa2ZzNDVRQzFtc1pWWlE0ZzBCRUFfZEVxYTlEY0lTMF9JVHZrLTRvTWdYcTdrbnlWdGppUmpSbE5pVVZFdnJTWVh6UjRXYTlKN3NSZVFXajF6N1h1ZTZFNGhjUG5DR0JHQ0tQRE1ZMnE2dVZjLTd1WUpXWFFrYVhobVhpNUlEVkdiSEFldHJtMEFtZHJPYlpj?oc=5",
-     "t_id": "Serangan Drone Rusia di Kyiv Tewaskan Wanita, Lukai Anak Laki-Laki 5 Tahun, dan Rusak Taman Kanak-Kanak"
-    }
-   ],
-   "title_id": "Serangan drone siang hari Rusia di Kyiv membunuh seorang wanita dan melukai seorang anak berusia 5 tahun"
+   "title_id": "Pemungutan suara Spanyol dalam pemilu cepat didominasi oleh masalah perumahan dan imigrasi"
   },
   {
    "id": "indonesia-202611281404-6bbb",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
    "lang": "id",
-   "title": "172 Orang Diamankan Buntut Kerusuhan di Kayutangan Malang",
-   "src": "Ketik",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZVZBdncwQUhxU1lVdDdXTzNuWGx6VS04TnRkdUJHMW5FOFZuTFhRYlIxalpVUzlsMmkyMnhtWGdCMzBNelg5a0pTeXMwUFlOWndzbEo5NV91RHpMUHB5dFNOaGJvZGNlMFc1VlZoUDRuczdIWUlwT0tSbDVqMDlkS2xsVm8zUdIBhgFBVV95cUxQZVZBdncwQUhxU1lVdDdXTzNuWGx6VS04TnRkdUJHMW5FOFZuTFhRYlIxalpVUzlsMmkyMnhtWGdCMzBNelg5a0pTeXMwUFlOWndzbEo5NV91RHpMUHB5dFNOaGJvZGNlMFc1VlZoUDRuczdIWUlwT0tSbDVqMDlkS2xsVm8zUQ?oc=5",
-   "sources": 2,
-   "recent6h": 1,
-   "score": 2.5,
-   "level": "kecil",
+   "title": "Puluhan Warga Datangi Polres Malang, Cari Keluarga yang Diamankan Saat Kerusuhan",
+   "src": "Kompas.com",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTWJadV9sS0JNTEN1akRnYUlyci05a2pnYmdkUmJNdi1uLWVqY3d4QXNKZjFxYnEzM0VNbzh6TnJwb2RjR0ZZcDZWblhYM1RsRFBUMjFWN21nRDgzQUJnNkZiWklsSWlJMnBYVGJ5NnBUSFRBQW44YzdXaE1nbF9OZl9pWkFUUFZGQ2g0cXRpaWV4TkVkTjJBV2ZOcDNmanFCdnBIcTN0VDQ4bDJYUVdMSktYd3dqUDRUVGpUUlAzVVM?oc=5",
+   "sources": 6,
+   "recent6h": 3,
+   "score": 7.5,
+   "level": "besar",
    "first": "2026-11-28T13:27:00Z",
-   "last": "2026-11-29T05:33:00Z",
+   "last": "2026-11-29T07:59:47Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
     {
-     "t": "Update Kerusuhan Rumah Pelaku Bullying Malang: 48 Orang Diamankan, 22 di Bawah Umur",
-     "src": "Jatim TIMES",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa19MTVF4Rzh2NGE4c1ZBRE96UjFzTU5TcXdab1J4UWxLa2drazB6R2oxM3Rkb2Y1ZWZyX3ZGTmV4QlpkWGJyVFpNUkVqM29HWHBmUWsyOUcyRTVqYTFkRmVxTk9pZk02SHhUa2RubWRad2wzOFUyUGs2blpfbkZTcWNDX2R3elM2dnNxUGRXMVVxM1dPZVpvekhzSTNPZjFxaldoTGIwZGkwZGlUNkl4UkxkZVhmZUZ4c3hYRlB2UTJhdVVVTWVfeU1EWVZUdUJudUE?oc=5"
+     "t": "Kasus Kematian Siswi di Malang Berujung Kerusuhan, Polisi Usut Perusakan Rumah dan Pembakaran Mobil - Suara Merdeka",
+     "src": "Suara Merdeka",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcGgtc2RGaFdXeFRPdzUzZ19JUVhCUGRBUFlZSS0yalVIQk1mS2stczRmMjdyY0l1ZWt3UV8wOG9SZHQ2enNjYVpnQjE2M09pZVhKZW1CUnAzQjF1cThKODBIb0luT19pSWFLRUpZUGhSY0FuM0w1N2NFMzZjSldHM1lzYml3QzhnQU9zQ3I0b0UzWE00VWhXYWV4OEhNNG5rSVlndkMzWmtyOG5iMUZkUDNNaUpTSEZUR2djYkNDSlluZ2w2MWp0QjZsZjF6eWFVR2NtTFZEd20zYXlfNmxmcNIB5gFBVV95cUxNMHpkOGtCWFlXVzE2QkpCR3FOeG5BcGRLcGRRYmRZRkdCYjZDbDJoR1ZfbFhsYm44WGFiR2JtYUFzUU84ZkFweTU1T1V5X3duZmwxOWxMMzIzMDFvR1Zib1Z4ZmVWSDJPZ29la1JEZG9hbmZOTjZIS2tJcWtLRUFLS3N1clh1a0xXazRnT1dseExvWWRwTExyUVRjT2ZKTjMwM3E3SlZ0dDM5bWpZTzB4UWdkSWlvSTZXSmdkaHlWa3g2dTQyZmVnb2ZEVGFMZ3QyWDZhald2WUxaTUVOOU1JYndidG5ndw?oc=5"
+    },
+    {
+     "t": "172 Orang Diamankan Buntut Kerusuhan di Kayutangan, Rantis Siaga Jaga Suasana Kondusif Dalam Kota",
+     "src": "Malang Posco Media",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTEVGZmw4TkJJRE9fZ3BpNkxoTldoZzg0RUZPM3l3X1FvZ05zTWpuLXpkeGFzRmdnTk9aWlpndlNpbGNSMkFhcmlxYW5ONzVVb2VlYXhLLTRUVFpFVXJxSGo4RHN1ZDM3VVd1eHQ5cVdiaG9pZEpnRVlHRk16RFpqaUEzeFp2MENwZ2FVSWlmbWRNZmlYVWRCS0ZoY3FLbHk2bzQyMUFnTE5feVUtQWdNdXlzY09zM1MxVkIzbTVWLXA0LXM?oc=5"
+    },
+    {
+     "t": "172 Orang Diamankan Buntut Kerusuhan di Kayutangan Malang",
+     "src": "Ketik",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZVZBdncwQUhxU1lVdDdXTzNuWGx6VS04TnRkdUJHMW5FOFZuTFhRYlIxalpVUzlsMmkyMnhtWGdCMzBNelg5a0pTeXMwUFlOWndzbEo5NV91RHpMUHB5dFNOaGJvZGNlMFc1VlZoUDRuczdIWUlwT0tSbDVqMDlkS2xsVm8zUdIBhgFBVV95cUxQZVZBdncwQUhxU1lVdDdXTzNuWGx6VS04TnRkdUJHMW5FOFZuTFhRYlIxalpVUzlsMmkyMnhtWGdCMzBNelg5a0pTeXMwUFlOWndzbEo5NV91RHpMUHB5dFNOaGJvZGNlMFc1VlZoUDRuczdIWUlwT0tSbDVqMDlkS2xsVm8zUQ?oc=5"
+    },
+    {
+     "t": "Pengeroyokan Maut di Malang Berujung Kerusuhan, Keluarga Pelaku Diusir Warga dari Perumahan",
+     "src": "VIVA.co.id",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZnEtODdkYW1MMHFTYnpDRzR1MmRpS3VnTTRjbGJxWGhsZjFYR0VlRTNmRllGT0hlbjdwVWIxNTJ2NmJVYzFGQ0tET1BjUHZtbVF0QXhpVWhIZklPM2NzRjBlMU9vVXN1RHVXeFgxM3RjOVFteE1VRFQ5alVxVVBLVUhwY2l2MlVaajRtbU9ETkFhN1l4ZllvRzZKekpQLXpjXzM2WDB5LXlCM0p1Zm00Q09yVGFTaEF6STlMam5sQUMyMHpPS0JBVENYbEN4cTRReGVZ0gHYAUFVX3lxTE5PZ2Y2UU16cjlOZkhpeExuNmlXVzdBNmxxbkdaZ0VnOHA4Rkl2dXRZRURJMnd5YVlsR2ZadFhQdm1vMS1aOHBISmROX1NZZThxZUpzamJDcC1JSGhsOWJwLWVRSU0wU1V2Q2dOZWt6anduM0VqcE9EWkp2ZloxcjhPQlpkS1c0N0ltOFR6YkNBSmFKSGs1bkE0ZU1vaGd4Umd1UjhVdjhwUHNtQklLTU43dXJENldBTFg3UTBLdlpIUGVHd0xUdnBKWExmSmt6dmhRelp0LUJSQw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "indonesia-202611281504-3fb1",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Rusuh di Hari Kemerdekaan! Polisi Albania Semprot Water Cannon, Ribuan Mahasiswa Tuntut PM Mundur",
+   "src": "kompas1net",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaTBPVnpLUE1oZ2FTcEpEOWRtdHg1ZldaSFUxanoyT3FpU1NpdjlHcXB6NG1qSHQ1UWFzNkNtN1F4dzlSY1NSSUVOUTQxT1dsVkNYb0V5MGI5akpqN1BacExJUWZCN3pzVXVtbzVnRWVEZGpkbUxUa1RXMnNXbUVVZGdGcFZMQ25kRURyazhQcWxjUGw5bVR6OWprRGpwZ1VZbkxkRTByNE1kR1FPcEZtZFpadmlBdzQ?oc=5",
+   "sources": 2,
+   "recent6h": 0,
+   "score": 2.0,
+   "level": "kecil",
+   "first": "2026-11-28T15:04:25Z",
+   "last": "2026-11-28T15:30:23Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Demo Antipemerintah di Albania Berujung Bentrok, Massa Tuntut PM Edi Rama Mundur",
+     "src": "kontan.co.id",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONkFoWnR2eE5KcUNPQVFBQnU3MHR3QUhUSGtDMmxzZjdCakxsM0lDN1hzRlJEdUprcTdPN19ZdFJIZlU3c2NvNEJMVS04TDh0cjAtcU05N21fTm1QZTQ3RUhjMXZLZkFzR0E3WmUtak1oOUlCN1QxdDdhYUpXcmVWZlE3dUFLNm04N0JUTkR6WGQyd2xvWXU2cURfQ21VUHR2Sy1PRjhNZVNzUzZDNDZlZmU0dC1DdUJpSmx30gGuAUFVX3lxTE52MWRnUFdNSjVjR28yZ3o1bE54X3RlZ1NVbl9XcklTN1huR0g4bzBQYTU2cEhma0dzal9rcUY0X1lETXRFZG5aWGZVV3BwNE1ycXJ4OE54Zk92TERQSmlZUzJ1OEFjcVhTaWQ0RzBkLXZMWlJTTkpWNkE2cWVQT1M4TFdDdTZoNEpEWFAyYXAtMHVFRzVjbEdENldVbDFwcDFlMFNITmZpRHMydGVLZw?oc=5"
     }
    ]
   },
@@ -280,5 +170,7 @@
    "title_id": "Badan amal di Inggris yang menghormati veteran Perang Dunia II yang mengumpulkan jutaan orang yang berjalan kaki selama lockdown akibat COVID-19 akan dibubarkan"
   }
  ],
- "errors": []
+ "errors": [
+  "perang: HTTP Error 429: Too Many Requests"
+ ]
 }
