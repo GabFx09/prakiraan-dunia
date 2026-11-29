@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T23:39:10Z",
+ "updatedAt": "2026-11-29T23:53:51Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -10,9 +10,9 @@
    "title": "Spanish Prime Minister Pedro Sanchez votes in snap election",
    "src": "Al Jazeera",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON2xMOVBpQTNhRHZtN3NncjllRVRxZktRekN4aFF6SXpWTDFjYXljbTE4bVBDY2UwalZKZ1dNM1d6WlNuWmZLcVlmZHcwX3poY21WbEI3blRQV1R0U2tOYU1DSE95aU84RkVUcGQwdVlJdXUwSUUtOG11V3VtZnNIeDhFbnpGaDNTTjVWdk9xb2hMUzVOT2lUWFZ0QWowSjNLYkxLYXVDLVlseHd1czZJdNIBtgFBVV95cUxOVF8yYUZlWHZiYm1Qc1ZLTWFiZXJsVjg5UnZrZjhTY1N4RFBPZ1U3b3Y1aFlCR3FQZnN4OWh2d0xMeGFwXzBxVC15OFZoNkdJN0QwYmRpa3piTTVhNlNaNjlCRnZEVks4Wm52eE5qcFF2SEYyVHBBS0pyQ280T0JVcko3VXJhejEwQ0dxOTlhTXR3bXI5RkFQb1lyMmxVeHd6MU9HV2hrYk1SWWdCOXk4OWlRcHJtZw?oc=5",
-   "sources": 31,
+   "sources": 27,
    "recent6h": 7,
-   "score": 34.5,
+   "score": 30.5,
    "level": "besar",
    "first": "2026-11-29T06:32:31Z",
    "last": "2026-11-29T22:52:30Z",
@@ -53,9 +53,9 @@
    "title": "Coalition Intercepts and Destroys 3 Cruise Missiles and a Houthi Drone in the Western Region",
    "src": "صحيفة سبق الإلكترونية",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVFBBMFZFUTFwTDZqVnBjZmhaUnp3cXF4SDZSMjFWWm9ha2FiNTB6Vkl1T0dVUEpWZl8tVkoyb2w3cTZNWFlFa1VIOUdHS2d6TXE0NU5tYkN2aVJoeENvcDdxekIwN003Q0VsSlVMTjktQXNDOXBtcjRsVmx3ODEyN0hKUUVGeFBicTRXLXc1Y3ZVZWNnNUNBMnJrNElEMkRwemZHamRPem8?oc=5",
-   "sources": 13,
-   "recent6h": 3,
-   "score": 14.5,
+   "sources": 15,
+   "recent6h": 2,
+   "score": 16.0,
    "level": "besar",
    "first": "2026-11-29T00:00:39Z",
    "last": "2026-11-29T21:15:53Z",
@@ -134,14 +134,20 @@
    "title": "Myanmar Airstrikes on Wedding and Market Kill at Least 30",
    "src": "Daily Voice Of Asia",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTWFQN0JNY2lLZlJkLXRPMkFMMlYtczVLZzdPaEFnMHkxalBRbnRZRkwyWGxDTS1MT3FpVGo4NWZFdjFZa3FLNGhEZnJ1SzNFOERid3lacFNJdzBMNXN6bldGNFZYeUF2dk1mTVJjUENXQW5LM1J5NHRZWHVESXE0T3phaHVPZUhEQUlsUzE1b1RRQQ?oc=5",
-   "sources": 4,
+   "sources": 5,
    "recent6h": 1,
-   "score": 4.5,
+   "score": 5.5,
    "level": "sedang",
    "first": "2026-11-28T21:45:33Z",
    "last": "2026-11-29T20:05:23Z",
    "assets": "Minyak, emas, dolar AS, saham pertahanan",
    "more": [
+    {
+     "t": "Why Myanmar Military Airstrikes Are Escalating After Ground Losses",
+     "src": "ИФЗ РАН",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQlVic3RGWGZoSGlZV3FycjJRazl4RlNYTFdRVGxCcWlJY2JiWmNGMU9xOFRnYlp3WTJjZWNtV0hHVEFrTldjNWc4dHlEQ1NzbjBScldzcXJzZFVWRWI3a1ozTy1Ib2pSNXZqOWM5TGJzUHdBRU5pMjd6amhLTlFFTjFNTQ?oc=5",
+     "t_id": "Mengapa Serangan Udara Militer Myanmar Meningkat Setelah Kerugian Daratan"
+    },
     {
      "t": "At least 30 killed in Myanmar airstrikes",
      "src": "Khmer Times",
@@ -164,11 +170,48 @@
    "title_id": "Serangan Udara Myanmar di Pernikahan dan Pasar Membunuh Sedikitnya 30 Orang"
   },
   {
+   "id": "kesehatan-202611291319-8ee7",
+   "cat": "kesehatan",
+   "label": "Wabah & darurat kesehatan",
+   "lang": "en",
+   "title": "Ebola outbreak death toll in DR Congo surpasses 6,000",
+   "src": "Apa.az",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSDVyN3pCUFUxcWpidWRWZmtuS3Q3clU3VHU0dW1xak5WTzRmY0xEVTFaVUVqV0lsbllqc2dBNTd6al9HSE53MndjU0s0Wko3WlJEMEtXMUN4ODJFVXY5TGVZTnMtd3RIMTNqZ0JJMG04QlppX3J2Zi0zVmhHeEw0Z01ZMllfN25Xak82dg?oc=5",
+   "sources": 4,
+   "recent6h": 1,
+   "score": 4.5,
+   "level": "sedang",
+   "first": "2026-11-28T21:07:09Z",
+   "last": "2026-11-29T21:16:00Z",
+   "assets": "Saham farmasi, maskapai, pasar luas",
+   "more": [
+    {
+     "t": "Ebola outbreak leaves more than 6,000 dead in the Democratic Republic of the Congo",
+     "src": "De Último Minuto",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ2Fxd1JhQUlUNkw2ZFhPZVZlY2ROWWY3VWZnOFhmX3NrNGgtZk5wZW9lbnlhek1wMHVTd0hIM3JSNHNna2xJSk5IRk5FVWt0NFVwYnRPeUNoYk13b3NTR254SWZWNXI2UUoycWc4cDJlR1U0N3lrVk5ydWhPMXJxajc2VGNGdUNoU0o5UktHQklycDdaMzhKN3RZOXZnYXV2T3Y0UkJmZHROLUpOa1lfRnNYNWo4S3Ria0E?oc=5",
+     "t_id": "Wabah Ebola menyebabkan lebih dari 6.000 orang tewas di Republik Demokratik Kongo"
+    },
+    {
+     "t": "The perfect storm behind Congo’s deadliest Ebola outbreak",
+     "src": "JournalArta",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHNaRWFiVlpJeGxlenMxV1JNaVJ0Zml3RnZ2ejl3b3lYTUpQZDVBUDRjakxJSnFveXd1WE52RERkLW9iWXB6aVVzTXp2a3VMaWpNeE9odEFSZTlyWnNzYnYxVk14WmdBMmtOQVhSeXJyYnNxNDlTOTRpWlB1bmdVMDM1MjZPdHE4aldJVDlEbm5qTENP?oc=5",
+     "t_id": "Badai sempurna di balik wabah Ebola paling mematikan di Kongo"
+    },
+    {
+     "t": "Congo's Ebola Outbreak Has Passed 12,000 Cases. Nearly Half the Patients Are Dying",
+     "src": "Vocal",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZUhrR3hyTnRHOVJ5VVlMM0NuRmxTUUMxWDZUb3FuYXNQcjd5TDJXZm5xOE5TVzVWNHBiSFpWTW9pNExNU0VmNUZoX0htY0kwemM2OGdXQWVVRGZMSXNkMHU1VklxNXdQNXdGcjY1QTk2dmVuQnVuWERib0U0X19KZllBTnVGbWdxVWQwd3RYQ2ZlbTZjMVQtZHRqTEdQUVYwMzVvdGZ3?oc=5",
+     "t_id": "Wabah Ebola di Kongo Telah Melewati 12.000 Kasus. Hampir Separuh Pasien Meninggal"
+    }
+   ],
+   "title_id": "Korban tewas akibat wabah Ebola di Kongo melampaui 6.000 orang"
+  },
+  {
    "id": "kesehatan-202611291000-ca81",
    "cat": "kesehatan",
    "label": "Wabah & darurat kesehatan",
    "lang": "en",
-   "title": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
+   "title": "Gold Price Boom Is Fueling Deadly Disease Outbreaks",
    "src": "The New York Times",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX2RnSE9qaTliNWU5ajN6Yk9NTUxZQkxCeWMwNTRaRjkxUkF2RVYtd2wwaktIcEJZdElrVDBlRld4cmk1YkZ5aWo0Sno3ajJDRUhXVFlIaFRudGxSaWNGS2JWM1BLYU1qR1o2MXkxUE1HUXQyOVlBM3h1NElsQm16YzRaLVNubTlhSGNZUHFyY2tMczA3WkoycXF4QXlxMTV6OUdDTEctbw?oc=5",
    "sources": 4,
@@ -198,38 +241,7 @@
      "t_id": "Kenaikan Harga Emas Mendorong Wabah Penyakit di Tambang Ilegal"
     }
    ],
-   "title_id": "Rekor Harga Emas Memicu Wabah Penyakit Mematikan"
-  },
-  {
-   "id": "kesehatan-202611291319-8ee7",
-   "cat": "kesehatan",
-   "label": "Wabah & darurat kesehatan",
-   "lang": "en",
-   "title": "Ebola outbreak death toll in DR Congo surpasses 6,000",
-   "src": "Apa.az",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSDVyN3pCUFUxcWpidWRWZmtuS3Q3clU3VHU0dW1xak5WTzRmY0xEVTFaVUVqV0lsbllqc2dBNTd6al9HSE53MndjU0s0Wko3WlJEMEtXMUN4ODJFVXY5TGVZTnMtd3RIMTNqZ0JJMG04QlppX3J2Zi0zVmhHeEw0Z01ZMllfN25Xak82dg?oc=5",
-   "sources": 3,
-   "recent6h": 1,
-   "score": 3.5,
-   "level": "sedang",
-   "first": "2026-11-28T21:07:09Z",
-   "last": "2026-11-29T21:16:00Z",
-   "assets": "Saham farmasi, maskapai, pasar luas",
-   "more": [
-    {
-     "t": "The perfect storm behind Congo’s deadliest Ebola outbreak",
-     "src": "JournalArta",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHNaRWFiVlpJeGxlenMxV1JNaVJ0Zml3RnZ2ejl3b3lYTUpQZDVBUDRjakxJSnFveXd1WE52RERkLW9iWXB6aVVzTXp2a3VMaWpNeE9odEFSZTlyWnNzYnYxVk14WmdBMmtOQVhSeXJyYnNxNDlTOTRpWlB1bmdVMDM1MjZPdHE4aldJVDlEbm5qTENP?oc=5",
-     "t_id": "Badai sempurna di balik wabah Ebola paling mematikan di Kongo"
-    },
-    {
-     "t": "Congo's Ebola Outbreak Has Passed 12,000 Cases. Nearly Half the Patients Are Dying",
-     "src": "Vocal",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZUhrR3hyTnRHOVJ5VVlMM0NuRmxTUUMxWDZUb3FuYXNQcjd5TDJXZm5xOE5TVzVWNHBiSFpWTW9pNExNU0VmNUZoX0htY0kwemM2OGdXQWVVRGZMSXNkMHU1VklxNXdQNXdGcjY1QTk2dmVuQnVuWERib0U0X19KZllBTnVGbWdxVWQwd3RYQ2ZlbTZjMVQtZHRqTEdQUVYwMzVvdGZ3?oc=5",
-     "t_id": "Wabah Ebola di Kongo Telah Melewati 12.000 Kasus. Hampir Separuh Pasien Meninggal"
-    }
-   ],
-   "title_id": "Korban tewas akibat wabah Ebola di Kongo melampaui 6.000 orang"
+   "title_id": "Booming Harga Emas Memicu Wabah Penyakit Mematikan"
   },
   {
    "id": "indonesia-202611291110-224d",
