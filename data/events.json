@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T17:24:51Z",
+ "updatedAt": "2026-11-29T17:39:31Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -11,8 +11,8 @@
    "src": "Al Jazeera",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON2xMOVBpQTNhRHZtN3NncjllRVRxZktRekN4aFF6SXpWTDFjYXljbTE4bVBDY2UwalZKZ1dNM1d6WlNuWmZLcVlmZHcwX3poY21WbEI3blRQV1R0U2tOYU1DSE95aU84RkVUcGQwdVlJdXUwSUUtOG11V3VtZnNIeDhFbnpGaDNTTjVWdk9xb2hMUzVOT2lUWFZ0QWowSjNLYkxLYXVDLVlseHd1czZJdNIBtgFBVV95cUxOVF8yYUZlWHZiYm1Qc1ZLTWFiZXJsVjg5UnZrZjhTY1N4RFBPZ1U3b3Y1aFlCR3FQZnN4OWh2d0xMeGFwXzBxVC15OFZoNkdJN0QwYmRpa3piTTVhNlNaNjlCRnZEVks4Wm52eE5qcFF2SEYyVHBBS0pyQ280T0JVcko3VXJhejEwQ0dxOTlhTXR3bXI5RkFQb1lyMmxVeHd6MU9HV2hrYk1SWWdCOXk4OWlRcHJtZw?oc=5",
    "sources": 24,
-   "recent6h": 13,
-   "score": 30.5,
+   "recent6h": 9,
+   "score": 28.5,
    "level": "besar",
    "first": "2026-11-28T12:34:49Z",
    "last": "2026-11-29T16:35:25Z",
@@ -164,6 +164,43 @@
    "title_id": "Rekor Harga Emas Memicu Wabah Penyakit Mematikan"
   },
   {
+   "id": "perang-202611290359-51cf",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
+   "lang": "en",
+   "title": "At least 30 killed in Myanmar airstrikes",
+   "src": "Khmer Times",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRjdCR1lORjZmbXhUM2R1OFlyRmYwa3ZWZzQzLXB4Tkc3d3FvOFRWZVgwRGtSQy14bmNEZUhlTy1jU3pUTTNDb2dyTHZEbFNhUG16VDFOeGlJc0pjbS1kWm4ydzdwbnU0OUFHM01Td1ByVnlacE9vaHVUNUJFd1I5cnZtZnNnQ1U?oc=5",
+   "sources": 4,
+   "recent6h": 2,
+   "score": 5.0,
+   "level": "sedang",
+   "first": "2026-11-28T21:45:33Z",
+   "last": "2026-11-29T17:14:12Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "more": [
+    {
+     "t": "Myanmar Airstrikes on Wedding and Market Kill at Least 30",
+     "src": "Daily Voice Of Asia",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTWFQN0JNY2lLZlJkLXRPMkFMMlYtczVLZzdPaEFnMHkxalBRbnRZRkwyWGxDTS1MT3FpVGo4NWZFdjFZa3FLNGhEZnJ1SzNFOERid3lacFNJdzBMNXN6bldGNFZYeUF2dk1mTVJjUENXQW5LM1J5NHRZWHVESXE0T3phaHVPZUhEQUlsUzE1b1RRQQ?oc=5",
+     "t_id": "Serangan Udara Myanmar di Pernikahan dan Pasar Membunuh Sedikitnya 30 Orang"
+    },
+    {
+     "t": "Myanmar Military Airstrikes Kill Dozens at Wedding and School",
+     "src": "Demokratis.co.id",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iaTN6WnZCOWZacVpBYU1TMDlfcUF3bmQ3eEp0NEVVaWhBY0tQNy1QOTgxVzdmNFNfMkk0Y3NyWHJrSVQ4cEFiNm5lU2VUX0VETmV6c0JXSUZ2NmdhQXd2RWlNX3VZOTBfMmM2TC0xWTlOQWVJVjFF?oc=5",
+     "t_id": "Serangan Udara Militer Myanmar Tewaskan Puluhan Orang di Pernikahan dan Sekolah"
+    },
+    {
+     "t": "Airstrikes on wedding venue, other sites kill at least 30 in Myanmar",
+     "src": "The Irrawaddy",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVzhRUDNsazRTUHg0elFWc2U1YWV5a0lXeUdyazFvS0NwQUdaRmtGd09qRWg1MzJvdVdndXBacUJGbm1UbEhWNjFLQUN5Umh3cFI5WFlTcUVlMUJKMVFRWmkyM3B5RDk0UEtVSHdfb2ZoQ3FRQklibU5zQ04wemxicEFGUGQtR2c2b054TGpSU05xbXc4RUFBNExxRTdQR2VDQThmTVVKRHljQ3k3SWc?oc=5",
+     "t_id": "Serangan udara di tempat pernikahan dan tempat lainnya menewaskan sedikitnya 30 orang di Myanmar"
+    }
+   ],
+   "title_id": "Sedikitnya 30 orang tewas dalam serangan udara Myanmar"
+  },
+  {
    "id": "indonesia-202611281423-8f9f",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
@@ -200,43 +237,6 @@
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tUzhXY05qQ21oU2E4TmNFSG5qYXN0NmY5MUZJWFdETHZxYVNSTkVyLUdPcVdlNF8xV0x3cmYwNkpac1JIV1p4aTdVSGgwUE1nSjRlUTZxMnJ6Q3VaWXc?oc=5"
     }
    ]
-  },
-  {
-   "id": "perang-202611290359-51cf",
-   "cat": "perang",
-   "label": "Perang & serangan militer",
-   "lang": "en",
-   "title": "Myanmar military airstrikes on wedding and market kill at least 30",
-   "src": "The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWDY1YlhSNElzQ3VGZjlQeVZQY0E4Y1hUTVJENU5oRWRYVGx2cC1XcnFDSldfbW00T0hqNXhFd1c4WldfNzgxVFBMS001OXA1Q25Ba2JRSk9KS3pZQkhOZlJxZlVhYmdZZGFhZ2lMMmd6ZmZ6RVpwRFQ4VXQ5WkhfcFF2NnpydWlFSldKelEzR2ZVQnRZUUJYU0c0c2lsVmp1X3NkMUZPLUY5V0E?oc=5",
-   "sources": 4,
-   "recent6h": 1,
-   "score": 4.5,
-   "level": "sedang",
-   "first": "2026-11-28T21:45:33Z",
-   "last": "2026-11-29T12:33:20Z",
-   "assets": "Minyak, emas, dolar AS, saham pertahanan",
-   "more": [
-    {
-     "t": "Myanmar Airstrikes on Wedding and Market Kill at Least 30",
-     "src": "Daily Voice Of Asia",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTWFQN0JNY2lLZlJkLXRPMkFMMlYtczVLZzdPaEFnMHkxalBRbnRZRkwyWGxDTS1MT3FpVGo4NWZFdjFZa3FLNGhEZnJ1SzNFOERid3lacFNJdzBMNXN6bldGNFZYeUF2dk1mTVJjUENXQW5LM1J5NHRZWHVESXE0T3phaHVPZUhEQUlsUzE1b1RRQQ?oc=5",
-     "t_id": "Serangan Udara Myanmar di Pernikahan dan Pasar Membunuh Sedikitnya 30 Orang"
-    },
-    {
-     "t": "Myanmar Military Airstrikes Kill Dozens at Wedding and School",
-     "src": "Demokratis.co.id",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iaTN6WnZCOWZacVpBYU1TMDlfcUF3bmQ3eEp0NEVVaWhBY0tQNy1QOTgxVzdmNFNfMkk0Y3NyWHJrSVQ4cEFiNm5lU2VUX0VETmV6c0JXSUZ2NmdhQXd2RWlNX3VZOTBfMmM2TC0xWTlOQWVJVjFF?oc=5",
-     "t_id": "Serangan Udara Militer Myanmar Tewaskan Puluhan Orang di Pernikahan dan Sekolah"
-    },
-    {
-     "t": "Myanmar opposition groups report more than 70 killed in military airstrikes",
-     "src": "The New Indian Express",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYnljaU5mbko1NzRpWE9ZbTlyVUxuRS1KVkVpMVpmRTVnQjZDZWg5dXlEaGhUbGdnWElQdUo5YVZybXNYN0ZYeXNVWkpubWlMUmZ5T2l3S09BSE9FVHVQUDZrRXpzWFF4NmZaZ1A3dDZuYUdMMkY5U09tODdBZ0VrUXVJTE41aGhNVUhUMjFidTgzZGxfY3J4M3BZbmIxU1BUUmh6SElzNmJiWHpqVkVkSlU1c2V5SENEaGQ1YWgyMTlMRGtp0gHSAUFVX3lxTE9RXzlhS3lvYmwxZ1Z4Rjd5QlpSbXlXN1lDWkhmQjJvdjY2RkxMY2JKYUVjSE9jLU9MLW0tVjBiNl9kTWp6R213NTBPLVFNM29YSWRlN3llX0tkUnpybGp1Tmh4VmJ6cWhXNlljQ0JNVERKVTRueUU1TGx4VVh2RVpuc3o2YlB4bHc3akRmM2Vra2JfVmFuNmUybXJ5dkxhYlhacm5nUFpNbGNXVEh4YjloNEpNM1dRVWpWRUF6Y21falFJd1dyWmZOQU9yaHpXa1hpUQ?oc=5",
-     "t_id": "Kelompok oposisi Myanmar melaporkan lebih dari 70 orang tewas dalam serangan udara militer"
-    }
-   ],
-   "title_id": "Serangan udara militer Myanmar di pesta pernikahan dan pasar menewaskan sedikitnya 30 orang"
   },
   {
    "id": "indonesia-202611291110-224d",
