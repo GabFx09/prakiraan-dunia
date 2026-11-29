@@ -1547,6 +1547,17 @@
    "ihsg": 5338.457,
    "usdidr": 18295.0,
    "ust10": 4.94
+  },
+  {
+   "t": "2026-11-29T09:58:10Z",
+   "risk": 75,
+   "btc": 58502.12,
+   "gold": 3668.5,
+   "brent": 90.84,
+   "spx": 7297.49,
+   "ihsg": 5338.457,
+   "usdidr": 18295.0,
+   "ust10": 4.936
   }
  ],
  "horizons": [
@@ -2125,10 +2136,10 @@
   },
   {
    "c": "neu",
-   "d": "-0,79% hari ini",
+   "d": "-1,38% hari ini",
    "h": "btc",
    "k": "Bitcoin",
-   "v": "$59.394"
+   "v": "$58.502"
   },
   {
    "c": "neu",
@@ -2162,7 +2173,7 @@
  "regimeTitle": "Saham AI goyah, rupiah tertekan, Fed condong naik",
  "risk": 75,
  "riskNote": "Risiko tinggi: yield AS naik, rupiah melemah, Hormuz belum tenang; IHSG rebound dan Brent turun meredam.",
- "updatedAt": "2026-11-29T07:05:00Z",
+ "updatedAt": "2026-11-29T09:58:10Z",
  "cycles": [
   {
    "id": "ekonomi",
@@ -2468,7 +2479,7 @@
   {
    "k": "Likuiditas & dolar",
    "v": 74,
-   "note": "Dolar kuat, emas rebound, BTC ~$59,2 ribu"
+   "note": "Dolar kuat, emas rebound, BTC ~$58,5 ribu"
   },
   {
    "k": "Indonesia",
@@ -2480,10 +2491,10 @@
  "brief": {
   "date": "2026-11-29",
   "points": [
-   "Pasar saham global libur akhir pekan; S&P 500 menutup pekan naik ~5,6% berkat rebound saham AI, IHSG di ~5.338.",
-   "Selat Hormuz masih tegang: satu lagi kapal tanker dilaporkan menabrak ranjau laut dan terbakar. Brent ~$91 setelah turun tajam pekan ini.",
-   "Houthi kembali menembakkan rudal ke Arab Saudi (Riyadh dan Provinsi Timur); koalisi Saudi menyebut rudal berhasil dicegat. Risiko Teluk tetap tinggi.",
-   "Rupiah ~Rp18.295 per dolar AS; pemerintah dan BI memperkuat penjagaan rupiah. Bitcoin ~$59 ribu menuju bulan terburuk sejak 2022.",
+   "Pasar saham global libur akhir pekan; S&P 500 menutup pekan naik ~5,6% berkat rebound saham AI, IHSG di ~5.338, tetapi analis mengingatkan reli bisa tertahan di area 7.000–7.300.",
+   "Selat Hormuz tetap tegang: kapal tanker dilaporkan terbakar setelah menabrak ranjau laut. Brent ~$91 setelah turun tajam pekan ini.",
+   "Rupiah ~Rp18.295–18.375 per dolar AS; BI dan pemerintah menegaskan penjagaan rupiah dan cadangan devisa. BI-Rate kini 6,00%.",
+   "Bitcoin ~$58,5 ribu, menuju bulan terburuk sejak 2022 dengan arus keluar ETF besar.",
    "Pantau MSCI 30/11, inflasi RI 1/12, data tenaga kerja AS 4/12 dan rapat Fed 8–9 Des."
   ]
  },
@@ -2584,6 +2595,18 @@
    "time": "2026-11-28T07:24:13Z",
    "src": "tvOneNews",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYmI0b0VPSm5wcHEzdWVQV3M3X25IdGZRV3p4WHRCNWtSaVQzYTdVZENULUFQMTBvYjF0M01TSDU4TkRoN09FYUdKNzlOYWNvMnI3WjlXRkFVOGwzQVo0MXQwaGpsbXdqa3U2eWNDand5bVA3WFU5bTZUVnlxQlV4ajVGSUtPRFF4TTdtMVhVc19HQ3gxdkxMUnJaWm9RNFRDOFlEbGFWbmhJUm45cUZwSXMxcU1Kc1B5X0F1RXktdXpsQdIBxwFBVV95cUxQM0hhaGVhV0RzNFl3bHVjRVg0dmJmYUExMzMzdUp5RnFjWlpYWk1HUXpKUWVKMm1NMUJ2UXRidk5pNS1OWTFEVUZUUU1uZ3JrMFZGdTdtNlE5ak5QMWNkTWI1WUljdVBiZjB4aGFuckMzdjI5OWdvNEZVNV82YXdUelZEN1lKY0VSQXEzNXl5b2o2M1Z2MjhkWlRXdTA1RDV4RW4xVzhCT3N2U0FuY1N6blV3OVQxRVpIV2ZxOVNDM3YyTVU3Qkd3?oc=5"
+  },
+  {
+   "t": "172 orang diamankan buntut kerusuhan di Kayutangan, Malang",
+   "what": "Aparat mengamankan 172 orang setelah kerusuhan di kawasan Kayutangan, Kota Malang, di tengah gelombang demo di beberapa kota.",
+   "impact": "Dampak pasar kecil, tetapi menambah sentimen kehati-hatian terhadap stabilitas politik domestik.",
+   "assets": "IHSG, rupiah",
+   "sev": "rendah",
+   "status": "berlangsung",
+   "cat": "indonesia",
+   "time": "2026-11-28T13:27:00Z",
+   "src": "Media nasional",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZVZBdncwQUhxU1lVdDdXTzNuWGx6VS04TnRkdUJHMW5FOFZuTFhRYlIxalpVUzlsMmkyMnhtWGdCMzBNelg5a0pTeXMwUFlOWndzbEo5NV91RHpMUHB5dFNOaGJvZGNlMFc1VlZoUDRuczdIWUlwT0tSbDVqMDlkS2xsVm8zUdIBhgFBVV95cUxQZVZBdncwQUhxU1lVdDdXTzNuWGx6VS04TnRkdUJHMW5FOFZuTFhRYlIxalpVUzlsMmkyMnhtWGdCMzBNelg5a0pTeXMwUFlOWndzbEo5NV91RHpMUHB5dFNOaGJvZGNlMFc1VlZoUDRuczdIWUlwT0tSbDVqMDlkS2xsVm8zUQ?oc=5"
   },
   {
    "t": "Wabah Ebola di Kongo makin sulit dikendalikan akibat konflik bersenjata",
@@ -2704,18 +2727,6 @@
    "time": "2026-11-24T02:04:46Z",
    "src": "Ajaib",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYWl3RkY0WEltbnc4Z3BOOHVxTjY1anJ1bnBkZF9kQmZySlFYQVFrdmg4dGtTQkpfLXI5ZVB2SkctTWNyTms2X0RrbXZnQUVlNENwUTZDelJzd0xDem1iOTAxa0owTVpDTEpSX1NzLXhiVG5qUm1YVFlMSmoyQjZob0w4VGU1aWNsSmtsNlBtR2syUQ?oc=5"
-  },
-  {
-   "t": "Demo buruh dan mahasiswa meluas di Surabaya, Jakarta dan daerah lain",
-   "what": "Buruh menuntut UMK Jawa Timur di kantor gubernur Surabaya, sementara aksi mahasiswa dan aliansi perempuan berlangsung di Jakarta.",
-   "impact": "Dampak pasar kecil sejauh ini; eskalasi demo dapat menambah sentimen hati-hati terhadap aset Indonesia.",
-   "assets": "IHSG, Rupiah",
-   "sev": "rendah",
-   "status": "berlangsung",
-   "cat": "indonesia",
-   "time": "2026-11-25T03:05:00Z",
-   "src": "Media Indonesia",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbWZzdGJud0x2MHFNaUhzS3M0UWlGVl93aFVRQW9qTDhsNkRFMy1QZFpPUXhwSUdwSjQwSHRHaGROazVkc3lxc3QyUHgwZWVmMG9wSnYtTDZ6VUlVeHpfbmEzRlhRZnB1ZlNXS19tMFp6WTVmQ2Z1UXpEOTU3cmdXZHR3eDNaZndBRVdJZnVCUk40X3pHUWhHbW1qTHpZc3ZJWDJFUHBSQmtfaXNFdnkzakZ3WXY0c2otZGt0MHNYdmJRTlJUTVRmZzBPbmo?oc=5"
   }
  ]
 }
