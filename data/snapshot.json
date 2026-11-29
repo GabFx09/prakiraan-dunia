@@ -1558,6 +1558,17 @@
    "ihsg": 5338.457,
    "usdidr": 18295.0,
    "ust10": 4.936
+  },
+  {
+   "t": "2026-11-29T13:00:00Z",
+   "risk": 75,
+   "btc": 58764.29,
+   "gold": 3668.5,
+   "brent": 90.84,
+   "spx": 7297.49,
+   "ihsg": 5338.457,
+   "usdidr": 18295.0,
+   "ust10": 4.936
   }
  ],
  "horizons": [
@@ -2136,10 +2147,10 @@
   },
   {
    "c": "neu",
-   "d": "-1,38% hari ini",
+   "d": "-0,94% hari ini",
    "h": "btc",
    "k": "Bitcoin",
-   "v": "$58.502"
+   "v": "$58.764"
   },
   {
    "c": "neu",
@@ -2173,7 +2184,7 @@
  "regimeTitle": "Saham AI goyah, rupiah tertekan, Fed condong naik",
  "risk": 75,
  "riskNote": "Risiko tinggi: yield AS naik, rupiah melemah, Hormuz belum tenang; IHSG rebound dan Brent turun meredam.",
- "updatedAt": "2026-11-29T09:58:10Z",
+ "updatedAt": "2026-11-29T13:00:00Z",
  "cycles": [
   {
    "id": "ekonomi",
@@ -2492,9 +2503,9 @@
   "date": "2026-11-29",
   "points": [
    "Pasar saham global libur akhir pekan; S&P 500 menutup pekan naik ~5,6% berkat rebound saham AI, IHSG di ~5.338, tetapi analis mengingatkan reli bisa tertahan di area 7.000–7.300.",
-   "Selat Hormuz tetap tegang: kapal tanker dilaporkan terbakar setelah menabrak ranjau laut. Brent ~$91 setelah turun tajam pekan ini.",
+   "Selat Hormuz tegang: Iran menyebut dua kapal tanker terkena ranjau laut dan terbakar. Brent ~$91 setelah turun tajam pekan ini.",
    "Rupiah ~Rp18.295–18.375 per dolar AS; BI dan pemerintah menegaskan penjagaan rupiah dan cadangan devisa. BI-Rate kini 6,00%.",
-   "Bitcoin ~$58,5 ribu, menuju bulan terburuk sejak 2022 dengan arus keluar ETF besar.",
+   "Bitcoin ~$58,8 ribu, menuju bulan terburuk sejak 2022 dengan arus keluar ETF besar dan risiko turun ke $50 ribu menurut sebagian analis.",
    "Pantau MSCI 30/11, inflasi RI 1/12, data tenaga kerja AS 4/12 dan rapat Fed 8–9 Des."
   ]
  },
@@ -2646,7 +2657,7 @@
   },
   {
    "t": "Spanyol gelar pemilu dadakan; pasar menimbang dampak politik",
-   "what": "Spanyol akan menggelar pemilu dini dan media keuangan membahas implikasinya bagi pasar; dilaporkan oleh sedikitnya 7 media. Pemungutan suara berlangsung hari ini (29/11).",
+   "what": "Spanyol menggelar pemilu dadakan pada 29 November; hasil akan menentukan apakah kelompok kanan jauh masuk pemerintahan.",
    "impact": "Dampak ke Rupiah kecil dan tidak langsung; bisa menambah volatilitas euro dan obligasi Eropa.",
    "assets": "Euro, saham Eropa",
    "sev": "rendah",
