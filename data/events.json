@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T06:25:36Z",
+ "updatedAt": "2026-11-29T06:40:14Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -11,8 +11,8 @@
    "src": "detikcom",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS2NTRUZoYUZZc25NTUN3VXFaWmhJNG9ubGRxSVZyWnR5bUtFaUhjRE5GOFdiTXhZTU93RUFnaW1ieWlHUVk3cERucFBxa3dBemlmcFoxSWZJcS1lX2psTEx3aVVhMVFwVld2U1pTeXlxeGtxWk1WSVdKd3E5bHlqVkNRVnB1ckt6T1RXcl9jRG92bmV3aU84OHFKd0FBd9IBowFBVV95cUxQZWdtbmh5eGxabFVDeTh5SlVkVUtjanVha2JYdjhESktBZ3B5UnhhVGhac2pxRnR3SjlRWmw1eVlua1ZqSVFucjduZUtMSkJxZjFsb0o4c0FKb003ZVl2b2JrRjQwYkdYTGVHNW5TeXlLTkxibzBWV2RMSW9VaEpEYjRYQS12QlRsRVlOb1kzTjZxUW5PZDJ4MUIwakRybXpDSTN3?oc=5",
    "sources": 14,
-   "recent6h": 1,
-   "score": 14.5,
+   "recent6h": 0,
+   "score": 14.0,
    "level": "besar",
    "first": "2026-11-28T06:47:46Z",
    "last": "2026-11-29T00:30:22Z",
@@ -48,19 +48,25 @@
    "title": "Saudi Arabia Intercepts Missiles Amid Houthi Claims of Attacks on Capital",
    "src": "Udaipur Kiran",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdjdrRC13S1BSS2VJdVRUblN6MDhOb0RnVWFhWmdhSk9idlNHMmhTZjVfX3VKSlNQd0VxdkdMNl82NUI4ZmtwWEdkcHFkcGlaRW1xcEczT0hLUDU0RXZYOG80VlEzT290dGdwckRxZU85NldDdzhoNUZESGJ1ekhhcWptTUFsOVhkdVhrMkNDYkZwS0tRVWJZcW1HU19EV1Vz?oc=5",
-   "sources": 7,
+   "sources": 10,
    "recent6h": 2,
-   "score": 8.0,
+   "score": 11.0,
    "level": "besar",
    "first": "2026-11-28T03:18:29Z",
    "last": "2026-11-29T03:15:50Z",
    "assets": "Minyak, emas, dolar AS, saham pertahanan",
    "more": [
     {
-     "t": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites",
-     "src": "The Korea Times",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQT2V1d2w4c3BDZ0VIdjhZbnM1b28wdkRsd1paUm85RlRMUl9uN3p1N1lvU1hWNjgwZm8tbGRZYUxVeDc4VGxHMzlsV2pjZmxQRXpsNTdZb2RPUTh2eTVaNnNsZjhpa2RsWXJxOTJWNFRldTRCLXVlNEMteUROWEVhYnM2X1Q3NENYTXFZZHJrNHpPQlFVNXhwbWN5aHVTdzJXVjc2dEViRzZ2RHB4cGI0T3VGLTZzSkx2NWEzRjhkWVFzLVByWnRDT3BrTVRwTjZmQUHSAdIBQVVfeXFMUE9ldXdsOHNwQ2dFSHY4WW5zNW9vMHZEbHdaWlJvOUZUTFJfbjd6dTdZb1NYVjY4MGZvLWxkWWFMVXg3OFRsRzM5bFdqY2ZsUEV6bDU3WW9kT1E4dnk1WjZzbGY4aWtkbFlycTkyVjRUZXU0Qi11ZTRDLXlETlhFYWJzNl9UNzRDWE1xWWRyazR6T0JRVTV4cG1jeWh1U3cyV1Y3NnRFYkc2dkRweHBiNE91Ri02c0pMdjVhM0Y4ZFlRcy1Qclp0Q09wa01UcE42ZkFB?oc=5",
-     "t_id": "Arab Saudi mencegat rudal ketika Houthi mengklaim serangan di bandara Riyadh, lokasi energi"
+     "t": "Houthis claim they fired barrage of missiles towards Riyadh, Saudi intercepts them",
+     "src": "India Today",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV1l4WTVUcVFoVk9oRmFfVkdJczQxbGhiZGItODhGSW1KX29uUl93MkFDUTM1X1hCWWpON2pKeUM2ZE5wVlJJdnZaZzhWb2liTG1ka0ZuY0tLbFM1ZFdSWjVKYjItM1IzaElwaWRDMlZGSHE1a0N2UXZaS2xaVm5OT0dyZHZOT3RRSWRHSUpqV0MycDFoelZCYjJzWXR2SmRkWktFSmhkbV9PUkJTaXI0QVAwdkRpYlBkdlJKSW5BR2ltVnZYaUE?oc=5",
+     "t_id": "Houthi mengklaim mereka menembakkan rentetan rudal ke arah Riyadh, Saudi mencegatnya"
+    },
+    {
+     "t": "Saudi Arabia's air defenses intercepted several projectiles fired towards the kingdom on Saturday, including a cruise missile aimed at Riyadh overnight and further attacks targeting the south, the Saudi-led coalition said, as the Iran-aligned Houthis claimed atta",
+     "src": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVk5nUVZwYUMzeV9TZ2RZMFdrd0V3YVBIdDdsRldvNmZLQXBxV3R5S3BEYkJ5R2pLSVBvTEJkeWlMa2NDc3l3MzR6RHFCNG9KWS0tZXdaTnFCNjZHaGFSS0hxbkUxU0Mtak9tVEdaUVZuWXkyYzQtQTdoN1hiZmRVeUFIRlI5Snd5eC1aNXYydy0yYXlFVjFmVEVlSnlLeHI5bnNNb0xZekkzYWx4Z2dXbEdzQXFxTHZjTkpCaXBkNE5ka3dmbFdUS1ZRaXZLVjlSRlVMXw?oc=5",
+     "t_id": "Pertahanan udara Arab Saudi mencegat beberapa proyektil yang ditembakkan ke arah kerajaan tersebut pada hari Sabtu, termasuk rudal jelajah yang ditujukan ke Riyadh semalam dan serangan lebih lanjut yang menargetkan wilayah selatan, kata koalisi pimpinan Saudi, ketika Houthi yang bersekutu dengan Iran mengklaim melakukan serangan."
     },
     {
      "t": "Saudi Arabia downs Riyadh cruise missile as Houthis claim airport strike",
@@ -73,12 +79,6 @@
      "src": "Internazionale",
      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTHZMenpXT0lMWmhIMHcxN3gtZ1dHMURCM2VIdjBKcnNQSGZNanVqeEU4bV9PWkFVQmd4dDVlTV90bEdhZ2cwbEVhSjJ5MHcwdThiRnYwWHFYRmdfSDl3d0xiUUJwZllGVzl4T2hwRHQxdmN1dEdqTW9OWUFHQWNNc2FDR2w0N1lVajBtclJJUGdmdU4xVFlOcTc2WGVuTTk0bUlINjczTE5VSVhRNkdISFNCbEx1Z1J0alVWMVRnX20wd0VieTJVdFRZc0lQNGVSdUxXMV9VSzRtYmZjd0lIQkh2WmtRMVk?oc=5",
      "t_id": "Arab Saudi mencegat rudal ketika Houthi mengklaim serangan di bandara Riyadh, lokasi energi"
-    },
-    {
-     "t": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites",
-     "src": "The Jerusalem Post",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aSUliall5U25RcWxsUTJPeDBXUlJSdkdESjFOYzVrZDdadlJVbjdqaWI1RzZfLWsxVWdTVDZQZ2RUOHVmUHA5ZlhCbF8wS0xwbDUyTTFPR2gxNWRv?oc=5",
-     "t_id": "Arab Saudi mencegat rudal ketika Houthi mengklaim serangan di bandara Riyadh, lokasi energi"
     }
    ],
    "title_id": "Arab Saudi mencegat rudal di tengah klaim serangan Houthi terhadap ibu kota"
@@ -88,17 +88,23 @@
    "cat": "politik",
    "label": "Guncangan politik",
    "lang": "en",
-   "title": "Spain's Snap Election: Could Vox Enter Government for the First Time Since Franco?",
-   "src": "POLITIS - To the point",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUnNwYUhBWEFKRjhnZzJiZnR0V0pINFlSZEw3T0d2S0pGbnhMT3otd2UwcURvVDl3NWZUUk5OWDlzXzNpNF8yNnFaWktpQ2Nlay12NE9PV240OVVsanY3TGhqOVoxSGJKXzZHazh5bE1tbFlkNzRhNU93YW8xU0NPYWstQTVzWWJ1SXhaNUNQM2JQZjB1VEpFNnFxNFJCbGZpVW45bmdsOXM4bUptazJ3V2tJWHBVWk5rSGc?oc=5",
-   "sources": 5,
-   "recent6h": 0,
-   "score": 5.0,
-   "level": "sedang",
+   "title": "The housing crisis that forced a snap election – today Spain votes",
+   "src": "Metro Mode",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZE04X3FMdFRobXdPT1F2UzBBOWU1Snk1LU9TdWpqRURxRWgtR0ZlZTllZDlBNEVSRTlON1VEODlSTzF1bl9hUm9CUGlaWlR2SjZQMDI2WnFIWG5uV0RtM0xicDJlNzdILWNNOTd4YzhiUXRZYUp0b2dSTDlOUkt0SW55X3hYZEY5NW5sODBUM196WXc?oc=5",
+   "sources": 6,
+   "recent6h": 1,
+   "score": 6.5,
+   "level": "besar",
    "first": "2026-11-27T23:25:05Z",
-   "last": "2026-11-28T16:31:40Z",
+   "last": "2026-11-29T06:32:31Z",
    "assets": "Mata uang & obligasi negara terkait",
    "more": [
+    {
+     "t": "Spain's Snap Election: Could Vox Enter Government for the First Time Since Franco?",
+     "src": "POLITIS - To the point",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUnNwYUhBWEFKRjhnZzJiZnR0V0pINFlSZEw3T0d2S0pGbnhMT3otd2UwcURvVDl3NWZUUk5OWDlzXzNpNF8yNnFaWktpQ2Nlay12NE9PV240OVVsanY3TGhqOVoxSGJKXzZHazh5bE1tbFlkNzRhNU93YW8xU0NPYWstQTVzWWJ1SXhaNUNQM2JQZjB1VEpFNnFxNFJCbGZpVW45bmdsOXM4bUptazJ3V2tJWHBVWk5rSGc?oc=5",
+     "t_id": "Pemilu Cepat Spanyol: Bisakah Vox Masuk Pemerintahan untuk Pertama Kalinya Sejak Franco?"
+    },
     {
      "t": "Spain's Snap Election One Day Away: Sánchez Seeks to Extend His Eight-Year Rule; Conservatives and Far Right Seek First Change of Government in 51 Years",
      "src": "파이낸셜뉴스",
@@ -116,15 +122,40 @@
      "src": "SFG Media",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUZWlGLUhEQ3YtVXJ5M2lzdXpmR2lwMm1fVTBXSGQ0TlEyZ2diUlNoRkhONlF0UXg5TENKcjcyTFNGYllkalF4MXZKUUlKRGJLMG1PTDk4UHVRWElDRDNQWFlVdE1SNHFpSDZtOTJWcVZpWFVqM0tySEZqRlU?oc=5",
      "t_id": "Spanyol Akan Mengadakan Pemilu Secepatnya pada 29 November Menyusul Protes Massal Atas Tingginya Biaya Perumahan"
-    },
-    {
-     "t": "Spain's snap election — why it matters and who might win",
-     "src": "TVP World",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ1VWQTBJWE4zQ21BT1JibjZvTWJNYk5fZFByaFVJeXJzNmlfaEVqcFVXWVRKenFhWXYwNXRnSm5iVGxHb2JydUVlcWtSRWU1SWN0dzBMN3k4cVZQVG1GUnEwZEhyQ21HRU54d0Z2NkdwUU51VDM3cDY2ekVQeFhqWnFabE05TkRkd1dB?oc=5",
-     "t_id": "Pemilu cepat di Spanyol — mengapa hal ini penting dan siapa yang mungkin menang"
     }
    ],
-   "title_id": "Pemilu Cepat Spanyol: Bisakah Vox Masuk Pemerintahan untuk Pertama Kalinya Sejak Franco?"
+   "title_id": "Krisis perumahan yang memaksa pemilu dipercepat – hari ini Spanyol melakukan pemungutan suara"
+  },
+  {
+   "id": "perang-202611281559-f738",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
+   "lang": "en",
+   "title": "Russian daytime drone attack on Kyiv kills a woman and injures a 5-year-old",
+   "src": "The Insight International",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZTYwdTJPZWQ3SzFwS3NKNV81NFB3aFFrLW9lbTNwemZ1ZDZuWVZON095cElFRkdzem5HYXZfdkFGVHZoejNHQjFGcjlaejJMdHJlcmhqd2cxYU91TUhYV1h4Qi1KSG5JeTFnMk5JaXdtb1BUUVZoTmRPWlA5b3F2dTg5N2FXemgxU1BNR0l1WlhiMy10eXNwN2RUZmFod1dScjhhSUw4dVRkZFFzVUluUzZvZUxyd1E?oc=5",
+   "sources": 3,
+   "recent6h": 0,
+   "score": 3.0,
+   "level": "sedang",
+   "first": "2026-11-28T07:02:12Z",
+   "last": "2026-11-28T19:16:49Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "more": [
+    {
+     "t": "Drone attack on Kyiv kills woman, injures five-year-old boy",
+     "src": "BurgasMedia",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdmx1M295NFloYUtmcW5QX3AzTzItR3hVODhKdnJWTHJrTkJ6aEtjNDU1eFlIM0FfcnJtNDBUNWdoTTNZRkVfQW0xYTd3VVJzMWFZTC1Pd0VtYWdsQkQzQXZielR5eGl5ZDJmU2RMWHp6UjU4VWlYQ0FyTGZoeTdYYUZkc29zOXdVVkYxRkZvTVgtNlA0VkxjTVh3WDNsLWpiRkFxOE83WXQ1LWRHQzQyTTJxeTJZd9IBuwFBVV95cUxQbEx6QVpTek5VTnQyV3c3emg4d05YSUoyWDdzc2xLVktQcmJYMWRLRGhNOGpvemlWUmtDVjJ0a0toM25lZGQ0b0M4T1I5TW1VQUxOSUg4b3hSZGtjMjloRHNOZkpleG01TjV6VkVRT1d5OVp4anNKb1dZWmZJbGI1STBxWml1eGxvbGFrbTZrVnNRcU1WVnl4YlZGbG93Qm8tcUZRVkJ5NmZjbGRNYVpxQUk4Z2FBNlV4cVB3?oc=5",
+     "t_id": "Serangan drone di Kyiv membunuh seorang wanita dan melukai seorang anak laki-laki berusia lima tahun"
+    },
+    {
+     "t": "Russian Drone Attack on Kyiv Kills Woman, Injures 5-Year-Old Boy and Damages Kindergarten",
+     "src": "UNITED24 Media",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQzdmelBydWhkM1VOT0VlZ2tlVUgtOUFRRUlpM2F6Q0syeTMyc1l4Mk15RV9ZQlVkMGJlY2RKWExDa2ZzNDVRQzFtc1pWWlE0ZzBCRUFfZEVxYTlEY0lTMF9JVHZrLTRvTWdYcTdrbnlWdGppUmpSbE5pVVZFdnJTWVh6UjRXYTlKN3NSZVFXajF6N1h1ZTZFNGhjUG5DR0JHQ0tQRE1ZMnE2dVZjLTd1WUpXWFFrYVhobVhpNUlEVkdiSEFldHJtMEFtZHJPYlpj?oc=5",
+     "t_id": "Serangan Drone Rusia di Kyiv Tewaskan Wanita, Lukai Anak Laki-Laki 5 Tahun, dan Rusak Taman Kanak-Kanak"
+    }
+   ],
+   "title_id": "Serangan drone siang hari Rusia di Kyiv membunuh seorang wanita dan melukai seorang anak berusia 5 tahun"
   },
   {
    "id": "perang-202611282145-0222",
@@ -175,31 +206,6 @@
     }
    ],
    "title_id": "Gempa berkekuatan 5,0 terjadi di lepas pantai California, mengguncang wilayah Los Angeles"
-  },
-  {
-   "id": "perang-202611281559-f738",
-   "cat": "perang",
-   "label": "Perang & serangan militer",
-   "lang": "en",
-   "title": "Drone attack on Kyiv kills woman, injures five-year-old boy",
-   "src": "BurgasMedia",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdmx1M295NFloYUtmcW5QX3AzTzItR3hVODhKdnJWTHJrTkJ6aEtjNDU1eFlIM0FfcnJtNDBUNWdoTTNZRkVfQW0xYTd3VVJzMWFZTC1Pd0VtYWdsQkQzQXZielR5eGl5ZDJmU2RMWHp6UjU4VWlYQ0FyTGZoeTdYYUZkc29zOXdVVkYxRkZvTVgtNlA0VkxjTVh3WDNsLWpiRkFxOE83WXQ1LWRHQzQyTTJxeTJZd9IBuwFBVV95cUxQbEx6QVpTek5VTnQyV3c3emg4d05YSUoyWDdzc2xLVktQcmJYMWRLRGhNOGpvemlWUmtDVjJ0a0toM25lZGQ0b0M4T1I5TW1VQUxOSUg4b3hSZGtjMjloRHNOZkpleG01TjV6VkVRT1d5OVp4anNKb1dZWmZJbGI1STBxWml1eGxvbGFrbTZrVnNRcU1WVnl4YlZGbG93Qm8tcUZRVkJ5NmZjbGRNYVpxQUk4Z2FBNlV4cVB3?oc=5",
-   "sources": 2,
-   "recent6h": 0,
-   "score": 2.0,
-   "level": "kecil",
-   "first": "2026-11-28T07:02:12Z",
-   "last": "2026-11-28T16:15:01Z",
-   "assets": "Minyak, emas, dolar AS, saham pertahanan",
-   "more": [
-    {
-     "t": "Russian Drone Attack on Kyiv Kills Woman, Injures 5-Year-Old Boy and Damages Kindergarten",
-     "src": "UNITED24 Media",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQzdmelBydWhkM1VOT0VlZ2tlVUgtOUFRRUlpM2F6Q0syeTMyc1l4Mk15RV9ZQlVkMGJlY2RKWExDa2ZzNDVRQzFtc1pWWlE0ZzBCRUFfZEVxYTlEY0lTMF9JVHZrLTRvTWdYcTdrbnlWdGppUmpSbE5pVVZFdnJTWVh6UjRXYTlKN3NSZVFXajF6N1h1ZTZFNGhjUG5DR0JHQ0tQRE1ZMnE2dVZjLTd1WUpXWFFrYVhobVhpNUlEVkdiSEFldHJtMEFtZHJPYlpj?oc=5",
-     "t_id": "Serangan Drone Rusia di Kyiv Tewaskan Wanita, Lukai Anak Laki-Laki 5 Tahun, dan Rusak Taman Kanak-Kanak"
-    }
-   ],
-   "title_id": "Serangan drone di Kyiv membunuh seorang wanita dan melukai seorang anak laki-laki berusia lima tahun"
   }
  ],
  "errors": []
