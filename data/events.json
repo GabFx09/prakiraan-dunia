@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T14:36:52Z",
+ "updatedAt": "2026-11-30T14:51:33Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -7,17 +7,23 @@
    "cat": "politik",
    "label": "Guncangan politik",
    "lang": "en",
-   "title": "Spain’s Sanchez resigns as Socialist Party leader following election defeat",
+   "title": "Spain’s PM Sanchez resigns as Socialist leader following election defeat",
    "src": "Al Jazeera",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYXd6azhwUkN1TGhhd0s0MWhRTl9TTUQ2TUlBSEVEYV93M0JZbW51U295Y3lsSXVrNTlBQmFiMEd5S2RkaGZvQ3JfbE9EM0lTSFlTQ05Wb29LVDlwdTZfcVRveTFtNW9jMDlrWFNLdjlUanhJNEZiNTEyUWM5NWtSQVpPY1RlT2NWSzFpRjhwVXhucklqV29RWUkzY19aTnFfanVPX0ZUTkZVNEV5b2w0ZE44Y9IBuAFBVV95cUxOX2MtZ0tXaFB5alZ3YTBVRzFhMVdfWTFkNmYxNUlOb1NHcTB2OElFMzNKNTZoZHE4OEJMSUYzNW9xZnpmQ19iWGtGQ1Eyam1OQkJqWGVKNk5vTHQ0X21IcXBQaVcyNy1BSnUtVGEzVDBkbjZUTXFzSDY2em1HQ1ZMdS1uRWxSbVc3a1pNakF4ZDZ1aThSTXZPT1E1cmVHeW1vVENTZ1ZkQVFCb2lqMDk4YVRDeHZSc2ty?oc=5",
-   "sources": 24,
-   "recent6h": 4,
-   "score": 26.0,
+   "sources": 16,
+   "recent6h": 5,
+   "score": 18.5,
    "level": "besar",
    "first": "2026-11-29T06:32:31Z",
    "last": "2026-11-30T13:00:58Z",
    "assets": "Mata uang & obligasi negara terkait",
    "more": [
+    {
+     "t": "Spanish Prime Minister Pedro Sánchez Resigns as Socialist Party Leader After Election Defeat",
+     "src": "Time Magazine",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ1ZYNDZSOWNEWjdhMGZPWTN1MUhtTWlvWEtTaWlkQkREMU5UX3FSOFd5c3pNUUxCSzVJU3lMczVRVHh2ZTRhaGZ3eDBLNzNKWDFvYWg5UmZyRGFPU3NIVGpBNGViVnNXTXVjbk80dVg4T1JXX05RUjZUWmJRMnBUbEdBMjdjbG5oYmZVc0RWOXYxeW9zeExDNVpaOXNaS3ctRkNPajFXV2RfTmlUSEp0aFNybnVHN3lXUHY1cm5haWE?oc=5",
+     "t_id": "Perdana Menteri Spanyol Pedro Sánchez Mengundurkan Diri sebagai Pemimpin Partai Sosialis Setelah Kalah dalam Pemilu"
+    },
     {
      "t": "Pedro Sánchez resigns as party leader after bruising loss in Spanish election",
      "src": "The Independent",
@@ -35,15 +41,9 @@
      "src": "The Peninsula Qatar",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTE14SFJBS2Z6X19oMUNWX050WUN2V3dxSDZOVm1fbDdueE5HXzE0NW44MUdvTll3YjIxcWNqNG1hYmhnMF9GYXNHeHhGQ21nOVFMTWh1NlFIZ3RQN3I0QmVMbVNjMEUwUzM5N0o1TDZLMFFhVjhzbDhsMWZCbkdYYWhOTDZaZUk1dDhkOHl5ejlCWXdmOS1CNDhyQ0JFM05fN19vYXUtcXlFRXh1S0N3ZzJSWWRKREkwdXFIZkRR?oc=5",
      "t_id": "Partai Rakyat Spanyol memenangkan pemilu sela, blok sayap kanan meraih mayoritas"
-    },
-    {
-     "t": "Right-wing parties emerge victorious in Spanish snap election",
-     "src": "Baltic News Network",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdXpWdE1ZT1pvVEVqUmN4anFQWlJIeVZPRkhUbjBNYlFjZWpFYUZRN3hCYWdRaXR6c3I1YjF1eTVSMlA5UzZtTXhBaC1yUGFnaG1mVXIwTnBNQXk2SFM1ZHNhSGZqYkJEUVZZNDRXOEZuUTAxQTEwaVhIZ183c3dPR2Z2T29RTHlOSWJrX1hfT1pLZmhtSUV0ZnRTU1A?oc=5",
-     "t_id": "Partai-partai sayap kanan muncul sebagai pemenang dalam pemilu sela Spanyol"
     }
    ],
-   "title_id": "Sanchez dari Spanyol mengundurkan diri sebagai pemimpin Partai Sosialis setelah kekalahan pemilu"
+   "title_id": "PM Spanyol Sanchez mengundurkan diri sebagai pemimpin Sosialis setelah kekalahan pemilu"
   },
   {
    "id": "kesehatan-202611291319-cc19",
@@ -51,42 +51,365 @@
    "label": "Wabah & darurat kesehatan",
    "lang": "en",
    "title": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
-   "src": "KSAT",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZjR6MEpEeC1LUzFsMXJndUlwMHI3bjhibWhHZFhGVlp1Q3dZeEpKQUhnblZqM3ZPX1FXekpvWl8xVURBLVR3VHY2aG9adGtpeFE3WWJfTTVFa1RxSXg1aUcxYnZOMFVzSFdGSHBPVzAwa09sZmk1ZmVOOVd5WHlCeVdQZFVsb3FSc05vZlZybGswT3hraUtWNzc1a2d0RTFNYktiUkM5VVQzU1U3Y0RYQ2M2UjRtdHpQVXZSQlpn?oc=5",
-   "sources": 5,
-   "recent6h": 0,
-   "score": 5.0,
-   "level": "sedang",
+   "src": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVXFkWjdUY1ZzTW1kcWh6MFFndTBiR0w5WWFWbm9IVFctcVFXQnVJQVB2Tmxaa0RxWjdFVXllMW1HLS1iVG1KbnNmWXBEcm1yeVhYX01zemJIa2xhWGhoN3laQjAxcmxIM1hMUGFoRG1VZ0hVYlVOenM2TmY4dkN4TzZMUUR3RGdSa3FvbzA5REZONnNqYjdtbXRheDRNdV84VlNmYkFkd1ozWjg?oc=5",
+   "sources": 8,
+   "recent6h": 1,
+   "score": 8.5,
+   "level": "besar",
    "first": "2026-11-29T13:19:17Z",
-   "last": "2026-11-30T07:50:41Z",
+   "last": "2026-11-30T14:22:46Z",
    "assets": "Saham farmasi, maskapai, pasar luas",
    "more": [
     {
+     "t": "6,000 Dead in Outbreak; Thanksgiving Food Poisonings? Beach Boy's Cause of Death",
+     "src": "MedPage Today",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjMFhocy1WRlRhUWVrZV9oZ0FPLThmR0lBUHk4NWdoSlJOOTBtMDBMU3hsYzRwVHg2eVpDNXUzZ2dzdERUTWRpSDF2TDlQalBLVWZ5aFdDRHZITGhyMDlEeF81N3kxYlJ0U0Vz?oc=5",
+     "t_id": "6.000 Orang Meninggal dalam Wabah; Keracunan Makanan Thanksgiving? Penyebab Kematian Bocah Pantai"
+    },
+    {
      "t": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
-     "src": "ClickOnDetroit | WDIV Local 4",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMjJ2OFp2N1ZvcmhLNU1tU2I3LWl1V0xFdG9RTzF3UExMa1hhcjM3MC1UZEs5U1BFLVR4dV9la1Z3ZzJDWTJtRmk1TC12MkdybnpLV2hQM0N1Zzd5QS1qS1BaNFlEV2lFV0xfeHVXWTBtbmEtUGhlYkJOR2hrcEVGc2NJNVNFLTBKdlM3aGV3eFpDM01HeFNLNnNxRHNNX3lUR3FxSnZQTEVpeEFQX3ZDMjRvYllpeXFjX3ktejNzUVZqNXR1U1VPWA?oc=5",
+     "src": "The Batesville Daily Guard",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdlYtSmV6RVJiSmtNR1Qta0g4eWIzV3ZjOHA5T1JvUWlweWowZHdZUmd2emkzZ0ZqVWVGYTFtZ1RsSks2SGNqb25QT1p1ZThJZkYyNDRnWUpHT3QyWHVadUFZc3B2QXQ0UGQ4elA5XzM0UVRIMXVJZFJjb2pKSXNMZ0puSGlCeFhlTlRINjBLcm81QmVaZUstTWVCNDZaVGlteGFhazNQQjFFVjlUZjhHNWM3cWpqUF9SRlYwZTZtMFdOR0hVRWlfUllfMkxheUpha1dVR1g3OVJYRndQa2JRNkhqcDY4UTMzWnY0UGxnVFh1QmJjM1E5NkhB?oc=5",
+     "t_id": "Kematian akibat wabah Ebola di Kongo mencapai 6.000 orang karena petugas kesehatan harus menanggung serangan"
+    },
+    {
+     "t": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
+     "src": "Oskaloosa Herald",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQS2ZSb2t1Zm5xNUg0dXNRaXNiWHlIV0V0SF9KbHlneDVrZW9sbnd6bEpsUkxHb0w5UVdyU0dSby1XRUtvLXVGbkhyUlBWWGJRYTBFZkZsdjgxcVlNMS1lbEk0ZDh6NExwYUs2emZ1bWZnZU5Kcmt2NVpDQkhXU1Q1VWVvSVlOU2NhV3d6b0Fsbjg0QThRbFRfQnQzUzBFdWZrcjlLLTBIVE5pZUdMQjJlVzd0SlYxZnJLNXd0MnBqZHB1NHdmelRsRkhSUmhCdFB4WWY1NEhPU2w2bS0zQlRoOGFVdmFZNzNCTmRuNXZMUEdYS1E5UnNDTHRRNHFkM1U5QkE?oc=5",
      "t_id": "Kematian akibat wabah Ebola di Kongo mencapai 6.000 orang karena petugas kesehatan harus menanggung serangan"
     },
     {
      "t": "Egyptian rights group urges protection for health workers amid DR Congo Ebola outbreak",
      "src": "Ahram Online",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdHZIM2VSOWc5LUdoRGVqc0w4aTJjUFFqN0xkY29Pc3hjUkN3U2o4UC1WWnMxX2h3bGYwZkxyTnhFQUswRDF1LVdWZEJRX1FWQzY3UzU1XzcycjN3N2dNckJhdUFNeEVNNS1uSndsU1ZWVFJDblJ2bDFhQ3g2bXBuRFpkVGF1Uzk3cFZjVXFVaFpUc0xobGtQRFBVendCbTIyWlk2YnpCTWcyaUpucHF5WUNQX0ZqN185NGxUS2VEcjdpcFUzcDVV?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xSWllb1lJYVpBSUQ1UjRJZzEyNExHSjNuSGk3UWU5Ym8waUk3dFFrUmNqVzJZLTZyXzZoMnBlV3Bpb0dzX3dCWDVlbVJ6SXNxZjIzb081T1A?oc=5",
      "t_id": "Kelompok hak asasi manusia Mesir mendesak perlindungan bagi pekerja kesehatan di tengah wabah Ebola di Kongo"
-    },
-    {
-     "t": "Ebola death toll tops 6,000 in DR Congo’s worst outbreak on record",
-     "src": "France 24",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT2ZyMVR4RmNwaFBoaDFUSmdvaFNFTUdmMFFQWGpDcVR6bTd2RTdXNnJwNHF1RWdQcnRjdzUycGQ5MERmTjBKUlNickdwUTdjSHFiLUdnajNlaWx5Z25TMnJRdExwWGcwRkFJM292UUZmbUViS2NVMEFGSl9zYVdtRm1VU29NVWdkX2JYaUx0RDU0N25zZUdFSWNxVQ?oc=5",
-     "t_id": "Jumlah kematian akibat Ebola mencapai 6.000 dalam rekor wabah terburuk di Kongo"
-    },
-    {
-     "t": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
-     "src": "KRQE",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUXl1SVNQbnFKQkFJekc2aE5HZXFyNFJYU2Joc2FoVmFfanZ4QmJNTE41aXdJTll5b3Q5czItMlFEVWxzMlowR204QnA5T1hQXzc5eWRBU2FYWFl3MzNzdTQxM21SZTIzXzBTMEhXbkItcnUzTUJteHk5M3d2TGU3V3RvMVE5MVZHdWNtS1oyZ3I1eUUxeF9iVU9sdnJJRHRHRTJGYVpBOEcyeWRfMmU2ctIBsAFBVV95cUxNUXl1SVNQbnFKQkFJekc2aE5HZXFyNFJYU2Joc2FoVmFfanZ4QmJNTE41aXdJTll5b3Q5czItMlFEVWxzMlowR204QnA5T1hQXzc5eWRBU2FYWFl3MzNzdTQxM21SZTIzXzBTMEhXbkItcnUzTUJteHk5M3d2TGU3V3RvMVE5MVZHdWNtS1oyZ3I1eUUxeF9iVU9sdnJJRHRHRTJGYVpBOEcyeWRfMmU2cg?oc=5",
-     "t_id": "Kematian akibat wabah Ebola di Kongo mencapai 6.000 orang karena petugas kesehatan harus menanggung serangan"
     }
    ],
    "title_id": "Kematian akibat wabah Ebola di Kongo mencapai 6.000 orang karena petugas kesehatan harus menanggung serangan"
+  },
+  {
+   "id": "perang-202611291607-cc4b",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
+   "lang": "en",
+   "title": "Iran war live: Houthis send seven-point peace proposal to Saudi Arabia through Oman",
+   "src": "Mathrubhumi English",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTE9yUlJqai1UdGE1ZlpOVmtjQ2lSdTlhQUJobWdGYTZxakNpR1JPaWJMaF9KN25BNWd5b1JqdEZJUTZ2a1BFbEhkQnhVbVJJLWJwOTljakpRN3RqRkdJZGtoMkVKSUtoYkZZWkZGeGJqcGhLSGh3T3ZFLXI5T19jUUV6NjBmM2p0OERpUGNKNW9kbmY0ZlVFWUYwSzByQzVmdEhTcDZibjBVRmFKS3lGVWU2czZBV0txQUHSAboBQVVfeXFMT0xPclJSamotVHRhNWZaTlZrY0NpUnU5YUFCaG1nRmE2cWpDaUdST2liTGhfSjduQTVneW9SanRGSVE2dmtQRWxIZEJ4VW1SSS1icDk5Y2pKUTd0akZHSWRraDJFSklLaGJGWVpGRnhianBoS0hod092RS1yOU9fY1FFejYwZjNqdDhEaVBjSjVvZG5mNGZVRVlGMEswckM1ZnRIU3A2Ym4wVUZhSkt5RlVlNnM2QVdLcUFB?oc=5",
+   "sources": 6,
+   "recent6h": 0,
+   "score": 6.0,
+   "level": "besar",
+   "first": "2026-11-29T16:07:37Z",
+   "last": "2026-11-30T08:31:40Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "more": [
+    {
+     "t": "Pakistan sends troops to Saudi Arabia as Houthi attacks target airports, oil facilities",
+     "src": "Firstpost",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPc3Y2LUUxeFZhYk9TMDRweHBwa2t0djZja2ZzSG5yZEdna0xzMFUwaW9PbGU4dnRsekdudTZfcURtTjFTWUJtZFRVVmZuME9VM0thZ1RIanJJcjg0cHFqS3lsaEFUWnNJX0QwejZjdjhJMnpwS3lOdGhwLWhpSWEtZWdHVmJfRXRYaXIxaWd0cloyc1czVGgyX0VIbWVnaVRpSXJkV1l1bWZ2elRreXBfTFBTOHVRWC1CWmJOUENKVDVsY2dtZ0RTUW1TTlnSAdIBQVVfeXFMT0FtNU5HWWVleU8wdXJjT2JoU2xidG1MUmJtMkR4WnJ6RThRZnl4RFEzWnMyT0RPT0RfNlh0M2k1MzlZYVVNekJJZzlsS2dsMXZLVXRZd0ZBTnZ0ZVFzTjRIcGdYNmhnRU0zRklQZWc4dG5yWXdfeF9UVVJLZWZxSFp0LXpZZF9PSV9WdmtZRy12OVlFSEZjQV8zMWlwczY1T3ZhbGdILWpES1NLdllGenlGcU83RzhFM0VLdW9FQUQyWnpQNnN3M3VJSjZxMW9wSkZn?oc=5",
+     "t_id": "Pakistan mengirim pasukan ke Arab Saudi ketika serangan Houthi menargetkan bandara dan fasilitas minyak"
+    },
+    {
+     "t": "Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks",
+     "src": "WHEC.com",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeHgydDJTYS1YMmp5MVMtUVljN1hvTzl1Z2gxaUNsa0c5a0xFTTlybHotUVJOV0plWjNvMFFsQlVZa2pzQkVUUW1oT3VNaW54bVJEMkI1OVdaak1GVldBSHhqcm1PU1gybU5kNkI5MWlZVkJqOXR4QkZ3WFZkeWpxQXFSak8yZkR0WEpVSnotOUVDVTJsdHBEMl9yU0E3TzlaNXdCX29lLXJrQkJMX0ZpTTVPZE55S1ZaSm40?oc=5",
+     "t_id": "Pakistan akan mengirim pasukan ke Arab Saudi untuk memperkuat pertahanan setelah serangan Houthi"
+    },
+    {
+     "t": "Pakistan deploys troops in Saudi Arabia, army says",
+     "src": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOGNxQ252bWFuNFNjcVV5cGdjSjluZVdmYkwxcTdCWF9FQURhaVV5blhfZzFxdHV1M0w2SmJJNzVaaHBIcGdRYzRGOG4wQTJjVmFGbkxQYjFxZ0Y3NHZYTG5ETU0yLVVCVGtkNjktSG0wLVRvYktuaklmUGpWWHFHdVhuYUtoYlJTWnZXaGc3ajF2TGRUTW9naG9mYzk4SlJQb1h3YmNzY2lwNmczX3MweTI1bDNJelXSAbwBQVVfeXFMUE5NV3FINlVpUlk4Z2dUSnBocHhUblRtMnBlS1FndVdMNTJiUWgtci1KU3lpbDNhU1hKZGZ5NmQzcW1HaGJkTmpodXdGbk90UkRTbU9nTWlWWE50YUdpdTB6TmdWdlFJa0tUOEE1WFgyYklmWDNOMzJybGwtcU9Jb2xRd2VNMGw0MjdtQmtJRjdjN2F4VG5xZ0JZdGM4ckFsVUFIbVNBV2JKWkN3MkZLQXBVZXFvcU9GQ0xzaHQ?oc=5",
+     "t_id": "Pakistan mengerahkan pasukan di Arab Saudi, kata militer"
+    },
+    {
+     "t": "Pakistan to deploy troops to Saudi Arabia amid escalating Houthi attacks",
+     "src": "World Israel News",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRXlMSFBLMGN2Uzl6YnBWN09nZ0lSQ0wwRGV3ODUwc3Y4Xy1JMnNOVFZ5RnRxVXdpRkJsNnNUZlVSanRRTHpKMjYtM0NQZkktRF9tYnBMOW5IS2M5UmVNMFN5czBZR243UHc4alhwN3NjYzF4Z0ljbUxaY0pSbTA1YmpvVTNzdE5za2hKVktZOElaeWFreFp2UkJqRGJQZ2NWM3RrYWRfRHLSAagBQVVfeXFMT0V5TEhQSzBjdlM5emJwVjdPZ2dJUkNMMERldzg1MHN2OF8tSTJzTlRWeUZ0cVV3aUZCbDZzVGZVUmp0UUx6SjI2LTNDUGZJLURfbWJwTDluSEtjOVJlTTBTeXMwWUduN1B3OGpYcDdzY2MxeGdJY21MWmNKUm0wNWJqb1Uzc3ROc2toSlZLWThJWnlha3hadlJCakRiUGdjVjN0a2FkX0Ry?oc=5",
+     "t_id": "Pakistan akan mengerahkan pasukan ke Arab Saudi di tengah meningkatnya serangan Houthi"
+    }
+   ],
+   "title_id": "Perang Iran langsung: Houthi mengirimkan tujuh poin proposal perdamaian ke Arab Saudi melalui Oman"
+  },
+  {
+   "id": "indonesia-202611300805-100e",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Ratusan Warga Langkat Demo Kantor Gubernur Sumut",
+   "src": "Suara Sumut Online",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU1JFTUphRUJlV0hudVhoeDIwbGkxbHVfMk9VUHhLLUdINm92aThhVTRnSEVRNXVuRmE2WFdzNWVsRV9uaVlBNzJRcDQwX3lkOVFzb1l4YmNvM3JyYzUtVUE1UEpSLXl4dlZDb2FlRTVCaFk4ZGdTN21INy01Ty1zYXVUVklMbXFub04xdg?oc=5",
+   "sources": 4,
+   "recent6h": 2,
+   "score": 5.0,
+   "level": "sedang",
+   "first": "2026-11-30T08:05:43Z",
+   "last": "2026-11-30T14:06:00Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Ratusan Warga Langkat Demo di Kantor Gubsu, Protes Bantuan Banjir Belum Cair",
+     "src": "BITV Online",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWjBVS21yRjhuMUhtTk5FWW1GTFZueEFHTTNPdjlYSEk2MGFvRlZsQ05ocjBXbnN2VVZ2cWtEZlJNZWIwcTRFNm5NQzV6SEJxajI3MVBMQ0lZR28yVThHSEw1SkZ1X28zaGluU1ItMlE2eUNFRnBWamZxZmtJZ2xpZTJOekpndmxkcWx6azd3cWIybDdUR1VwZDBUNUxKS0tPVXZIRXR1OXh6UHBRUG5qYzY1M2dWZDNHZFJ4YS1xWdIBvwFBVV95cUxPa1NBV19ZdS1VWWRad1cwUy1GOG1uRUs2V1FCY25xWTRnOWVHU0pXcnV3dFc0T3drMllCSk1YMVdZN2lxQ3NFcmdZRFJrYV82YlZGTXNiWE1hcGRDTWVhbWNDRi1WY3FGeWV0YlM1U2NoRWRvR05PQzRUNG1LWVF6RXY1SU9TbmhYMkkzZUZuWE8tN2dxSFFTcDZLNGFjTks4MHhoaVNRZUlaODZMMUg2U2IzdXY1QWFFNUV6eEZCcw?oc=5"
+    },
+    {
+     "t": "Warga Langkat Demo Tuntut Pencairan Bantuan Banjir",
+     "src": "bsinews.id",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nNi04NElrRWV3dkJVS1VmVnBhTWtudURPb2xsNUJmLUFjNzkwVFpwTjhwZ09OaDJ5UV9RNldVTm4wd195WEZGRFU1V3lqb0xwTWJaeFcxakZ2a1dqSGV0UFctbVE?oc=5"
+    },
+    {
+     "t": "Bantuan Banjir 2025 Belum Diterima, Ratusan Warga Langkat Geruduk Kantor Gubsu",
+     "src": "detikcom",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZnRJLXluOEVaNGt6Mm0tanZSZjk4RGZnYjlkdE10V1hkU3RxaU5OYU1TTVB0WXNIZ3ZERGlVUEVIVllTWEt0NERCU3doMk9yQm04Nmw0V295cm5pczFSOG1UTjc4SXMyYnh0TWl6MEdtQ1hjdHl6LUQ5bVBMelcxekUzRGQ1U1lVZXBEbjFmN2xjVjVzQ3ZCclk2cks3Rzhsak15TXBnaDlJbUxFZXVhUmg1QWw4Q0FjdGpYazRmUdIBxAFBVV95cUxPa0hyMlU5eU1qWnVGd1RSdnJteGNBaXdQU0gyaVVxQktuUlZ2cmFLZnpid3JrN0xjb0ZEQVpSWEN5ZGNGOG1uMVFyTk8tMm1UUzg5UlR4WUZXUzZWb09QNGQ5aW8zcndoWnYzZW5WRklXOU85OXdBTk1FUmgwNGZmVVBycWdha0hJRGZUOVBDZXg1RDBoX3A5aG5GSFRPTzZXUXd5VXZYVkIxMVVySEV6dkY1ZndLSktaVU9Yei12UUg1UUVF?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "kesehatan-202611291644-05be",
+   "cat": "kesehatan",
+   "label": "Wabah & darurat kesehatan",
+   "lang": "en",
+   "title": "Gold rush turns deadly: Record prices fuel disease outbreaks in mining communities, investigation finds",
+   "src": "Livemint",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeFBfWE0zeTEtTmZNOHRKWl9lYW1OOUwxVWNXMV9RVG1EUzdFM1huUHYtSzVwelA3X0dYb1NJbmdrSFlPa0dvcUFVeWYxSGE3b1pqOFc4REtVNTB2MWFsMHZRT2lndTJPSlFIUXlyeXJYaV93blBrMU55MENBQVY2SEgxQWNGbmhRQlZjWkZ1azRXdWtBUGU5dk5BMUxUYjRHMXRUVGx0c2VHS2Z6aEpwelJzbG9yYWhCQ0hSeHNlSmE1a0hiWUtxNzA3b0hOSEN5cF9pSU5tckRyaENFWWJGVG5qSzNMYUVCUFdxTU9B0gHzAUFVX3lxTE1QdTNEcTFfdEhjd0dhc0NMdG1JTTI3SVRJZDhjYkZOYXJaZGdsbDJtc2t3SDRoZThRMEFGM3FZOHZiM0RHdnJsSUhjVThneFlGN1FKdzhOVmxoOFNZcEhNUTM4dzZfRnpISkd1dFlCZHp0OHdoRnVSUFljNVpMN0pmb290NE12WnBhRGFDX1lHbmlfbUZOVGtwdUVVLS1UR2lfWUllaDJDOV9YNW9qSXNhZml6UE9IckpCV1ZvdjM5MkZvcEExYm9TbjFtTlluWG5QQTliRzBPcmktak5FUVE0ZnNDM0doU3YtUDQxdS1jdGRUcw?oc=5",
+   "sources": 4,
+   "recent6h": 1,
+   "score": 4.5,
+   "level": "sedang",
+   "first": "2026-11-29T16:44:23Z",
+   "last": "2026-11-30T14:11:34Z",
+   "assets": "Saham farmasi, maskapai, pasar luas",
+   "more": [
+    {
+     "t": "Gold Price Surge Fuels Deadly Disease Outbreaks",
+     "src": "Demokratis.co.id",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxV3VZdnFrVFVuM29xUlUxQ3NOXzFqRDRFbGR4dGVobW5LcTJQVjVvUlRfNFIwVW5ueks2T3FPUU1YMFdlVURhUFhPS21jcGhjUlBKQ2oyQ1BRS3hnRnl0U2IxY000Zw?oc=5",
+     "t_id": "Lonjakan Harga Emas Memicu Wabah Penyakit Mematikan"
+    },
+    {
+     "t": "Gold Price Surge Fuels Deadly Disease Outbreaks Worldwide",
+     "src": "Limapagi",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jS0p2WmdDQWNzVG9kLU1TS2dMcWV1M2thclJ1RWVhYWMtbExmMVNGZnRzTmNRbUp1clNBQlNXa1g5dUJ1YjduekpYay1qRlhUZ3JuZnNXMHgzT3pxNFdDeTdRQTI?oc=5",
+     "t_id": "Lonjakan Harga Emas Memicu Wabah Penyakit Mematikan di Seluruh Dunia"
+    },
+    {
+     "t": "Gold Price Surge Fuels Deadly Disease Outbreaks",
+     "src": "Peradaban.id",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xcXhmUzhKSmFUdkdFN21sZnJkTTgzM3A3N1o3MXpSdGFGWktqVThvdmxHcm5Cb2k1RHR0MWtYYU4wQXVwcHlmU1RLVFJ3Q09IaGZKYk5kMUxldEFlem1zWA?oc=5",
+     "t_id": "Lonjakan Harga Emas Memicu Wabah Penyakit Mematikan"
+    }
+   ],
+   "title_id": "Demam emas ternyata mematikan: Rekor harga memicu wabah penyakit di komunitas pertambangan, demikian temuan penyelidikan"
+  },
+  {
+   "id": "indonesia-202611291501-0dd5",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Rotasi Massif Kapolda Jatim: Danang Dicopot dari Kapolres Malang Usai Kerusuhan",
+   "src": "Head Topics",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONEZZYXJtZ1I1UFJ5M0g3V0dUUXBsUk0wWGRBT1Zhb2EwelJrZ1JyNHRpcDA3ejMxQTB4VEw2Q2ZtMkNyZk1LZnJ0WnhxNUdHZ3ZDOGdGUUh1ckpzYUl0Y1FIN2FCNXdlN2VFcU1sendSdWY4bTZsQjFtVGdHc3h1UTRWNmNaQURsNmYtLVg3clV5MnV0X1N2M1dRUm8?oc=5",
+   "sources": 4,
+   "recent6h": 1,
+   "score": 4.5,
+   "level": "sedang",
+   "first": "2026-11-29T15:01:05Z",
+   "last": "2026-11-30T14:04:47Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Sosok AKBP Rulian Syauri, Kapolres Malang yang Dicopot Buntut Kerusuhan Malang",
+     "src": "AFU.id",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeHd5eElPVHJpSmVvMWt3eVZfV1ozQXBHT2R5eEFoQzFqclI0cWVSZlRNVEZjSWVVUk9YREJ6eDlIem50TXpBQlhGUlRVTE1SaDgxODZ0VjZrUzRtQ3kxenRfZW1lZjZjR05BMGF5TUxPVm5udnhEMHBoY2F3cnMyZlNxODRHaW9EX2tMWUEtZ2V5MjlZMkVVNC02ZnhMRVFiTUR3?oc=5"
+    },
+    {
+     "t": "Kerusuhan Malang Meluas, Api Membakar Sejumlah Sudut Kota",
+     "src": "Merdeka",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWjB1T3dwRWtpVUxLT1dOVm9QbHJNYnhLNDRySmV0RUs0RlZvWDF3SjQ1VllOQWVyZHdabzF2TnZHQ2xpTXZ5dU9XdzlvZzF5LW5yQ3c5ZmZ0Tnl0cEZlZkVNOGh1STlBQnlFeWFiZGVmZm51TE1nQVNYcDk3amtIaDJZRTRjR2ZsSjM0SGdOdHQ2QUlpVktpYzA1UmtXMHB2SU8ySUpB?oc=5"
+    },
+    {
+     "t": "Mutasi Kapolres Malang AKBP Rulian Syauri ke Manggarai Barat Ditunda, Buntut Kerusuhan 2 Hari di Emerald Garden - Strategi.id",
+     "src": "Strategi.id",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdmNkbWY0SVRyYUt1bDNXWkdTTDNPSlljS2NCejBueF80d1c5ZDVfVGxjeW0tdG56endfTmpDaHBNQ1FYRWFwTFBSVVI5ci1JcHdqdW1aSlVtMm5yRVpJMEVzRXd5dXg2R1NOdHJ4ZzRNR3RJTWl5NFQzSFNCTjZaWUpFUzdJUWsyVlBHeVBkZFI0RmpDbWVoMTN5VC1sNkNwRURmcmJEZGx2OEZHdGFzOGpGdGFDSlR1RHlSWjhnVXBRYW9zUTlBZ0Z4S3JoNHk5TzEyWkJZQ09ZdlJDbFdXXzYxdzE1eUtCZ1lHStIB8gFBVV95cUxPUVd6VWxYaUZtRExpVENzUENSUjA1Y2lIcmluMG5YSjlFWV9WNXRKNktWVWo1RmdJanZ6QnJJZjZJaWEwLV9hTkV4WllFNWdfQWJnWVpLM3MwWlRQR3RYclFZdHRDamw5UWRzRnU1MllVMjJoWTRWeFZXTmJmc2toY21UUnFsMWItTVBTTU16WVA1TXZ6aUNjckNpRndjeVdYUGpYZmNTSTZKRGNrdVNPQTZjRXdqdlUxY1U1ZHdIalFaYUhmd2tlN2xtY2VsZ21SWWFZbWYxSlk4UlkwQlFmX2E5VlVfZzlNSkpOV3Ryam9Cdw?oc=5"
+    },
+    {
+     "t": "Beredar Kabar 2 Kapolres Kota dan Kabupaten Malang Diperiksa Divpropam Mabes Polri, Buntut Kerusuhan di Emerald Garden - Strategi.id",
+     "src": "Strategi.id",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZXhGUDgtYS1uS0ZjdWVKQ1NDRjZKdFFSd2R6WWNualVKNEVrakpsOXBtZnNidG1uVVM1XzA1Ti1CN3d6enZHZldmdkNFSHdXS1IyRFhJdW9KTlkxTE9Md00tcGp0WTIxcDBQWjZZaUsxdUh3S2dkaXR0TncwZkNnd2RlbWdRUnNTZmRkOG8yalBYaFJwZExMdlVMVUw4bWdfRkFoODdWcU40T3NGbTZVYjI5bjg2YjBlWTZFak5jSFVmSFJWX0M2cEp4NmEwZDJsbUtzUEZnWWZmRUlrUmtDRnpvemdhT1FMemNhbFQ3czhyY1hLSUHSAfsBQVVfeXFMTVR6Mkw4eko3TXMzWERrS3BhYVpHcE5HcUQ4SlRadGQta3ljb1JuQ3dBYk0xZHVXQlU5OUdCR2l0OE9PV1ZmSjc2TXFFUXVzQjhMM1VTRFpna3Z5ekJJaENlRmhHb3ByZmNCQ20yODJEVVBmaG9xbW1NOTZwcV9QMGJKM1pLbV9LZm9TMW9xNzdQYm83Z2lMRVF1YkRJTFJRdlBwM2d2M0dYSmRDNG1NRFJlb0dkSFAtT0ZnUjNwVmphWERRa0NPV2pEc3FZR0pOSjVScTdVVkpZaWttV2VsZ3hhM1JjQ0YxVjg4dEdMck9KX3pTaGhXMGFGcDg?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "perang-202611301035-9a67",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
+   "lang": "en",
+   "title": "Missile War Monitor: Kyiv chases missing interceptors as intelligence warns Russia is stockpiling missiles",
+   "src": "Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTm53dS1SX0NPOVZuQzlQdEFKN1VWTl9JYzRhTWxJMFg4TXlkU1A2NTNyTndORXhFajhmVnJTZ1hraFpXTVdyVDNfVlhVMGFhUEJ2R3BROVdOMkdadkMwZ3dMeHhXWUwtcmJVVVNvRlRtTDc5VjVVaGticWwtREhBa3p5cERxN3lCUTNueXdB?oc=5",
+   "sources": 3,
+   "recent6h": 3,
+   "score": 4.5,
+   "level": "sedang",
+   "first": "2026-11-30T10:35:04Z",
+   "last": "2026-11-30T12:21:27Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "more": [
+    {
+     "t": "Zelensky urges partners to deliver promised missiles, warns of Russia's strike preparations",
+     "src": "Business Upturn",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbXlxXzVRSXM0ZEZpel9FRFdCMHVGT1lyQWZCeTFPNFpCTkFGZXFTTU1mUE85UUQ1T0JoZms5SVBmMzJ5eEg1NVZEOHYweklKeGhRazFnYUJDQXlTVTZ2dXlSaFFlUm55SnpldGlVR3YxR1BNUXg1QWlQVXpyM0ZodThxQ05ZTkRaaDFkaTlIcjZfVk5QMzh6OGIxV2drQ2ZIUnNwaV9abkJHNnhrcWtlTUFwQTNOemZ0WUh6d2VpTjg?oc=5",
+     "t_id": "Zelensky mendesak mitranya untuk mengirimkan rudal yang dijanjikan, dan memperingatkan persiapan serangan Rusia"
+    },
+    {
+     "t": "Togliatti drone strike: Kiev goes after the chemistry behind Russia’s missiles",
+     "src": "Il Politico Web",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNemdsVDRQSk9XekpzMllZblNydzhiS2VqbllLNlJEcWlVT09PRC1UMXpsaDFRanFCV2pXcy1KOWs3bHFzZXhreTBWcUYtOExIbEJ0aWZuNFNfU0p0QWxNTHNfa1VLSS14cEllbzUxdkMzTEdtVWI0MkdfdHl4cTVrSXJBaWFEVnFqcEFFVg?oc=5",
+     "t_id": "Serangan drone Togliatti: Kiev mencari bahan kimia di balik rudal Rusia"
+    }
+   ],
+   "title_id": "Monitor Perang Rudal: Kyiv mengejar pencegat yang hilang saat intelijen memperingatkan Rusia sedang menimbun rudal"
+  },
+  {
+   "id": "perang-202611292233-22c6",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
+   "lang": "en",
+   "title": "Ukraine Hits Russian Military Airfield and the Osa Missile System Supposed to Defend It",
+   "src": "UNITED24 Media",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWFlPWWpEM04wdUhZVnBxNjlTZ0RSU0oyemhlcGgwMF9HZXJjSWZsVUxRWkprR3VUSDREd1FuVU1mdjhSVUZUcU5WQzVmRTl3TkFrTkgtSm5JMDh1WUllUXdhTTI4MGpza3NnN2dlN05mNlViRUExQWFyZkx1M0dQZ1VMT0xqRmFlNGdyVlBQRVBMd1gzUDd6dzRJVzhMY1RZTWhmRVJZT0hJbUhjNE9Rbk5IS2dDTTB2UUI0V0FsNEs1aTFfdXlSWmhDWmExOVU?oc=5",
+   "sources": 3,
+   "recent6h": 1,
+   "score": 3.5,
+   "level": "sedang",
+   "first": "2026-11-29T22:33:43Z",
+   "last": "2026-11-30T11:22:19Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "more": [
+    {
+     "t": "Russia Has a Problem: Ukraine's Strike on a Key Chemical Plant Could Hit Its Farms and Factories, Not Just Its Missile Makers",
+     "src": "National Security Journal",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTHpoWGxvS1pKMHUyOC1oOTJhb0N4amlLd1p3bi1xN1hJeENsSnRKQ0cwQ2hMaUtkNnd5X3k5dmFuY3plSjNxSHEzOGJnXzZwdDNXNGJMcnlYdmI4cGlLT2dTTDRlZTRLNG1jSVIxRS1CX0NFOUl6YVl0OExyUDVKUEhzaVBKYTN3bm9tOGNjYl9GUkw2dEsxbnh5MF8wbXZScUN5aVJiX2dTbnljVjJSeWp6YjZQUEJ6X0Vjd1E3c3pDWGN1MjZ3M21EdzFpRWs4WElqYXlweVVPSFEzUm5zSHpqTklXVUI0MTZfX3F0Y3M?oc=5",
+     "t_id": "Rusia Punya Masalah: Serangan Ukraina terhadap Pabrik Kimia Utama Bisa Menghantam Pertanian dan Pabriknya, Bukan Hanya Pembuat Rudalnya"
+    },
+    {
+     "t": "Ukraine raids major chemical plant used in Russian missile production.",
+     "src": "Vietnam.vn",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUTJQRXlaX3dJWnZtb2RBeWwxdnBlelgtckxXZk10dE1MaFI4VzF3cFpVQlRtdnJEc19EdWF3TF9LNWMxTm1WYXhXX2pyYnRHWjE1bk53VkRldFRSdXJRRGtBMzg5RW9SYnMwVVBSZVMwUHJ3UjRJWlE2UE92UndjdUthVEE4STJqRU1fT0JZb2FwRTRlbktz?oc=5",
+     "t_id": "Ukraina menggerebek pabrik kimia besar yang digunakan dalam produksi rudal Rusia."
+    }
+   ],
+   "title_id": "Ukraina Menghantam Lapangan Udara Militer Rusia dan Sistem Rudal Osa Seharusnya Mempertahankannya"
+  },
+  {
+   "id": "indonesia-202611300240-11d0",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Polda Jatim Tetapkan 9 Tersangka Kerusuhan di Malang, 163 Orang Dipulangkan",
+   "src": "tvbangsa.id",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS1pjSzZBNnpHS1JyMnIyVTBCV1U3VnltR3UwV19zcUt4eEZIa1BTVFFBSnFrSFM3a2c2NmFoU1RVbWR5aDNMSXhIcG43LS1yQmctb09KM1c1N2VaQnQwbGM0OHdPT0pHNVNFSmQ4Y0hCSXhCOWNFb0hTbnRwR0psT2dtem4tQnNEc2gzSjY3WTVNdDFhWm9wTUdjVGNqUTlsRm5zcFltZFV0SkE4UzFULUxLYks?oc=5",
+   "sources": 3,
+   "recent6h": 1,
+   "score": 3.5,
+   "level": "sedang",
+   "first": "2026-11-30T02:40:15Z",
+   "last": "2026-11-30T10:15:12Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "101 Orang Dibawa ke Polda Jatim Usai Kerusuhan di Polresta Malang",
+     "src": "Tugu Malang ID",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHYUhXbWtsWmY3TE81bEJQa3czTHE5ZmxCX19RcjVLZ1F3RER2OWFNV2hsdFBnSXp0MER4WkF1ejRObzZQdjljN3doYUNYbXZPN3EtWWRLUTd5MVFOdzhabFhFX1dxeVZSYWlfRUVhNlI0UHlxWkxhWi1QMWZNUQ?oc=5"
+    },
+    {
+     "t": "Polda Jawa Timur Bantah Kecelakaan Maut Sugik Berkaitan dengan Kerusuhan Rumah Pelaku Pengeroyokan Siswi SMAN 7 Malang - Portal Tebo",
+     "src": "Portal Tebo",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQb2JJQ0k0cjJKdEpha21sSUZhQlMtcXFyVkpFY0haLTdleWpRRXJaWTg5ZV94STdueXhWbFQtOVdta0h1alVnbUNOTXEycWlZbm1oU3ExZk5TTG04b2V0MGFMeGh3bnhyeDJXMDhsTWJKcTllbnB0YXp3SGhVSGl1OTF5ZE0xYk84SVZmN2xXZDBHN2toemYwRWp1YnZfTUpsMlgtU0txTENWUEVQVm1kbHpxWGw5T0U5T2NjdFZYcVJBUFVPem05N2hpMGR2MHBqRUM2Vm5peG12VU4za0RzTVYtZkgwNkRleVVkNDVlbFc4ZkFMOUHSAfsBQVVfeXFMTjRFZWJ6NXNHSkVwa2piTEp3UnRZNTZ2cGdwYTNFVkNybnB3WUlYbGpsTWRsMWdURHFoV2tzS1JxamdYZ3Q4X0NEaGEzRzE3aDU4cjJWeHRidXRteGd1Qm0zd3pEVl9wUnBYS211UWpnX1VDd3pKWlJHNzg1dmI3UVQyVk9MT1JqN3dnVXpWMlRkWnQtX2h0ZlNEbTNxYnkwdHlhckxZZU92ckg5U01uTm81MVM3aFZra1A3Z296UUZmSFZ5aW9DR2xxYXFQeWtqMTdsXzU4V1BBbWgtTjlqYXRFck4zcnUwX1ZzSjNMVEdKOFpUbG9acms3RHM?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "indonesia-202611291523-c86b",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Buntut Pengeroyokan Siswi SMA Kerusuhan Pecah di Malang",
+   "src": "Liputan6.com",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdDZnaDhQMUZKWnYzYTQxaWNGX1dvSW1lWGtqMGtnLWllaGpDN3hRZ25zcEMycW9QLTcwMWRKY29fTlN3MW9kSmd2TE95Vzg5LTVlNW12NkxCZmpDLW9DMVg5MmVDNWIxWlRhaklSUFVvcmk5UTBDWjVNZWRRN2RFSlUwc0p1ZVZzd2VDTnNmYWplT3VCN21TUnBfMUxvdFNf?oc=5",
+   "sources": 3,
+   "recent6h": 1,
+   "score": 3.5,
+   "level": "sedang",
+   "first": "2026-11-29T15:23:00Z",
+   "last": "2026-11-30T09:01:54Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Kerusuhan di Malang, 172 Orang Diamankan Polisi, Termasuk 63 Anak anak",
+     "src": "beritajatim.com",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRGtlYXlIYmxCZ2YxaVBCLTE0a3FITVdqWGVzOTRVV19OMkFmMm9oakgzR01jNWNYSzA4UTNxcGZtNFR0and1WFROc3hEdUlXZ1FkUDJQbEh4NUNWOVhJOHRYbDFER25ybGI1TVBzaFREbWdvQWlEN25Ld2ttYnl3d1ZJeGJoTUxGZGdoMTJpY3BXR040bFpJ?oc=5"
+    },
+    {
+     "t": "Kerusuhan di Depan Mapolresta Malang Kota Dipicu Kematian Siswi SMA, 172 Orang Diamankan",
+     "src": "tvOneNews",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdi1vMHBlTUVRTF9qVkhaYnluVFZMeTdTUkNrNGE2clNCZG9nTGs2aVVDN0xMd3dzSkN4ZkhJT1oyVE1PZE5fMk9UTUptb1JwUjRiOFROR0FpZmpKQjlRbXBuVWdGdjRtTUJHVjhOWVZhNEFxYkxVOEVFeGFVakx4N2QzLVM0N1dNVVRRejdmMGxKU0lGNkxoQUd2ZURwNmUxaDVlYUduRnA1d2J2UDJNWFNsdkJ6d9IBuwFBVV95cUxOb2VvVFFIMVUxY0JHU1RQcU5VSHpFbU5VUWo1SUhMd1NWcGpCUF9feFVTU0dsUEJIcFBWZ1N2NW5KMUhUclR2eHU4ejlqVXhpZElSbXowNjVEMlFFLWFwMW16SC04TWhQamUzY0gybFlvcUVRWkNKbWRORk9sYnlvLW81bWRScTNJOXBsSG11LUgwVW83X0dma2pWclY3QXJHYjI5d2lOQm9XSlpMRTBuWVBkR1BDNmlJbFBr?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "indonesia-202611300900-7106",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Demo Guncang 'Negara Vampir', Kota Hujan Gas Air Mata & Peluru Karet",
+   "src": "CNBC Indonesia",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWkFqbEJSMmtDcmVqV2FHdU95WWxDMFFxYVZwbWh2XzlaTy1YWEpLZVhRS1JVeXlyNFNiekdZX3NFekJVN1I1RlczNzA0TGc2VlBBTGo2a2JfRjZtc0s5dUlIRGw4VTZqMFI5UzNXMGRtVGxoQkNEWjJzZE9pV2dSMjN5TkZtY1hrcWN0ZXQzSGY1SkY3M1laajBwWFdVVGtqcDF2VWJWOTVLdEt4ZVJiejRMenNOOVhIcER1S1VkRdIBxAFBVV95cUxNY0hfWmVMUXJ2VEllc0dPSVdkX1ZXWFd3c04xTzg0UjAyV0lGcEVMeGdZR3lMaXFwRlcyR0pCWHprRnAzdWJBa1Nxak9VbW9PbktOVktKSkhEbmlyR2szYVgyRDlFN0VhVGRmY1ZXcDJ5QnZCUE9wODg2X0UtRGduMVBFc01MWkhwZXo0b2V1LXR2Z2cyZ0dKUnY2RHdWTzhsaDZuS3BvN1JWU2tfVkdjZmlBVExzdGxiV3U5QUVKLU9jRzM1?oc=5",
+   "sources": 2,
+   "recent6h": 2,
+   "score": 3.0,
+   "level": "kecil",
+   "first": "2026-11-30T09:00:00Z",
+   "last": "2026-11-30T09:16:00Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Demo Guncang 'Negara Vampir', Kota Hujan Gas Air Mata & Peluru Karet",
+     "src": "Head Topics",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc0ZOYW90WG5hYjlySnVWZDZ2cHFORFNJek9ocWIxbkxmY0FhaDZ6UEJjUDZiSUk3Y1dRZGUtbkw2OEp3U3pWWGp1UkxudTVRUzVSVnpqRmVJM2ROWXQ3bDBUZGVzaFFRTEw0MVZqT1RZMmpsQUpHYjR0cl9uSDVTa3Mtd2hia25Sb2dPLXV4cnZEWWIx?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "perang-202611291740-b14c",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
+   "lang": "en",
+   "title": "Death toll from Myanmar weekend airstrikes rises to 50",
+   "src": "Sharjah24",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2FDYjJERlMxaGRxcEhqVVRrNnl1OHFSY1hYYVdPMl9XQnpUVGVVcjhLQ0toSllHWFFFSmE3VWFhbDdBOEloa0hNTUo5Q0Y0QnpUZXBJa3hMZlZSTmsxQW15djUyalVGR2htZkpKTUM1ZU5YOC1CejVqLTJ1WGxTYzVwWXJYQ0dHa3l2Yjk5ZVFRTFI5dFhUODRmSDNfd2s?oc=5",
+   "sources": 3,
+   "recent6h": 0,
+   "score": 3.0,
+   "level": "sedang",
+   "first": "2026-11-29T17:40:01Z",
+   "last": "2026-11-29T18:57:20Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "more": [
+    {
+     "t": "At least 30 killed in Myanmar airstrikes",
+     "src": "Khmer Times",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRjdCR1lORjZmbXhUM2R1OFlyRmYwa3ZWZzQzLXB4Tkc3d3FvOFRWZVgwRGtSQy14bmNEZUhlTy1jU3pUTTNDb2dyTHZEbFNhUG16VDFOeGlJc0pjbS1kWm4ydzdwbnU0OUFHM01Td1ByVnlacE9vaHVUNUJFd1I5cnZtZnNnQ1U?oc=5",
+     "t_id": "Sedikitnya 30 orang tewas dalam serangan udara Myanmar"
+    },
+    {
+     "t": "Why Myanmar Military Airstrikes Are Escalating After Ground Losses",
+     "src": "ИФЗ РАН",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQlVic3RGWGZoSGlZV3FycjJRazl4RlNYTFdRVGxCcWlJY2JiWmNGMU9xOFRnYlp3WTJjZWNtV0hHVEFrTldjNWc4dHlEQ1NzbjBScldzcXJzZFVWRWI3a1ozTy1Ib2pSNXZqOWM5TGJzUHdBRU5pMjd6amhLTlFFTjFNTQ?oc=5",
+     "t_id": "Mengapa Serangan Udara Militer Myanmar Meningkat Setelah Kerugian Daratan"
+    }
+   ],
+   "title_id": "Korban tewas akibat serangan udara akhir pekan di Myanmar meningkat menjadi 50 orang"
   },
   {
    "id": "energi-202611300152-bbe4",
@@ -114,32 +437,28 @@
    "title_id": "Harga minyak naik karena OPEC+ menunda keputusan produksi di tengah kekhawatiran pasokan"
   },
   {
-   "id": "perang-202611291607-d6d1",
-   "cat": "perang",
-   "label": "Perang & serangan militer",
-   "lang": "en",
-   "title": "Pakistan sends troops to Saudi Arabia as Houthi attacks target airports, oil facilities",
-   "src": "Firstpost",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPc3Y2LUUxeFZhYk9TMDRweHBwa2t0djZja2ZzSG5yZEdna0xzMFUwaW9PbGU4dnRsekdudTZfcURtTjFTWUJtZFRVVmZuME9VM0thZ1RIanJJcjg0cHFqS3lsaEFUWnNJX0QwejZjdjhJMnpwS3lOdGhwLWhpSWEtZWdHVmJfRXRYaXIxaWd0cloyc1czVGgyX0VIbWVnaVRpSXJkV1l1bWZ2elRreXBfTFBTOHVRWC1CWmJOUENKVDVsY2dtZ0RTUW1TTlnSAdIBQVVfeXFMT0FtNU5HWWVleU8wdXJjT2JoU2xidG1MUmJtMkR4WnJ6RThRZnl4RFEzWnMyT0RPT0RfNlh0M2k1MzlZYVVNekJJZzlsS2dsMXZLVXRZd0ZBTnZ0ZVFzTjRIcGdYNmhnRU0zRklQZWc4dG5yWXdfeF9UVVJLZWZxSFp0LXpZZF9PSV9WdmtZRy12OVlFSEZjQV8zMWlwczY1T3ZhbGdILWpES1NLdllGenlGcU83RzhFM0VLdW9FQUQyWnpQNnN3M3VJSjZxMW9wSkZn?oc=5",
+   "id": "indonesia-202611291529-1657",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "IRGC: AS dan Israel diduga siapkan upaya baru picu kerusuhan di Iran",
+   "src": "ANTARA News Riau",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU1AyemQ5WThfRk9PZFdjbU9YTnRRekVSbEJfeUZHYzRuVjJUZDBCU25fQ01pNkRXQ2p2Njl1dzhVWElHcV9jU3N2alFRdV9McGt1Y0s2ZWxUaXlIbWFtUVJsNTduR251S1lVX1JfNmxtQWY5Ul9ENm44VDEzRlJoUnFLeFhzVnlQUFAybDgzeW82R0pPaUZvOWctUkk4MWp2a2dOR1lfcFNxdlA1WXc?oc=5",
    "sources": 2,
    "recent6h": 0,
    "score": 2.0,
    "level": "kecil",
-   "first": "2026-11-29T16:07:37Z",
-   "last": "2026-11-30T01:33:54Z",
-   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "first": "2026-11-29T15:29:32Z",
+   "last": "2026-11-30T03:37:18Z",
+   "assets": "IHSG, rupiah, SBN",
    "more": [
     {
-     "t": "Pakistan Sends Troops to Saudi Arabia to Strengthen Kingdom’s Defense",
-     "src": "Мілітарний",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQjBPS3I0WDNMcF82UmVCNnU1QUhJOG1MUHA1T0pjZGNwa3JKdE1BcVBjZFpoOXladXpOdjYyVVQxYTJMMFBwVVVJYUJRQlR4WnZ2X3pnS2JyczV6RzVhZWZ3Tjc4NFdwZVhBUHBTeXlZWG44UUtnSXJrYVZkQWNkaWlKczc4eFFNdUpKYWJEcjc5WjkxZ3QtQzFjWU9Ub2VpamtJ?oc=5",
-     "t_id": "Pakistan Mengirim Pasukan ke Arab Saudi untuk Memperkuat Pertahanan Kerajaan"
+     "t": "AS dan Israel Diyakini Berupaya Galang Kerusuhan Lagi di Iran",
+     "src": "Akurat Kaltim",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNDAzeEY5Rm5Nd21CSkNsRng2clZBS25wa2R4ZXJjVEl4SUxUUGtRN0trSkVVY3lFNW53d0M0LXA3MXZvUmR1eDcwQ09FWnJzYmFYYjhyQWg2SWlrM1JxMVBKc2lBUVBRVTBaTU1nWUo3dEEwUHhUNGd5UWx5WEtKVWxMa1dVX0RIVi1ndFh0SmM2QUFCRkdHb19MTkJjY0E?oc=5"
     }
-   ],
-   "title_id": "Pakistan mengirim pasukan ke Arab Saudi ketika serangan Houthi menargetkan bandara dan fasilitas minyak"
+   ]
   }
  ],
- "errors": [
-  "indonesia: HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }
