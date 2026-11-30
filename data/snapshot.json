@@ -1613,6 +1613,17 @@
       "ihsg": 5338.457,
       "usdidr": 18375.0,
       "ust10": 4.936
+    },
+    {
+      "t": "2026-11-30T03:59:00Z",
+      "risk": 73,
+      "btc": 60424.75,
+      "gold": 3691.0,
+      "brent": 91.78,
+      "spx": 7297.49,
+      "ihsg": 5384.683,
+      "usdidr": 18375.0,
+      "ust10": 4.936
     }
   ],
   "horizons": [
@@ -2177,24 +2188,24 @@
     },
     {
       "c": "pos",
-      "d": "-5,02% hari ini",
+      "d": "-3,83% hari ini",
       "h": "brent",
       "k": "Minyak Brent",
-      "v": "$90,65"
+      "v": "$91,78"
     },
     {
       "c": "neu",
-      "d": "+1,73% hari ini",
+      "d": "+1,41% hari ini",
       "h": "gold",
       "k": "Emas / oz",
-      "v": "$3.703"
+      "v": "$3.691"
     },
     {
       "c": "neu",
-      "d": "+1,24% hari ini",
+      "d": "+1,86% hari ini",
       "h": "btc",
       "k": "Bitcoin",
-      "v": "$60.058"
+      "v": "$60.425"
     },
     {
       "c": "neu",
@@ -2205,10 +2216,10 @@
     },
     {
       "c": "neu",
-      "d": "+1,84% hari ini",
+      "d": "+0,87% hari ini",
       "h": "ihsg",
       "k": "IHSG",
-      "v": "5.338"
+      "v": "5.385"
     },
     {
       "c": "neg",
@@ -2228,7 +2239,7 @@
   "regimeTitle": "Saham AI goyah, rupiah tertekan, Fed condong naik",
   "risk": 73,
   "riskNote": "Risiko tinggi: yield AS, rupiah lemah, Hormuz belum tenang; rebound saham dan Brent turun sedikit meredam.",
-  "updatedAt": "2026-11-30T01:05:00Z",
+  "updatedAt": "2026-11-30T03:59:00Z",
   "cycles": [
     {
       "id": "ekonomi",
@@ -2546,11 +2557,11 @@
   "brief": {
     "date": "2026-11-30",
     "points": [
-      "Wall Street rebound Jumat: S&P 500 ditutup 7.297 (+1,6%) setelah pekan terbaik dalam 19 bulan berkat saham AI; IHSG ditutup 5.338 (+1,84%).",
-      "Brent turun tajam ke ~$90,65 (-5%), meski Iran menyebut tanker ketiga terbakar terkena ranjau di Selat Hormuz; OPEC+ menunda keputusan kuota 2027 ke Juni 2027, target Q1 2027 tak berubah.",
-      "Rupiah ~Rp18.375 per dolar AS, imbal hasil obligasi AS 10 tahun ~4,94%; pasar menilai Fed sangat mungkin menaikkan bunga di Desember.",
-      "Bitcoin ~$60 ribu dengan arus keluar ETF bulanan rekor; emas ~$3.703 melanjutkan rebound.",
-      "Pantau: perubahan indeks MSCI berlaku hari ini, inflasi RI 1/12, data tenaga kerja AS 4/12, rapat Fed 8–9 Des."
+      "IHSG dibuka menguat dan ditopang rebalancing MSCI yang berlaku hari ini; rupiah masih lemah di sekitar Rp18.360–18.375 per dolar AS.",
+      "Wall Street rebound (S&P 500 7.297, pekan terbaik dalam 19 bulan); Brent ~$91,8 setelah turun ke arah pertama bulan merugi dalam lima bulan, tetapi Hormuz belum tenang.",
+      "Imbal hasil obligasi AS 10 tahun ~4,94%; Fed memasuki masa tenang dengan peluang kenaikan bunga Desember masih tinggi.",
+      "Spanyol: Sánchez kalah di pemilu dadakan, PP dan Vox memimpin mayoritas; dampak ke pasar RI kecil.",
+      "Pantau: inflasi RI 1/12, data tenaga kerja AS 4/12, rapat Fed 8–9 Des."
     ]
   },
   "calendar": [
@@ -2705,12 +2716,12 @@
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Pb0Zqdkp3Mk5SalBHQWRsMzVBYU0yTVhzZ0tZaEQyODVWaDJ2Mll2cmNCcXA1UFVBcTFFR0RxdkIzMllyeGFjMkxFNm5Sa2VOMGxn?oc=5"
     },
     {
-      "t": "Spanyol gelar pemilu dadakan; PM Sánchez memberikan suara 29 November",
-      "what": "Pemilu dadakan Spanyol berlangsung 29 November; hasil akan menentukan komposisi pemerintahan berikutnya.",
-      "impact": "Dampak ke Rupiah kecil dan tidak langsung; bisa menambah volatilitas euro dan obligasi Eropa.",
+      "t": "Spanyol: Sánchez akui kalah di pemilu dadakan, PP dan Vox raih mayoritas",
+      "what": "Partai Rakyat (PP) menang pemilu 29 November dan bersama Vox melewati ambang 176 kursi; hitungan masih sementara. Pemerintahan Sánchez berakhir setelah 8 tahun.",
+      "impact": "Efek langsung ke pasar Indonesia kecil; euro dan obligasi Eropa bisa bergerak ringan oleh ketidakpastian pembentukan koalisi.",
       "assets": "Euro, saham Eropa",
       "sev": "rendah",
-      "status": "berlangsung",
+      "status": "selesai",
       "cat": "politik",
       "time": "2026-11-25T08:03:00Z",
       "src": "Media internasional",
