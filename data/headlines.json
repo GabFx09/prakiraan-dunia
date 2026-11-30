@@ -1,7 +1,25 @@
 {
- "updatedAt": "2026-11-30T14:07:11Z",
+ "updatedAt": "2026-11-30T14:21:55Z",
  "source": "Google News RSS",
  "items": [
+  {
+   "topic": "saham-as",
+   "lang": "en",
+   "t": "Jim Cramer Says Stocks May Have Hit a Turning Point on Friday",
+   "src": "24/7 Wall St.",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMHhreHdZTWFKa0RoMnBCSlIwRXUxZUFMMFliVjctU2RJaDBBeUoxSkhDYjNIZHdESDlGNzI2SGEzbGdVdkpZdkRQZ0stMGNWZEJtdTBsbmZXNTNmLWFZdGhILXMxbWMtdTQ5OFFwSFBGWWVSTmhET0p4N3VRNklHZUFiN00xaEFKMkY2aGtsTXNHVjZvNVA1VmdwX0o2YjBKc2M0SGFaSTk?oc=5",
+   "time": "2026-11-30T14:13:00Z",
+   "t_id": "Jim Cramer Mengatakan Saham Mungkin Mencapai Titik Balik pada hari Jumat"
+  },
+  {
+   "topic": "emas",
+   "lang": "en",
+   "t": "Gold Price Tests Correlation with Tech Stocks as AI Rally Extends",
+   "src": "BullionVault",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbk1KYy1nbHVKOEpjSEctWktmelBpV0dhLWpfSlNQZjVPQ29nZm9FajJJNWthRnI3WGpIR01tRURRNkJKVGNqSTRTVmEyd0x4c1JZTHl6M2ItVnkyWTltLVM1XzR4cEwxMmhyM0Uxd1F3OUlabHlpekIwSVVxeGh1bk1CMVRQQ1dk?oc=5",
+   "time": "2026-11-30T14:11:58Z",
+   "t_id": "Harga Emas Menguji Korelasi dengan Saham Teknologi seiring Meluasnya Reli AI"
+  },
   {
    "topic": "geopolitik",
    "lang": "en",
@@ -21,13 +39,13 @@
    "t_id": "Bitcoin Kehilangan $350 Miliar di Bulan Terburuk Crypto Sejak 2022"
   },
   {
-   "topic": "kripto",
+   "topic": "ai-teknologi",
    "lang": "en",
-   "t": "Current price of Ethereum for Nov. 30, 2026",
-   "src": "Fortune",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxWC1aNkFJbVYwNF9pQ2NzQ2N2ZG9CdFRoRTRvWElIXzJIelJINDJGcnVCYzlld3JLbTJ6ZGFERFFGODJtNDN1X25zZjNIQnpPdTVfQkNIWlM5TEVVZFc1bU1OU0pvU0lB?oc=5",
-   "time": "2026-11-30T13:15:00Z",
-   "t_id": "Harga Ethereum saat ini untuk 30 November 2026"
+   "t": "Dow Jones Futures Rise After Big Market Rally. Tesla, SpaceX, Nvidia Are Early Movers.",
+   "src": "Investor's Business Daily",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORUw2UENCSElIblk0WmtuRDBlTTg4UE5OWWlHcmpWanQ4TFpyX0tRRWxSRnNyNHA4ZkhBOWlVWkFOeVFsNWRqOE5mUG1icVVEeF9YQ0RWN1FEMUtjYjBiSmJrSHQtUWpqNGFqdUhtd1l6eGpaZzU1YnNQY0VWcTNlelBCNlhrSFYzajloem02ODd2YXpmZFZWVmNtLXhoWFVQMnJnSF9FY2xKNzYwRWhxS1cwVHJPdFF5LVJxVjJIQ1VLMjlmclpXVERoQzY1VFI1NWNZ?oc=5",
+   "time": "2026-11-30T13:20:00Z",
+   "t_id": "Dow Jones Futures Naik Setelah Reli Pasar Besar. Tesla, SpaceX, Nvidia Adalah Penggerak Awal."
   },
   {
    "topic": "kripto",
@@ -50,11 +68,11 @@
   {
    "topic": "ai-teknologi",
    "lang": "en",
-   "t": "Stocks rally in risk-heavy week, Nvidia back in spotlight",
-   "src": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcHJsZkVMeERPVUJmZ3VkWXRld2lkbE9xVmxUc1dlWVdfNVV3S3RsU2R4ZWFMWmFEdUtNamVWalh1NnFmTDcySDhuQWdTbXZmX090c1hfcEVvZlI4clZYU2kwTHhOMTh1VUJFRmFidk1TZ0VNdGJyTUZDSERxOUZNRXhCam10eVNrbktWM2s4U2pmX2YyLTBkLWFjQi1ZTkRHVlNGV2JR?oc=5",
-   "time": "2026-11-30T12:41:20Z",
-   "t_id": "Saham menguat di minggu yang penuh risiko, Nvidia kembali menjadi sorotan"
+   "t": "AI Stocks Celebrate as ChatGPT Turns 4. The Party Could Get Messy.",
+   "src": "Barron's",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMF94MzFuRFB1S2FnZWdWUHBpaFJrMGRDTG5Ub00yWUV3WHgtOFBtb1NJZHJheTZlMWtHNkp1eEhFUTc4WF9RYzhPZ3ZHVU93bVI5TENhN29oR215aVdYTnpIRjMxa3Y5YXlqeG1BNTVlWFZhYm5oQjhDVXNXNm1XUw?oc=5",
+   "time": "2026-11-30T12:39:00Z",
+   "t_id": "Saham AI Merayakan Saat ChatGPT Berusia 4 Tahun. Pesta Bisa Menjadi Berantakan."
   },
   {
    "topic": "kripto",
@@ -125,6 +143,24 @@
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV2haQkF1ckpZLXlDNElLZ1FXNHBYMENtWHJoRXc0c0EzX1hGSl80RkJOZ3ZyN0NUZHhSVUJqWHNCS3czV29id2xGbVRyS3NRaldQa3hXR3hDQmRsaDZHYnQtUldsX0JqUkkzbnVrNHFhc25fT2xBakJESnhiRmxLWXFIeXRWWFlWWHMybA?oc=5",
    "time": "2026-11-30T11:56:00Z",
    "t_id": "Tarif Baru Menguji Gencatan Senjata Perdagangan AS-Tiongkok"
+  },
+  {
+   "topic": "geopolitik",
+   "lang": "en",
+   "t": "Iran Claims US Charges $2.5 Million Per Ship In Strait Of Hormuz As CENTCOM Denies",
+   "src": "Marine Insight",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4NUdOd1NzdGRBMUN4V3FHUGgwSlVqdGZzYjZucFhteGVxbFFmMnludk9Pa1ZwZDZZVkZSbW9WRzRIRDFWamVrMUtRZkFRSmNaYW5tNkUtTG5OZ2xBZ0lRMUc2dUlJdWk2dmQzWmZIUnRCTzhGdlFSVnlDSQ?oc=5",
+   "time": "2026-11-30T11:51:21Z",
+   "t_id": "Iran Mengklaim AS Membebankan Biaya $2,5 Juta Per Kapal di Selat Hormuz Karena CENTCOM Membantah"
+  },
+  {
+   "topic": "kripto",
+   "lang": "en",
+   "t": "Chainlink price today, LINK to USD live price, marketcap and chart",
+   "src": "CoinMarketCap",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43RFdobTM1M1ZQdkM5VWItem1mX2F1d0QySFlUMVFxTHcwbFdqUUVZYWlWV0luRUxyZzhlbFVjVWduaVQ4Wmw2YjUyeHY2YS1jY0hGRlNZR0Y0dGs?oc=5",
+   "time": "2026-11-30T11:26:28Z",
+   "t_id": "Harga Chainlink hari ini, harga live Chainlink untuk USD, kapitalisasi pasar, dan grafik"
   },
   {
    "topic": "geopolitik",
@@ -324,15 +360,6 @@
    "time": "2026-11-30T09:18:00Z"
   },
   {
-   "topic": "china",
-   "lang": "en",
-   "t": "How will EU anti-dumping probe into sustainable aviation fuel affect China?",
-   "src": "South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQM0RoUmxqaE5RQUtEd3BoS0doU3JkUDdlbzdoV1NVYzNDYVlkcUN6WnFqNEFNYmNQRDFXdzh0WUVpNjJTS0lMYzRxUVl5dmxTV044UkYwR0llSG9hLUlfZmZfTGZUQVBxYUFCbDR6eVFVdVpiaXVLZU5GcmhtYzl2YmRCdVlzTU1BYV81TEFROTZYX1Iwb2x6UW8tS2V4ZGVGMi00MlVXYl9UNi10OVAxRnV5VDFMbHVudnV4NW5ELUFZNmRyZVlMZFkwcWpTYUlyWGdvdlVXSdIB1wFBVV95cUxQM0RoUmxqaE5RQUtEd3BoS0doU3JkUDdlbzdoV1NVYzNDYVlkcUN6WnFqNEFNYmNQRDFXdzh0WUVpNjJTS0lMYzRxUVl5dmxTV044UkYwR0llSG9hLUlfZmZfTGZUQVBxYUFCbDR6eVFVdVpiaXVLZU5GcmhtYzl2YmRCdVlzTU1BYV81TEFROTZYX1Iwb2x6UW8tS2V4ZGVGMi00MlVXYl9UNi10OVAxRnV5VDFMbHVudnV4NW5ELUFZNmRyZVlMZFkwcWpTYUlyWGdvdlVXSQ?oc=5",
-   "time": "2026-11-30T09:01:21Z",
-   "t_id": "Bagaimana dampak penyelidikan anti-dumping UE terhadap bahan bakar penerbangan berkelanjutan terhadap Tiongkok?"
-  },
-  {
    "topic": "saham-as",
    "lang": "en",
    "t": "Stock Market Today: Bargain Hunters Hand Wall Street Its Best Week Since April 2025, but Nvidia (NVDA) Can't Shake Its China Problem",
@@ -443,15 +470,6 @@
    "t_id": "SPX: Kontrak Berjangka S&P 500 Naik Setelah Reli Mingguan 5,6% seiring Penguatan Saham AI"
   },
   {
-   "topic": "emas",
-   "lang": "en",
-   "t": "Gold prices to recover 30% YoY to around ₹425,891 per 28 grams by Q4 2027, says JPMorgan strategist — Here's why",
-   "src": "Livemint",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxONWxjVEFPcHZ1LUJ0TGJHUGtNSDdqTUx6eWJ4d2RlMldvTTlVSmQ4OFRNanRWNC1RN0gxM2MyOGl2ZHZ0Sy1VYVdrMzNPV2lub201RHY2TE1HSXFsN3JxOUF4bVU1RVRZbmtqa3RGWUZ3V3R2bFpXUTJCZ2Rjd1owcHhKck5XTFQ4cVk5a0xlWVcwdXZSWnBKQVY3ZGNYWmFUVlJEdkphZUdDN3ZiRWx5WkNTcmhJM0pGdUJTWHE0Vkl1V1VBaS1aQzF5UnF6dDdPTHhTUGZnYi0wSy1Xa1hKSExrMHhsZVNqdTR1TzdSNl9yaGxvZE9TbHhoQ083MG_SAYQCQVVfeXFMUHhuY2RXVHQ1cXZ0SUZVbGF6d1RDakJBUERLNEVBYnN2b3YweDdkOXVHQ244clFtRmVkUE9GVGhTVnU1Z3FRX2FIbExybTRQN0FqSWUtM0kxaE1xZmxvbTFVNmZDamJQTzFlaEJGcDRia09HcFJkaDVuYVJvdXUwcnZ2T3BNa0VDdWtyekNMNTR6MFZxUVpWTU9uWG0yN05tLXdCNjlQbG9BTDZSejM5UXpMRUZqNUd5NHBKNm5abTFZSXRneGtjcEFDeXhxUXpUeW9TcFZnWWt1cmZqSzdqTXd2RjNRN2F6WWlIM2tabmtCOG9meVhHbTc0WFZJUmNmckFwLTM?oc=5",
-   "time": "2026-11-30T06:54:09Z",
-   "t_id": "Harga emas akan pulih 30% YoY menjadi sekitar 425.891 per 28 gram pada Q4 2027, kata ahli strategi JPMorgan — Inilah alasannya"
-  },
-  {
    "topic": "indonesia",
    "lang": "id",
    "t": "Harris Turino: Pelemahan Rupiah Bukan Semata Kesalahan Bank Indonesia – Kalimantan Kita",
@@ -469,13 +487,22 @@
    "t_id": "AS Hancurkan Kapal Iran yang Mencoba Menanam Ranjau di Selat Hormuz - Dana Minyak Amerika Serikat (ARCA:USO)"
   },
   {
-   "topic": "geopolitik",
+   "topic": "china",
    "lang": "en",
-   "t": "US Aggression against Iran Triggers Largest Energy Supply Shock in History, IEA Warns",
-   "src": "Tasnim",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOVpqT2xZVWllUXc2U1BjWlVfRG9QM3FsaXRVOTVfTWtMU2pJMUwxZnlTcVFkUnlMUXdncmtPYTI5Y21tRklnWHRWbWpoaUZBNjkyLXJsOTNPVWFvTGN6dThibGZyWEJISndtSzJvMlBtRTdUQ25ySWJ2dm40YVNaY2ZKZ1R1N2lJYVhJMUZMVmFHNGk3dXBpV2hjY0NxeTlfN21sT2U1SkMwQ1BTbGJyOWtDdTQxYl9Gb2E4c2VTNkNqM1JyOGMzY096bzd3cFpRRzhZ0gHYAUFVX3lxTE1IdE1VSUk1dExSZ0tQOUxLRVFmbU13ODVad0xWODdXZlNUSzljUXA1OFRjZjVNZ1pJbnFpcmlNbUxaYllCSjZMaklCMjE0VEI4TTVIeGFpQk1feU10dnpaYm9ReGs4RFUtMk15V3c1dFluY013ZDlna2poSW04ajZsdWVWX3liSzVzcGVHZ3pZSXJFV2M2bkdEY2tzZk1udXkybnRIUDk3Z3FPVWczUEFVWGZsckdKZVNtN041WFktLVZEaHRwTEYxZm5nTDNkNmNKQWdYV0ZweQ?oc=5",
-   "time": "2026-11-30T06:07:48Z",
-   "t_id": "Agresi AS terhadap Iran Memicu Guncangan Pasokan Energi Terbesar dalam Sejarah, IEA Memperingatkan"
+   "t": "China manufacturing contracts as weak domestic spending offsets export demand",
+   "src": "Dayton Daily News",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOYlpqTXNHM2NVRDRVb0ZCRU0wNTUyMlhfM0M1ZW5ZNzI5VzF3MnZJVXc0YUlpV29IaC1KbFZaU1VnZmRIRnA1TTJUR2VmcXpkSlN5YTQ3UVZmQ3Vld2VzbHVjcFU4dmpHMGQ0ZDZRelFyWF9vdmhLRHhLZXdjMElfVXdFdmhWZEZxcjhLWE5mQVp1NXpCOC1lRkExTS1kVGdnSUZ5dXBEUE5WMW5QZGJRUmpKc1JNM2NPWHhidm9zQjhGaUt6d25SRDBIUzB0NkN2YUJfTmxqcW5CLUl0amlsVFRycS1aVjJzSE96dUsxWjlaUUtfQWR1LU5zdHg0a2RwR1E?oc=5",
+   "time": "2026-11-30T06:12:32Z",
+   "t_id": "Manufaktur Tiongkok berkontraksi karena lemahnya belanja domestik mengimbangi permintaan ekspor"
+  },
+  {
+   "topic": "ai-teknologi",
+   "lang": "en",
+   "t": "Stocks bounce in risk-heavy week, Nvidia back in spotlight",
+   "src": "The Mighty 790 KFGO",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbENOT1pyakI0elIyNlFkWmgxYTltRHJPRllnelYzamZzY1d3MlBRelk4elMzamxYelhtWjRrcUxHX0dVUHVwYU41ckN2SlJwUW5tVW03TWJSajBreWNnc0ZYd1ZReHZlUWhTT1dHVGJjczlyczZnTXM1eEkzTk9xWA?oc=5",
+   "time": "2026-11-30T06:02:36Z",
+   "t_id": "Saham melambung di minggu yang penuh risiko, Nvidia kembali menjadi sorotan"
   },
   {
    "topic": "kripto",
@@ -494,31 +521,6 @@
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNzFhNDRkbURMUVp5Q2Jtb2NsZXl3SnZ0VzRZOWZVNnRYczRWY1RmMFl0V3BTUVg5NDF0czNsdmxSWGZsOFUxOEhWdFZhS0FEYjFLRHFScUVxalp1NWUxSW5KX0xUaG16VDUySHVWcXRNM2tKOEszWjFWbE1yWENtc19oWEZiUTFHX1ZzYTlRQWYtend4S0pMZ1JOclpXcm81Wnc?oc=5",
    "time": "2026-11-30T05:21:52Z",
    "t_id": "Harga emas menuju penurunan bulanan ketiga karena taruhan kenaikan suku bunga The Fed menghilangkan ketakutan akan perang"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "Inflasi November Diramal Landai, Tapi Waspadai Bawang Merah - Market",
-   "src": "Bloomberg Technoz",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeV84aTBNVm5hZGh4bFVGSXc4RGRpcTNUcnlVMW5LUUpRSVNDZjU3VVNGT1FuTDg3Y1ZYVTZLYU1qQ1JIUThsUkN3YUlXWVpjeExoeVRKMFNma1ZLMFp3RXlfM0xhTko5TDJkRENLSDNQSHBwcTNsUjhJcm9PSUxZcFFqM29QMWpTRERnd25sLUZEOTZEc0tOdC1ndTZBaXNMV01IVnlpRnFsRUJNRjhj?oc=5",
-   "time": "2026-11-30T05:18:07Z"
-  },
-  {
-   "topic": "bank-sentral",
-   "lang": "en",
-   "t": "Gold poised for third monthly decline as focus shifts to U.S. jobs data",
-   "src": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTEViTGd2QzJWR3Z5UnE2d1dxY3lNaWtiR1dnZ01ZazdUdll3WlZ2ZW1TaGtvaG5DemNCZUZtazZtb0JqYkNLblh3WjN3cEowZGZjQmk3Ty1OdTJZNWFVc285dWExR1JfZmhUUGx6bmFGaXREODFRQnpSUnFEQ0F0RW1YMS1mZ9IBiwFBVV95cUxOaTBUZURSNDh5LVZTb1BFeHpwQnhSa0NKdk90bU1veU9ydkNVS1I1N2NzZkFqVDFERWhuZHp1MExaNVA5am1sQndwYS12VmN0ZEJrNmZCTHhSWndSQXl0WjVvT0MtdkxQdDFlVkZTUkFGNmFaS1dQNWxmMW40ejI5Q1JjTHZRZ09BSkRR?oc=5",
-   "time": "2026-11-30T04:42:00Z",
-   "t_id": "Emas bersiap untuk penurunan bulanan ketiga karena fokus beralih ke data pekerjaan AS"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "BI Perkuat Intervensi Valas untuk Stabilkan Rupiah pada 2027",
-   "src": "Demokratis.co.id",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfbnREWFFqaGc4SXVOYjRSZGJTa09fRXFISHEzamFlcnFieURZdnRRSmRudnNLeVNBOTM0eWJCSEJ1UURlTkkxbXhsS0VwN3pVbnMyN2h1ZFYteENGMnZIVUotQk1BUHcyS1lr?oc=5",
-   "time": "2026-11-30T04:20:25Z"
   }
  ],
  "errors": []
