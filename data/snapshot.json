@@ -1602,6 +1602,17 @@
       "ihsg": 5338.457,
       "usdidr": 18375.0,
       "ust10": 4.936
+    },
+    {
+      "t": "2026-11-30T01:05:00Z",
+      "risk": 73,
+      "btc": 60057.92,
+      "gold": 3702.7,
+      "brent": 90.65,
+      "spx": 7297.49,
+      "ihsg": 5338.457,
+      "usdidr": 18375.0,
+      "ust10": 4.936
     }
   ],
   "horizons": [
@@ -2048,6 +2059,14 @@
   },
   "news": [
     {
+      "t": "OPEC+ menunda keputusan kuota produksi 2027 ke Juni 2027 di tengah perbedaan pendapat anggota",
+      "src": "Washington Post",
+      "url": "https://www.washingtonpost.com/world/2026/11/29/opec-set-oil-production-targets-2027-amid-internal-divisions/",
+      "time": "2026-11-29T15:00:00Z",
+      "impact": "netral",
+      "assets": "Brent, rupiah"
+    },
+    {
       "t": "Iran: tanker ketiga terbakar setelah menabrak ranjau laut di Selat Hormuz",
       "src": "Anadolu Ajansı",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON3pja2ZfSVVpTnowWXdXSjNFc0J6Y1JsRUxOT0R1TWNsNHBPTEV6RGpoLUNLTDc4U2lkdVpvMmZWbFcxTHBVR2otaUJBdVRUV2h5LUtmY2tXTWotZXpnZHVmOXV6ckhjZm1OWWIxTlFNWTNrNE1OcmFjbmUxbHpHRzNQcjdRYk5xdFNVUTNLdFY2OWhuLTdjQXJKLXE3VEZESkdaYVp2a2VyS0tQVTV3bTlBR3RoNjA5czZhRzhtRQ?oc=5",
@@ -2134,14 +2153,6 @@
       "time": "2026-11-27T16:49:56Z",
       "impact": "naik",
       "assets": "Saham global, dolar, rupiah"
-    },
-    {
-      "t": "BI tegaskan jaga stabilitas rupiah dan kecukupan cadangan devisa pada 2027",
-      "src": "CNN Indonesia",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQd19EWVBzc2JSeEIyV21MZjFRaFlSMHE2VkpIRm5hZGtScUZzMGdBU2FaVGZIaHlCd3FIWGNwd0hKT2FaZ192Q053eEpxTENwQlZrX1F2Z3I5ZzJlWm55NVVVUmZpSFlsaXhRVWNmMG4xekFRSmFVdFVVWGRFM2tGZGVjY3R5LTVFaWl6TFZxWG8zMnRYSE1VUEJVWFlOZ2FVTXE2NFVqbU5pYnc0WTZiTzdWV0ZuWlZWeVQzOV95M0dCdmJSTDJfVXN2am_SAdIBQVVfeXFMTjZtVFNKZzdTX0xoMjhUWENhM1pLU0t0YUEtZkxxOUdSMUtzR25sUG9EUlZNU3RTMUdUeWZ3eFhlMjM4V1pwRTFNSWg2Z0ZiUWNfci14bW9PWWk5dktXMlVqR3B6MjVEOTI4aHlONEpxWEI2YkEtTFk2bnFaMFJFcDc4R2FPa0tLdVdBUjdzU3hjS1J3NHdPc1MyV0hLMjI3Q3hEYmVueWQ0eW9nQkZrWjdlczluT3VYLTRqN3Q0dXNidjlWc01NcXY2RmJpTWZvX2dR?oc=5",
-      "time": "2026-11-27T13:55:05Z",
-      "impact": "netral",
-      "assets": "Rupiah, SBN"
     }
   ],
   "readings": [
@@ -2166,24 +2177,24 @@
     },
     {
       "c": "pos",
-      "d": "-3,98% hari ini",
+      "d": "-5,02% hari ini",
       "h": "brent",
       "k": "Minyak Brent",
-      "v": "$90,84"
+      "v": "$90,65"
     },
     {
       "c": "neu",
-      "d": "+3,75% hari ini",
+      "d": "+1,73% hari ini",
       "h": "gold",
       "k": "Emas / oz",
-      "v": "$3.668"
+      "v": "$3.703"
     },
     {
       "c": "neu",
-      "d": "+0,16% hari ini",
+      "d": "+1,24% hari ini",
       "h": "btc",
       "k": "Bitcoin",
-      "v": "$59.414"
+      "v": "$60.058"
     },
     {
       "c": "neu",
@@ -2213,11 +2224,11 @@
       "v": "6,00%"
     }
   ],
-  "regimeText": "Wall Street rebound di Black Friday, tetapi imbal hasil obligasi AS naik ke ~4,94% dan rencana tarif baru AS menjaga peluang kenaikan Fed Desember. Rupiah melemah ke sekitar Rp18.375 sehingga volatilitas tetap tinggi.",
+  "regimeText": "Wall Street rebound dan Brent turun tajam, tetapi imbal hasil obligasi AS ~4,94% dan peluang kenaikan Fed Desember menjaga tekanan. Rupiah di sekitar Rp18.375 dan Hormuz belum tenang sehingga volatilitas tetap tinggi.",
   "regimeTitle": "Saham AI goyah, rupiah tertekan, Fed condong naik",
-  "risk": 74,
-  "riskNote": "Risiko tinggi: yield AS ~4,94%, rupiah lemah, Hormuz belum tenang; rebound saham dan Brent turun sedikit meredam.",
-  "updatedAt": "2026-11-29T21:58:00Z",
+  "risk": 73,
+  "riskNote": "Risiko tinggi: yield AS, rupiah lemah, Hormuz belum tenang; rebound saham dan Brent turun sedikit meredam.",
+  "updatedAt": "2026-11-30T01:05:00Z",
   "cycles": [
     {
       "id": "ekonomi",
@@ -2507,8 +2518,8 @@
   "riskParts": [
     {
       "k": "Geopolitik",
-      "v": 84,
-      "note": "Hormuz, tarif baru AS, drone Kuwait"
+      "v": 83,
+      "note": "Hormuz, tarif baru AS, drone Teluk"
     },
     {
       "k": "Inflasi & suku bunga",
@@ -2533,23 +2544,16 @@
   ],
   "alerts": [],
   "brief": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "points": [
-      "Pasar saham global libur akhir pekan; S&P 500 ditutup 7.297 setelah pekan terbaik dalam 19 bulan berkat rebound saham AI, dan IHSG ditutup ~5.338.",
-      "Selat Hormuz masih tegang: Iran menyebut tanker ketiga terbakar setelah terkena ranjau laut; Brent ~$91 setelah turun tajam pekan ini. Serangan Houthi–Arab Saudi berlanjut.",
-      "Rupiah ~Rp18.375 per dolar AS; BI-Rate 6,00% dan BI menegaskan menjaga stabilitas rupiah. Imbal hasil obligasi AS 10 tahun ~4,94%.",
-      "Bitcoin ~$59,4 ribu, menuju bulan terburuk sejak 2022 dengan arus keluar ETF rekor $5,5 miliar; emas ~$3.668 rebound setelah koreksi.",
-      "Pantau: MSCI 30/11, inflasi RI 1/12, data tenaga kerja AS 4/12, rapat Fed 8–9 Des dan tarif baru AS."
+      "Wall Street rebound Jumat: S&P 500 ditutup 7.297 (+1,6%) setelah pekan terbaik dalam 19 bulan berkat saham AI; IHSG ditutup 5.338 (+1,84%).",
+      "Brent turun tajam ke ~$90,65 (-5%), meski Iran menyebut tanker ketiga terbakar terkena ranjau di Selat Hormuz; OPEC+ menunda keputusan kuota 2027 ke Juni 2027, target Q1 2027 tak berubah.",
+      "Rupiah ~Rp18.375 per dolar AS, imbal hasil obligasi AS 10 tahun ~4,94%; pasar menilai Fed sangat mungkin menaikkan bunga di Desember.",
+      "Bitcoin ~$60 ribu dengan arus keluar ETF bulanan rekor; emas ~$3.703 melanjutkan rebound.",
+      "Pantau: perubahan indeks MSCI berlaku hari ini, inflasi RI 1/12, data tenaga kerja AS 4/12, rapat Fed 8–9 Des."
     ]
   },
   "calendar": [
-    {
-      "d": "2026-11-29",
-      "t": "Rapat menteri OPEC+ (kerangka produksi 2027)",
-      "c": "Global",
-      "imp": "tinggi",
-      "url": "https://www.opec.org/pr-detail/2033620-1-november-2026.html"
-    },
     {
       "d": "2026-11-30",
       "t": "Perubahan indeks MSCI berlaku (saham Indonesia keluar)",
@@ -2628,6 +2632,18 @@
     }
   ],
   "events": [
+    {
+      "t": "OPEC+ tunda keputusan kuota produksi 2027 ke Juni 2027",
+      "what": "Rapat menteri OPEC+ 29 November tidak menyepakati kuota 2027 karena perbedaan pendapat soal kapasitas; target Q1 2027 dilaporkan tidak berubah.",
+      "impact": "Ketidakpastian pasokan minyak tetap ada; Brent cenderung bergerak dua arah, berpengaruh pada inflasi dan rupiah.",
+      "assets": "Brent, rupiah",
+      "sev": "sedang",
+      "status": "selesai",
+      "cat": "energi",
+      "time": "2026-11-29T12:00:00Z",
+      "src": "Washington Post",
+      "url": "https://www.washingtonpost.com/world/2026/11/29/opec-set-oil-production-targets-2027-amid-internal-divisions/"
+    },
     {
       "t": "Polda DIY tetapkan 8 tersangka dalam demo ricuh di Yogyakarta",
       "what": "Polisi menetapkan delapan tersangka, termasuk mahasiswa, dalam unjuk rasa yang berujung ricuh di Yogyakarta, menyusul gelombang demo di sejumlah kota.",
@@ -2759,18 +2775,6 @@
       "time": "2026-11-23T09:00:00Z",
       "src": "Katadata",
       "url": "https://katadata.co.id/berita/nasional/6afea95692b5b/usut-dugaan-makar-bareskrim-periksa-59-saksi-termasuk-tersangka-listyo-dkk"
-    },
-    {
-      "t": "Kursi wapres kosong: Prabowo ajukan calon ke MPR, tenggat 25 November",
-      "what": "Setelah Gibran mundur, Prabowo harus menyerahkan nama calon wakil presiden ke MPR paling lambat 25/11; nama-nama dari Gerindra beredar, namun pengumuman resmi belum terverifikasi.",
-      "impact": "Ketidakpastian politik bisa memengaruhi sentimen IHSG dan rupiah jangka pendek; dampak pasar sejauh ini terbatas.",
-      "assets": "IHSG, Rupiah",
-      "sev": "sedang",
-      "status": "berlangsung",
-      "cat": "indonesia",
-      "time": "2026-11-24T02:04:46Z",
-      "src": "Ajaib",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYWl3RkY0WEltbnc4Z3BOOHVxTjY1anJ1bnBkZF9kQmZySlFYQVFrdmg4dGtTQkpfLXI5ZVB2SkctTWNyTms2X0RrbXZnQUVlNENwUTZDelJzd0xDem1iOTAxa0owTVpDTEpSX1NzLXhiVG5qUm1YVFlMSmoyQjZob0w4VGU1aWNsSmtsNlBtR2syUQ?oc=5"
     }
   ]
 }
