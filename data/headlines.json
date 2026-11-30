@@ -1,7 +1,16 @@
 {
- "updatedAt": "2026-11-30T10:56:37Z",
+ "updatedAt": "2026-11-30T11:11:20Z",
  "source": "Google News RSS",
  "items": [
+  {
+   "topic": "geopolitik",
+   "lang": "en",
+   "t": "Is Iran carrying out double-tap attacks on ships passing through Hormuz?",
+   "src": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb3I4MGp5b2Mzb1VkTlZrMWFCRnRiUzdGNHNjZmxOSWNSWWo4RUNjODVlZnZXbzFmcUc1TGtfbnhOMm1pZnpNRXFfUUs2Q0phdy1heW9RZHVUU09sX0hxeWptU2NlZFktekRTc1J6ZkJKd0paMS1ySzF0ek5SVFFHbHVoTkhoaE5udlUtR2JxTWd5aVJyYjF0YjNKbDRkTFZlRjl0UnhNMUdXWGZDTDJNemdWUdIBuAFBVV95cUxOX2k3ZFJveE5QdUM3bzg2dU5VMWV5bnVrSjNPaFVLN3ZkcFNVVENDcThGWEhQTkVzRFdmNjhUV01hY29wZVZWc2Uxc2toTnhsRlBhSnlpWDRYZlpNaXJoWEdsdXEzcC1fckxtc2JmU0JyRjlGdWcwN2J1bWE2Vlhfcmo5ZWxEeTlQbFc2bmRBY2NsblZDZlNLNHZFNkU3ZmZBQkR0eHVXVmU2U01GZFQ0bVlzQ3dxMG93?oc=5",
+   "time": "2026-11-30T10:57:34Z",
+   "t_id": "Apakah Iran melakukan serangan dua kali terhadap kapal yang melewati Hormuz?"
+  },
   {
    "topic": "bank-sentral",
    "lang": "en",
@@ -72,15 +81,6 @@
    "time": "2026-11-30T10:10:00Z"
   },
   {
-   "topic": "emas",
-   "lang": "en",
-   "t": "Gold Rate Today in India, 30 Nov 2026 - Live 18K, 22K & 24K Gold Prices",
-   "src": "Kotak Neo",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
-   "time": "2026-11-30T10:02:08Z",
-   "t_id": "Harga Emas Hari Ini di India, 30 Nov 2026 - Harga Emas 18K, 22K & 24K Langsung"
-  },
-  {
    "topic": "ai-teknologi",
    "lang": "en",
    "t": "U.S. Stocks Set to Extend Rally With Nvidia Conference in Focus",
@@ -100,10 +100,27 @@
   {
    "topic": "indonesia",
    "lang": "id",
+   "t": "Rupiah melemah dipengaruhi antisipasi jelang rilis data inflasi RI",
+   "src": "ANTARA News",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMmVzWWk0dlp2enltQ281NmtnWHB4dnYzS3EyQUowM3hMM2ttU01GYm9LWElucEtiV0k1R1NwZ2M0NWhrMTc0RVlGWnJtTWtWNkJtRTN3U3gzLVI3bDZwdVM1UUQySHRUMTVEQndwbFBTUV9MQ25EZ2l0Vm9RSnpqelpwWXFLRTBISjlId2Y3NU9CeTRqTWFfUkU1YmNRMjlPMmVFNkpyY3M3VFRI0gGvAUFVX3lxTE1hSGYzTnJoT2dQUnBiYUMwbWVmNnlCSGdKVjNobS03bm45VGZiak9QX3RrQ0FRZUlpTHVIOEktVHoxU3JJOTg3czJDTmFGNUZBZlJoQXV1bTl6dFowOThOb2haWm1RamU5T0xsSEw2NEFhNWJ1RVV3aTIwRV9zZ1JFNkRycElmYVJXc05CS3NJeDV1Zzlwc2dfeWg4cmtubDJjNnZXdHRycXdId3hGcnM?oc=5",
+   "time": "2026-11-30T09:55:09Z"
+  },
+  {
+   "topic": "indonesia",
+   "lang": "id",
    "t": "Bank Mandiri Proyeksikan Inflasi November 2026 Turun ke 0,01%",
    "src": "Demokratis.co.id",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xajhqU2dSWWs3NUc0MUFoZU9sWVRJRTN3OXg2Y045SmpLeXRtSDUxMzFHX0FqdWpySG5CQUVKMy1IYmtrZ1Qxb3BLRVdGTHp3eVFCRlVSN1VjTDhhczN3ajF6eTU2Zw?oc=5",
    "time": "2026-11-30T09:52:33Z"
+  },
+  {
+   "topic": "kripto",
+   "lang": "en",
+   "t": "56% of Bitcoin Supply Is Underwater. What Happens Near $47,500?",
+   "src": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVjZ6YjJCVTNnYlBmR1FaaTRtVWhHb0hJekpuNWlCWWZtQlV2T2JLb20tYlFRMzJJaExKWGJjTXZUUktMU3VrZDFCNWE5bWlDRkExa1g4R3c3ZDJEdVVPTUpzLWpmek5vY1BiOERxbGpwZnFCaXlmZXNfUEc2RWxwV2xmbS1tM1NEYUFSMUZXcVN0Vkx5U1pZTHFDbVNuT3R3Z29pX1BGMXRDLWdVdFhUU3NXMzhiRXlK?oc=5",
+   "time": "2026-11-30T09:50:45Z",
+   "t_id": "56% Pasokan Bitcoin Berada di Bawah Air. Apa yang Terjadi di Dekat $47.500?"
   },
   {
    "topic": "indonesia",
@@ -260,6 +277,15 @@
    "time": "2026-11-30T07:48:27Z"
   },
   {
+   "topic": "geopolitik",
+   "lang": "en",
+   "t": "US says struck Iranian vessel laying sea mines in Strait of Hormuz",
+   "src": "Al Arabiya English",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTnJJWlJuSkZRRkNmTndYZGMxS1RmNE9Hd0Z3TnpSMHZTRl9JcGNzVTRranZqZ3dKeW5EdTFWWTFoTG5kUVNtUWR3NEl6Z3Jnc3RiaTUtRlJ3Y1ZiaURLMUhra3VncklUd1dzdW1zYy1tNXV5dEtwX3BIM1Z6Ym9SemtsRzF0TGM4NjU0eF9VcDVUbERxQ2hHaWJ5QnltNHFZblU2NHhmbEJwenJ4cnVET0lDY0gxZ2pSc2JkeS1DbTNPaXlrUzRn0gHHAUFVX3lxTFBOcklaUm5KRlFGQ2ZOd1hkYzFLVGY0T0d3RndOelIwdlNGX0lwY3NVNGtqdmpnd0p5bkR1MVZZMWhMbmRRU21RZHc0SXpncmdzdGJpNS1GUndjVmJpREsxSGtrdWdySVR3V3N1bXNjLW01dXl0S3BfcEgzVnpib1J6a2xHMXRMYzg2NTR4X1VwNVRsRHFDaEdpYnlCeW00cVluVTY0eGZsQnB6cnhydURPSUNjSDFnalJzYmR5LUNtM09peWtTNGc?oc=5",
+   "time": "2026-11-30T07:45:00Z",
+   "t_id": "AS mengatakan menabrak kapal Iran yang memasang ranjau laut di Selat Hormuz"
+  },
+  {
    "topic": "bank-sentral",
    "lang": "en",
    "t": "US Fed enters quiet period as policymakers see inflation broadening",
@@ -310,6 +336,15 @@
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMFhlR1M0RUxhdmNwM2p3Q0dCdE1GQ3NlMTNqX2RHWGgzZXQ0amlXWnd4cWwyTE8xU2l2WWdrOGYzU0FwX1JERG1OUTkxRTMyZDR2QVlzaHRNNEZqOGhBd2k1SDB5UWRLUG5tQnU1N21oVVF6T1BuYnFBWlJZU1FnckVfdjl6VTlaUENGbnVSc1Zrb3dTelViVHpmRzdPVHVqT3hpVjBuUmR0Ym44bV9nMnV1X2twZTZrcEJ4TndWUDBFVkNNVkh6NUd0b2hBUkpvU3kxV2w4STRhbThSd0E?oc=5",
    "time": "2026-11-30T06:55:06Z",
    "t_id": "Perkiraan Harga Bitcoin: BTC kesulitan menemukan arah setelah penurunan beruntun selama delapan minggu"
+  },
+  {
+   "topic": "emas",
+   "lang": "en",
+   "t": "Gold prices to recover 30% YoY to around ₹425,891 per 28 grams by Q4 2027, says JPMorgan strategist — Here's why",
+   "src": "Livemint",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxONWxjVEFPcHZ1LUJ0TGJHUGtNSDdqTUx6eWJ4d2RlMldvTTlVSmQ4OFRNanRWNC1RN0gxM2MyOGl2ZHZ0Sy1VYVdrMzNPV2lub201RHY2TE1HSXFsN3JxOUF4bVU1RVRZbmtqa3RGWUZ3V3R2bFpXUTJCZ2Rjd1owcHhKck5XTFQ4cVk5a0xlWVcwdXZSWnBKQVY3ZGNYWmFUVlJEdkphZUdDN3ZiRWx5WkNTcmhJM0pGdUJTWHE0Vkl1V1VBaS1aQzF5UnF6dDdPTHhTUGZnYi0wSy1Xa1hKSExrMHhsZVNqdTR1TzdSNl9yaGxvZE9TbHhoQ083MG_SAYQCQVVfeXFMUHhuY2RXVHQ1cXZ0SUZVbGF6d1RDakJBUERLNEVBYnN2b3YweDdkOXVHQ244clFtRmVkUE9GVGhTVnU1Z3FRX2FIbExybTRQN0FqSWUtM0kxaE1xZmxvbTFVNmZDamJQTzFlaEJGcDRia09HcFJkaDVuYVJvdXUwcnZ2T3BNa0VDdWtyekNMNTR6MFZxUVpWTU9uWG0yN05tLXdCNjlQbG9BTDZSejM5UXpMRUZqNUd5NHBKNm5abTFZSXRneGtjcEFDeXhxUXpUeW9TcFZnWWt1cmZqSzdqTXd2RjNRN2F6WWlIM2tabmtCOG9meVhHbTc0WFZJUmNmckFwLTM?oc=5",
+   "time": "2026-11-30T06:54:09Z",
+   "t_id": "Harga emas akan pulih 30% YoY menjadi sekitar 425.891 per 28 gram pada Q4 2027, kata ahli strategi JPMorgan — Inilah alasannya"
   },
   {
    "topic": "indonesia",
@@ -400,15 +435,6 @@
    "time": "2026-11-30T05:18:07Z"
   },
   {
-   "topic": "china",
-   "lang": "en",
-   "t": "Asia-Pacific confronts US trade headwinds",
-   "src": "chinadailyhk",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ocnQ0WXlNSEo2N0YxSkZoazR1QVZ6SG56VHFIUEZ2dlo4Q2dqLU9zbWlwTmVfSDk2VzhkWDZZWEJ3Z0l5NHBlNkNtQ2szaWtKSjNxb1c2d3U?oc=5",
-   "time": "2026-11-30T05:04:22Z",
-   "t_id": "Asia-Pasifik menghadapi hambatan perdagangan AS"
-  },
-  {
    "topic": "indonesia",
    "lang": "id",
    "t": "Tok! BI Kerek Suku Bunga Acuan Jadi 6 Persen pada November 2026",
@@ -417,20 +443,21 @@
    "time": "2026-11-30T05:04:07Z"
   },
   {
+   "topic": "ai-teknologi",
+   "lang": "en",
+   "t": "Crocs Stock Beats Bitcoin, Nvidia and Gold With an 89% Rally",
+   "src": "BeInCrypto",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UTkIwQ1RaLV90Y0FmenlTQTFIUGU5aFNtYkVneDhDVEZOdWU0YXRyOEtIX3ZhUTVBbk5rOWR0X3gyWk84bENLQUtlZWJkeDRpRkY2enFJTnBLY2d3RHhMTXUwNUVCQnVmTl9wVEdB?oc=5",
+   "time": "2026-11-30T05:00:00Z",
+   "t_id": "Saham Crocs Mengalahkan Bitcoin, Nvidia, dan Emas Dengan Reli 89%."
+  },
+  {
    "topic": "indonesia",
    "lang": "id",
    "t": "IHSG Senin pagi dibuka menguat 0,29 persen jadi 5.354",
    "src": "ANTARA News",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObzJEMVJINWU0ODdRLWloT3ozTWRwaVJ6enlCSW1RWlRDbjd1WlVZZGE2UnNNSmRWTXNYcjNvNVJZNDE4VEljaGhhNFRkakpHcm1uU1I1bU1BbUFnczdLV2N1bTdKaktmbU9CbjZGUUo1a012TjZBMlJxdWx2am9nWDJyOHlEaHh4Q3ZIME91OEY2RTAw?oc=5",
    "time": "2026-11-30T04:46:05Z"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "IHSG berpeluang lanjut menguat, cermati tarif AS dan inflasi",
-   "src": "ANTARA News Jambi",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNEZPN3loeVZRWVI1SloyUzd3dGowWndXdXdPblJiQUZjZTgyemhBdm1rYkRHbkpZQUJ5ZzlfeFVlcS1HMVFvdzJwMUlseDJqQkFnSWpOanFEeXEwRmxweU9XRHBYT3NuckJqZ1h0ZERHQVdzV1YyaVpyemdfZFJoNDBNSS1mb3duZFdFUHVXU1lyWGd6YWtvaFlCRkctMmtPdHpmX9IBqgFBVV95cUxOdW93Wk5KMml4VGhCQnRZQUFBYUZfWGlULUl1VDF4QjgxcW5iLTNNOFV0RHh1UGdFMzJBU0NZc1BaSjVNNnhndVlhc2ZvaFFaaks3QXc1VHZXUk5rQmtJXzlwTnQyOTREQ2wyTF94d1VuZXFvVVY3cjl4ZmRKdTlmTlJkY0c5ZWIzaTZRSTFfQzVSbkN4c2FJaHhTVnN5clQtWVdQRGdVbmtzUQ?oc=5",
-   "time": "2026-11-30T04:26:45Z"
   },
   {
    "topic": "indonesia",
@@ -492,32 +519,6 @@
    "src": "Kompas.com",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUjNMbXI5cjlVSHhya1BybzZyTFlPM1k0RVNRbTd0MFpjbzlUYW1jM1V5cTRFVWFyMkl4Z3RLTFVGdDdDR1pDd3ZNaUN0WGNGTk1IRGxSV2hiQ3E2czhaS1pHQTFJaWdXenRnY3lTSHhxSHl6a1M1T19lS0xlSEx6QkJWV0p0Unp1ZGhKUU05RGRUVmdkRmtFRURCOWdLTlhYTTFQMGlGN3FtYVJWYnA2a3RTanJxT1pwdXBZSExTMF92bWtYRG8zcA?oc=5",
    "time": "2026-11-30T03:47:00Z"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "Breaking! IHSG Melesat 1%, Ini Penyebabnya",
-   "src": "CNBC Indonesia",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNnpjTzdDUDRWd1NldUc0UGlObmlFdnUyNU5LYi1LVXNQaGF3V2pKa3FjVDEzdEowTmpEdXFtWnhoaVpiM2NlYkd0WU1oVi05T1Y4VUtRTVE5eEdYTFFGLWprVTk3dXpjcDFPaGF1dHZEZ29QRFFSRTllbWFCVjcyMEZfUkd0OFBjOUJUakxfdzB0dzlNU2pfX2RZQmdaUTdYdjBN0gGoAUFVX3lxTE1XSTVlbzhKbHNPU2ZCeWJ6djVHNVpXX3BxbTdTRGluNks1T0NpNGFGNGd2bkZoZUVYZGpqNS1EVjU5TF9tbVlVLXlZSzdobzlyOHYzLVRacU1MOTAzTi0wbERrb2I3c0UwRUdCY2p0SmhNcXJlZDB3Qmp0UzVNVldTdVBwSC1aZzJ2QlhRX0ZmbHRPZ2M4blE3aXlhUFZ3SE9SdzEzLXhBVQ?oc=5",
-   "time": "2026-11-30T02:15:46Z"
-  },
-  {
-   "topic": "ai-teknologi",
-   "lang": "en",
-   "t": "Dow, S&P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus",
-   "src": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORWNiWGtFSUwxSFRsQ0JpYVI4dW5nN1NpSXdMTERsNVczX242Mm5ERTBEMlk4eDFpOGxvem00OWhoaUxRRno0VDdId1hLY1dGdmVubkl6aDNQZWNpTFVlQ2d2NC1tVDcxVFlhTHFzbklub1VqaFhQRVBpQi05cFVIOGNQNTh5ZmRURWF5dVI5T2RpVG8?oc=5",
-   "time": "2026-11-30T01:51:00Z",
-   "t_id": "Dow, S&P 500, Nasdaq Futures Membangun Reli Thanksgiving Saat Audiensi Nvidia, Laporan Pekerjaan Membayangi: Saham TSLA, SPCX, MRK, JNJ, ABBV, MA Dalam Fokus"
-  },
-  {
-   "topic": "geopolitik",
-   "lang": "en",
-   "t": "Oil gains, but heads for first monthly loss in five on Middle East exports",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaDBBUkQwaXVlNW5GMmZqOVZBWWZDX1pKNnBTdWRDSVA4RWtWUkQ5ZEZyU3ZsOWVSdlVIZkVnb2pFQ2Y0U3NVLU1SNzBPdWxFd1d2aXg4M1BZTUREYlBHTUhQVzg0U0hoRUtlcmd1OGtWeVBjRGJBMXNsTG1oM1N4Y1gwUl9LVV9FSVV1ekVmZzBmNWV3OUdzVGVERl9nTThVQmhvaFNLODg?oc=5",
-   "time": "2026-11-30T01:43:00Z",
-   "t_id": "Minyak naik, namun menuju kerugian bulanan pertama dalam lima bulan terakhir terkait ekspor Timur Tengah"
   }
  ],
  "errors": []
