@@ -1,7 +1,15 @@
 {
- "updatedAt": "2026-11-30T03:51:38Z",
+ "updatedAt": "2026-11-30T03:58:49Z",
  "source": "Google News RSS",
  "items": [
+  {
+   "topic": "emas",
+   "lang": "en",
+   "t": "Gold poised for third monthly decline as focus shifts to US jobs data",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWVpmdHYtYURmSG1wWUlZNGJCbzh3a3ZwSXlrSzlVRlpRRng4R2lxcURUNmVRdG9Gb3U2Tng3RFVmakFIODkyelFoQ2U3aHhGTHo2YnVQV3QyV3A2OVZ6OHNzRmQ1RExUVTJWelJGbkhHaVdwVzI2NFRhUkNrUEVJeTJPMEdzMjQwQkxsVElOazBZTGFydEJKbi1iQW1QTm1FVjJEdFB1YmVETEE?oc=5",
+   "time": "2026-11-30T03:50:00Z"
+  },
   {
    "topic": "indonesia",
    "lang": "id",
@@ -17,14 +25,6 @@
    "src": "PPID Jateng",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMUM3MmhUMDBnZDAtRmxJQ0Z0SW9Xc3JkZFlZUWFRUHQwMXN3OFdGSjJIOFVGNlNhanl5QmhpR09PRkEwRV9JQzJKSmo3T0JneUl3THFKdE1JSGdpRUo5YVdhQ1hvOXJ4dUo4bXBVVVFVZThxN3lDN0lHYzQyckpORUpXTjB2M3ViZTU1cXktUnU?oc=5",
    "time": "2026-11-30T03:31:40Z"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "Rekomendasi Saham Tim Analis Bareksa: INDF, SMRA & BBNI",
-   "src": "Bareksa.com",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTGd4VG1LWVVxMk9BdktJeHh1TmtGa3JwZGlKbnQzQTdMT2djcEg2TjlCbGVsYzFuLW40SzczenZKamxDRWJTT1VTT2k4eU1rb0RCOVdTSHdWdFFlTXBxWk0yOEV3RENSSWRuLTI0V2lGY3dYU0xUeXZaYmZBTk10ZTBIaTRMVEpYc1NmWHZodXlLTjF6V1lsbXVFQjVFTGRX?oc=5",
-   "time": "2026-11-30T03:26:43Z"
   },
   {
    "topic": "kripto",
@@ -78,10 +78,10 @@
   {
    "topic": "indonesia",
    "lang": "id",
-   "t": "IHSG Menguat pada Pembukaan Perdagangan, Saham Unggulan Ikut Bergerak Positif",
-   "src": "TopBusiness.id",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMDRpVkU1akdzVGFhWmo5b19GbFFDQjRQaGNpYnB0cURqQ0RzcVNnMUtiTU11UUVObzBzUHkxMkx4VTNCanhEYU9Fa1kzZTh2SHpkN2dHYWhlLTFuUW5CS3hQaGQyUU5UUkVKcmN0Z05JSFVVSExzVk0xaFZjcUp4c1FKb3pUS3ptT25LR2tvXzZlRGpzU2RrSlhDU3VLbHVFZW1aVDN5c19xTnhBcmxqSXFwUlNWZw?oc=5",
-   "time": "2026-11-30T02:20:00Z"
+   "t": "Rupiah Melemah dan Bank Pasang Kurs Dolar 30 November 2026",
+   "src": "Demokratis.co.id",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45ZjVOSHZPMXViNlNiSmk1OHJKVjhQQ1lmcEtJNUVScm9CNTJrejA5XzVJVExMQkJ1SlVNdzJsS0tmYnBLT1dJSGstYXZNQ3BJVzF6V3lHa2c0THBFdjNWVDFPWUE1dzR2VDdlYmJLU1pSVTZhbUE?oc=5",
+   "time": "2026-11-30T02:18:45Z"
   },
   {
    "topic": "indonesia",
@@ -195,15 +195,6 @@
    "time": "2026-11-30T01:30:00Z"
   },
   {
-   "topic": "emas",
-   "lang": "en",
-   "t": "Gold rises to near $3,700 on renewed buying interest",
-   "src": "FXStreet",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcGI1b0ZSejl4aDFhMk5iS3AzZ2E4aDlqWkNMS3BxMTU3dzh0NXFDdXVNRzV2SnMtTVVPQldhNk50TEdfcjkxRjRCQnpidXdkS25CWFFaeERMTUMwcXA3OHpiQ1ZrYTV1QXVwblkyRzl0eG5FLVM1NS04MXlaTmJnSWJNZHBYT3NBRklJNmVsUTFJS2VPUk5xYjNn?oc=5",
-   "time": "2026-11-30T01:28:02Z",
-   "t_id": "Emas naik mendekati $3.700 karena minat beli yang baru"
-  },
-  {
    "topic": "indonesia",
    "lang": "id",
    "t": "Daftar Terbaru Bunga Deposito Bank Mandiri, BRI & BNI 30 November 2026",
@@ -279,6 +270,14 @@
    "src": "Cyrustimes.com",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YQXpGc1hnMHZkamI2b1VDZTJPdGd4YmRSY1dXWmJicGx6UTl3RlByVWJ1eGJCSnVkNGttb2R6RnliT1FMS1hWRzMtcFJ2VmRoNFBRS19mZFFkUmY3aW5pbg?oc=5",
    "time": "2026-11-30T00:30:00Z"
+  },
+  {
+   "topic": "indonesia",
+   "lang": "id",
+   "t": "ANALIS MARKET (30/11/2026): IHSG Masih Berpotensi Melanjutkan Penguatan Terbatas",
+   "src": "Pasardana",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ21NdHVmSThiWnVaUG1ZUEZrcUhLQ1BzQUtwY1FPV0Q5UHNkZkJoRFFkbzBSV1Jia0VYakZHaWFDT3JVVGFqX1pOenFkenBOeWY0OHFfaWNjcGNEX00wYU91ZzZwdWRxZkVnQWtkbE5UUlJ0NmlQbFdjUzVZQ3dpTUU0Mk9CZlVlOVFUTHAwdlhXYUh2R1VCcDBOaGNYUmJnY09xLU9tN3p6QTM4ckxuNUoxUTc?oc=5",
+   "time": "2026-11-30T00:20:00Z"
   },
   {
    "topic": "indonesia",
@@ -396,6 +395,14 @@
   {
    "topic": "indonesia",
    "lang": "id",
+   "t": "Menanti Reli Pamungkas IHSG",
+   "src": "Bisnis Indonesia e-Paper",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTmZzY3FCczhrVnhULWlHTFphbC1vNDN5VjFJTlFKWXYxbS1YR2RhU1F2aUd1VGRzaGJyWjlXTmtENk02QWZrM2hNRTA2Q3J0UlIyN2ptQm5PLVJiUEMyRHhVUFBveGMzdWRDZ0hXTkVGUU1iaTQ4cTg0SG9UTngwV25vdWlSb0FrS2YwVDBDRDNRZw?oc=5",
+   "time": "2026-11-29T19:00:00Z"
+  },
+  {
+   "topic": "indonesia",
+   "lang": "id",
    "t": "BI Naikkan Suku Bunga Empat Kali untuk Menahan Rupiah",
    "src": "Limapagi",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRS0ybWxMSVhkMXU5c2lCamt4NTZVaVdsWklfZDY3M0dNbE1jOC1MakFIY0syME95RkxudklTaTUwNmNqblBjV0ZCZVJ0VVlsTmxJbV9NbGc5ZU12Ni0wblNoSXAzakdkNkZFLXkySFdnS2JnVWxsaExEZXFGeTJBSjloNA?oc=5",
@@ -427,14 +434,6 @@
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUTZlajd6VlpCTjA3MWRONkRLazlaeVMwa1dsb1V4Q0Q1REc2b2ZTT1IwZ2RTUzdoQjBtMV8zY18tSy03V3pnT1BoTFZsV2JoenplMkdfUy0tSDU3YURES21CQ19ya2dZRlFzMkpCTUZ5RkVibDYycWROTHIzVE5JNENEUVY4a1MzNXFHRGlhbHlCcU5XYXM1Y250R3BuaVkzUXhGenJhX3QyanJjcmJtVU14bnhva0VoSjh4YjVnZFAyQQ?oc=5",
    "time": "2026-11-29T17:00:07Z",
    "t_id": "Harga Emas Di Bawah Tekanan karena Arus Keluar ETF GLD Meningkat Meskipun Katalis Membaik"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "Ongkos Penyelamatan Rupiah",
-   "src": "Epaper Media Indonesia",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Od3cyRFdRNjVfLU9udU1TdlJiVXhHeDZZU2w1Q19MNDlTUWw3S1g4aGhSYlk0bEFzSFdHbTFmYXpDVWFjVGJPcUFlWlVrbnFRWnJ0WjBONmhKX0df?oc=5",
-   "time": "2026-11-29T17:00:00Z"
   },
   {
    "topic": "emas",
