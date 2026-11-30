@@ -1635,6 +1635,17 @@
       "ihsg": 5396.19,
       "usdidr": 18385.0,
       "ust10": 4.936
+    },
+    {
+      "t": "2026-11-30T09:58:07Z",
+      "risk": 72,
+      "btc": 59196.86,
+      "gold": 3683.7,
+      "brent": 92.17,
+      "spx": 7297.49,
+      "ihsg": 5394.297,
+      "usdidr": 18385.0,
+      "ust10": 4.936
     }
   ],
   "horizons": [
@@ -2199,24 +2210,24 @@
     },
     {
       "c": "pos",
-      "d": "-3,48% hari ini",
+      "d": "-3,43% hari ini",
       "h": "brent",
       "k": "Minyak Brent",
-      "v": "$92,12"
+      "v": "$92,17"
     },
     {
       "c": "neu",
-      "d": "+1,19% hari ini",
+      "d": "+1,21% hari ini",
       "h": "gold",
       "k": "Emas / oz",
-      "v": "$3.683"
+      "v": "$3.684"
     },
     {
       "c": "neu",
-      "d": "+1,13% hari ini",
+      "d": "-1,27% hari ini",
       "h": "btc",
       "k": "Bitcoin",
-      "v": "$59.990"
+      "v": "$59.197"
     },
     {
       "c": "neu",
@@ -2227,10 +2238,10 @@
     },
     {
       "c": "neu",
-      "d": "+1,08% hari ini",
+      "d": "+1,05% hari ini",
       "h": "ihsg",
       "k": "IHSG",
-      "v": "5.396"
+      "v": "5.394"
     },
     {
       "c": "neg",
@@ -2250,7 +2261,7 @@
   "regimeTitle": "Saham AI goyah, rupiah tertekan, Fed condong naik",
   "risk": 72,
   "riskNote": "Risiko tinggi: yield AS, rupiah lemah, Hormuz belum tenang; tawaran Iran membuka selat dan Brent turun sedikit meredam.",
-  "updatedAt": "2026-11-30T06:58:30Z",
+  "updatedAt": "2026-11-30T09:58:07Z",
   "cycles": [
     {
       "id": "ekonomi",
@@ -2568,8 +2579,8 @@
   "brief": {
     "date": "2026-11-30",
     "points": [
-      "IHSG menguat sekitar 1% ke kisaran 5.390 di tengah rebalancing MSCI yang berlaku hari ini; asing tercatat memborong saham bank. Rupiah masih lemah di sekitar Rp18.385 per dolar AS.",
-      "Iran menyatakan rencana dua hari membuka Selat Hormuz masih ada, tetapi bersyarat: AS harus mencabut blokade dan sanksi lebih dulu. Tiga tanker dilaporkan menabrak ranjau; Brent turun ke ~$92.",
+      "IHSG naik ~1% ke kisaran 5.394 pada penutupan perdagangan hari ini; rupiah masih lemah di sekitar Rp18.385 per dolar AS.",
+      "Konflik Timur Tengah berlanjut: AS melaporkan menghancurkan drone laut Iran yang menebar ranjau di Selat Hormuz; Brent turun ke ~$92 setelah OPEC+ menunda keputusan kuota 2027.",
       "Imbal hasil obligasi AS 10 tahun ~4,94% dan peluang kenaikan bunga Fed Desember tinggi; emas menuju penurunan bulanan ketiga, Bitcoin sekitar $60 ribu.",
       "Manufaktur China dilaporkan kembali menyusut karena konsumsi domestik lemah; pantau dampaknya ke komoditas dan ekspor Indonesia.",
       "Pantau: inflasi RI 1/12, data tenaga kerja AS 4/12, rapat Fed 8–9 Des."
