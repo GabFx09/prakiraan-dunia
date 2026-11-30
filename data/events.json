@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T09:28:58Z",
+ "updatedAt": "2026-11-30T09:43:36Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -10,9 +10,9 @@
    "title": "Spanish Prime Minister Pedro Sanchez votes in snap election",
    "src": "Al Jazeera",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON2xMOVBpQTNhRHZtN3NncjllRVRxZktRekN4aFF6SXpWTDFjYXljbTE4bVBDY2UwalZKZ1dNM1d6WlNuWmZLcVlmZHcwX3poY21WbEI3blRQV1R0U2tOYU1DSE95aU84RkVUcGQwdVlJdXUwSUUtOG11V3VtZnNIeDhFbnpGaDNTTjVWdk9xb2hMUzVOT2lUWFZ0QWowSjNLYkxLYXVDLVlseHd1czZJdNIBtgFBVV95cUxOVF8yYUZlWHZiYm1Qc1ZLTWFiZXJsVjg5UnZrZjhTY1N4RFBPZ1U3b3Y1aFlCR3FQZnN4OWh2d0xMeGFwXzBxVC15OFZoNkdJN0QwYmRpa3piTTVhNlNaNjlCRnZEVks4Wm52eE5qcFF2SEYyVHBBS0pyQ280T0JVcko3VXJhejEwQ0dxOTlhTXR3bXI5RkFQb1lyMmxVeHd6MU9HV2hrYk1SWWdCOXk4OWlRcHJtZw?oc=5",
-   "sources": 18,
+   "sources": 31,
    "recent6h": 3,
-   "score": 19.5,
+   "score": 32.5,
    "level": "besar",
    "first": "2026-11-29T06:32:31Z",
    "last": "2026-11-30T07:54:14Z",
@@ -50,27 +50,27 @@
    "cat": "kesehatan",
    "label": "Wabah & darurat kesehatan",
    "lang": "en",
-   "title": "Ebola outbreak kills more than 6,000 in DR Congo, largest in country's history",
-   "src": "İlke Haber Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa2kzRzh5Znl0a3JHZkRqX2xBTTZLbHJ5amNtR2lzclpFN1RTcmJjY1B2czJRY1VmYU9xUlc5bkdHbm1LTDV2R3V5NGhsaWRtVVR1OVFsck05OXdlTnM1LWlmUVBDWFc1ZFZZLTFYM3V1aWxwUWVnTlVWVi1ldnF3R1lRS25lRk5ZN2JiUi0tOWptcG9lcTdIMV9xUThOeVl2OEhHdXlqbzVjMG1DWGUxVThUeFU?oc=5",
+   "title": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
+   "src": "The Tribune-Democrat",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOckc3MDZtbVpFcW5CR0xrNGJuR01xbFJfdzhTYTBWRkx3RzlBenFJN1NZdURtc0VRRkpEY0RsSDYxNVZ3UDczME1xMWxDSXpiSk4xN21aX2pFUm9nUVZiQUUtOGExOWdTVHRKR2F5d21XY3JrSE9NOTBycHktLW9nTGRiYm4tX2lzQkhLVEh3anMxQjhON0dmUUpFTndfdUJTenBZdmw3OTRIRzBzOE5UQndiOGZBZl9QcXQ2eHJzUHo2MmN5djFIUDI0QXhHTUJNMXBwYVVtZUt6d3g5cnFMQ2hRZjZVdHB4SVlaNQ?oc=5",
    "sources": 9,
    "recent6h": 5,
    "score": 11.5,
    "level": "besar",
    "first": "2026-11-29T13:19:17Z",
-   "last": "2026-11-30T07:48:55Z",
+   "last": "2026-11-30T09:15:00Z",
    "assets": "Saham farmasi, maskapai, pasar luas",
    "more": [
+    {
+     "t": "Ebola outbreak kills more than 6,000 in DR Congo, largest in country's history",
+     "src": "İlke Haber Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa2kzRzh5Znl0a3JHZkRqX2xBTTZLbHJ5amNtR2lzclpFN1RTcmJjY1B2czJRY1VmYU9xUlc5bkdHbm1LTDV2R3V5NGhsaWRtVVR1OVFsck05OXdlTnM1LWlmUVBDWFc1ZFZZLTFYM3V1aWxwUWVnTlVWVi1ldnF3R1lRS25lRk5ZN2JiUi0tOWptcG9lcTdIMV9xUThOeVl2OEhHdXlqbzVjMG1DWGUxVThUeFU?oc=5",
+     "t_id": "Wabah Ebola menewaskan lebih dari 6.000 orang di Kongo, yang merupakan wabah terbesar dalam sejarah negara tersebut"
+    },
     {
      "t": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
      "src": "The Batesville Daily Guard",
      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdlYtSmV6RVJiSmtNR1Qta0g4eWIzV3ZjOHA5T1JvUWlweWowZHdZUmd2emkzZ0ZqVWVGYTFtZ1RsSks2SGNqb25QT1p1ZThJZkYyNDRnWUpHT3QyWHVadUFZc3B2QXQ0UGQ4elA5XzM0UVRIMXVJZFJjb2pKSXNMZ0puSGlCeFhlTlRINjBLcm81QmVaZUstTWVCNDZaVGlteGFhazNQQjFFVjlUZjhHNWM3cWpqUF9SRlYwZTZtMFdOR0hVRWlfUllfMkxheUpha1dVR1g3OVJYRndQa2JRNkhqcDY4UTMzWnY0UGxnVFh1QmJjM1E5NkhB?oc=5",
-     "t_id": "Kematian akibat wabah Ebola di Kongo mencapai 6.000 orang karena petugas kesehatan harus menanggung serangan"
-    },
-    {
-     "t": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
-     "src": "Oskaloosa Herald",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQS2ZSb2t1Zm5xNUg0dXNRaXNiWHlIV0V0SF9KbHlneDVrZW9sbnd6bEpsUkxHb0w5UVdyU0dSby1XRUtvLXVGbkhyUlBWWGJRYTBFZkZsdjgxcVlNMS1lbEk0ZDh6NExwYUs2emZ1bWZnZU5Kcmt2NVpDQkhXU1Q1VWVvSVlOU2NhV3d6b0Fsbjg0QThRbFRfQnQzUzBFdWZrcjlLLTBIVE5pZUdMQjJlVzd0SlYxZnJLNXd0MnBqZHB1NHdmelRsRkhSUmhCdFB4WWY1NEhPU2w2bS0zQlRoOGFVdmFZNzNCTmRuNXZMUEdYS1E5UnNDTHRRNHFkM1U5QkE?oc=5",
      "t_id": "Kematian akibat wabah Ebola di Kongo mencapai 6.000 orang karena petugas kesehatan harus menanggung serangan"
     },
     {
@@ -86,7 +86,7 @@
      "t_id": "Kelompok hak asasi manusia Mesir mendesak perlindungan bagi pekerja kesehatan di tengah wabah Ebola di Kongo"
     }
    ],
-   "title_id": "Wabah Ebola menewaskan lebih dari 6.000 orang di Kongo, yang merupakan wabah terbesar dalam sejarah negara tersebut"
+   "title_id": "Kematian akibat wabah Ebola di Kongo mencapai 6.000 orang karena petugas kesehatan harus menanggung serangan"
   },
   {
    "id": "perang-202611290948-d6d1",
@@ -139,9 +139,9 @@
    "title": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
    "src": "The New York Times",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX2RnSE9qaTliNWU5ajN6Yk9NTUxZQkxCeWMwNTRaRjkxUkF2RVYtd2wwaktIcEJZdElrVDBlRld4cmk1YkZ5aWo0Sno3ajJDRUhXVFlIaFRudGxSaWNGS2JWM1BLYU1qR1o2MXkxUE1HUXQyOVlBM3h1NElsQm16YzRaLVNubTlhSGNZUHFyY2tMczA3WkoycXF4QXlxMTV6OUdDTEctbw?oc=5",
-   "sources": 5,
+   "sources": 4,
    "recent6h": 0,
-   "score": 5.0,
+   "score": 4.0,
    "level": "sedang",
    "first": "2026-11-29T10:00:49Z",
    "last": "2026-11-29T17:05:00Z",
@@ -157,12 +157,6 @@
      "t": "Gold Price Surge Fuels Deadly Disease Outbreaks Worldwide",
      "src": "Limapagi",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jS0p2WmdDQWNzVG9kLU1TS2dMcWV1M2thclJ1RWVhYWMtbExmMVNGZnRzTmNRbUp1clNBQlNXa1g5dUJ1YjduekpYay1qRlhUZ3JuZnNXMHgzT3pxNFdDeTdRQTI?oc=5",
-     "t_id": "Lonjakan Harga Emas Memicu Wabah Penyakit Mematikan di Seluruh Dunia"
-    },
-    {
-     "t": "Gold Price Surge Fuels Deadly Disease Outbreaks Worldwide",
-     "src": "cwibc.co.id",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zajd6N1M2ek5LWEk0MTltUkUzQmpqLWdtbEhncWtkR3Bfc2pqY0duM2dsVG5Nak9qNXF0d3NvaS1rV0VCZnhrS0N3YkwyME5aazJ4S2FoYXNxclQ3RHk0?oc=5",
      "t_id": "Lonjakan Harga Emas Memicu Wabah Penyakit Mematikan di Seluruh Dunia"
     },
     {
@@ -306,29 +300,6 @@
    "title_id": "Serangan Udara Myanmar di Pernikahan dan Pasar Membunuh Sedikitnya 30 Orang"
   },
   {
-   "id": "indonesia-202611291523-c86b",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
-   "title": "Buntut Pengeroyokan Siswi SMA Kerusuhan Pecah di Malang",
-   "src": "Liputan6.com",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdDZnaDhQMUZKWnYzYTQxaWNGX1dvSW1lWGtqMGtnLWllaGpDN3hRZ25zcEMycW9QLTcwMWRKY29fTlN3MW9kSmd2TE95Vzg5LTVlNW12NkxCZmpDLW9DMVg5MmVDNWIxWlRhaklSUFVvcmk5UTBDWjVNZWRRN2RFSlUwc0p1ZVZzd2VDTnNmYWplT3VCN21TUnBfMUxvdFNf?oc=5",
-   "sources": 2,
-   "recent6h": 1,
-   "score": 2.5,
-   "level": "kecil",
-   "first": "2026-11-29T15:23:00Z",
-   "last": "2026-11-30T09:01:54Z",
-   "assets": "IHSG, rupiah, SBN",
-   "more": [
-    {
-     "t": "Kerusuhan di Depan Mapolresta Malang Kota Dipicu Kematian Siswi SMA, 172 Orang Diamankan",
-     "src": "tvOneNews",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdi1vMHBlTUVRTF9qVkhaYnluVFZMeTdTUkNrNGE2clNCZG9nTGs2aVVDN0xMd3dzSkN4ZkhJT1oyVE1PZE5fMk9UTUptb1JwUjRiOFROR0FpZmpKQjlRbXBuVWdGdjRtTUJHVjhOWVZhNEFxYkxVOEVFeGFVakx4N2QzLVM0N1dNVVRRejdmMGxKU0lGNkxoQUd2ZURwNmUxaDVlYUduRnA1d2J2UDJNWFNsdkJ6d9IBuwFBVV95cUxOb2VvVFFIMVUxY0JHU1RQcU5VSHpFbU5VUWo1SUhMd1NWcGpCUF9feFVTU0dsUEJIcFBWZ1N2NW5KMUhUclR2eHU4ejlqVXhpZElSbXowNjVEMlFFLWFwMW16SC04TWhQamUzY0gybFlvcUVRWkNKbWRORk9sYnlvLW81bWRScTNJOXBsSG11LUgwVW83X0dma2pWclY3QXJHYjI5d2lOQm9XSlpMRTBuWVBkR1BDNmlJbFBr?oc=5"
-    }
-   ]
-  },
-  {
    "id": "energi-202611300152-bbe4",
    "cat": "energi",
    "label": "Gangguan energi & pasokan",
@@ -387,8 +358,8 @@
    "src": "ANTARA News Riau",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU1AyemQ5WThfRk9PZFdjbU9YTnRRekVSbEJfeUZHYzRuVjJUZDBCU25fQ01pNkRXQ2p2Njl1dzhVWElHcV9jU3N2alFRdV9McGt1Y0s2ZWxUaXlIbWFtUVJsNTduR251S1lVX1JfNmxtQWY5Ul9ENm44VDEzRlJoUnFLeFhzVnlQUFAybDgzeW82R0pPaUZvOWctUkk4MWp2a2dOR1lfcFNxdlA1WXc?oc=5",
    "sources": 2,
-   "recent6h": 1,
-   "score": 2.5,
+   "recent6h": 0,
+   "score": 2.0,
    "level": "kecil",
    "first": "2026-11-29T15:29:32Z",
    "last": "2026-11-30T03:37:18Z",
