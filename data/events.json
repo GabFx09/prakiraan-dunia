@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T10:42:11Z",
+ "updatedAt": "2026-11-30T10:56:53Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -10,14 +10,20 @@
    "title": "Spanish Prime Minister Pedro Sanchez votes in snap election",
    "src": "Al Jazeera",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON2xMOVBpQTNhRHZtN3NncjllRVRxZktRekN4aFF6SXpWTDFjYXljbTE4bVBDY2UwalZKZ1dNM1d6WlNuWmZLcVlmZHcwX3poY21WbEI3blRQV1R0U2tOYU1DSE95aU84RkVUcGQwdVlJdXUwSUUtOG11V3VtZnNIeDhFbnpGaDNTTjVWdk9xb2hMUzVOT2lUWFZ0QWowSjNLYkxLYXVDLVlseHd1czZJdNIBtgFBVV95cUxOVF8yYUZlWHZiYm1Qc1ZLTWFiZXJsVjg5UnZrZjhTY1N4RFBPZ1U3b3Y1aFlCR3FQZnN4OWh2d0xMeGFwXzBxVC15OFZoNkdJN0QwYmRpa3piTTVhNlNaNjlCRnZEVks4Wm52eE5qcFF2SEYyVHBBS0pyQ280T0JVcko3VXJhejEwQ0dxOTlhTXR3bXI5RkFQb1lyMmxVeHd6MU9HV2hrYk1SWWdCOXk4OWlRcHJtZw?oc=5",
-   "sources": 28,
-   "recent6h": 2,
-   "score": 29.0,
+   "sources": 17,
+   "recent6h": 3,
+   "score": 18.5,
    "level": "besar",
    "first": "2026-11-29T06:32:31Z",
-   "last": "2026-11-30T07:54:14Z",
+   "last": "2026-11-30T10:46:23Z",
    "assets": "Mata uang & obligasi negara terkait",
    "more": [
+    {
+     "t": "Spain's People's Party wins snap election, right-wing bloc secures majority",
+     "src": "The Peninsula Qatar",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTE14SFJBS2Z6X19oMUNWX050WUN2V3dxSDZOVm1fbDdueE5HXzE0NW44MUdvTll3YjIxcWNqNG1hYmhnMF9GYXNHeHhGQ21nOVFMTWh1NlFIZ3RQN3I0QmVMbVNjMEUwUzM5N0o1TDZLMFFhVjhzbDhsMWZCbkdYYWhOTDZaZUk1dDhkOHl5ejlCWXdmOS1CNDhyQ0JFM05fN19vYXUtcXlFRXh1S0N3ZzJSWWRKREkwdXFIZkRR?oc=5",
+     "t_id": "Partai Rakyat Spanyol memenangkan pemilu sela, blok sayap kanan meraih mayoritas"
+    },
     {
      "t": "Right-wing parties emerge victorious in Spanish snap election",
      "src": "Baltic News Network",
@@ -35,12 +41,6 @@
      "src": "Aaj English TV",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMm9lODRFeHEwTnNvQnZ3c0ZjT3ZiSzdBN01KakFJV1lpeDhxQ19CcDFnazhuTTlnOUFjeUFmSXFNTVp4SGVBSFpHOXVuaUg2YXBuMnBFMi04eGM2NUQzUzZnVndkU1FlLWlPY3hEbldzVkdVMGdHd1hOeWJNR2xmbjJsU25meGVwNmh6QVJwNDNnbThFT2wycXVZTdIBU0FVX3lxTFBrcFJ0NHlRYXdOMFNzZzlMLWtfdkh0Y0FQWVl3d3ZSWFhJOHVySmtjOEwwWHlmRkF6RGM0SS1nSFEyMnAzdXRZWlRjMTBLTEZxUjFn?oc=5",
      "t_id": "Partai sayap kanan Spanyol mengalahkan Sánchez dalam pemilu cepat"
-    },
-    {
-     "t": "Spain's ruling party suffers defeat in snap election.",
-     "src": "Vietnam.vn",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMWxFcjVTUjNfN1I2WnlWQWtWZUFHWDFiZHplVEl4NGJIXzNWMjkzMUNyZkVkdWZwOFpfUDdtajhNWElLM2ZsdkxzRVdBbk9GZXZXWXdZQjVWTVRTMk9NSlJZNHA2UGk2T3NSdDhvU1E3Y0UtOWh4SzZROWVXdVV6ZVlIWm1zaGdEdEdJ?oc=5",
-     "t_id": "Partai yang berkuasa di Spanyol menderita kekalahan dalam pemilu sela."
     }
    ],
    "title_id": "Perdana Menteri Spanyol Pedro Sanchez memberikan suara dalam pemilihan sela"
@@ -165,39 +165,6 @@
    ]
   },
   {
-   "id": "indonesia-202611290533-3900",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
-   "title": "Rotasi Massif Kapolda Jatim: Danang Dicopot dari Kapolres Malang Usai Kerusuhan",
-   "src": "Head Topics",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONEZZYXJtZ1I1UFJ5M0g3V0dUUXBsUk0wWGRBT1Zhb2EwelJrZ1JyNHRpcDA3ejMxQTB4VEw2Q2ZtMkNyZk1LZnJ0WnhxNUdHZ3ZDOGdGUUh1ckpzYUl0Y1FIN2FCNXdlN2VFcU1sendSdWY4bTZsQjFtVGdHc3h1UTRWNmNaQURsNmYtLVg3clV5MnV0X1N2M1dRUm8?oc=5",
-   "sources": 3,
-   "recent6h": 2,
-   "score": 4.0,
-   "level": "sedang",
-   "first": "2026-11-29T05:33:00Z",
-   "last": "2026-11-30T08:04:47Z",
-   "assets": "IHSG, rupiah, SBN",
-   "more": [
-    {
-     "t": "Sosok AKBP Rulian Syauri, Kapolres Malang yang Dicopot Buntut Kerusuhan Malang",
-     "src": "AFU.id",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeHd5eElPVHJpSmVvMWt3eVZfV1ozQXBHT2R5eEFoQzFqclI0cWVSZlRNVEZjSWVVUk9YREJ6eDlIem50TXpBQlhGUlRVTE1SaDgxODZ0VjZrUzRtQ3kxenRfZW1lZjZjR05BMGF5TUxPVm5udnhEMHBoY2F3cnMyZlNxODRHaW9EX2tMWUEtZ2V5MjlZMkVVNC02ZnhMRVFiTUR3?oc=5"
-    },
-    {
-     "t": "Mutasi Kapolres Malang AKBP Rulian Syauri ke Manggarai Barat Ditunda, Buntut Kerusuhan 2 Hari di Emerald Garden - Strategi.id",
-     "src": "Strategi.id",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdmNkbWY0SVRyYUt1bDNXWkdTTDNPSlljS2NCejBueF80d1c5ZDVfVGxjeW0tdG56endfTmpDaHBNQ1FYRWFwTFBSVVI5ci1JcHdqdW1aSlVtMm5yRVpJMEVzRXd5dXg2R1NOdHJ4ZzRNR3RJTWl5NFQzSFNCTjZaWUpFUzdJUWsyVlBHeVBkZFI0RmpDbWVoMTN5VC1sNkNwRURmcmJEZGx2OEZHdGFzOGpGdGFDSlR1RHlSWjhnVXBRYW9zUTlBZ0Z4S3JoNHk5TzEyWkJZQ09ZdlJDbFdXXzYxdzE1eUtCZ1lHStIB8gFBVV95cUxPUVd6VWxYaUZtRExpVENzUENSUjA1Y2lIcmluMG5YSjlFWV9WNXRKNktWVWo1RmdJanZ6QnJJZjZJaWEwLV9hTkV4WllFNWdfQWJnWVpLM3MwWlRQR3RYclFZdHRDamw5UWRzRnU1MllVMjJoWTRWeFZXTmJmc2toY21UUnFsMWItTVBTTU16WVA1TXZ6aUNjckNpRndjeVdYUGpYZmNTSTZKRGNrdVNPQTZjRXdqdlUxY1U1ZHdIalFaYUhmd2tlN2xtY2VsZ21SWWFZbWYxSlk4UlkwQlFmX2E5VlVfZzlNSkpOV3Ryam9Cdw?oc=5"
-    },
-    {
-     "t": "Beredar Kabar 2 Kapolres Kota dan Kabupaten Malang Diperiksa Divpropam Mabes Polri, Buntut Kerusuhan di Emerald Garden - Strategi.id",
-     "src": "Strategi.id",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZXhGUDgtYS1uS0ZjdWVKQ1NDRjZKdFFSd2R6WWNualVKNEVrakpsOXBtZnNidG1uVVM1XzA1Ti1CN3d6enZHZldmdkNFSHdXS1IyRFhJdW9KTlkxTE9Md00tcGp0WTIxcDBQWjZZaUsxdUh3S2dkaXR0TncwZkNnd2RlbWdRUnNTZmRkOG8yalBYaFJwZExMdlVMVUw4bWdfRkFoODdWcU40T3NGbTZVYjI5bjg2YjBlWTZFak5jSFVmSFJWX0M2cEp4NmEwZDJsbUtzUEZnWWZmRUlrUmtDRnpvemdhT1FMemNhbFQ3czhyY1hLSUHSAfsBQVVfeXFMTVR6Mkw4eko3TXMzWERrS3BhYVpHcE5HcUQ4SlRadGQta3ljb1JuQ3dBYk0xZHVXQlU5OUdCR2l0OE9PV1ZmSjc2TXFFUXVzQjhMM1VTRFpna3Z5ekJJaENlRmhHb3ByZmNCQ20yODJEVVBmaG9xbW1NOTZwcV9QMGJKM1pLbV9LZm9TMW9xNzdQYm83Z2lMRVF1YkRJTFJRdlBwM2d2M0dYSmRDNG1NRFJlb0dkSFAtT0ZnUjNwVmphWERRa0NPV2pEc3FZR0pOSjVScTdVVkpZaWttV2VsZ3hhM1JjQ0YxVjg4dEdMck9KX3pTaGhXMGFGcDg?oc=5"
-    }
-   ]
-  },
-  {
    "id": "indonesia-202611291110-224d",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
@@ -266,6 +233,39 @@
     }
    ],
    "title_id": "Serangan Udara Myanmar di Pernikahan dan Pasar Membunuh Sedikitnya 30 Orang"
+  },
+  {
+   "id": "indonesia-202611290533-3900",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Rotasi Massif Kapolda Jatim: Danang Dicopot dari Kapolres Malang Usai Kerusuhan",
+   "src": "Head Topics",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONEZZYXJtZ1I1UFJ5M0g3V0dUUXBsUk0wWGRBT1Zhb2EwelJrZ1JyNHRpcDA3ejMxQTB4VEw2Q2ZtMkNyZk1LZnJ0WnhxNUdHZ3ZDOGdGUUh1ckpzYUl0Y1FIN2FCNXdlN2VFcU1sendSdWY4bTZsQjFtVGdHc3h1UTRWNmNaQURsNmYtLVg3clV5MnV0X1N2M1dRUm8?oc=5",
+   "sources": 3,
+   "recent6h": 1,
+   "score": 3.5,
+   "level": "sedang",
+   "first": "2026-11-29T05:33:00Z",
+   "last": "2026-11-30T08:04:47Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Sosok AKBP Rulian Syauri, Kapolres Malang yang Dicopot Buntut Kerusuhan Malang",
+     "src": "AFU.id",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeHd5eElPVHJpSmVvMWt3eVZfV1ozQXBHT2R5eEFoQzFqclI0cWVSZlRNVEZjSWVVUk9YREJ6eDlIem50TXpBQlhGUlRVTE1SaDgxODZ0VjZrUzRtQ3kxenRfZW1lZjZjR05BMGF5TUxPVm5udnhEMHBoY2F3cnMyZlNxODRHaW9EX2tMWUEtZ2V5MjlZMkVVNC02ZnhMRVFiTUR3?oc=5"
+    },
+    {
+     "t": "Mutasi Kapolres Malang AKBP Rulian Syauri ke Manggarai Barat Ditunda, Buntut Kerusuhan 2 Hari di Emerald Garden - Strategi.id",
+     "src": "Strategi.id",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdmNkbWY0SVRyYUt1bDNXWkdTTDNPSlljS2NCejBueF80d1c5ZDVfVGxjeW0tdG56endfTmpDaHBNQ1FYRWFwTFBSVVI5ci1JcHdqdW1aSlVtMm5yRVpJMEVzRXd5dXg2R1NOdHJ4ZzRNR3RJTWl5NFQzSFNCTjZaWUpFUzdJUWsyVlBHeVBkZFI0RmpDbWVoMTN5VC1sNkNwRURmcmJEZGx2OEZHdGFzOGpGdGFDSlR1RHlSWjhnVXBRYW9zUTlBZ0Z4S3JoNHk5TzEyWkJZQ09ZdlJDbFdXXzYxdzE1eUtCZ1lHStIB8gFBVV95cUxPUVd6VWxYaUZtRExpVENzUENSUjA1Y2lIcmluMG5YSjlFWV9WNXRKNktWVWo1RmdJanZ6QnJJZjZJaWEwLV9hTkV4WllFNWdfQWJnWVpLM3MwWlRQR3RYclFZdHRDamw5UWRzRnU1MllVMjJoWTRWeFZXTmJmc2toY21UUnFsMWItTVBTTU16WVA1TXZ6aUNjckNpRndjeVdYUGpYZmNTSTZKRGNrdVNPQTZjRXdqdlUxY1U1ZHdIalFaYUhmd2tlN2xtY2VsZ21SWWFZbWYxSlk4UlkwQlFmX2E5VlVfZzlNSkpOV3Ryam9Cdw?oc=5"
+    },
+    {
+     "t": "Beredar Kabar 2 Kapolres Kota dan Kabupaten Malang Diperiksa Divpropam Mabes Polri, Buntut Kerusuhan di Emerald Garden - Strategi.id",
+     "src": "Strategi.id",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZXhGUDgtYS1uS0ZjdWVKQ1NDRjZKdFFSd2R6WWNualVKNEVrakpsOXBtZnNidG1uVVM1XzA1Ti1CN3d6enZHZldmdkNFSHdXS1IyRFhJdW9KTlkxTE9Md00tcGp0WTIxcDBQWjZZaUsxdUh3S2dkaXR0TncwZkNnd2RlbWdRUnNTZmRkOG8yalBYaFJwZExMdlVMVUw4bWdfRkFoODdWcU40T3NGbTZVYjI5bjg2YjBlWTZFak5jSFVmSFJWX0M2cEp4NmEwZDJsbUtzUEZnWWZmRUlrUmtDRnpvemdhT1FMemNhbFQ3czhyY1hLSUHSAfsBQVVfeXFMTVR6Mkw4eko3TXMzWERrS3BhYVpHcE5HcUQ4SlRadGQta3ljb1JuQ3dBYk0xZHVXQlU5OUdCR2l0OE9PV1ZmSjc2TXFFUXVzQjhMM1VTRFpna3Z5ekJJaENlRmhHb3ByZmNCQ20yODJEVVBmaG9xbW1NOTZwcV9QMGJKM1pLbV9LZm9TMW9xNzdQYm83Z2lMRVF1YkRJTFJRdlBwM2d2M0dYSmRDNG1NRFJlb0dkSFAtT0ZnUjNwVmphWERRa0NPV2pEc3FZR0pOSjVScTdVVkpZaWttV2VsZ3hhM1JjQ0YxVjg4dEdMck9KX3pTaGhXMGFGcDg?oc=5"
+    }
+   ]
   },
   {
    "id": "indonesia-202611300900-7106",
@@ -399,29 +399,6 @@
     }
    ],
    "title_id": "Harga minyak naik karena OPEC+ menunda keputusan produksi di tengah kekhawatiran pasokan"
-  },
-  {
-   "id": "indonesia-202611291246-50b7",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
-   "title": "Buruh KBB Bakal Demo Kawal UMSK 2027",
-   "src": "jabarekspres.com",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWTlXUGdSWkRqa212Mnc4SUNCbl9IYktySFlLS2Z6dmxoYzdGYmFCMWlqVTNmc1ZQUnBKcXpzQ3JPN0l4VHlfbmZ6WS13enhGVVZ1MGs5TWc0aElhVkd4cUdzaWE1UmNqWTFZSGFhaU9kcHJUNVhjZGhpdGlBdW9NNFU0VEhXLWM?oc=5",
-   "sources": 2,
-   "recent6h": 0,
-   "score": 2.0,
-   "level": "kecil",
-   "first": "2026-11-29T12:46:15Z",
-   "last": "2026-11-30T03:48:10Z",
-   "assets": "IHSG, rupiah, SBN",
-   "more": [
-    {
-     "t": "Ratusan Personel Siap Kawal Aksi Demo Buruh di Jakarta Pusat",
-     "src": "Tribratanews",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR1RqNnNIaHZ5NXZyMXJhN2F5MXBzNHpFb0czYTBrMUQxQ1FacndvdnV3YnJIZ2ZiRERCZl95ejdDN2g5bzFJODhWWHlDQ3dBdzZQMHc2cWVGTUFzcGJYc3lnby1zLUN0cG51QnBGcmRTSXhsOUpnNy05dTZ4b1hqU3BWVXIxVW9SZmJUYnhRRnRlZkRQeFNjMldEYW1PY1hPQ1Vr?oc=5"
-    }
-   ]
   },
   {
    "id": "indonesia-202611291529-1657",
