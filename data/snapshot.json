@@ -1657,6 +1657,17 @@
    "ihsg": 5394.297,
    "usdidr": 18385.0,
    "ust10": 4.936
+  },
+  {
+   "t": "2026-11-30T15:58:07Z",
+   "risk": 71,
+   "btc": 58818.51,
+   "gold": 3666.0,
+   "brent": 89.23,
+   "spx": 7328.82,
+   "ihsg": 5394.297,
+   "usdidr": 18283.0,
+   "ust10": 4.98
   }
  ],
  "horizons": [
@@ -2103,6 +2114,14 @@
  },
  "news": [
   {
+   "t": "Imbal hasil dan data inflasi PCE memperkuat taruhan kenaikan bunga Fed pada Desember",
+   "src": "The Motley Fool",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRFBoZzhsWmhLUTJsNkdnMVBvNHAtQkFWdndCRFRubm9ydHRtVEpDcGJ5TGZRejdJd3UyVWRlaHFZaUVWcTFjVUtXMWtIYW1TSGo5OXZxYmp2X0ZHMDg5ZkxhSTFmc1ZfclZUMkFnWEkwdXJUY1BxOF9qR0ctQTZxWENHWUk2blNjUWVNVVA3SHRvbmJsV1JBT1VmNDI4U01FZUk5ckxsUXd6WW5vcmlNVS1LUmdsTEhuRVB4dG9hemsyaHJaWUFfOEZnd0NlSnpYbFFocQ?oc=5",
+   "time": "2026-11-30T15:28:01Z",
+   "impact": "turun",
+   "assets": "Emas, saham, rupiah"
+  },
+  {
    "t": "Strategy (MSTR) keluar dari indeks saham MSCI, berpotensi menekan harga Bitcoin",
    "src": "CoinDesk",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMWlmMGN2T2JvU0hYamNkMWVsZjJOX2RLRnFCaVFvVzdTRW05ZXd4cHNpSlRnN0FTY3pzc3VIRkFRVmExYU9IdDBQZ2lnN3FtNjRza0NsTzc5UUJmM04xQjdOYmkydElpZnZmS29hX2Vual8yQXdHdFhlVjJYTUlZOERwOFo3b2tvLU04RGVqNUpzcWl1M1lERHM4TjZBMEtOQW9rbQ?oc=5",
@@ -2189,14 +2208,6 @@
    "time": "2026-11-28T20:59:31Z",
    "impact": "naik",
    "assets": "Brent, emas, rupiah"
-  },
-  {
-   "t": "Trump mengusulkan putaran tarif baru; waktunya dinilai membebani Wall Street",
-   "src": "The Motley Fool",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLVQxUXk5ZEw4dlJrRy03Qk43TEg3NGlyOHBVMEFlcUpaRE9VM1pCZklQTENBSGsyMGlEUUJOR1JYTmNZa21FLVVPckJNQXRXSDFYYm1yRU5OVHZHZmhtejc3WDBlOWtGX1pHSkxGMEVvaW1USFVjZ0g0cGpHYjZubzR1TWhaUG9EYnZ2cTVYVmFBZzJCLVlrbGZYNWhJOWFVMUkxTXhRY20yLS1wc2t6Q19HVDJLTWRPdjN2QTVwa3ZOQ1BuMkJxV3lMeVdrM0dzNFE?oc=5",
-   "time": "2026-11-28T19:12:17Z",
-   "impact": "turun",
-   "assets": "Saham global, IHSG, rupiah"
   }
  ],
  "readings": [
@@ -2214,38 +2225,38 @@
   },
   {
    "c": "neg",
-   "d": "+1,82% hari ini",
+   "d": "+0,89% hari ini",
    "h": "ust10",
    "k": "Obligasi AS 10 thn",
-   "v": "4,94%"
+   "v": "4,98%"
   },
   {
    "c": "pos",
-   "d": "-6,73% hari ini",
+   "d": "-6,51% hari ini",
    "h": "brent",
    "k": "Minyak Brent",
-   "v": "$89,02"
+   "v": "$89,23"
   },
   {
    "c": "neu",
-   "d": "+1,01% hari ini",
+   "d": "+0,73% hari ini",
    "h": "gold",
    "k": "Emas / oz",
-   "v": "$3.676"
+   "v": "$3.666"
   },
   {
    "c": "neu",
-   "d": "-0,37% hari ini",
+   "d": "-1,90% hari ini",
    "h": "btc",
    "k": "Bitcoin",
-   "v": "$59.738"
+   "v": "$58.819"
   },
   {
    "c": "neu",
-   "d": "+1,60% hari ini",
+   "d": "+0,43% hari ini",
    "h": "spx",
    "k": "S&P 500",
-   "v": "7.297"
+   "v": "7.329"
   },
   {
    "c": "neu",
@@ -2256,10 +2267,10 @@
   },
   {
    "c": "neg",
-   "d": "+0,78% hari ini",
+   "d": "+0,22% hari ini",
    "h": "usdidr",
    "k": "USD/IDR",
-   "v": "18.385"
+   "v": "18.283"
   },
   {
    "c": "neu",
@@ -2272,7 +2283,7 @@
  "regimeTitle": "Saham AI goyah, rupiah tertekan, Fed condong naik",
  "risk": 71,
  "riskNote": "Risiko tinggi: yield AS, rupiah lemah, Hormuz belum tenang; tawaran Iran membuka selat dan Brent turun sedikit meredam.",
- "updatedAt": "2026-11-30T12:58:00Z",
+ "updatedAt": "2026-11-30T15:58:07Z",
  "cycles": [
   {
    "id": "ekonomi",
@@ -2568,7 +2579,7 @@
   {
    "k": "Inflasi & suku bunga",
    "v": 87,
-   "note": "Imbal hasil AS 4,94%, Fed condong naik"
+   "note": "Imbal hasil AS 4,98%, Fed condong naik"
   },
   {
    "k": "Valuasi saham",
@@ -2583,17 +2594,17 @@
   {
    "k": "Indonesia",
    "v": 74,
-   "note": "Rupiah ~18.385, IHSG rebound ~5.396"
+   "note": "Rupiah ~18.283, IHSG rebound ~5.394"
   }
  ],
  "alerts": [],
  "brief": {
   "date": "2026-11-30",
   "points": [
-   "Brent anjlok ~6,7% ke sekitar $89,02 (dari ~$95 Jumat) karena pasar lebih fokus pada pasokan berlimpah dan pembicaraan Oman-Iran; klaim ranjau di Selat Hormuz belum mengangkat harga.",
-   "IHSG ditutup ~5.394 (+1%) di akhir November meski investor asing net sell; rupiah masih lemah di ~Rp18.385 per dolar AS.",
-   "Imbal hasil obligasi AS 10 tahun ~4,94% dan peluang kenaikan bunga Fed Desember tinggi; emas ~$3.676 sedang menuju penurunan bulanan ketiga, Bitcoin ~$59,7 ribu tertekan arus keluar ETF.",
-   "Tarif baru kembali menguji gencatan dagang AS-China; Strategy (MSTR) keluar dari indeks MSCI dan bisa menekan Bitcoin.",
+   "Brent turun tajam ~6,5% ke sekitar $89,23 karena pasokan berlimpah dan pembicaraan Oman-Iran; namun laporan proyektil menghantam tanker di Selat Hormuz masih belum terkonfirmasi lebih lanjut.",
+   "IHSG ditutup ~5.394 (+1%) di akhir November; rupiah masih lemah di sekitar Rp18.283 per dolar AS.",
+   "Imbal hasil obligasi AS 10 tahun ~4,98% dan peluang kenaikan bunga Fed Desember tinggi; emas ~$3.666 menuju penurunan bulanan ketiga, Bitcoin ~$58.819 tertekan arus keluar ETF rekor.",
+   "Wall Street rebound karena saham teknologi/AI pulih, tetapi tarif baru AS kembali menguji gencatan dagang AS-China.",
    "Pantau: inflasi RI 1/12, data tenaga kerja AS 4/12, rapat Fed 8–9 Des."
   ]
  },
@@ -2749,16 +2760,16 @@
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Pb0Zqdkp3Mk5SalBHQWRsMzVBYU0yTVhzZ0tZaEQyODVWaDJ2Mll2cmNCcXA1UFVBcTFFR0RxdkIzMllyeGFjMkxFNm5Sa2VOMGxn?oc=5"
   },
   {
-   "t": "Spanyol: Sánchez akui kalah di pemilu dadakan, PP dan Vox raih mayoritas",
-   "what": "Partai Rakyat (PP) menang pemilu 29 November dan bersama Vox melewati ambang 176 kursi; hitungan masih sementara. Pemerintahan Sánchez berakhir setelah 8 tahun.",
+   "t": "Spanyol: Sánchez mundur dari pimpinan Partai Sosialis setelah kalah pemilu; kubu kanan menuju kekuasaan",
+   "what": "Pedro Sánchez mengundurkan diri sebagai ketua Partai Sosialis setelah kekalahan telak dalam pemilu dadakan; PP dan Vox disebut meraih mayoritas.",
    "impact": "Efek langsung ke pasar Indonesia kecil; euro dan obligasi Eropa bisa bergerak ringan oleh ketidakpastian pembentukan koalisi.",
    "assets": "Euro, saham Eropa",
    "sev": "rendah",
-   "status": "selesai",
+   "status": "berlangsung",
    "cat": "politik",
-   "time": "2026-11-25T08:03:00Z",
-   "src": "Media internasional",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFZGRnlyUS1kZHlNY28tLXpFdGFiMGhPZTNCTGtkaDNaZ0t6YVdqU3VGeTA0YWVIdHp0STNadFg5Nmx0alp6SkRlTGFzV0NiZFo3STdpV1FxaTI3WnJvYjFQU05FOURkbVE4RVE5Sm1ZZVdLYkVYTFVVNXhMY0JOU3Bza0VkckxwdUFwVU1hUGNuSThTakxkSlpkWHFiQWdHM3hYYVpiNUVSN3lLMDB3?oc=5"
+   "time": "2026-11-29T15:56:56Z",
+   "src": "Al Jazeera / The Independent",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uM3NWRExzc01XM3FrOGw3aTlOX0MzbVRmR2ktYjZRYnNpQ3ZPanhpRzdVUngzdDJkZllhOGFEZFQ4UGlpb3UtNjE5cGtYNmIyYTBiX1VDd0Q1bWc?oc=5"
   },
   {
    "t": "Iran: tanker minyak ketiga terbakar setelah terkena ranjau laut di Selat Hormuz",
