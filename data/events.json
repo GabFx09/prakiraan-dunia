@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T16:45:39Z",
+ "updatedAt": "2026-11-30T17:00:21Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -11,13 +11,19 @@
    "src": "BBC",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uM3NWRExzc01XM3FrOGw3aTlOX0MzbVRmR2ktYjZRYnNpQ3ZPanhpRzdVUngzdDJkZllhOGFEZFQ4UGlpb3UtNjE5cGtYNmIyYTBiX1VDd0Q1bWc?oc=5",
    "sources": 18,
-   "recent6h": 7,
-   "score": 21.5,
+   "recent6h": 5,
+   "score": 20.5,
    "level": "besar",
    "first": "2026-11-29T15:56:56Z",
-   "last": "2026-11-30T15:59:00Z",
+   "last": "2026-11-30T16:32:14Z",
    "assets": "Mata uang & obligasi negara terkait",
    "more": [
+    {
+     "t": "Spanish Prime Minister Pedro Sánchez Resigns as Socialist Party Leader After Election Defeat",
+     "src": "Time Magazine",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ1ZYNDZSOWNEWjdhMGZPWTN1MUhtTWlvWEtTaWlkQkREMU5UX3FSOFd5c3pNUUxCSzVJU3lMczVRVHh2ZTRhaGZ3eDBLNzNKWDFvYWg5UmZyRGFPU3NIVGpBNGViVnNXTXVjbk80dVg4T1JXX05RUjZUWmJRMnBUbEdBMjdjbG5oYmZVc0RWOXYxeW9zeExDNVpaOXNaS3ctRkNPajFXV2RfTmlUSEp0aFNybnVHN3lXUHY1cm5haWE?oc=5",
+     "t_id": "Perdana Menteri Spanyol Pedro Sánchez Mengundurkan Diri sebagai Pemimpin Partai Sosialis Setelah Kalah dalam Pemilu"
+    },
     {
      "t": "Pedro Sánchez resigns as party leader after bruising loss in Spanish election",
      "src": "The Independent",
@@ -34,15 +40,131 @@
      "src": "Al Jazeera",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYXd6azhwUkN1TGhhd0s0MWhRTl9TTUQ2TUlBSEVEYV93M0JZbW51U295Y3lsSXVrNTlBQmFiMEd5S2RkaGZvQ3JfbE9EM0lTSFlTQ05Wb29LVDlwdTZfcVRveTFtNW9jMDlrWFNLdjlUanhJNEZiNTEyUWM5NWtSQVpPY1RlT2NWSzFpRjhwVXhucklqV29RWUkzY19aTnFfanVPX0ZUTkZVNEV5b2w0ZE44Y9IBuAFBVV95cUxOX2MtZ0tXaFB5alZ3YTBVRzFhMVdfWTFkNmYxNUlOb1NHcTB2OElFMzNKNTZoZHE4OEJMSUYzNW9xZnpmQ19iWGtGQ1Eyam1OQkJqWGVKNk5vTHQ0X21IcXBQaVcyNy1BSnUtVGEzVDBkbjZUTXFzSDY2em1HQ1ZMdS1uRWxSbVc3a1pNakF4ZDZ1aThSTXZPT1E1cmVHeW1vVENTZ1ZkQVFCb2lqMDk4YVRDeHZSc2ty?oc=5",
      "t_id": "Sanchez dari Spanyol mengundurkan diri sebagai pemimpin Partai Sosialis setelah kekalahan pemilu"
-    },
-    {
-     "t": "Spanish Prime Minister Pedro Sánchez Resigns as Socialist Party Leader After Election Defeat",
-     "src": "Time Magazine",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ1ZYNDZSOWNEWjdhMGZPWTN1MUhtTWlvWEtTaWlkQkREMU5UX3FSOFd5c3pNUUxCSzVJU3lMczVRVHh2ZTRhaGZ3eDBLNzNKWDFvYWg5UmZyRGFPU3NIVGpBNGViVnNXTXVjbk80dVg4T1JXX05RUjZUWmJRMnBUbEdBMjdjbG5oYmZVc0RWOXYxeW9zeExDNVpaOXNaS3ctRkNPajFXV2RfTmlUSEp0aFNybnVHN3lXUHY1cm5haWE?oc=5",
-     "t_id": "Perdana Menteri Spanyol Pedro Sánchez Mengundurkan Diri sebagai Pemimpin Partai Sosialis Setelah Kalah dalam Pemilu"
     }
    ],
    "title_id": "Sayap kanan Spanyol menuju kekuasaan saat Sánchez mengundurkan diri sebagai pemimpin Partai Sosialis"
+  },
+  {
+   "id": "kesehatan-202611291319-cc19",
+   "cat": "kesehatan",
+   "label": "Wabah & darurat kesehatan",
+   "lang": "en",
+   "title": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
+   "src": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVXFkWjdUY1ZzTW1kcWh6MFFndTBiR0w5WWFWbm9IVFctcVFXQnVJQVB2Tmxaa0RxWjdFVXllMW1HLS1iVG1KbnNmWXBEcm1yeVhYX01zemJIa2xhWGhoN3laQjAxcmxIM1hMUGFoRG1VZ0hVYlVOenM2TmY4dkN4TzZMUUR3RGdSa3FvbzA5REZONnNqYjdtbXRheDRNdV84VlNmYkFkd1ozWjg?oc=5",
+   "sources": 6,
+   "recent6h": 0,
+   "score": 6.0,
+   "level": "besar",
+   "first": "2026-11-29T13:19:17Z",
+   "last": "2026-11-30T07:47:24Z",
+   "assets": "Saham farmasi, maskapai, pasar luas",
+   "more": [
+    {
+     "t": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
+     "src": "The Batesville Daily Guard",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdlYtSmV6RVJiSmtNR1Qta0g4eWIzV3ZjOHA5T1JvUWlweWowZHdZUmd2emkzZ0ZqVWVGYTFtZ1RsSks2SGNqb25QT1p1ZThJZkYyNDRnWUpHT3QyWHVadUFZc3B2QXQ0UGQ4elA5XzM0UVRIMXVJZFJjb2pKSXNMZ0puSGlCeFhlTlRINjBLcm81QmVaZUstTWVCNDZaVGlteGFhazNQQjFFVjlUZjhHNWM3cWpqUF9SRlYwZTZtMFdOR0hVRWlfUllfMkxheUpha1dVR1g3OVJYRndQa2JRNkhqcDY4UTMzWnY0UGxnVFh1QmJjM1E5NkhB?oc=5",
+     "t_id": "Kematian akibat wabah Ebola di Kongo mencapai 6.000 orang karena petugas kesehatan harus menanggung serangan"
+    },
+    {
+     "t": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
+     "src": "Oskaloosa Herald",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQS2ZSb2t1Zm5xNUg0dXNRaXNiWHlIV0V0SF9KbHlneDVrZW9sbnd6bEpsUkxHb0w5UVdyU0dSby1XRUtvLXVGbkhyUlBWWGJRYTBFZkZsdjgxcVlNMS1lbEk0ZDh6NExwYUs2emZ1bWZnZU5Kcmt2NVpDQkhXU1Q1VWVvSVlOU2NhV3d6b0Fsbjg0QThRbFRfQnQzUzBFdWZrcjlLLTBIVE5pZUdMQjJlVzd0SlYxZnJLNXd0MnBqZHB1NHdmelRsRkhSUmhCdFB4WWY1NEhPU2w2bS0zQlRoOGFVdmFZNzNCTmRuNXZMUEdYS1E5UnNDTHRRNHFkM1U5QkE?oc=5",
+     "t_id": "Kematian akibat wabah Ebola di Kongo mencapai 6.000 orang karena petugas kesehatan harus menanggung serangan"
+    },
+    {
+     "t": "Egyptian rights group urges protection for health workers amid DR Congo Ebola outbreak",
+     "src": "Ahram Online",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xSWllb1lJYVpBSUQ1UjRJZzEyNExHSjNuSGk3UWU5Ym8waUk3dFFrUmNqVzJZLTZyXzZoMnBlV3Bpb0dzX3dCWDVlbVJ6SXNxZjIzb081T1A?oc=5",
+     "t_id": "Kelompok hak asasi manusia Mesir mendesak perlindungan bagi pekerja kesehatan di tengah wabah Ebola di Kongo"
+    },
+    {
+     "t": "Ebola in the Congo has claimed 6,000 lives - the second-largest outbreak and killing twice as fast",
+     "src": "Українські Національні Новини (УНН)",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcXY1N21XYmZxQ3pSQVZYNHd1cEo1dXY4WS1oMXduSF83TWZsQUg2WVE4UFN0WjlqcWZCeGVINmx0aU42d3JzMXA1dnBWTmJJQWhPa0xMLU1VTGJfYUtPM3ZZTFpsVy1Ub213ME9Xa0ZDUXZmWkVwajVzZmpCNjRMSW9obFZMMGlWWmtWSXo5TXhNa3ZJbjdvSTFxX0tDempFaUUzWjl4a1JyeDJSMk9YSC1mS3I1UkRK0gG3AUFVX3lxTFAya1RyV2Z6bkFNYVc3REtpRHpkZjlwTHBsaXprZktPbjhFUWlidzV4SThzSHRLcjhaZm1GTi1HNWVKb3BlbFRBU3dJT1I3Z3lqYm5jbTJUZjl6eW1Ndml4NkN2ZHItSVFhMFVHZ2RDOWt5bTMwM05Sd2lkWUVEbWpUZG94STZVRlRPV29INzd1U3pvOGZFcUxzQWJjRTVtZFZtNlpHdE5SbXNwYVZ3bWFLRnQ2N1ctSQ?oc=5",
+     "t_id": "Ebola di Kongo telah merenggut 6.000 nyawa – wabah terbesar kedua dan membunuh dua kali lebih cepat"
+    }
+   ],
+   "title_id": "Kematian akibat wabah Ebola di Kongo mencapai 6.000 orang karena petugas kesehatan harus menanggung serangan"
+  },
+  {
+   "id": "perang-202611292233-ba07",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
+   "lang": "en",
+   "title": "Russian Strikes Take Out Three of Ukraine’s Prized Neptune Cruise Missile Launchers",
+   "src": "Military Watch Magazine",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbl9QaV9ZOXlNZE55U2VQY05jNXAtMHJzY3VQRUNrMjNVbm9LUm1kTXdOc0ZyRThldWUtdVpkcGpLWHFzaFdmaUNvSGRRWjRDQkk2MlFRZlRpWmgtbFVaZm45dk9ISEgweG4tS2I1aUNLLW9wSm9MLVpjb2tfYTFfa1FEUnJhU2pMNDBkZXdGaHBscjhMcGV3?oc=5",
+   "sources": 4,
+   "recent6h": 2,
+   "score": 5.0,
+   "level": "sedang",
+   "first": "2026-11-29T22:33:43Z",
+   "last": "2026-11-30T16:16:14Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "more": [
+    {
+     "t": "Ukraine Hits Russian Military Airfield and the Osa Missile System Supposed to Defend It",
+     "src": "UNITED24 Media",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWFlPWWpEM04wdUhZVnBxNjlTZ0RSU0oyemhlcGgwMF9HZXJjSWZsVUxRWkprR3VUSDREd1FuVU1mdjhSVUZUcU5WQzVmRTl3TkFrTkgtSm5JMDh1WUllUXdhTTI4MGpza3NnN2dlN05mNlViRUExQWFyZkx1M0dQZ1VMT0xqRmFlNGdyVlBQRVBMd1gzUDd6dzRJVzhMY1RZTWhmRVJZT0hJbUhjNE9Rbk5IS2dDTTB2UUI0V0FsNEs1aTFfdXlSWmhDWmExOVU?oc=5",
+     "t_id": "Ukraina Menghantam Lapangan Udara Militer Rusia dan Sistem Rudal Osa Seharusnya Mempertahankannya"
+    },
+    {
+     "t": "Russia Has a Problem: Ukraine's Strike on a Key Chemical Plant Could Hit Its Farms and Factories, Not Just Its Missile Makers",
+     "src": "National Security Journal",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTHpoWGxvS1pKMHUyOC1oOTJhb0N4amlLd1p3bi1xN1hJeENsSnRKQ0cwQ2hMaUtkNnd5X3k5dmFuY3plSjNxSHEzOGJnXzZwdDNXNGJMcnlYdmI4cGlLT2dTTDRlZTRLNG1jSVIxRS1CX0NFOUl6YVl0OExyUDVKUEhzaVBKYTN3bm9tOGNjYl9GUkw2dEsxbnh5MF8wbXZScUN5aVJiX2dTbnljVjJSeWp6YjZQUEJ6X0Vjd1E3c3pDWGN1MjZ3M21EdzFpRWs4WElqYXlweVVPSFEzUm5zSHpqTklXVUI0MTZfX3F0Y3M?oc=5",
+     "t_id": "Rusia Punya Masalah: Serangan Ukraina terhadap Pabrik Kimia Utama Bisa Menghantam Pertanian dan Pabriknya, Bukan Hanya Pembuat Rudalnya"
+    },
+    {
+     "t": "Ukraine raids major chemical plant used in Russian missile production.",
+     "src": "Vietnam.vn",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUTJQRXlaX3dJWnZtb2RBeWwxdnBlelgtckxXZk10dE1MaFI4VzF3cFpVQlRtdnJEc19EdWF3TF9LNWMxTm1WYXhXX2pyYnRHWjE1bk53VkRldFRSdXJRRGtBMzg5RW9SYnMwVVBSZVMwUHJ3UjRJWlE2UE92UndjdUthVEE4STJqRU1fT0JZb2FwRTRlbktz?oc=5",
+     "t_id": "Ukraina menggerebek pabrik kimia besar yang digunakan dalam produksi rudal Rusia."
+    }
+   ]
+  },
+  {
+   "id": "perang-202611291701-cc4b",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
+   "lang": "en",
+   "title": "Iran war live: Houthis send seven-point peace proposal to Saudi Arabia through Oman",
+   "src": "Mathrubhumi English",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTE9yUlJqai1UdGE1ZlpOVmtjQ2lSdTlhQUJobWdGYTZxakNpR1JPaWJMaF9KN25BNWd5b1JqdEZJUTZ2a1BFbEhkQnhVbVJJLWJwOTljakpRN3RqRkdJZGtoMkVKSUtoYkZZWkZGeGJqcGhLSGh3T3ZFLXI5T19jUUV6NjBmM2p0OERpUGNKNW9kbmY0ZlVFWUYwSzByQzVmdEhTcDZibjBVRmFKS3lGVWU2czZBV0txQUHSAboBQVVfeXFMT0xPclJSamotVHRhNWZaTlZrY0NpUnU5YUFCaG1nRmE2cWpDaUdST2liTGhfSjduQTVneW9SanRGSVE2dmtQRWxIZEJ4VW1SSS1icDk5Y2pKUTd0akZHSWRraDJFSklLaGJGWVpGRnhianBoS0hod092RS1yOU9fY1FFejYwZjNqdDhEaVBjSjVvZG5mNGZVRVlGMEswckM1ZnRIU3A2Ym4wVUZhSkt5RlVlNnM2QVdLcUFB?oc=5",
+   "sources": 5,
+   "recent6h": 0,
+   "score": 5.0,
+   "level": "sedang",
+   "first": "2026-11-29T17:01:43Z",
+   "last": "2026-11-30T08:31:40Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "more": [
+    {
+     "t": "Pakistan sends troops to Saudi Arabia as Houthi attacks target airports, oil facilities",
+     "src": "Firstpost",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPc3Y2LUUxeFZhYk9TMDRweHBwa2t0djZja2ZzSG5yZEdna0xzMFUwaW9PbGU4dnRsekdudTZfcURtTjFTWUJtZFRVVmZuME9VM0thZ1RIanJJcjg0cHFqS3lsaEFUWnNJX0QwejZjdjhJMnpwS3lOdGhwLWhpSWEtZWdHVmJfRXRYaXIxaWd0cloyc1czVGgyX0VIbWVnaVRpSXJkV1l1bWZ2elRreXBfTFBTOHVRWC1CWmJOUENKVDVsY2dtZ0RTUW1TTlnSAdIBQVVfeXFMT0FtNU5HWWVleU8wdXJjT2JoU2xidG1MUmJtMkR4WnJ6RThRZnl4RFEzWnMyT0RPT0RfNlh0M2k1MzlZYVVNekJJZzlsS2dsMXZLVXRZd0ZBTnZ0ZVFzTjRIcGdYNmhnRU0zRklQZWc4dG5yWXdfeF9UVVJLZWZxSFp0LXpZZF9PSV9WdmtZRy12OVlFSEZjQV8zMWlwczY1T3ZhbGdILWpES1NLdllGenlGcU83RzhFM0VLdW9FQUQyWnpQNnN3M3VJSjZxMW9wSkZn?oc=5",
+     "t_id": "Pakistan mengirim pasukan ke Arab Saudi ketika serangan Houthi menargetkan bandara dan fasilitas minyak"
+    },
+    {
+     "t": "Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks",
+     "src": "WHEC.com",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeHgydDJTYS1YMmp5MVMtUVljN1hvTzl1Z2gxaUNsa0c5a0xFTTlybHotUVJOV0plWjNvMFFsQlVZa2pzQkVUUW1oT3VNaW54bVJEMkI1OVdaak1GVldBSHhqcm1PU1gybU5kNkI5MWlZVkJqOXR4QkZ3WFZkeWpxQXFSak8yZkR0WEpVSnotOUVDVTJsdHBEMl9yU0E3TzlaNXdCX29lLXJrQkJMX0ZpTTVPZE55S1ZaSm40?oc=5",
+     "t_id": "Pakistan akan mengirim pasukan ke Arab Saudi untuk memperkuat pertahanan setelah serangan Houthi"
+    },
+    {
+     "t": "Pakistan deploys troops in Saudi Arabia, army says",
+     "src": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOGNxQ252bWFuNFNjcVV5cGdjSjluZVdmYkwxcTdCWF9FQURhaVV5blhfZzFxdHV1M0w2SmJJNzVaaHBIcGdRYzRGOG4wQTJjVmFGbkxQYjFxZ0Y3NHZYTG5ETU0yLVVCVGtkNjktSG0wLVRvYktuaklmUGpWWHFHdVhuYUtoYlJTWnZXaGc3ajF2TGRUTW9naG9mYzk4SlJQb1h3YmNzY2lwNmczX3MweTI1bDNJelXSAbwBQVVfeXFMUE5NV3FINlVpUlk4Z2dUSnBocHhUblRtMnBlS1FndVdMNTJiUWgtci1KU3lpbDNhU1hKZGZ5NmQzcW1HaGJkTmpodXdGbk90UkRTbU9nTWlWWE50YUdpdTB6TmdWdlFJa0tUOEE1WFgyYklmWDNOMzJybGwtcU9Jb2xRd2VNMGw0MjdtQmtJRjdjN2F4VG5xZ0JZdGM4ckFsVUFIbVNBV2JKWkN3MkZLQXBVZXFvcU9GQ0xzaHQ?oc=5",
+     "t_id": "Pakistan mengerahkan pasukan di Arab Saudi, kata militer"
+    },
+    {
+     "t": "Pakistan to deploy troops to Saudi Arabia amid escalating Houthi attacks",
+     "src": "World Israel News",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRXlMSFBLMGN2Uzl6YnBWN09nZ0lSQ0wwRGV3ODUwc3Y4Xy1JMnNOVFZ5RnRxVXdpRkJsNnNUZlVSanRRTHpKMjYtM0NQZkktRF9tYnBMOW5IS2M5UmVNMFN5czBZR243UHc4alhwN3NjYzF4Z0ljbUxaY0pSbTA1YmpvVTNzdE5za2hKVktZOElaeWFreFp2UkJqRGJQZ2NWM3RrYWRfRHLSAagBQVVfeXFMT0V5TEhQSzBjdlM5emJwVjdPZ2dJUkNMMERldzg1MHN2OF8tSTJzTlRWeUZ0cVV3aUZCbDZzVGZVUmp0UUx6SjI2LTNDUGZJLURfbWJwTDluSEtjOVJlTTBTeXMwWUduN1B3OGpYcDdzY2MxeGdJY21MWmNKUm0wNWJqb1Uzc3ROc2toSlZLWThJWnlha3hadlJCakRiUGdjVjN0a2FkX0Ry?oc=5",
+     "t_id": "Pakistan akan mengerahkan pasukan ke Arab Saudi di tengah meningkatnya serangan Houthi"
+    }
+   ],
+   "title_id": "Perang Iran langsung: Houthi mengirimkan tujuh poin proposal perdamaian ke Arab Saudi melalui Oman"
   },
   {
    "id": "indonesia-202611300805-100e",
@@ -111,6 +233,87 @@
    ]
   },
   {
+   "id": "perang-202611291740-b14c",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
+   "lang": "en",
+   "title": "Death toll from Myanmar weekend airstrikes rises to 50",
+   "src": "Sharjah24",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2FDYjJERlMxaGRxcEhqVVRrNnl1OHFSY1hYYVdPMl9XQnpUVGVVcjhLQ0toSllHWFFFSmE3VWFhbDdBOEloa0hNTUo5Q0Y0QnpUZXBJa3hMZlZSTmsxQW15djUyalVGR2htZkpKTUM1ZU5YOC1CejVqLTJ1WGxTYzVwWXJYQ0dHa3l2Yjk5ZVFRTFI5dFhUODRmSDNfd2s?oc=5",
+   "sources": 3,
+   "recent6h": 0,
+   "score": 3.0,
+   "level": "sedang",
+   "first": "2026-11-29T17:40:01Z",
+   "last": "2026-11-29T18:57:20Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "more": [
+    {
+     "t": "At least 30 killed in Myanmar airstrikes",
+     "src": "Khmer Times",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRjdCR1lORjZmbXhUM2R1OFlyRmYwa3ZWZzQzLXB4Tkc3d3FvOFRWZVgwRGtSQy14bmNEZUhlTy1jU3pUTTNDb2dyTHZEbFNhUG16VDFOeGlJc0pjbS1kWm4ydzdwbnU0OUFHM01Td1ByVnlacE9vaHVUNUJFd1I5cnZtZnNnQ1U?oc=5",
+     "t_id": "Sedikitnya 30 orang tewas dalam serangan udara Myanmar"
+    },
+    {
+     "t": "Why Myanmar Military Airstrikes Are Escalating After Ground Losses",
+     "src": "ИФЗ РАН",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQlVic3RGWGZoSGlZV3FycjJRazl4RlNYTFdRVGxCcWlJY2JiWmNGMU9xOFRnYlp3WTJjZWNtV0hHVEFrTldjNWc4dHlEQ1NzbjBScldzcXJzZFVWRWI3a1ozTy1Ib2pSNXZqOWM5TGJzUHdBRU5pMjd6amhLTlFFTjFNTQ?oc=5",
+     "t_id": "Mengapa Serangan Udara Militer Myanmar Meningkat Setelah Kerugian Daratan"
+    }
+   ],
+   "title_id": "Korban tewas akibat serangan udara akhir pekan di Myanmar meningkat menjadi 50 orang"
+  },
+  {
+   "id": "perang-202611301035-ab22",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
+   "lang": "en",
+   "title": "Zelensky urges partners to deliver promised missiles, warns of Russia's strike preparations",
+   "src": "Business Upturn",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbXlxXzVRSXM0ZEZpel9FRFdCMHVGT1lyQWZCeTFPNFpCTkFGZXFTTU1mUE85UUQ1T0JoZms5SVBmMzJ5eEg1NVZEOHYweklKeGhRazFnYUJDQXlTVTZ2dXlSaFFlUm55SnpldGlVR3YxR1BNUXg1QWlQVXpyM0ZodThxQ05ZTkRaaDFkaTlIcjZfVk5QMzh6OGIxV2drQ2ZIUnNwaV9abkJHNnhrcWtlTUFwQTNOemZ0WUh6d2VpTjg?oc=5",
+   "sources": 2,
+   "recent6h": 1,
+   "score": 2.5,
+   "level": "kecil",
+   "first": "2026-11-30T10:35:04Z",
+   "last": "2026-11-30T14:19:57Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "more": [
+    {
+     "t": "Togliatti drone strike: Kiev goes after the chemistry behind Russia’s missiles",
+     "src": "Il Politico Web",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNemdsVDRQSk9XekpzMllZblNydzhiS2VqbllLNlJEcWlVT09PRC1UMXpsaDFRanFCV2pXcy1KOWs3bHFzZXhreTBWcUYtOExIbEJ0aWZuNFNfU0p0QWxNTHNfa1VLSS14cEllbzUxdkMzTEdtVWI0MkdfdHl4cTVrSXJBaWFEVnFqcEFFVg?oc=5",
+     "t_id": "Serangan drone Togliatti: Kiev mencari bahan kimia di balik rudal Rusia"
+    }
+   ],
+   "title_id": "Zelensky mendesak mitranya untuk mengirimkan rudal yang dijanjikan, dan memperingatkan persiapan serangan Rusia"
+  },
+  {
+   "id": "kesehatan-202611291705-05be",
+   "cat": "kesehatan",
+   "label": "Wabah & darurat kesehatan",
+   "lang": "en",
+   "title": "Gold rush turns deadly: Record prices fuel disease outbreaks in mining communities, investigation finds",
+   "src": "Livemint",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeFBfWE0zeTEtTmZNOHRKWl9lYW1OOUwxVWNXMV9RVG1EUzdFM1huUHYtSzVwelA3X0dYb1NJbmdrSFlPa0dvcUFVeWYxSGE3b1pqOFc4REtVNTB2MWFsMHZRT2lndTJPSlFIUXlyeXJYaV93blBrMU55MENBQVY2SEgxQWNGbmhRQlZjWkZ1azRXdWtBUGU5dk5BMUxUYjRHMXRUVGx0c2VHS2Z6aEpwelJzbG9yYWhCQ0hSeHNlSmE1a0hiWUtxNzA3b0hOSEN5cF9pSU5tckRyaENFWWJGVG5qSzNMYUVCUFdxTU9B0gHzAUFVX3lxTE1QdTNEcTFfdEhjd0dhc0NMdG1JTTI3SVRJZDhjYkZOYXJaZGdsbDJtc2t3SDRoZThRMEFGM3FZOHZiM0RHdnJsSUhjVThneFlGN1FKdzhOVmxoOFNZcEhNUTM4dzZfRnpISkd1dFlCZHp0OHdoRnVSUFljNVpMN0pmb290NE12WnBhRGFDX1lHbmlfbUZOVGtwdUVVLS1UR2lfWUllaDJDOV9YNW9qSXNhZml6UE9IckpCV1ZvdjM5MkZvcEExYm9TbjFtTlluWG5QQTliRzBPcmktak5FUVE0ZnNDM0doU3YtUDQxdS1jdGRUcw?oc=5",
+   "sources": 2,
+   "recent6h": 1,
+   "score": 2.5,
+   "level": "kecil",
+   "first": "2026-11-29T17:05:00Z",
+   "last": "2026-11-30T14:11:34Z",
+   "assets": "Saham farmasi, maskapai, pasar luas",
+   "more": [
+    {
+     "t": "Gold Price Surge Fuels Deadly Disease Outbreaks",
+     "src": "Demokratis.co.id",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxV3VZdnFrVFVuM29xUlUxQ3NOXzFqRDRFbGR4dGVobW5LcTJQVjVvUlRfNFIwVW5ueks2T3FPUU1YMFdlVURhUFhPS21jcGhjUlBKQ2oyQ1BRS3hnRnl0U2IxY000Zw?oc=5",
+     "t_id": "Lonjakan Harga Emas Memicu Wabah Penyakit Mematikan"
+    }
+   ],
+   "title_id": "Demam emas ternyata mematikan: Rekor harga memicu wabah penyakit di komunitas pertambangan, demikian temuan penyelidikan"
+  },
+  {
    "id": "indonesia-202611291501-0dd5",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
@@ -130,6 +333,29 @@
      "t": "Sosok AKBP Rulian Syauri, Kapolres Malang yang Dicopot Buntut Kerusuhan Malang",
      "src": "AFU.id",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeHd5eElPVHJpSmVvMWt3eVZfV1ozQXBHT2R5eEFoQzFqclI0cWVSZlRNVEZjSWVVUk9YREJ6eDlIem50TXpBQlhGUlRVTE1SaDgxODZ0VjZrUzRtQ3kxenRfZW1lZjZjR05BMGF5TUxPVm5udnhEMHBoY2F3cnMyZlNxODRHaW9EX2tMWUEtZ2V5MjlZMkVVNC02ZnhMRVFiTUR3?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "perang-202611300604-3677",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
+   "lang": "en",
+   "title": "Ukraine-Russia war latest: Polish airport suspends flights as jets scrambled in response to attacks near border",
+   "src": "Yahoo News UK",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ScVNwbDZCUm90UnlWTnpmaVd0ckFxSDNZa2R4aTZqUXRTVU9qMWtJaExDeU5uaHkycm0wR2RaSVNQdzc4c1dkbm5aS1JtZEs4VURLNHhRWnNURmU5Mmh5b0JuMGRlYS1qVEFjSG5nMHowM2tSaWpHYzZBaw?oc=5",
+   "sources": 2,
+   "recent6h": 1,
+   "score": 2.5,
+   "level": "kecil",
+   "first": "2026-11-30T06:04:12Z",
+   "last": "2026-11-30T11:41:15Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "more": [
+    {
+     "t": "Ukraine-Russia war latest: Polish airport suspends flights as jets scrambled in response to attacks near border",
+     "src": "inkl",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdkVUOTRRMkM4czBPMEdwRTZsOEhaNHVnbWNmaF95VW9ZZWhVcFJjTTJHM2VlOUZqdmdFcC1mb2dnVC1TdUljbkwzUFVYbmlmUElDOWpCbkY1aTFOaml6UGFBZEJtNjIxUmdIZXJOMUs2XzRfZXYtZGJyM0cyVm91dkxFeTlaUGhPeXJfek1XNUN4c3k0QmVKV0dYNElRX20zVjBxTmJiSmJ3a2JFMzIxTklLcGJ3ek50QnJVNFVURkY5Y3d0SDhF?oc=5"
     }
    ]
   },
@@ -155,31 +381,6 @@
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc0ZOYW90WG5hYjlySnVWZDZ2cHFORFNJek9ocWIxbkxmY0FhaDZ6UEJjUDZiSUk3Y1dRZGUtbkw2OEp3U3pWWGp1UkxudTVRUzVSVnpqRmVJM2ROWXQ3bDBUZGVzaFFRTEw0MVZqT1RZMmpsQUpHYjR0cl9uSDVTa3Mtd2hia25Sb2dPLXV4cnZEWWIx?oc=5"
     }
    ]
-  },
-  {
-   "id": "kesehatan-202611291319-cc19",
-   "cat": "kesehatan",
-   "label": "Wabah & darurat kesehatan",
-   "lang": "en",
-   "title": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
-   "src": "AP News",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVXFkWjdUY1ZzTW1kcWh6MFFndTBiR0w5WWFWbm9IVFctcVFXQnVJQVB2Tmxaa0RxWjdFVXllMW1HLS1iVG1KbnNmWXBEcm1yeVhYX01zemJIa2xhWGhoN3laQjAxcmxIM1hMUGFoRG1VZ0hVYlVOenM2TmY4dkN4TzZMUUR3RGdSa3FvbzA5REZONnNqYjdtbXRheDRNdV84VlNmYkFkd1ozWjg?oc=5",
-   "sources": 2,
-   "recent6h": 0,
-   "score": 2.0,
-   "level": "kecil",
-   "first": "2026-11-29T13:19:17Z",
-   "last": "2026-11-30T07:50:41Z",
-   "assets": "Saham farmasi, maskapai, pasar luas",
-   "more": [
-    {
-     "t": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
-     "src": "KSAT",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZjR6MEpEeC1LUzFsMXJndUlwMHI3bjhibWhHZFhGVlp1Q3dZeEpKQUhnblZqM3ZPX1FXekpvWl8xVURBLVR3VHY2aG9adGtpeFE3WWJfTTVFa1RxSXg1aUcxYnZOMFVzSFdGSHBPVzAwa09sZmk1ZmVOOVd5WHlCeVdQZFVsb3FSc05vZlZybGswT3hraUtWNzc1a2d0RTFNYktiUkM5VVQzU1U3Y0RYQ2M2UjRtdHpQVXZSQlpn?oc=5",
-     "t_id": "Kematian akibat wabah Ebola di Kongo mencapai 6.000 orang karena petugas kesehatan harus menanggung serangan"
-    }
-   ],
-   "title_id": "Kematian akibat wabah Ebola di Kongo mencapai 6.000 orang karena petugas kesehatan harus menanggung serangan"
   },
   {
    "id": "energi-202611300152-bbe4",
