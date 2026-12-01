@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T19:15:13Z",
+ "updatedAt": "2026-12-01T19:29:53Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -10,9 +10,9 @@
    "title": "UK ambassador’s Kyiv residence damaged amid Russian missile and drone strikes",
    "src": "The Guardian",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tMUTBhX0hKWnFFeGxFWF9PaGpDVUhfWW4wRUY4U21PQnE5eFdBMlQ1bEx0bm8wb1o0UGJBbE1KcjBuMndSZVlOWVRwckZaQlFTVVNIZklLUlZLN09SdHkteF9vQXIwY2NTWGkwNzFQbm9BSHV1S040dENCNGhHUkEyT2hqSWlpQU8zSkdlTl9wc01sNXVqNkctMGlEUFZ3VU5DLXdB?oc=5",
-   "sources": 26,
-   "recent6h": 17,
-   "score": 34.5,
+   "sources": 29,
+   "recent6h": 18,
+   "score": 38.0,
    "level": "besar",
    "first": "2026-11-30T18:07:29Z",
    "last": "2026-12-01T18:17:18Z",
@@ -38,12 +38,50 @@
     },
     {
      "t": "Russian day-time missile strikes on Kyiv kill at least five",
-     "src": "The Hindu",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPXzNQNkFudE5fdmU1ajB3NWpsNWpWcThFalZUWWJzVXhUaFJONHJoUkxWa1VtSlNJNlh0SE1DZW9iZzhQREszX1RpU21GUEFBWjNxNXBLcGd5Q3lKdlNyandoX0tXeEU5aWZwVDQ2SFlWMWM2SkxJRUtmY1hZWEJjLTlheDZMODNDYnV5ZjllNHFRdnJtZWszSmcwVHpMVmRtTUpESHFEYUctMXpQUjlxLXoyR3hJRnZhRWEySF9xaXg?oc=5",
+     "src": "RNZ",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbXdaNmRjNWhMY25NY282aHNZN0Y1aDBDVUlUYXBFczd6VGNxZTR3bEZxdkVWRDFmWHM2NFBCRUtfbjVmVVVFZHhfV216WkcxazJnRmhGRl80N3EtUy1aUjJOLW1wd2dsT2FYaFNheWVXYUJyQnhWNUNmUXFNWWpIeVFFRTVJQUdfb0s2VzVjQTJIb1hXSjBZMGFxMGdadXoxaUE?oc=5",
      "t_id": "Serangan rudal siang hari Rusia di Kyiv menewaskan sedikitnya lima orang"
     }
    ],
    "title_id": "Kediaman Duta Besar Inggris di Kyiv rusak akibat serangan rudal dan drone Rusia"
+  },
+  {
+   "id": "indonesia-202612010509-ab01",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Negosiasi dengan Eisenkot Gagal, Netanyahu Serukan Demo di Israel",
+   "src": "CNN Indonesia",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNG1NYnVqS0xpbUVJQ3NPcmltYXR5MUdQdHlNXzdXYUdfYkxaUDFCOTZQTkRfWnZHWXhkQnF1a0dhcHRSc0Z0MXlqSTNCaXdodnJzeUFfLXRuZGtOWXZNdklQNzFXaURwaTUtSHZ2X2hGREtfQ2tEeVVVUFljc2dDTDVBOVNZREtpZkhzUUctVTUyUUYtbWFoSHBvbXRlelFsbnVvMmNRQm05MnpuVm4wY1hXN0NPYTd0ZUhhcnRpdlFWRkdvMTY0c09Kbk1MTFU?oc=5",
+   "sources": 19,
+   "recent6h": 4,
+   "score": 21.0,
+   "level": "besar",
+   "first": "2026-11-30T23:21:16Z",
+   "last": "2026-12-01T17:41:00Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Demo Mahasiswa Papua Ricuh di Kendari, Polisi dan Warga Terluka",
+     "src": "Lensa Hukum",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5CREtJUVpWTjFGS3lOb0ZDR0ZfUThFaFU5S25GT3FyM056V1pYZm4xMktOVHVObEF5a3RGU1V6eGQ5WE1aZUNtc1B3ZzhrZkdRM2VHcGVCWHQtb0h3eEE?oc=5"
+    },
+    {
+     "t": "Demo Mahasiswa Papua Ricuh di Kendari, Polisi dan Warga Terluka",
+     "src": "bsinews.id",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN0Q5T3B5UkNhb0ptQTNtOVVxX3JjcndDWTdLb0lIYUtlZnhOVm5CRENrV3d1Z1NRSmFCUFljVVVPMVl3TW1kU1NVRGVDek51dkYweHNTMWRPa1Jpd3NqbDFEbTNnYUxSNW9iTlYxTm1yTVVWdV82ZXBVbnNWOWlpUlotNjVPLU1K?oc=5"
+    },
+    {
+     "t": "Demo Mahasiswa Papua Ricuh di Kendari, Polisi dan Warga Terluka",
+     "src": "INFOTODAY.ID",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RNGJQMTktN2N4U19nSGk0dVdNUlRLb1BSSFFOSnRWSl90cUpEM29LQ3BmRzF4bC0xMm5vdC1GZHgzTWlIaE10MGRHRW9QbnJ3OWo0elIzM0gxdWNRNkJ6cW9ieENHMUJXdkY0?oc=5"
+    },
+    {
+     "t": "Pewarta Foto Luka Kena Batu saat Liput Demo Mahasiswa Papua di Monas",
+     "src": "Jawa Pos",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVmI3ZUY5QXBQc1FnRmVRRjY4Sm9fbEFUSDRnOGdrUE5YYkRGcFhuN1VHWXNaOVBmcWxnUDF3VTNSU2lWMmZXczhZTlFsamhRcnVIcU9kV1hyVFlyWlNnVWw2UnlLd09NUGdXUGJoWExtMzRoeWJFenQ0N0NsY1lweTAzRFZjbzYtTUdlb255Y0g1aUJBRW9WS2czbzNMRWo4UjBBMXY1VTB6ZGJYamNXc194b1lUQQ?oc=5"
+    }
+   ]
   },
   {
    "id": "perang-202612010841-6949",
@@ -53,9 +91,9 @@
    "title": "Russia used four ballistic missiles, 36 cruise missiles, and nearly 100 drones in mass strike, Zelenskyy says",
    "src": "The New Voice of Ukraine",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNDE1VnBqOU1oT3pOVUVSNXA3QVFCREVvaG1QQ29VeEpJUFpqcm1laG1IUFhaVEUyNlJ4aGV0NEFIaGx1am5oNjZMQnpVSk1NeWN0TllLSHVrcmRnZEY3c2tZVEZDVnVRelk4NFZmQ0tSbW00Y29iSTY3OUk3QXpfUU5aVUlQcEt0bzhUeEpOaEpMRTFnejNmcnhSUXhWZnluRW1FMlpQVW9fbEs5YjE0d0dHU2FvQ1Y0S3ktVU1hTXTSAbwBQVVfeXFMT0FVXzA2N1V5Z2hFV0w1MW5yV0xUa283VG1PZDFWNURLdVkwcVViQWFPRWlxS2pEQ1E4QS0ydGlHSVpLZWp2d2s2RWxHUjNaT2ZyT19UYUJCMjFTSlJZWmJXN3NYNHlNa0VRN1BMbVhZLVNKUENjOFFEaDE2RUNRRjF0cktTWGlCWkVkbVNHUmY4SVBaM1cwbDlXR1dDSEpGRWk4NDU5YVhGckZBOVAzVE80ZGpvNFFseEQ5Rng?oc=5",
-   "sources": 19,
-   "recent6h": 1,
-   "score": 19.5,
+   "sources": 18,
+   "recent6h": 0,
+   "score": 18.0,
    "level": "besar",
    "first": "2026-12-01T08:41:18Z",
    "last": "2026-12-01T13:25:00Z",
@@ -87,44 +125,6 @@
     }
    ],
    "title_id": "Rusia menggunakan empat rudal balistik, 36 rudal jelajah, dan hampir 100 drone dalam serangan massal, kata Zelenskyy"
-  },
-  {
-   "id": "indonesia-202612010525-bbc3",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
-   "title": "Demo Mahasiswa Papua Ricuh di Kendari, Polisi dan Warga Terluka",
-   "src": "bsinews.id",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN0Q5T3B5UkNhb0ptQTNtOVVxX3JjcndDWTdLb0lIYUtlZnhOVm5CRENrV3d1Z1NRSmFCUFljVVVPMVl3TW1kU1NVRGVDek51dkYweHNTMWRPa1Jpd3NqbDFEbTNnYUxSNW9iTlYxTm1yTVVWdV82ZXBVbnNWOWlpUlotNjVPLU1K?oc=5",
-   "sources": 9,
-   "recent6h": 2,
-   "score": 10.0,
-   "level": "besar",
-   "first": "2026-12-01T05:25:00Z",
-   "last": "2026-12-01T17:41:00Z",
-   "assets": "IHSG, rupiah, SBN",
-   "more": [
-    {
-     "t": "Demo Mahasiswa Papua Ricuh di Kendari, Polisi dan Warga Terluka",
-     "src": "INFOTODAY.ID",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RNGJQMTktN2N4U19nSGk0dVdNUlRLb1BSSFFOSnRWSl90cUpEM29LQ3BmRzF4bC0xMm5vdC1GZHgzTWlIaE10MGRHRW9QbnJ3OWo0elIzM0gxdWNRNkJ6cW9ieENHMUJXdkY0?oc=5"
-    },
-    {
-     "t": "13 Personel Polri dan TNI Terluka Akibat Bentrokan Demo Mahasiswa Papua di Kendari",
-     "src": "telisik.id",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMlBhcFJJVkdWaXh0emU1d1FnbjNkUWROamRNMHBCUmotZ25uWXpCeU9vbWctUm9SZ2V2anB5dFN6N3ZsaHhwWDBrMWljYnF6bnVSX0Njd3BtWHdXOE5UanVfQV83N1ZPWFY5QkZrQnNqSTVuNmFOc1VhXzFzWEhzSmxXS3BaYVB3UmE5Nng0aDMxRU9MNDN6OEdYU0doeUYydEJkZHB5M09TdUdPTHFlcndlSk5tdw?oc=5"
-    },
-    {
-     "t": "Viral Asap Gas Air Mata Saat Demo Mahasiswa Papua Masuk Sekolah, Polda DIY Minta Maaf",
-     "src": "tvOneNews",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYTlBNGtYbnFkSnJ2NS1ZeEtQVFh1MGRRR3J1MXRaNWpfQnU1MWJhQ1VseWVNRndOVzl6RVV4c2Z1N3ZtMm4tdTkwakVJWW1acEdjc25XcnRVSmpTRVNnVGFGS3JacXA4SFlGWkx1LTNfOFBoTGZUUkEzNy0wWEJwYjNZeGtTSHNER2ZYdGNFcmZKa1pDck9UVXpKQ1pNMGsyTUdYR3huSkhzT1lkSHNEMnM3V0pGMjZuWlJMaENuRWpJN3BhWHRXRNIBzgFBVV95cUxOY1k0R2ZYTWwzNmZXX04tVzZHSTlZV1JsTFVnWmZZOVpSdzVxcWxyYWZRUnd0clFoc3BPU21lTVdMV0lPLXIxcXRDaFRoVGRyTHBtOUdmeXQ5RlNHYTNaSkw4ZzZzeVFwU25nZjBXX1ZlZkVZZFIzZW9qTXVrbmRvZ29ScnhFeWtpWDlqYmk5OWJPTzZ6dG1FU2ZpUDFpa2JXMGI2dEhKTjdwbnNNV1RPSmMxUThzcG5HNC1WbUROOXoyV2Q2QW5XM0tva3E4Zw?oc=5"
-    },
-    {
-     "t": "Kapolda Sultra Jenguk Personel Polri dan TNI yang Mendapat Perawatan Medis Usai Demo Anarkis Mahasiswa Papua",
-     "src": "Mediakendari.com",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNHBEQnFvNDlEcG5NVDhReTIxMXBrOG9KT1BIUFNmbmRXLTFkX01pX2hOSE15cG5sRnlTM2lXNm5qQVRVOGVFT3FQUHdVbzg0bDJmWTNrX3g1T0NJN182b0NOTk8wTTlOZG9YSjVJQVk1elUwcVhfTUNiUlBXckV3U2VHd1BqSGJSUm1rZ2RsdGxCSnhwUENkMnBFVlNoRUZNRlcwakJ1b1BpVTRGWk1aQXVVaVV5cGd3LVBiWGgtQ1I5bklrTVpvNWZGUUp3ZC1zN0xDdEI4Z9IB1wFBVV95cUxPNHBEQnFvNDlEcG5NVDhReTIxMXBrOG9KT1BIUFNmbmRXLTFkX01pX2hOSE15cG5sRnlTM2lXNm5qQVRVOGVFT3FQUHdVbzg0bDJmWTNrX3g1T0NJN182b0NOTk8wTTlOZG9YSjVJQVk1elUwcVhfTUNiUlBXckV3U2VHd1BqSGJSUm1rZ2RsdGxCSnhwUENkMnBFVlNoRUZNRlcwakJ1b1BpVTRGWk1aQXVVaVV5cGd3LVBiWGgtQ1I5bklrTVpvNWZGUUp3ZC1zN0xDdEI4Zw?oc=5"
-    }
-   ]
   },
   {
    "id": "politik-202611302042-46a1",
@@ -218,14 +218,14 @@
    "label": "Gangguan penerbangan & transportasi",
    "lang": "en",
    "title": "FAA leader says ground stop caused by bad installation of new router and flaw in a fiber optic line",
-   "src": "The Citizens' Voice",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE92ZzVmMHFvbmFNOGtjWTZFMTlkR3l5MG9mWi1NT1lzQWVuZHV2bnJCTXdvM3hicXhJcFIwN2dRRHFHSXFrZ29ZM1NadXh0TDBzM3Z2YWRkSnJTREhUcFhVWlpKeHdGZFZRS1VQejVkRU9rRE9JdTJSWGNmMk9aQQ?oc=5",
+   "src": "thv11.com",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNbXVKcnByVDFzZ1RZSzhFdDM3TlJaVlhNMWY2Y0RMWGZaVnVjbHhXQW1nZzBXamdUb3F0UVdGbHFfWDF5NldheXNzMzRIanpDd3JzbnQteVJYUHNoaWlPUC1QUFl3UmUxWkM3bXN1OG5Db2NZbXppWXlFMENLR29JODM2eF9EQVN5blVqbkhILTV0Z3I4dWJ5RmRmOElGbm4tM0hZVXY1ZFZxZ0tweXF2NlVndThRdTNZaFNTdHhKMVAwVUNIaUVsc2o2UGtRUkJEcGhoWDhXMUs1SHZVTmVsN3dXbGx4dU9VRWJ1UEFORkJkejB3dW5tRDUtUU9qSm9jR3BwNkIxUG5IMndp?oc=5",
    "sources": 3,
    "recent6h": 1,
    "score": 3.5,
    "level": "sedang",
    "first": "2026-12-01T10:27:12Z",
-   "last": "2026-12-01T17:37:30Z",
+   "last": "2026-12-01T19:08:53Z",
    "assets": "Saham maskapai & pariwisata, minyak",
    "more": [
     {
@@ -292,33 +292,33 @@
    "more": [
     {
      "t": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
-     "src": "STAT",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY0lQdFRsY0xZNG5ub2pHNHRTbVFkaTJLNVNSMU1Tb2NKdi1fTDRwSmdxUmZwRVozNW1HNElmNUNDaGFmTnBESWVjRUh4TVMxR0xZV0hlclJjNXlFSi14UUU1aGJuSmZiUWlTalJhYjR6TFBMUmxqMlM4a2lLdkhaQlNzdVpXQ3ZSVGUzUDdaXzAwNXJfcFE?oc=5",
+     "src": "KJCT",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb25saEQ4aWJnZi1QQzJXcGplQlNGR3JsdlNSeWFjUjRBT3lpMV80U2p3WlZJRE0yMUhWajUwTjBuSWN4OHZlRTNWaVdPaml0WXY0emtLREE2MjZsUE9qZ1dmTEJWQnRPcnduYUpSU0VKNlZNR0ExY1A3WUowTTdqWGIyZ0pSdFRCdWY0cGFydnVfYXZ0YUJYTWJWRllDcDZqd2Jxb0xBMW85Y0FrWjhQbWZkQmNvMmc?oc=5",
      "t_id": "Kematian akibat wabah Ebola di Kongo mencapai 6.000 orang karena petugas kesehatan harus menanggung serangan"
     }
    ],
    "title_id": "Vaksin pertama yang menargetkan virus Ebola langka mulai diuji pada manusia di Kongo setelah wabah tersebut menewaskan lebih dari 6.000 orang"
   },
   {
-   "id": "indonesia-202612010509-ab01",
+   "id": "indonesia-202612010901-ec47",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
    "lang": "id",
-   "title": "Negosiasi dengan Eisenkot Gagal, Netanyahu Serukan Demo di Israel",
-   "src": "CNN Indonesia",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNG1NYnVqS0xpbUVJQ3NPcmltYXR5MUdQdHlNXzdXYUdfYkxaUDFCOTZQTkRfWnZHWXhkQnF1a0dhcHRSc0Z0MXlqSTNCaXdodnJzeUFfLXRuZGtOWXZNdklQNzFXaURwaTUtSHZ2X2hGREtfQ2tEeVVVUFljc2dDTDVBOVNZREtpZkhzUUctVTUyUUYtbWFoSHBvbXRlelFsbnVvMmNRQm05MnpuVm4wY1hXN0NPYTd0ZUhhcnRpdlFWRkdvMTY0c09Kbk1MTFU?oc=5",
+   "title": "Polda DIY Tetapkan Dua Juru Parkir sebagai Tersangka Demo Ricuh",
+   "src": "MediaKompeten",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwdEZxYVVveWFYZzcxQUl3S25pdzU5eEltVTdveDlvdkpPTnhLSGlPQnk3SEw5ZHRLRGNPU29ZUlhxT1NKLUZUM0ZtaUpoNEFEOVd0MnlVTmZ3Z0FZTEhNb0h3cHZlUlh4T0p1VTNkZHVHeWpvdmxR?oc=5",
    "sources": 2,
    "recent6h": 0,
    "score": 2.0,
    "level": "kecil",
-   "first": "2026-11-30T23:21:16Z",
-   "last": "2026-12-01T12:35:00Z",
+   "first": "2026-12-01T09:01:17Z",
+   "last": "2026-12-01T11:45:01Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
     {
-     "t": "Negosiasi Kabinet dengan Eisenkot Buntu, Netanyahu Serukan Demo Besar-besaran di Israel",
-     "src": "Inilah.com",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORWVIamN5VjI1VE5BNUdUd2swQi1yMkZvTmVhQlVHd2pKem1VaW1vdm51TEpqTVEyLXJSQ2p4R25DcXJkZl9vcTAzcHpNVWZtUnZEMkFTS3B5TzdXeUV2ejVYOF94R3dHSEhibEM1V2NKTXVJd2VHVnRIM19qaFJGUjd1TmdSdlFwVGlRaXhlYWU3VzNIdzFoSmYweW9GRi11OHpBdVphZ09rZHVDaHc?oc=5"
+     "t": "Polda DIY Pertimbangkan Mahasiswa Tersangka Demo Jadi Tahanan Kota",
+     "src": "Espos Indonesia",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTTVIY2FpQkRpZDR6VE1faG1SRTBnZUVVTG5zTFBLNDNORnV3R0xFTUR1RjJxQTZId3hQUXV5S1NhOVhtanp3ZU1IOEhFR3FqZXkyR0dNYnRhamV0NWxoX2lUMEhjeVY0S2FMTGFjOWVVQUg2UGJSbmJwOVFNdmF6a1lzZWR4M0ZOMkhjOHNUOWo3NDZUVTZQVzVqem1HZmxockhJTFpPUdIBpwFBVV95cUxNTTVIY2FpQkRpZDR6VE1faG1SRTBnZUVVTG5zTFBLNDNORnV3R0xFTUR1RjJxQTZId3hQUXV5S1NhOVhtanp3ZU1IOEhFR3FqZXkyR0dNYnRhamV0NWxoX2lUMEhjeVY0S2FMTGFjOWVVQUg2UGJSbmJwOVFNdmF6a1lzZWR4M0ZOMkhjOHNUOWo3NDZUVTZQVzVqem1HZmxockhJTFpPUQ?oc=5"
     }
    ]
   },
@@ -365,6 +365,52 @@
      "t": "Bak Medan Perang! Potret Chaos 'Negeri Vampir' Minta Pemerintah Mundur",
      "src": "Head Topics",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTzRod2VHZXFUcUFiZWRKLXhyVTllU1pBUHlwLXMtT3c2OTBOb2FsQWY4ZjIyVl9GdlNCWnU2UHNQN281NF9qYnFEN2hucmlfMEZUSGdZLXZ6MGF2OWZvcUtaWG9YUkFwV01teXFhdVNHQjROeGlPejFuSUdLd1dlMnJodWVRS2hNWDJvRkFZY1J6QVk?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "indonesia-202612010250-ed15",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Setahun Pascabanjir di Aceh, Abdul Azis Desak Percepatan Pemulihan Penyintas",
+   "src": "Head Topics",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYUZ5Zm9IUnZtcENiZDhlV3Vfdkhnbmw2UGxEYmw4dnJtY0p2UFlRUFN3Sk1GVUt1QWZLZnpwVDZOenVYX3ZkLXZERHQyTXdiTzZHcEszZnhGS1ZxMXlVU2E0ekFJbnVzS3hDdXpBUXUwSS1YdUdmMXNRYzktcjVJWDNaSXdhR1VRTzIzZUtrVVFnMmZYcW5hYTRKUQ?oc=5",
+   "sources": 2,
+   "recent6h": 0,
+   "score": 2.0,
+   "level": "kecil",
+   "first": "2026-12-01T02:50:09Z",
+   "last": "2026-12-01T02:55:00Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Setahun Pascabanjir di Aceh, Abdul Azis Desak Percepatan Pemulihan Penyintas",
+     "src": "JPNN.com",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQjRFUlRiOFNVMlMyWU8xVURDZEdWVVVsRDZnUWtVSGFsQm1ocGhLT0hJMFFnMjdGeDVqTEVhQ2I0ZjA3cm1jWEpTYlk3WGF1d3JIWkRtUVdmclFwQlZ5RXdtNVlzTUpnSFU4QmVCbkNfaTkxMmROUkhPYTRWeEZHUndKYjNNbFRFZjlIMFA4XzVMTURXT3pyQlhxNDhnVTdwQWhyY0pB0gGmAUFVX3lxTE1CNEVSVGI4U1UyUzJZTzFVRENkR1ZVVWxENmdRa1VIYWxCbWhwaEtPSEkwUWcyN0Z4NWpMRWFDYjRmMDdybWNYSlNiWTdYYXV3ckhaRG1RV2ZyUXBCVnlFd201WXNNSmdIVThCZUJuQ19pOTEyZE5SSE9hNFZ4RkdSd0piM01sVEVmOUgwUDhfNUxNRFdPenJCWHE0OGdVN3BBaHJjSkE?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "indonesia-202611302300-1d85",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Pemuda Pancasila Pemalang Demo di Depan Pendopo: Sorot Dana Rp4 M dan Proyek Bankeudes - radartegal.disway.id",
+   "src": "Radartegal.com",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSXpORU42eGJNanpfNXRIVS1UMi1sbEtBMG5hYUEtTW1DMXNRRWduNzF0TE43YUNlYjdnUDQ4RTZ0NzNmMHdmeUthV1c2c2xOTjZOQXh6V0FPeWdtVFkzTGhKT1ZXSmhVcFpZdERDZVF0aXBJU0VoOGpHR1I5RVhQYWNsNmFqNW9ISHVERy1IbVBYMWNzeG1lSVJIeUpZaHE0ekM2MWhId1VaRG5tcVZMUDBBZERaZnlVVnVZR1BieEF5RGfSAcMBQVVfeXFMTUl6TkVONnhiTWp6XzV0SFUtVDItbGxLQTBuYWFBLU1tQzFzUUVnbjcxdExON2FDZWI3Z1A0OEU2dDczZjB3ZnlLYVdXNnNsTk42TkF4eldBT3lnbVRZM0xoSk9WV0poVXBaWXREQ2VRdGlwSVNFaDhqR0dSOUVYUGFjbDZhajVvSEh1REctSG1QWDFjc3htZUlSSHlKWWhxNHpDNjFoSHdVWkRubXFWTFAwQWREWmZ5VVZ1WUdQYnhBeURn?oc=5",
+   "sources": 2,
+   "recent6h": 0,
+   "score": 2.0,
+   "level": "kecil",
+   "first": "2026-11-30T23:00:00Z",
+   "last": "2026-12-01T00:00:00Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Demo Pemuda Pancasila Pemalang: Soroti Tata Kelola Proyek dan Anggaran Daerah",
+     "src": "Radar CBS",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQU3VZUzk3QVpLcWUwcmVPaDJXbWk2U3Flb0ZteFA2djJQbjg2Uld4RFpMT3ktMlpUeEM1VlBuY0dHalctWjJqYXljTE9YS05UbG94MGNiMGdQWEMydUJwVlgxU1VvNUszYWk3Q3NWWGZYeUVtN2Fhc2ZOb3M3RnJjSEJDaXhmbXgxTmZRSFRtRlJaS211WVpyNHhybUNEMUNfLXF1akt3ZU5iVFRGTnB3?oc=5"
     }
    ]
   }
