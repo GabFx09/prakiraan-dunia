@@ -1,7 +1,50 @@
 {
- "updatedAt": "2026-12-01T13:22:24Z",
+ "updatedAt": "2026-12-01T13:37:10Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
+  {
+   "id": "perang-202612010904-b414",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
+   "lang": "en",
+   "title": "Five killed as Russia launches daytime missile attack on Kyiv",
+   "src": "The Citizen",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbUJVazcyMTFpZXlYclJCa1NBOGNxQWFWTVdBd2x6SnI3VG1hUXZITnp4UWh3YlE3emNaanZIQTZPakd1d19SZGt1djJYOEU1NGY2YUdxTFJlcXF6S0tuaU4yQVNlcGZ3REFOSE9FbG9iZkw4VzVEZWRQV2t2MmVnYl9xdFN6NGFDeWw3YVBjOVAzenNiRWhyQVBTaGhTZ1hUcUU5TGdkcw?oc=5",
+   "sources": 23,
+   "recent6h": 23,
+   "score": 34.5,
+   "level": "besar",
+   "first": "2026-12-01T09:04:00Z",
+   "last": "2026-12-01T13:25:49Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "more": [
+    {
+     "t": "Russia attacks Ukraine with 40 missiles shortly after US delegation leaves - Zelenskyy",
+     "src": "RBC-Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVXBWLW5hZEN4bnU1SlF1bmNRN2JJWXJ0QXVOQXBpb01Ra1p3YjRLR1A4SHR2d2pwWEJwaUJWdDM4cGFfU0UtUi1JcVhEWmx5Ukt4UGZDdFA4bHpDY1dyQU5CNlRTWEt4eGIwZlRSdmlScWlnbnZZQ2ROeFRGaDZhMGZ2SlhNNDhzRUtOZWFRR3BrdjR0QThGS1ZpYw?oc=5",
+     "t_id": "Rusia menyerang Ukraina dengan 40 rudal tak lama setelah delegasi AS pergi - Zelenskyy"
+    },
+    {
+     "t": "Five killed as Russia launches daytime ballistic missile attack on Kyiv",
+     "src": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWXhKSFc3TkJtcUNKbEFEMFhjdmJwR3Y0U3ZJWElqb3JlcURVWWtYekZWdmo5TkQ4eExDaUVuNlBocGVEZVJtQzFrVUM0M2R5WFVJeWFCR2NBc3oyOTZabGMzR0c1ckZiZkV5RUJtWUNvTS1yVVctcU90Y0dOQU5sX1pCUmctbHlLVWlIOU5pcVZpNFBwejdpdndURS1yWlJ5?oc=5",
+     "t_id": "Lima orang tewas saat Rusia melancarkan serangan rudal balistik siang hari ke Kyiv"
+    },
+    {
+     "t": "In Kyiv, dozens injured and fatalities after Russia's missile and drone attack",
+     "src": "LIGA.net",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYkZlaXIxa2VDLUFZcDBtOFVhNXlaekhBdWRGZ0UwSFhveDhtYjRDTkdabUpqVmMxQ1VpT1ptNU1oVHBXcGdvdC1xRHJaR2xad1d2QmlRa056bWtvQjgzV09Cb2hzTFhsY3pBRkxob1JObjVrdnVHMVpaWHNhM2pHLUhPUHMwTDUtVXBmbDN3TkRTOU5QWmVJRjdoaHZ5U1FCWE5GQV9OSHNVRmxIVnI2NkJRTm82eXBtYTM4ZVVmeFdXRDl0MFcxMVBfOERzSGZOR3J1cWFsSUxmempram9EMEFn?oc=5",
+     "t_id": "Di Kyiv, puluhan orang terluka dan tewas setelah serangan rudal dan drone Rusia"
+    },
+    {
+     "t": "Russia attacked the Cherkasy region with missiles and drones; reports on the aftermath have emerged",
+     "src": "UA.NEWS",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbjUyMzF4R1o5Skx6bWJLbDhRZGRDREE4VEtWdy1Zb19RSVEyQVcycGphQzRocXpHRklqQlBYNmZadU42Uy0tSnpVSVJuY0hqdDFmV2drOWtUbC12U2dLSW84WDRncmNpV0JRWGV3YjMwYzJaSnBpQm1zR1JXRGVVWF9xeGM5dlo1bTEtcW1jaWxHTmdob2hwZUFlOTgtcUpIbGZ2VHRZRTBjUQ?oc=5",
+     "t_id": "Rusia menyerang wilayah Cherkasy dengan rudal dan drone; laporan mengenai dampaknya telah muncul"
+    }
+   ],
+   "title_id": "Lima orang tewas saat Rusia melancarkan serangan rudal siang hari ke Kyiv"
+  },
   {
    "id": "perang-202612010512-ceae",
    "cat": "perang",
@@ -10,14 +53,26 @@
    "title": "Russian missile and drone strikes kill four in Kyiv",
    "src": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMWRJNEpUUG0wbU9mRGJnblFIR0dMQnNCWW1ycS1WcGVab1BWVmRxNDFVNDc0NjVnaVgtUF9jcXNSYXllclhKYkJ4SHV2UGdpTFhOZVpZM3oxdlF0YWVtcEM4b0IzU0Q1ZGdTQW5JYmhVU2RqUGd5M0RWVWVtbHNIWXBIOHlJNDdLTXR5WHJBYVBOSzN1RGZlUGV4TVdia0trSFpLek9PYncxalloUEE?oc=5",
-   "sources": 21,
-   "recent6h": 20,
-   "score": 31.0,
+   "sources": 18,
+   "recent6h": 17,
+   "score": 26.5,
    "level": "besar",
    "first": "2026-11-30T18:07:29Z",
-   "last": "2026-12-01T13:11:37Z",
+   "last": "2026-12-01T13:30:39Z",
    "assets": "Minyak, emas, dolar AS, saham pertahanan",
    "more": [
+    {
+     "t": "Russian Drone and Missile Strikes Kill 4 in Kyiv",
+     "src": "The Moscow Times",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRkw3dmRyeFVuOXlTbnU4VmJ4OWFzUWU3NWhxSmRON1o5RlVMZjNIVnBtU2lYcWg2UGZDbXlxbWJ0ZFRtNmdWeGNzVTlsWWU3OFVXN1c1MUpHbl82ZExITHVRTzJTOWdUS1oxS3JucTdVWmc3bHo1WTU4cG5yYk9lLXJTR1hLbV94X2dCb251UURsMzdsRWlsRGQyb2lFS28?oc=5",
+     "t_id": "Serangan Drone dan Rudal Rusia Tewaskan 4 Orang di Kyiv"
+    },
+    {
+     "t": "Russia used four ballistic missiles, 36 cruise missiles, and nearly 100 drones in mass strike, Zelenskyy says",
+     "src": "The New Voice of Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNDE1VnBqOU1oT3pOVUVSNXA3QVFCREVvaG1QQ29VeEpJUFpqcm1laG1IUFhaVEUyNlJ4aGV0NEFIaGx1am5oNjZMQnpVSk1NeWN0TllLSHVrcmRnZEY3c2tZVEZDVnVRelk4NFZmQ0tSbW00Y29iSTY3OUk3QXpfUU5aVUlQcEt0bzhUeEpOaEpMRTFnejNmcnhSUXhWZnluRW1FMlpQVW9fbEs5YjE0d0dHU2FvQ1Y0S3ktVU1hTXTSAbwBQVVfeXFMT0FVXzA2N1V5Z2hFV0w1MW5yV0xUa283VG1PZDFWNURLdVkwcVViQWFPRWlxS2pEQ1E4QS0ydGlHSVpLZWp2d2s2RWxHUjNaT2ZyT19UYUJCMjFTSlJZWmJXN3NYNHlNa0VRN1BMbVhZLVNKUENjOFFEaDE2RUNRRjF0cktTWGlCWkVkbVNHUmY4SVBaM1cwbDlXR1dDSEpGRWk4NDU5YVhGckZBOVAzVE80ZGpvNFFseEQ5Rng?oc=5",
+     "t_id": "Rusia menggunakan empat rudal balistik, 36 rudal jelajah, dan hampir 100 drone dalam serangan massal, kata Zelenskyy"
+    },
     {
      "t": "6 Killed, Dozens Injured as Russia Launches 40 Missiles, Nearly 100 Drone Attacks at Ukraine",
      "src": "Republic World",
@@ -29,18 +84,6 @@
      "src": "Kyiv Post",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1XYjRMcm5JRm5Sa216cXhlY0pPampvMGJkUi00a18xR3FBOE1Cc0ljVWRPcXRSbmU4ai1oWUtkSm1ra0hUSDFjaDhqMA?oc=5",
      "t_id": "Kyiv Membuka Kembali Semua Jembatan Setelah 3 Jam Dimatikan karena Ancaman Rudal Rusia Picu Kewaspadaan Seluruh Kota"
-    },
-    {
-     "t": "Russian missile attacks kill 5 in Ukraine, leading to early morning panic in Kyiv",
-     "src": "CBC",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVW9KU2Y3UkszRDFQTWNPODVlQTdZOGZjbWZITjU2bUY5S0MwLXp6WmFQNEVkV2FTWGcyZEJSby1TV2VpZTg2eFc2Z1ZEZ1VjYWlORU92QjVMY2YtQWtEdXFxQWNpaUxBT21XQ3ZkcnZ2MVdjNHZMWWsxMVRrRUdBaTgtZ00?oc=5",
-     "t_id": "Serangan rudal Rusia menewaskan 5 orang di Ukraina, menyebabkan kepanikan dini hari di Kyiv"
-    },
-    {
-     "t": "Russia Missile Attack Kills Five in Kyiv",
-     "src": "Ratopati",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR3NtTkk4cDdkOU5tZ0lkYXNBNGN2XzU1cGNNYm93M25ka0g3T2M2bkEySm5zVW4wNm5lOUtHczBSNlNYZ1ZyYWx0cDROMGhBS2VUcThBcmhyc1JJZXJ2aVV6YTBJY0J3dVAzai1veGNBOWNBUk9lME93aVVZZ2U4eGxVOHZpX1Zh?oc=5",
-     "t_id": "Serangan Rudal Rusia Tewaskan Lima Orang di Kyiv"
     }
    ],
    "title_id": "Serangan rudal dan drone Rusia menewaskan empat orang di Kyiv"
@@ -53,9 +96,9 @@
    "title": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election loss – video",
    "src": "The Guardian",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNS0pRZjljQkZSR2NLVk9HVmtXVm5MbGl4UFRvZmh1ckp5RTRiOGZlUHFVTk1scWNTbWo0NHN4SzROYnZKVXJTZlJVTXBWdktvR1ZOdDZLVGZlYXVuNDdqZW9NQjVLTGlMd0I5NzVlNkt2d2xnUk9PaGcybF9SWDZQQkdQMERZRVBmLXI1Q21fMXB1MS1SNi1oVFQ4OW9UWFd6SkFXSTRkSWE4R2k0dDZOS1J0a0t5MDlSS2tsRUZPcmZVQ01nY0oxZ3R4am5RTFA3?oc=5",
-   "sources": 13,
+   "sources": 16,
    "recent6h": 3,
-   "score": 14.5,
+   "score": 17.5,
    "level": "besar",
    "first": "2026-11-30T07:54:14Z",
    "last": "2026-12-01T12:02:52Z",
@@ -89,47 +132,80 @@
    "title_id": "Pedro Sánchez mengundurkan diri sebagai pemimpin partai Sosialis Spanyol setelah kalah dalam pemilu – video"
   },
   {
-   "id": "perang-202612010921-c148",
+   "id": "perang-202611301606-6387",
    "cat": "perang",
    "label": "Perang & serangan militer",
    "lang": "en",
-   "title": "Russia attacks Ukraine with 40 missiles shortly after US delegation leaves - Zelenskyy",
-   "src": "RBC-Ukraine",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVXBWLW5hZEN4bnU1SlF1bmNRN2JJWXJ0QXVOQXBpb01Ra1p3YjRLR1A4SHR2d2pwWEJwaUJWdDM4cGFfU0UtUi1JcVhEWmx5Ukt4UGZDdFA4bHpDY1dyQU5CNlRTWEt4eGIwZlRSdmlScWlnbnZZQ2ROeFRGaDZhMGZ2SlhNNDhzRUtOZWFRR3BrdjR0QThGS1ZpYw?oc=5",
-   "sources": 8,
-   "recent6h": 8,
-   "score": 12.0,
-   "level": "besar",
-   "first": "2026-12-01T09:21:27Z",
-   "last": "2026-12-01T12:27:45Z",
+   "title": "Houthi missile kills 60 Yemeni troops on Saudi soil as attacks on kingdom grow",
+   "src": "The Jerusalem Post",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkbDdJUUJmY1U5VTFDWjFpRzVtOWdPWXZPZVhKcnRCN2xHU0RGRUxYdDZsZVp1VVoyUnBFMmVTVzcwWUp0MnpET29hWXdYWXR4cjBMTUlZbWJkSXRp?oc=5",
+   "sources": 5,
+   "recent6h": 5,
+   "score": 7.5,
+   "level": "sedang",
+   "first": "2026-11-30T16:06:55Z",
+   "last": "2026-12-01T12:21:41Z",
    "assets": "Minyak, emas, dolar AS, saham pertahanan",
    "more": [
     {
-     "t": "Russia fires drones at Ukraine as Zelenskyy warns of a possible ballistic missile attack",
-     "src": "ABC News - Breaking News, Latest News and Videos",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOTJESnBiUGNsQjdYOFE5VXJTMGNqZWN5aHJyb3NReTdQZmItTGlycVpKTHNId2prTFYxZUhiVVdYWFlSdFJCSVk1OG5nWVlLemxWUm94SUV6S1VvZi02N1NPWEkzY0ljZko0RkFWbHVXaWJGZ0xQNklmNU9rcFcyZEtaQ1UwaXJ5TXlETl9BN1g0YUVKNUlsV1p0WVY4MVJGc1c1N1NiUExTd29VNDhNandlaTRLQdIBuwFBVV95cUxQNVRMRl92N1dGY2d2SXJJUkswZk9vZXVoaWdsRnFYNVp4d2NGS3hwRGh0eGJvdjVTenhmUm40UEpBcUlmVGNLUTRueTlzdzJqbXRMSk5tUkZfdTN2QXpMdXQ2S3dYYkd6YjlGWWxtOEFfTk9zWk5QbHo5T0ZDcGpJUFpLWXI3QUNYUzl6cjRnNGw2QU9kMEJWQndIWEM4ZmZiTXB4MXZJdHJzWjdzSFZUQ0tCQ3pWcndGeDQw?oc=5",
-     "t_id": "Rusia menembakkan drone ke Ukraina saat Zelensky memperingatkan kemungkinan serangan rudal balistik"
+     "t": "Yemeni Soldiers Killed in Houthi Missile Attack on Saudi Border",
+     "src": "Ratopati",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcEJ6LUcta3NKVUxxX2NUNlhBQ3pXRGx1dmlGSWlFNzlJbl9HdnpPaGZhT3ppUUY1V2pzOVlfeHZDNFI0ZkJmcFNFSE4xWEF6aENuNWZOV01aNHppYUwwRzZPVmVCaDY3SW5YdkJRZkZDLVZOUmwzWWFrcGw3SElPXzdvZWNFS1RUWkRsMXRzN0hTMmRBNEs4OFU5YWY3M3dzZXRjLWxB?oc=5",
+     "t_id": "Tentara Yaman Tewas dalam Serangan Rudal Houthi di Perbatasan Saudi"
     },
     {
-     "t": "Russia fires drones at Ukraine as Zelenskyy warns of a possible ballistic missile attack",
-     "src": "Traverse City Record-Eagle",
-     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPR1NrYnhPYWFzQlphOXIxVGd0TDNmT3BXc0hraHlwMEViNW9kdUZxTnFyRlk2SkxKSFRyNnEwZF84Qll4RzAtd0RsUnh6djVnc0E3SlFiS19PRkdwV2wxMmNVaW5hd0hnakh5NTA2aXI2UDJRSDh6amZjRkhfejhSRzBqeHFSNF9SRHllWVlna2o0UUw5M25CdlFzNnh1YjlUczhvNDZkbUNSUWJQamJYcXBhd0RkSVFWZzFrbXpHYW1jWGFhSUQ2SzE0SktxTVFkbzM1bFZwY09nWGNHX0V5MDFnWnRPSlNUeExNU2I0ZXhXVWU3cGYzWnlXVjBRTFdPUElsZjdMeEtOOTF4cF9fVWN3?oc=5",
-     "t_id": "Rusia menembakkan drone ke Ukraina saat Zelensky memperingatkan kemungkinan serangan rudal balistik"
+     "t": "Houthi attack kills 60 Yemeni soldiers, injures over 150: Three missiles fired at military base near Saudi ...",
+     "src": "Bhaskar English",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRW1Oc3NSVlV0ejVrUVNwbXFrZ3E5dHdXTll4cG1FYWZhXzRyX1d1ZVFOdTNqSC1yNWtXU3JhQUJROExPbnRXVTl2OXVzd2lQM0VzU3BiLWd5c3Z1V0wtTWQ1Vjh4VndfWk11TXctc29hdTBfN2dEX09jMHAyOThhRDVvZ2JpNzJKUDI5UmdKUURpQXZmUjRKd2U0cFRGNFNVem41bGc1RVhrSUpPR01BZXJxY0Y0ME8yZWfSAb8BQVVfeXFMTkMzcEtfS2VUNU1Qd2hlU1hSU21YbkkzWkZsSTJiR0w1OGI5dUZsalRXaTdtV2xybWxqYTZyRVhEcE91LVVPR3Z2a3Ffc3lpeXdBQ25tREFqZkIzbmdueTBlbXdSRHhIaU1oWjFpdW5QcUV0UTVBTTVpWWMySXpXM3JOU29sQzhOZzktU3g4VzhzUS1JamZER3pSN0w0Q0sxQ244c1Vxd19MX2JqcUlYSEFoNHIzcWN5UEtDcV80OTg?oc=5",
+     "t_id": "Serangan Houthi membunuh 60 tentara Yaman, melukai lebih dari 150 orang: Tiga rudal ditembakkan ke pangkalan militer dekat Saudi ..."
     },
     {
-     "t": "Russia fires drones at Ukraine as Zelenskyy warns of a possible ballistic missile attack",
-     "src": "WV News",
-     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNcUVIb1pnY3Z5VzZVdkZQakR1V0FUd0hzakFURnhJMlVHUlNPT2NmMkNTTzNpRFkxLV9DZV84MUR2YVd2X2g2N3ZETV81Zm1qLUtHay1uTDJRN0M2dXNTWjFWTDNoQThmU1F5Mm9kTVZvbnZ5QTNESDBzN2YzS3VGaGxrME1FM0Z4ZzZtOXZmcHpNTzJYOEFKc2JuNFVPVHVGeE5PSXBUNDRBUjJaVndKelAyTXlUTFM0eVVROGZNZUJONzJFTS02YWNzY05YR2ZoNHNNMWlPNUNvTmpJUmdNcEE1c0RlemFVcjFSUHNoZGxoMEQtRnp4bXg3QkRhX0JpeHplUjVtTQ?oc=5",
-     "t_id": "Rusia menembakkan drone ke Ukraina saat Zelensky memperingatkan kemungkinan serangan rudal balistik"
+     "t": "Houthi Missile Attack Kills 60 Yemeni Soldiers, Wounds Over 150",
+     "src": "The Asian Age",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOHBNdE9hSjQzZkdnS2ttVjZpMDIxT0pFcS16VWNudlBydFlzUl9Qb0hWYmFQcVNFOVI1dFJuZnNVeFh6czlWc0NBc3ZpX2h3aE1COTZTSWwtdTBiZExQaDIwWE5maV9pZXJSQzJ4UFR0Y0ZuU01NbUtxWHRBVUpCTUVVVk56T0VrcnVzMzZvYnRnTVd1M0dwckkyXy16b09IdkRodk1FMEt0MWRfUGFfb0h6MUFKVzZH0gG4AUFVX3lxTE84cE10T2FKNDNmR2dLa21WNmkwMjFPSkVxLXpVY252UHJ0WXNSX1BvSFZiYVBxU0U5UjV0Um5mc1V4WHpzOVZzQ0FzdmlfaHdoTUI5NlNJbC11MGJkTFBoMjBYTmZpX2llclJDMnhQVHRjRm5TTU1tS3FYdEFVSkJNRVVWTnpPRWtydXMzNm9idGdNV3UzR3BySTJfLXpvT0h2RGh2TUUwS3QxZF9QYV9vSHoxQUpXNkc?oc=5",
+     "t_id": "Serangan Rudal Houthi Tewaskan 60 Tentara Yaman, Lebih dari 150 Luka-luka"
     },
     {
-     "t": "Russia fires drones at Ukraine as Zelenskyy warns of a possible ballistic missile attack",
-     "src": "The Batesville Daily Guard",
-     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOUlpiWjBlMW5VbG04d0xSRkVmSW00MGRvQWI3OEF5d2hSTnBpeVpuLS15M1VrejZvemg5RHdVX3VGOFJsMGpBUlBDMGNYV2tuOVRSeG1ldU4xRm8ySG9oa3dFNWZfZl90aXVLdzB1S21uVnVoMjZnX3FLX3BCUFplVmpIVVZxcDhLdEpPZzMxU1NzVjN0elExeHRRd1lYMDhjZWtJU3RZVUpRTjNkSGRCeDZ5V1J2T3h2cmgwbS1nX3kzTnpZTUxjRlRoWnpMbTNCemdPdElyZkhHMXRIaXpHU1VKeTJxd01TQ1RMS1ppSnp0R3pFdmdYMFFVTFpkTXJhNVVBbjBWVGQ?oc=5",
-     "t_id": "Rusia menembakkan drone ke Ukraina saat Zelensky memperingatkan kemungkinan serangan rudal balistik"
+     "t": "Houthi Missile Attack Kills 60 Yemeni Soldiers, Wounds Over 150",
+     "src": "Deccan Chronicle",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT2p2NmFGbVdzX3J6NFNieHhKdm9MQlcyUU4xMnNiV20tRHk5cndRZW01U09hQzZXbkFXMGM0UDN3bnNrc0NQeXAwVjZXTzAzaE1LNFlzaDlxVVZVcEo2aWU0dWJUN3RBQnIxY29RWDV2VFJDVGpZV3lPTEVMYmlRN2tNb3ZZc21HNXYwWFpYYXA3eHdGcm1QVU51S1ZZTzlrOVlfZm5hUHhaOW1IaE5BRmZkRGxONmpFejFzQ9IBwgFBVV95cUxPQ3owQXhzN2JQYnMtV0xlcHhYM0dQZ1ZxZ1RmWGJqbm44LTVWdWdSRDBRbHVIbWlWOVExRVYteU16Z2trNmloV2ViNE9rLXFxRXloamthcWJlT3JiSGtoVWJUalQ3MU5aeEp4X3lxNTFCRXBmblNnZHl4M05XM29GRFo3bU5hYkRnWTU3WE4yRzB2bEZ4R000ZjZ5dTl5OWQxeVpHYjM5WWZfZDZmMU5xNkk4cjZNenYzN2xHQllCU0tnZw?oc=5",
+     "t_id": "Serangan Rudal Houthi Tewaskan 60 Tentara Yaman, Lebih dari 150 Luka-luka"
     }
    ],
-   "title_id": "Rusia menyerang Ukraina dengan 40 rudal tak lama setelah delegasi AS pergi - Zelenskyy"
+   "title_id": "Rudal Houthi membunuh 60 tentara Yaman di tanah Saudi saat serangan terhadap kerajaan meningkat"
+  },
+  {
+   "id": "indonesia-202612010901-0cf7",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Demo Ricuh di Yogyakarta, Sekolah Terdampak Gas Air Mata",
+   "src": "Kompas.id",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMzVvZ1BoY2JUNmZlM2dtbEQtV0pBNm9zdjgzd214ZHM4dk5PSGNENHpjejBOYjlVTlBrMld5cmdTMU00ZHA3LVZWRExxNGpYNWV5ZGNFV20xbFpJM2xYeGI2SjlUWVpPM2JmdkdVN29FOTZXVnRBNWhNRE5NandCWDBNZkV4QzV4WXpVdWhR?oc=5",
+   "sources": 4,
+   "recent6h": 4,
+   "score": 6.0,
+   "level": "sedang",
+   "first": "2026-12-01T09:01:17Z",
+   "last": "2026-12-01T13:10:25Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Viral Asap Gas Air Mata Saat Demo Mahasiswa Papua Masuk Sekolah, Polda DIY Minta Maaf",
+     "src": "tvOneNews",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYTlBNGtYbnFkSnJ2NS1ZeEtQVFh1MGRRR3J1MXRaNWpfQnU1MWJhQ1VseWVNRndOVzl6RVV4c2Z1N3ZtMm4tdTkwakVJWW1acEdjc25XcnRVSmpTRVNnVGFGS3JacXA4SFlGWkx1LTNfOFBoTGZUUkEzNy0wWEJwYjNZeGtTSHNER2ZYdGNFcmZKa1pDck9UVXpKQ1pNMGsyTUdYR3huSkhzT1lkSHNEMnM3V0pGMjZuWlJMaENuRWpJN3BhWHRXRNIBzgFBVV95cUxOY1k0R2ZYTWwzNmZXX04tVzZHSTlZV1JsTFVnWmZZOVpSdzVxcWxyYWZRUnd0clFoc3BPU21lTVdMV0lPLXIxcXRDaFRoVGRyTHBtOUdmeXQ5RlNHYTNaSkw4ZzZzeVFwU25nZjBXX1ZlZkVZZFIzZW9qTXVrbmRvZ29ScnhFeWtpWDlqYmk5OWJPTzZ6dG1FU2ZpUDFpa2JXMGI2dEhKTjdwbnNNV1RPSmMxUThzcG5HNC1WbUROOXoyV2Q2QW5XM0tva3E4Zw?oc=5"
+    },
+    {
+     "t": "UGM Fasilitasi Kuliah Daring Empat Mahasiswa Tersangka Demo",
+     "src": "MediaKompeten",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1vZ21xeUxxbzlKaU82V1IwRTJ0d2dEQ2E1NG01dUZPaXhxUkNxa2VZemNsXzZJN25mNU13X1E5dXJQTHV3ZWhRVkJ2RXQwdUMwSFhoeXpzQjdPV3EzQi16VFU0aFI5eXZNTTFIaVNpODUwbEJleGRFT1Vn?oc=5"
+    },
+    {
+     "t": "Polda DIY Pertimbangkan Mahasiswa Tersangka Demo Jadi Tahanan Kota",
+     "src": "Espos Indonesia",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTTVIY2FpQkRpZDR6VE1faG1SRTBnZUVVTG5zTFBLNDNORnV3R0xFTUR1RjJxQTZId3hQUXV5S1NhOVhtanp3ZU1IOEhFR3FqZXkyR0dNYnRhamV0NWxoX2lUMEhjeVY0S2FMTGFjOWVVQUg2UGJSbmJwOVFNdmF6a1lzZWR4M0ZOMkhjOHNUOWo3NDZUVTZQVzVqem1HZmxockhJTFpPUdIBpwFBVV95cUxNTTVIY2FpQkRpZDR6VE1faG1SRTBnZUVVTG5zTFBLNDNORnV3R0xFTUR1RjJxQTZId3hQUXV5S1NhOVhtanp3ZU1IOEhFR3FqZXkyR0dNYnRhamV0NWxoX2lUMEhjeVY0S2FMTGFjOWVVQUg2UGJSbmJwOVFNdmF6a1lzZWR4M0ZOMkhjOHNUOWo3NDZUVTZQVzVqem1HZmxockhJTFpPUQ?oc=5"
+    }
+   ]
   },
   {
    "id": "indonesia-202612010901-0cf7",
@@ -163,42 +239,54 @@
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORUhMYW1vbGtWV1BsM2lhdXNSa19LZUplX2hta2VUY0VhaGlvajFWOXJPX2JJVll2eWJxSHVnSkFMaG1jcEtqaDVqYkk2SVU4SEo5TERidGktTENZYnlkd2xFTG4wcmI4eUtPdC1RdGg2TWtwM2NzOFN5TDh2TEJkenc1Y29iWmRQcWow?oc=5"
     },
     {
-     "t": "Demo Aliansi Mahasiswa Papua di Jogja Memanas, Polisi Mencegah Massa Aksi ke Nol KM",
+     "t": "Demo Aliansi Mahasiswa Papua di Jogja Memanas, Polisi Mencegah Massa Aksi ke Nol Km",
      "src": "JPNN.com",
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2xSS3RsbmRqTzRwNnhrQkhOZjBCaVVBb2NRc1o4cWllR1JnSFI3WW5lY0s1TUVjdUxuVkZNTEt2SDFSV1dFOGhfcGVCbUpyTzJtaExYN1NfdXNmSWZLY25uN0QxSWtRakNvV0tDbTlDTUxfbm1kYjJueHR5RXRkb2VuS3RVS3ZjM0d0S2dpc1FsTnI3bkJ0WlVlcVJpZ3dDZjhwTmZPYkJFdlpnSjkxSEMtMlNUR2FXT3owZVU3QTBmNVk?oc=5"
     }
    ]
   },
   {
-   "id": "perang-202611301606-6387",
-   "cat": "perang",
-   "label": "Perang & serangan militer",
+   "id": "kesehatan-202611301737-3cf9",
+   "cat": "kesehatan",
+   "label": "Wabah & darurat kesehatan",
    "lang": "en",
-   "title": "Houthi missile kills 60 Yemeni troops on Saudi soil as attacks on kingdom grow",
-   "src": "The Jerusalem Post",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBkbDdJUUJmY1U5VTFDWjFpRzVtOWdPWXZPZVhKcnRCN2xHU0RGRUxYdDZsZVp1VVoyUnBFMmVTVzcwWUp0MnpET29hWXdYWXR4cjBMTUlZbWJkSXRp?oc=5",
-   "sources": 3,
-   "recent6h": 3,
-   "score": 4.5,
+   "title": "12,000 Ebola Cases and 5,900 Deaths: WHO Intensifies Fight Against DRC Epidemic",
+   "src": "Devdiscourse",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSHZQV0h0ajUyRnJ3bXRTTWI5dlVKdzRWVjRaUDZiOUNTUzJUTFdPazJjQ1BLdkJKcEZjMkFGT0dWbjM4N1VGSlVpNTBOM2VETkZLSkZBMENfbVJKNnlBUEJhQjlxaGlvSW40cHE2di1YUExUZmNOMS1jUF9qZ0JmZ1RtTV8yVmZjUVFJcVNCaTRnTkxSMjdGYmtTaEgzeHBoa3BaVHpoZWVvOTBvRHlPVTlMdWdXVEs5OEtPTXBvQ0FiVmpiSlMxcWs3THFpaDZhQjM2OE1R0gHWAUFVX3lxTE5IdlBXSHRqNTJGcndtdFNNYjl2VUp3NFZWNFpQNmI5Q1NTMlRMV09rMmNDUEt2QkpwRmMyQUZPR1ZuMzg3VUZKVWk1ME4zZURORktKRkEwQ19tUko2eUFQQmFCOXFoaW9JbjRwcTZ2LVhQTFRmY04xLWNQX2pnQmZnVG1NXzJWZmNRUUlxU0JpNGdOTFIyN0Zia1NoSDN4cGhrcFpUemhlZW85MG9EeU9VOUx1Z1dUSzk4S09NcG9DQWJWamJKUzFxazdMcWloNmFCMzY4TVE?oc=5",
+   "sources": 5,
+   "recent6h": 0,
+   "score": 5.0,
    "level": "sedang",
-   "first": "2026-11-30T16:06:55Z",
-   "last": "2026-12-01T12:21:41Z",
-   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "first": "2026-11-30T17:37:19Z",
+   "last": "2026-12-01T03:50:13Z",
+   "assets": "Saham farmasi, maskapai, pasar luas",
    "more": [
     {
-     "t": "Yemeni Soldiers Killed in Houthi Missile Attack on Saudi Border",
-     "src": "Ratopati",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcEJ6LUcta3NKVUxxX2NUNlhBQ3pXRGx1dmlGSWlFNzlJbl9HdnpPaGZhT3ppUUY1V2pzOVlfeHZDNFI0ZkJmcFNFSE4xWEF6aENuNWZOV01aNHppYUwwRzZPVmVCaDY3SW5YdkJRZkZDLVZOUmwzWWFrcGw3SElPXzdvZWNFS1RUWkRsMXRzN0hTMmRBNEs4OFU5YWY3M3dzZXRjLWxB?oc=5",
-     "t_id": "Tentara Yaman Tewas dalam Serangan Rudal Houthi di Perbatasan Saudi"
+     "t": "The number of deaths from the Ebola outbreak in the DRC has exceeded 6,000",
+     "src": "open.kg",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbzZucVlpSlJHd01rcU1RX3FEdThIREg0UFdoQlRWYnQ5aHpnR09LRUJjU2ZJN1hPWGhaRTJYZEFrbTRmX0djbm9BTEh4SFg4SmtKRUxPUjNmRk1zTTN2MExTTW1vbktoN01HWGJnb3NySVF0VmhIZ3VlN0NGZUFmeklpZE1ETzhZYmZyZjhyUWl4d0EwQVRWMXFlTkEtREY0NTg5a3lLSkFySXBQSjAwQ2pYNVM1UHFqbEdwZDhmN1Zndw?oc=5",
+     "t_id": "Jumlah kematian akibat wabah Ebola di Kongo telah melampaui 6.000 orang"
     },
     {
-     "t": "Houthi attack kills 60 Yemeni soldiers, injures over 150: Three missiles fired at military base near Saudi ...",
-     "src": "Bhaskar English",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRW1Oc3NSVlV0ejVrUVNwbXFrZ3E5dHdXTll4cG1FYWZhXzRyX1d1ZVFOdTNqSC1yNWtXU3JhQUJROExPbnRXVTl2OXVzd2lQM0VzU3BiLWd5c3Z1V0wtTWQ1Vjh4VndfWk11TXctc29hdTBfN2dEX09jMHAyOThhRDVvZ2JpNzJKUDI5UmdKUURpQXZmUjRKd2U0cFRGNFNVem41bGc1RVhrSUpPR01BZXJxY0Y0ME8yZWfSAb8BQVVfeXFMTkMzcEtfS2VUNU1Qd2hlU1hSU21YbkkzWkZsSTJiR0w1OGI5dUZsalRXaTdtV2xybWxqYTZyRVhEcE91LVVPR3Z2a3Ffc3lpeXdBQ25tREFqZkIzbmdueTBlbXdSRHhIaU1oWjFpdW5QcUV0UTVBTTVpWWMySXpXM3JOU29sQzhOZzktU3g4VzhzUS1JamZER3pSN0w0Q0sxQ244c1Vxd19MX2JqcUlYSEFoNHIzcWN5UEtDcV80OTg?oc=5",
-     "t_id": "Serangan Houthi membunuh 60 tentara Yaman, melukai lebih dari 150 orang: Tiga rudal ditembakkan ke pangkalan militer dekat Saudi ..."
+     "t": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
+     "src": "STAT",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY0lQdFRsY0xZNG5ub2pHNHRTbVFkaTJLNVNSMU1Tb2NKdi1fTDRwSmdxUmZwRVozNW1HNElmNUNDaGFmTnBESWVjRUh4TVMxR0xZV0hlclJjNXlFSi14UUU1aGJuSmZiUWlTalJhYjR6TFBMUmxqMlM4a2lLdkhaQlNzdVpXQ3ZSVGUzUDdaXzAwNXJfcFE?oc=5",
+     "t_id": "Kematian akibat wabah Ebola di Kongo mencapai 6.000 orang karena petugas kesehatan harus menanggung serangan"
+    },
+    {
+     "t": "Congo's Ebola Outbreak Passes 6,000 Deaths as Fighting and Mistrust Slow the Emergency Response",
+     "src": "Nature World News",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQWphdGVGbWNxRmpBbEJKR1FWeFhTZ24tXzdHWEtRYkJYVDhrMUdTR1dVSnFHMnFfRnk2T3U4MWdFS3lIaS0yTE9Lb3M0SzA1YWRURUhNYWpGUkgxRDNSMDNHOUxoNGdCVV9PR2ltMTg2aWRBQVJtT0FzTmpTNW9TX3hnOVZzY1h2WFNwM3RhX2RmaXphcVVtX0ZLSWJmZzNXaklpd1MzNU90ZmMtR0NSem5wSXNNS0FPMm1zWkV6RG5aQTJwMDRhT2E5Q1VVV0s5emE5Wkx1TURIQQ?oc=5",
+     "t_id": "Wabah Ebola di Kongo Melewati 6.000 Kematian karena Pertikaian dan Ketidakpercayaan Memperlambat Tanggap Darurat"
+    },
+    {
+     "t": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
+     "src": "Boston Herald",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiYndJTlF2MkVFRDhoaVFPZFJ6VlhDNUtNMXNDZGJCNy14UEJ1Y0xaTTZuVFpDQVdVRkR0amc4MVVoazlhYlRUZFZCUXgySjUwM3p1YTdtYW82X2R1N3FGVld3?oc=5",
+     "t_id": "Kematian akibat wabah Ebola di Kongo mencapai 6.000 orang karena petugas kesehatan harus menanggung serangan"
     }
    ],
-   "title_id": "Rudal Houthi membunuh 60 tentara Yaman di tanah Saudi saat serangan terhadap kerajaan meningkat"
+   "title_id": "12.000 Kasus Ebola dan 5.900 Kematian: WHO Mengintensifkan Perjuangan Melawan Epidemi DRC"
   },
   {
    "id": "siber-202612010919-5b82",
@@ -249,58 +337,29 @@
    ]
   },
   {
-   "id": "indonesia-202612010901-0cf7",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
-   "title": "Viral Asap Gas Air Mata Saat Demo Mahasiswa Papua Masuk Sekolah, Polda DIY Minta Maaf",
-   "src": "tvOneNews",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYTlBNGtYbnFkSnJ2NS1ZeEtQVFh1MGRRR3J1MXRaNWpfQnU1MWJhQ1VseWVNRndOVzl6RVV4c2Z1N3ZtMm4tdTkwakVJWW1acEdjc25XcnRVSmpTRVNnVGFGS3JacXA4SFlGWkx1LTNfOFBoTGZUUkEzNy0wWEJwYjNZeGtTSHNER2ZYdGNFcmZKa1pDck9UVXpKQ1pNMGsyTUdYR3huSkhzT1lkSHNEMnM3V0pGMjZuWlJMaENuRWpJN3BhWHRXRNIBzgFBVV95cUxOY1k0R2ZYTWwzNmZXX04tVzZHSTlZV1JsTFVnWmZZOVpSdzVxcWxyYWZRUnd0clFoc3BPU21lTVdMV0lPLXIxcXRDaFRoVGRyTHBtOUdmeXQ5RlNHYTNaSkw4ZzZzeVFwU25nZjBXX1ZlZkVZZFIzZW9qTXVrbmRvZ29ScnhFeWtpWDlqYmk5OWJPTzZ6dG1FU2ZpUDFpa2JXMGI2dEhKTjdwbnNNV1RPSmMxUThzcG5HNC1WbUROOXoyV2Q2QW5XM0tva3E4Zw?oc=5",
+   "id": "perang-202612010512-ceae",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
+   "lang": "en",
+   "title": "Missile War Monitor: Sanctioned Russian cargo ship presumed sunk off Egypt after suspected drone attack",
+   "src": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOGMzUnpFMHVwa2d2TTN5RnZ5cnpZNVoyODNDVjZ0Y0xGYllnWHhhNTF5UzVNRzdGNGZrSll1Rmk5RDFJMkVOXzJoRUw4MklpQWw1OUhVUXZ4OEZ3UlJ1cjRDc2VIU19MbFQwYTFraHNEU0hmdWtZbzNVbzllRm1YcHpvWHY2TVBvSm9rdE5JdjE5ZGNneTJFd283Nl9tWFlheDRNbnlMMGVpWU5yWXVkM1IxMDhQU2JDSUVsVFF0N25NLVU1SFVlbnhuSy1Nd0NqWDBuYUxOLTlYb3h0dURQa1BlRWhoV1ZObGY2bExReUM?oc=5",
    "sources": 2,
    "recent6h": 2,
    "score": 3.0,
    "level": "kecil",
-   "first": "2026-12-01T09:01:17Z",
-   "last": "2026-12-01T12:15:00Z",
-   "assets": "IHSG, rupiah, SBN",
+   "first": "2026-11-30T18:07:29Z",
+   "last": "2026-12-01T08:54:25Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
    "more": [
     {
-     "t": "Polda DIY Pertimbangkan Mahasiswa Tersangka Demo Jadi Tahanan Kota",
-     "src": "Espos Indonesia",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTTVIY2FpQkRpZDR6VE1faG1SRTBnZUVVTG5zTFBLNDNORnV3R0xFTUR1RjJxQTZId3hQUXV5S1NhOVhtanp3ZU1IOEhFR3FqZXkyR0dNYnRhamV0NWxoX2lUMEhjeVY0S2FMTGFjOWVVQUg2UGJSbmJwOVFNdmF6a1lzZWR4M0ZOMkhjOHNUOWo3NDZUVTZQVzVqem1HZmxockhJTFpPUdIBpwFBVV95cUxNTTVIY2FpQkRpZDR6VE1faG1SRTBnZUVVTG5zTFBLNDNORnV3R0xFTUR1RjJxQTZId3hQUXV5S1NhOVhtanp3ZU1IOEhFR3FqZXkyR0dNYnRhamV0NWxoX2lUMEhjeVY0S2FMTGFjOWVVQUg2UGJSbmJwOVFNdmF6a1lzZWR4M0ZOMkhjOHNUOWo3NDZUVTZQVzVqem1HZmxockhJTFpPUQ?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "kesehatan-202611301737-3cf9",
-   "cat": "kesehatan",
-   "label": "Wabah & darurat kesehatan",
-   "lang": "en",
-   "title": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
-   "src": "STAT",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY0lQdFRsY0xZNG5ub2pHNHRTbVFkaTJLNVNSMU1Tb2NKdi1fTDRwSmdxUmZwRVozNW1HNElmNUNDaGFmTnBESWVjRUh4TVMxR0xZV0hlclJjNXlFSi14UUU1aGJuSmZiUWlTalJhYjR6TFBMUmxqMlM4a2lLdkhaQlNzdVpXQ3ZSVGUzUDdaXzAwNXJfcFE?oc=5",
-   "sources": 3,
-   "recent6h": 0,
-   "score": 3.0,
-   "level": "sedang",
-   "first": "2026-11-30T17:37:19Z",
-   "last": "2026-11-30T22:18:45Z",
-   "assets": "Saham farmasi, maskapai, pasar luas",
-   "more": [
-    {
-     "t": "Congo's Ebola Outbreak Passes 6,000 Deaths as Fighting and Mistrust Slow the Emergency Response",
-     "src": "Nature World News",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQWphdGVGbWNxRmpBbEJKR1FWeFhTZ24tXzdHWEtRYkJYVDhrMUdTR1dVSnFHMnFfRnk2T3U4MWdFS3lIaS0yTE9Lb3M0SzA1YWRURUhNYWpGUkgxRDNSMDNHOUxoNGdCVV9PR2ltMTg2aWRBQVJtT0FzTmpTNW9TX3hnOVZzY1h2WFNwM3RhX2RmaXphcVVtX0ZLSWJmZzNXaklpd1MzNU90ZmMtR0NSem5wSXNNS0FPMm1zWkV6RG5aQTJwMDRhT2E5Q1VVV0s5emE5Wkx1TURIQQ?oc=5",
-     "t_id": "Wabah Ebola di Kongo Melewati 6.000 Kematian karena Pertikaian dan Ketidakpercayaan Memperlambat Tanggap Darurat"
-    },
-    {
-     "t": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
-     "src": "Boston Herald",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiYndJTlF2MkVFRDhoaVFPZFJ6VlhDNUtNMXNDZGJCNy14UEJ1Y0xaTTZuVFpDQVdVRkR0amc4MVVoazlhYlRUZFZCUXgySjUwM3p1YTdtYW82X2R1N3FGVld3?oc=5",
-     "t_id": "Kematian akibat wabah Ebola di Kongo mencapai 6.000 orang karena petugas kesehatan harus menanggung serangan"
+     "t": "Missile War Monitor: Sanctioned Russian cargo ship presumed sunk off Egypt after suspected drone attack",
+     "src": "IntelliNews",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ2ZxU3Rha205aGwzem9sbnV0Q2RSUnZhMklLV0t6SUo3UzgzdFQ2YnNqMGhqal9FSEY4V2dXNjYxY0xYUW0tanlnRFE1Z0RlWHpMOVZidXdZSUdBRHZJb0FQRGwzSHBudHFGRDNhTzlWM1ZTb2szUEpURHZzWkpMSi1ka2dTOE5Ub1ZmLWpyZHIxOGxuTEw0a1VfU3hTM2lGYlJqckExVFVTV19aZVVPb1E1dnVzajl5eUZrVW9NZWF1U0dGRFpwb01ycXdjcVBvWVNJaQ?oc=5",
+     "t_id": "Pemantau Perang Rudal: Kapal kargo Rusia yang diberi sanksi diduga tenggelam di lepas pantai Mesir setelah dugaan serangan pesawat tak berawak"
     }
    ],
-   "title_id": "Kematian akibat wabah Ebola di Kongo mencapai 6.000 orang karena petugas kesehatan harus menanggung serangan"
+   "title_id": "Pemantau Perang Rudal: Kapal kargo Rusia yang diberi sanksi diduga tenggelam di lepas pantai Mesir setelah dugaan serangan pesawat tak berawak"
   },
   {
    "id": "transportasi-202612010000-a543",
