@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T18:01:58Z",
+ "updatedAt": "2026-12-01T18:16:36Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -11,8 +11,8 @@
    "src": "The Guardian",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tMUTBhX0hKWnFFeGxFWF9PaGpDVUhfWW4wRUY4U21PQnE5eFdBMlQ1bEx0bm8wb1o0UGJBbE1KcjBuMndSZVlOWVRwckZaQlFTVVNIZklLUlZLN09SdHkteF9vQXIwY2NTWGkwNzFQbm9BSHV1S040dENCNGhHUkEyT2hqSWlpQU8zSkdlTl9wc01sNXVqNkctMGlEUFZ3VU5DLXdB?oc=5",
    "sources": 26,
-   "recent6h": 16,
-   "score": 34.0,
+   "recent6h": 19,
+   "score": 35.5,
    "level": "besar",
    "first": "2026-11-30T18:07:29Z",
    "last": "2026-12-01T17:28:35Z",
@@ -45,42 +45,85 @@
    "title_id": "Kediaman Duta Besar Inggris di Kyiv rusak akibat serangan rudal dan drone Rusia"
   },
   {
-   "id": "indonesia-202612010525-bbc3",
+   "id": "indonesia-202612010509-ab01",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
    "lang": "id",
-   "title": "Demo Mahasiswa Papua Ricuh di Kendari, Polisi dan Warga Terluka",
-   "src": "bsinews.id",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN0Q5T3B5UkNhb0ptQTNtOVVxX3JjcndDWTdLb0lIYUtlZnhOVm5CRENrV3d1Z1NRSmFCUFljVVVPMVl3TW1kU1NVRGVDek51dkYweHNTMWRPa1Jpd3NqbDFEbTNnYUxSNW9iTlYxTm1yTVVWdV82ZXBVbnNWOWlpUlotNjVPLU1K?oc=5",
-   "sources": 9,
-   "recent6h": 4,
-   "score": 11.0,
+   "title": "Negosiasi dengan Eisenkot Gagal, Netanyahu Serukan Demo di Israel",
+   "src": "CNN Indonesia",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNG1NYnVqS0xpbUVJQ3NPcmltYXR5MUdQdHlNXzdXYUdfYkxaUDFCOTZQTkRfWnZHWXhkQnF1a0dhcHRSc0Z0MXlqSTNCaXdodnJzeUFfLXRuZGtOWXZNdklQNzFXaURwaTUtSHZ2X2hGREtfQ2tEeVVVUFljc2dDTDVBOVNZREtpZkhzUUctVTUyUUYtbWFoSHBvbXRlelFsbnVvMmNRQm05MnpuVm4wY1hXN0NPYTd0ZUhhcnRpdlFWRkdvMTY0c09Kbk1MTFU?oc=5",
+   "sources": 19,
+   "recent6h": 6,
+   "score": 22.0,
    "level": "besar",
-   "first": "2026-12-01T05:25:00Z",
+   "first": "2026-11-30T23:21:16Z",
    "last": "2026-12-01T17:41:00Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
+    {
+     "t": "Demo Mahasiswa Papua Ricuh di Kendari, Polisi dan Warga Terluka",
+     "src": "Lensa Hukum",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5CREtJUVpWTjFGS3lOb0ZDR0ZfUThFaFU5S25GT3FyM056V1pYZm4xMktOVHVObEF5a3RGU1V6eGQ5WE1aZUNtc1B3ZzhrZkdRM2VHcGVCWHQtb0h3eEE?oc=5"
+    },
+    {
+     "t": "Demo Mahasiswa Papua Ricuh di Kendari, Polisi dan Warga Terluka",
+     "src": "bsinews.id",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN0Q5T3B5UkNhb0ptQTNtOVVxX3JjcndDWTdLb0lIYUtlZnhOVm5CRENrV3d1Z1NRSmFCUFljVVVPMVl3TW1kU1NVRGVDek51dkYweHNTMWRPa1Jpd3NqbDFEbTNnYUxSNW9iTlYxTm1yTVVWdV82ZXBVbnNWOWlpUlotNjVPLU1K?oc=5"
+    },
     {
      "t": "Demo Mahasiswa Papua Ricuh di Kendari, Polisi dan Warga Terluka",
      "src": "INFOTODAY.ID",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RNGJQMTktN2N4U19nSGk0dVdNUlRLb1BSSFFOSnRWSl90cUpEM29LQ3BmRzF4bC0xMm5vdC1GZHgzTWlIaE10MGRHRW9QbnJ3OWo0elIzM0gxdWNRNkJ6cW9ieENHMUJXdkY0?oc=5"
     },
     {
-     "t": "13 Personel Polri dan TNI Terluka Akibat Bentrokan Demo Mahasiswa Papua di Kendari",
-     "src": "telisik.id",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMlBhcFJJVkdWaXh0emU1d1FnbjNkUWROamRNMHBCUmotZ25uWXpCeU9vbWctUm9SZ2V2anB5dFN6N3ZsaHhwWDBrMWljYnF6bnVSX0Njd3BtWHdXOE5UanVfQV83N1ZPWFY5QkZrQnNqSTVuNmFOc1VhXzFzWEhzSmxXS3BaYVB3UmE5Nng0aDMxRU9MNDN6OEdYU0doeUYydEJkZHB5M09TdUdPTHFlcndlSk5tdw?oc=5"
-    },
-    {
-     "t": "Viral Asap Gas Air Mata Saat Demo Mahasiswa Papua Masuk Sekolah, Polda DIY Minta Maaf",
-     "src": "tvOneNews",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYTlBNGtYbnFkSnJ2NS1ZeEtQVFh1MGRRR3J1MXRaNWpfQnU1MWJhQ1VseWVNRndOVzl6RVV4c2Z1N3ZtMm4tdTkwakVJWW1acEdjc25XcnRVSmpTRVNnVGFGS3JacXA4SFlGWkx1LTNfOFBoTGZUUkEzNy0wWEJwYjNZeGtTSHNER2ZYdGNFcmZKa1pDck9UVXpKQ1pNMGsyTUdYR3huSkhzT1lkSHNEMnM3V0pGMjZuWlJMaENuRWpJN3BhWHRXRNIBzgFBVV95cUxOY1k0R2ZYTWwzNmZXX04tVzZHSTlZV1JsTFVnWmZZOVpSdzVxcWxyYWZRUnd0clFoc3BPU21lTVdMV0lPLXIxcXRDaFRoVGRyTHBtOUdmeXQ5RlNHYTNaSkw4ZzZzeVFwU25nZjBXX1ZlZkVZZFIzZW9qTXVrbmRvZ29ScnhFeWtpWDlqYmk5OWJPTzZ6dG1FU2ZpUDFpa2JXMGI2dEhKTjdwbnNNV1RPSmMxUThzcG5HNC1WbUROOXoyV2Q2QW5XM0tva3E4Zw?oc=5"
-    },
-    {
-     "t": "Kapolda Sultra Jenguk Personel Polri dan TNI yang Mendapat Perawatan Medis Usai Demo Anarkis Mahasiswa Papua",
-     "src": "Mediakendari.com",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNHBEQnFvNDlEcG5NVDhReTIxMXBrOG9KT1BIUFNmbmRXLTFkX01pX2hOSE15cG5sRnlTM2lXNm5qQVRVOGVFT3FQUHdVbzg0bDJmWTNrX3g1T0NJN182b0NOTk8wTTlOZG9YSjVJQVk1elUwcVhfTUNiUlBXckV3U2VHd1BqSGJSUm1rZ2RsdGxCSnhwUENkMnBFVlNoRUZNRlcwakJ1b1BpVTRGWk1aQXVVaVV5cGd3LVBiWGgtQ1I5bklrTVpvNWZGUUp3ZC1zN0xDdEI4Z9IB1wFBVV95cUxPNHBEQnFvNDlEcG5NVDhReTIxMXBrOG9KT1BIUFNmbmRXLTFkX01pX2hOSE15cG5sRnlTM2lXNm5qQVRVOGVFT3FQUHdVbzg0bDJmWTNrX3g1T0NJN182b0NOTk8wTTlOZG9YSjVJQVk1elUwcVhfTUNiUlBXckV3U2VHd1BqSGJSUm1rZ2RsdGxCSnhwUENkMnBFVlNoRUZNRlcwakJ1b1BpVTRGWk1aQXVVaVV5cGd3LVBiWGgtQ1I5bklrTVpvNWZGUUp3ZC1zN0xDdEI4Zw?oc=5"
+     "t": "Pewarta Foto Luka Kena Batu saat Liput Demo Mahasiswa Papua di Monas",
+     "src": "Jawa Pos",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVmI3ZUY5QXBQc1FnRmVRRjY4Sm9fbEFUSDRnOGdrUE5YYkRGcFhuN1VHWXNaOVBmcWxnUDF3VTNSU2lWMmZXczhZTlFsamhRcnVIcU9kV1hyVFlyWlNnVWw2UnlLd09NUGdXUGJoWExtMzRoeWJFenQ0N0NsY1lweTAzRFZjbzYtTUdlb255Y0g1aUJBRW9WS2czbzNMRWo4UjBBMXY1VTB6ZGJYamNXc194b1lUQQ?oc=5"
     }
    ]
+  },
+  {
+   "id": "perang-202612010904-6949",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
+   "lang": "en",
+   "title": "Russia used four ballistic missiles, 36 cruise missiles, and nearly 100 drones in mass strike, Zelenskyy says",
+   "src": "The New Voice of Ukraine",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNDE1VnBqOU1oT3pOVUVSNXA3QVFCREVvaG1QQ29VeEpJUFpqcm1laG1IUFhaVEUyNlJ4aGV0NEFIaGx1am5oNjZMQnpVSk1NeWN0TllLSHVrcmRnZEY3c2tZVEZDVnVRelk4NFZmQ0tSbW00Y29iSTY3OUk3QXpfUU5aVUlQcEt0bzhUeEpOaEpMRTFnejNmcnhSUXhWZnluRW1FMlpQVW9fbEs5YjE0d0dHU2FvQ1Y0S3ktVU1hTXTSAbwBQVVfeXFMT0FVXzA2N1V5Z2hFV0w1MW5yV0xUa283VG1PZDFWNURLdVkwcVViQWFPRWlxS2pEQ1E4QS0ydGlHSVpLZWp2d2s2RWxHUjNaT2ZyT19UYUJCMjFTSlJZWmJXN3NYNHlNa0VRN1BMbVhZLVNKUENjOFFEaDE2RUNRRjF0cktTWGlCWkVkbVNHUmY4SVBaM1cwbDlXR1dDSEpGRWk4NDU5YVhGckZBOVAzVE80ZGpvNFFseEQ5Rng?oc=5",
+   "sources": 19,
+   "recent6h": 3,
+   "score": 20.5,
+   "level": "besar",
+   "first": "2026-12-01T09:04:00Z",
+   "last": "2026-12-01T13:25:00Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "more": [
+    {
+     "t": "6 Killed, Dozens Injured as Russia Launches 40 Missiles, Nearly 100 Drone Attacks at Ukraine",
+     "src": "Republic World",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcmtWMjVLdnZTaTY0VlY4SEdtREllOHpUbllSNUk5Z3VmdjlrQW8wdThSX0pYZXdUeWhaNGRydkUwc1oyeUhLU2FSZFdGcXF3YUdURTRiNmc3SlN1azNsWmM1WS1yOXdOeGwzSVd4bWdHV3Z3NURUYTVfWFVESnZEUU1RU1BXTm80emhoLUZFSjUybVBmeDAwcGZuS3R0WjlYcmg5djlFajlNX09DUkRNMTRFWTVrR1JlMDhZN2xral9FTUFHSU1yV0VqNXNaV1JFVVloWXZKczZ6cmN0NGJCczJB0gHoAUFVX3lxTE5wUEthTEwySDI3MU52Z3lvM080RUVaWkFtZWZPbVphNlMxa01POWF5VHdwSjY2Y1V2TVU1eGN1QURUWDNWTlByRXF4WURGbFJLdS1KV0poc1JFYzlpVmhMTlY0aXN0MGloR1VZa3dCZHVEdlUwd29jckhfSGMzeXRUSXN3RGh4OHpfbVZQWVc2bU5GVkxER1JCU2o3a0kzVjhRWmllTWVObG1lbTNaVVVjLW5oMWx1T1JXX1lsa0cyUjIyRXpSQWUzeTlqLXJYVXVRdXpxSmdzVzN0UXFfM2V0Um51dm5nMjc?oc=5",
+     "t_id": "6 Tewas, Puluhan Terluka saat Rusia Meluncurkan 40 Rudal, Hampir 100 Serangan Drone di Ukraina"
+    },
+    {
+     "t": "Russia attacks Ukraine with 40 missiles shortly after US delegation leaves - Zelenskyy",
+     "src": "RBC-Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVXBWLW5hZEN4bnU1SlF1bmNRN2JJWXJ0QXVOQXBpb01Ra1p3YjRLR1A4SHR2d2pwWEJwaUJWdDM4cGFfU0UtUi1JcVhEWmx5Ukt4UGZDdFA4bHpDY1dyQU5CNlRTWEt4eGIwZlRSdmlScWlnbnZZQ2ROeFRGaDZhMGZ2SlhNNDhzRUtOZWFRR3BrdjR0QThGS1ZpYw?oc=5",
+     "t_id": "Rusia menyerang Ukraina dengan 40 rudal tak lama setelah delegasi AS pergi - Zelenskyy"
+    },
+    {
+     "t": "Russia kills 5 in Ukraine drone attack after Zelenskyy warns of intense strike",
+     "src": "Perspectify",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVmFULVEzSDhKdHVmSFhPbldFMW5OeFJjRW1YT3RpN3ZrdE9pajRaWFhaOGd0OElmRnlVNS1UNWV2azNjVXh3Y3FiajZBc0ZKRFpnWkdyUEVpc2tIa2Uxc2tOb3pTWGc2cVlvczVYZk94anN3Tl80bGQwUjNXRDBWNG0yVnVpaGdLdldMejVLcXJXOFE5bkxlZDJfV3NQaHBOaE1NRnYxYzlPekZWZWh2U3B6QXRnSEdNdlFWbkp6TkwwUQ?oc=5",
+     "t_id": "Rusia membunuh 5 orang dalam serangan pesawat tak berawak Ukraina setelah Zelenskyy memperingatkan akan adanya serangan intens"
+    },
+    {
+     "t": "In Kyiv, dozens injured and fatalities after Russia's missile and drone attack",
+     "src": "LIGA.net",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYkZlaXIxa2VDLUFZcDBtOFVhNXlaekhBdWRGZ0UwSFhveDhtYjRDTkdabUpqVmMxQ1VpT1ptNU1oVHBXcGdvdC1xRHJaR2xad1d2QmlRa056bWtvQjgzV09Cb2hzTFhsY3pBRkxob1JObjVrdnVHMVpaWHNhM2pHLUhPUHMwTDUtVXBmbDN3TkRTOU5QWmVJRjdoaHZ5U1FCWE5GQV9OSHNVRmxIVnI2NkJRTm82eXBtYTM4ZVVmeFdXRDl0MFcxMVBfOERzSGZOR3J1cWFsSUxmempram9EMEFn?oc=5",
+     "t_id": "Di Kyiv, puluhan orang terluka dan tewas setelah serangan rudal dan drone Rusia"
+    }
+   ],
+   "title_id": "Rusia menggunakan empat rudal balistik, 36 rudal jelajah, dan hampir 100 drone dalam serangan massal, kata Zelenskyy"
   },
   {
    "id": "politik-202611300754-5a08",
@@ -133,10 +176,10 @@
    "title": "Houthi rebels kill 60 Yemeni soldiers in missile attack near Saudi border",
    "src": "France 24",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTjItT3V2U2liRXlHa2ZEb3BhQ3pZakZoaTduSUlTbFBpMGMtZ2RQMnRSMWFoVThScVo0RnQyYzhmZzgtbzV5MmZFSzBEUVdxbUZhbWliczYzbUFKYkhlak9MOV9DLWRxdlBTaVdONkNSLU5Ib09pTHV5bkROTHdLdHBackItdUg4c3FYYmljWmMyVE9GMWJoS2t0d1BQUGdGUGtvRDJtaVozV0p6a1BVYTBYZ2VrTzUtX18tT0Z2bw?oc=5",
-   "sources": 5,
+   "sources": 6,
    "recent6h": 2,
-   "score": 6.0,
-   "level": "sedang",
+   "score": 7.0,
+   "level": "besar",
    "first": "2026-11-30T16:06:55Z",
    "last": "2026-12-01T16:02:10Z",
    "assets": "Minyak, emas, dolar AS, saham pertahanan",
@@ -161,8 +204,8 @@
     },
     {
      "t": "Houthi Missile Attack Kills 60 Yemeni Soldiers, Wounds Over 150",
-     "src": "Deccan Chronicle",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT2p2NmFGbVdzX3J6NFNieHhKdm9MQlcyUU4xMnNiV20tRHk5cndRZW01U09hQzZXbkFXMGM0UDN3bnNrc0NQeXAwVjZXTzAzaE1LNFlzaDlxVVZVcEo2aWU0dWJUN3RBQnIxY29RWDV2VFJDVGpZV3lPTEVMYmlRN2tNb3ZZc21HNXYwWFpYYXA3eHdGcm1QVU51S1ZZTzlrOVlfZm5hUHhaOW1IaE5BRmZkRGxONmpFejFzQ9IBwgFBVV95cUxPQ3owQXhzN2JQYnMtV0xlcHhYM0dQZ1ZxZ1RmWGJqbm44LTVWdWdSRDBRbHVIbWlWOVExRVYteU16Z2trNmloV2ViNE9rLXFxRXloamthcWJlT3JiSGtoVWJUalQ3MU5aeEp4X3lxNTFCRXBmblNnZHl4M05XM29GRFo3bU5hYkRnWTU3WE4yRzB2bEZ4R000ZjZ5dTl5OWQxeVpHYjM5WWZfZDZmMU5xNkk4cjZNenYzN2xHQllCU0tnZw?oc=5",
+     "src": "The Asian Age",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSHFZU0Z3Mk1vTjgtenN3OGd0SVN4Q0x2aFlDN3VvcXVUMHdQLXcwaDBIeENrY2R3cmlaQ0R2ZVk4QzhkNXE4eERMdl9RazRtTjBRRXBZY1g3eXRES1BlTGozN3NTejFhcGZCbkotQy1YQTFVV0hjQTJiUWI5dFdUZXpJRXhiV3d5Y0s0WnhaZkJmTWVXMmRNQy1iQUU0bHR0WVd3MmhXQnFxMmRVV3QzN09pZ9IBuAFBVV95cUxPOHBNdE9hSjQzZkdnS2ttVjZpMDIxT0pFcS16VWNudlBydFlzUl9Qb0hWYmFQcVNFOVI1dFJuZnNVeFh6czlWc0NBc3ZpX2h3aE1COTZTSWwtdTBiZExQaDIwWE5maV9pZXJSQzJ4UFR0Y0ZuU01NbUtxWHRBVUpCTUVVVk56T0VrcnVzMzZvYnRnTVd1M0dwckkyXy16b09IdkRodk1FMEt0MWRfUGFfb0h6MUFKVzZH?oc=5",
      "t_id": "Serangan Rudal Houthi Tewaskan 60 Tentara Yaman, Lebih dari 150 Luka-luka"
     }
    ],
@@ -205,43 +248,6 @@
    ]
   },
   {
-   "id": "perang-202612010904-6949",
-   "cat": "perang",
-   "label": "Perang & serangan militer",
-   "lang": "en",
-   "title": "Russia used four ballistic missiles, 36 cruise missiles, and nearly 100 drones in mass strike, Zelenskyy says",
-   "src": "The New Voice of Ukraine",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNDE1VnBqOU1oT3pOVUVSNXA3QVFCREVvaG1QQ29VeEpJUFpqcm1laG1IUFhaVEUyNlJ4aGV0NEFIaGx1am5oNjZMQnpVSk1NeWN0TllLSHVrcmRnZEY3c2tZVEZDVnVRelk4NFZmQ0tSbW00Y29iSTY3OUk3QXpfUU5aVUlQcEt0bzhUeEpOaEpMRTFnejNmcnhSUXhWZnluRW1FMlpQVW9fbEs5YjE0d0dHU2FvQ1Y0S3ktVU1hTXTSAbwBQVVfeXFMT0FVXzA2N1V5Z2hFV0w1MW5yV0xUa283VG1PZDFWNURLdVkwcVViQWFPRWlxS2pEQ1E4QS0ydGlHSVpLZWp2d2s2RWxHUjNaT2ZyT19UYUJCMjFTSlJZWmJXN3NYNHlNa0VRN1BMbVhZLVNKUENjOFFEaDE2RUNRRjF0cktTWGlCWkVkbVNHUmY4SVBaM1cwbDlXR1dDSEpGRWk4NDU5YVhGckZBOVAzVE80ZGpvNFFseEQ5Rng?oc=5",
-   "sources": 4,
-   "recent6h": 1,
-   "score": 4.5,
-   "level": "sedang",
-   "first": "2026-12-01T09:04:00Z",
-   "last": "2026-12-01T13:25:00Z",
-   "assets": "Minyak, emas, dolar AS, saham pertahanan",
-   "more": [
-    {
-     "t": "Russia fires drones at Ukraine as Zelenskyy warns of a possible ballistic missile attack",
-     "src": "ABC News - Breaking News, Latest News and Videos",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOTJESnBiUGNsQjdYOFE5VXJTMGNqZWN5aHJyb3NReTdQZmItTGlycVpKTHNId2prTFYxZUhiVVdYWFlSdFJCSVk1OG5nWVlLemxWUm94SUV6S1VvZi02N1NPWEkzY0ljZko0RkFWbHVXaWJGZ0xQNklmNU9rcFcyZEtaQ1UwaXJ5TXlETl9BN1g0YUVKNUlsV1p0WVY4MVJGc1c1N1NiUExTd29VNDhNandlaTRLQdIBuwFBVV95cUxQNVRMRl92N1dGY2d2SXJJUkswZk9vZXVoaWdsRnFYNVp4d2NGS3hwRGh0eGJvdjVTenhmUm40UEpBcUlmVGNLUTRueTlzdzJqbXRMSk5tUkZfdTN2QXpMdXQ2S3dYYkd6YjlGWWxtOEFfTk9zWk5QbHo5T0ZDcGpJUFpLWXI3QUNYUzl6cjRnNGw2QU9kMEJWQndIWEM4ZmZiTXB4MXZJdHJzWjdzSFZUQ0tCQ3pWcndGeDQw?oc=5",
-     "t_id": "Rusia menembakkan drone ke Ukraina saat Zelensky memperingatkan kemungkinan serangan rudal balistik"
-    },
-    {
-     "t": "Russia fires drones at Ukraine as Zelenskyy warns of a possible ballistic missile attack",
-     "src": "Herald Bulletin",
-     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOR2NPVFFtZ0M3bUpiTEplakQ0eG0zRFFfNncxdHl3Y19zb1owRzh4OEtZN3Z6SUVSdG9YaXA3MDh5bldwN3hpMHgxU3B0bXBWRGRaVXN2WEtWaEpSNlB3dHE1NUozeWhIVTB6SG1abTIxM0UwVUJZazRySUoyMDFwWi1vaGxfRXBHWUl5TmZ6TEFHN3pWN0JRUmJKQVlsZk9vV2NyTXpYOXlrMl9ZU2FGbTA1eUdLbXFCTUNFQmt3TGpBa2RsZlNzazhIMlFBV3diRl9USnhBbFhZRUVJWGJ6TXMyZHl2NHNsZV9hdmdvVi1TbkhWUmxiQzZZaWFQOEZ1bVhhcWUtRXFCeWpqUTVzTEdhTU5rZw?oc=5",
-     "t_id": "Rusia menembakkan drone ke Ukraina saat Zelensky memperingatkan kemungkinan serangan rudal balistik"
-    },
-    {
-     "t": "Russia fires drones at Ukraine as Zelenskyy warns of a possible ballistic missile attack",
-     "src": "Bozeman Daily Chronicle",
-     "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNWlJlRHZ3TDlTQ2I3NlFOWFhpYjZzRy1fa0lCNGs2ZVFTVS1MTjdWQjdTTGVwRC03V05Xd2M0d2NlUG9JbkI2dDI4MDg1cVA1Vk5xSjA3U1p6WF9SNVRZZ0pWbVpwOUJIVEdmNHp2cG14blk5UEhNbmxrZXltQWQ4ZmlsVEZaTmozS2Z2a2RQcm5PcFlsWHFmVVo0aDNCclR4SFJkdXZhUmtHU21ObTNmTzBxYnNWc1ZDbjAzLUFWQjJGOXFiM3hBclY1WTBMOUhvRU1WUl9jeDM1UmNrbUY0R0tpaktFUlJEVVdkRXRRRlY4SVloRng2YWhYSVVDRXY3WXFOX2RkaHJIZG1OVXBQeU1rYWs1a2ZpV2h2RmE4dkk?oc=5",
-     "t_id": "Rusia menembakkan drone ke Ukraina saat Zelensky memperingatkan kemungkinan serangan rudal balistik"
-    }
-   ],
-   "title_id": "Rusia menggunakan empat rudal balistik, 36 rudal jelajah, dan hampir 100 drone dalam serangan massal, kata Zelenskyy"
-  },
-  {
    "id": "perang-202612010854-386e",
    "cat": "perang",
    "label": "Perang & serangan militer",
@@ -249,11 +255,11 @@
    "title": "Russian cargo ship sunk off Egypt’s coast in suspected drone attack, weeks before Ukraine blitz on warship off Libya: report",
    "src": "New York Post",
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUmRnX09NdXZVZzZrcGxzOWI5NE9ITkhCcEtaaU1BeExqdzlfRG9NRnF4QXdsRk9PbG5CbjZQZVhURWdTYmhLS3NzZHBfUFJYaWJELU81NHItSHZKRzM0cGFFY2o1cFk4bjJhdWR2dzFlckhHUkpEREtFOHQwVVlMZzF6bXJaY21ndDM3WlVnU0tjNWdpOV9PY2REd1RyRzNzR2trOC1RNjFhLUVmZFlsX1JRWTgyTDUxd21UN1RBSC1jUGEtUC1NQzhIX05jVE5xSWRmdHVhYUFNWnpUWEF6UkZHa29KdF9lbExTT1hITmpGSXl1WkE?oc=5",
-   "sources": 3,
+   "sources": 4,
    "recent6h": 1,
-   "score": 3.5,
+   "score": 4.5,
    "level": "sedang",
-   "first": "2026-12-01T08:54:25Z",
+   "first": "2026-12-01T08:53:09Z",
    "last": "2026-12-01T14:29:24Z",
    "assets": "Minyak, emas, dolar AS, saham pertahanan",
    "more": [
@@ -267,29 +273,35 @@
      "src": "TradingView",
      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOGMzUnpFMHVwa2d2TTN5RnZ5cnpZNVoyODNDVjZ0Y0xGYllnWHhhNTF5UzVNRzdGNGZrSll1Rmk5RDFJMkVOXzJoRUw4MklpQWw1OUhVUXZ4OEZ3UlJ1cjRDc2VIU19MbFQwYTFraHNEU0hmdWtZbzNVbzllRm1YcHpvWHY2TVBvSm9rdE5JdjE5ZGNneTJFd283Nl9tWFlheDRNbnlMMGVpWU5yWXVkM1IxMDhQU2JDSUVsVFF0N25NLVU1SFVlbnhuSy1Nd0NqWDBuYUxOLTlYb3h0dURQa1BlRWhoV1ZObGY2bExReUM?oc=5",
      "t_id": "Pemantau Perang Rudal: Kapal kargo Rusia yang diberi sanksi diduga tenggelam di lepas pantai Mesir setelah dugaan serangan pesawat tak berawak"
+    },
+    {
+     "t": "Missile War Monitor: Sanctioned Russian cargo ship presumed sunk off Egypt after suspected drone attack",
+     "src": "IntelliNews",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ2ZxU3Rha205aGwzem9sbnV0Q2RSUnZhMklLV0t6SUo3UzgzdFQ2YnNqMGhqal9FSEY4V2dXNjYxY0xYUW0tanlnRFE1Z0RlWHpMOVZidXdZSUdBRHZJb0FQRGwzSHBudHFGRDNhTzlWM1ZTb2szUEpURHZzWkpMSi1ka2dTOE5Ub1ZmLWpyZHIxOGxuTEw0a1VfU3hTM2lGYlJqckExVFVTV19aZVVPb1E1dnVzajl5eUZrVW9NZWF1U0dGRFpwb01ycXdjcVBvWVNJaQ?oc=5",
+     "t_id": "Pemantau Perang Rudal: Kapal kargo Rusia yang diberi sanksi diduga tenggelam di lepas pantai Mesir setelah dugaan serangan pesawat tak berawak"
     }
    ]
   },
   {
-   "id": "indonesia-202612010509-ab01",
+   "id": "indonesia-202612010901-ec47",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
    "lang": "id",
-   "title": "Negosiasi dengan Eisenkot Gagal, Netanyahu Serukan Demo di Israel",
-   "src": "CNN Indonesia",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNG1NYnVqS0xpbUVJQ3NPcmltYXR5MUdQdHlNXzdXYUdfYkxaUDFCOTZQTkRfWnZHWXhkQnF1a0dhcHRSc0Z0MXlqSTNCaXdodnJzeUFfLXRuZGtOWXZNdklQNzFXaURwaTUtSHZ2X2hGREtfQ2tEeVVVUFljc2dDTDVBOVNZREtpZkhzUUctVTUyUUYtbWFoSHBvbXRlelFsbnVvMmNRQm05MnpuVm4wY1hXN0NPYTd0ZUhhcnRpdlFWRkdvMTY0c09Kbk1MTFU?oc=5",
+   "title": "Polda DIY Tetapkan Dua Juru Parkir sebagai Tersangka Demo Ricuh",
+   "src": "MediaKompeten",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwdEZxYVVveWFYZzcxQUl3S25pdzU5eEltVTdveDlvdkpPTnhLSGlPQnk3SEw5ZHRLRGNPU29ZUlhxT1NKLUZUM0ZtaUpoNEFEOVd0MnlVTmZ3Z0FZTEhNb0h3cHZlUlh4T0p1VTNkZHVHeWpvdmxR?oc=5",
    "sources": 2,
-   "recent6h": 1,
-   "score": 2.5,
+   "recent6h": 0,
+   "score": 2.0,
    "level": "kecil",
-   "first": "2026-11-30T23:21:16Z",
-   "last": "2026-12-01T12:35:00Z",
+   "first": "2026-12-01T09:01:17Z",
+   "last": "2026-12-01T11:45:01Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
     {
-     "t": "Negosiasi Kabinet dengan Eisenkot Buntu, Netanyahu Serukan Demo Besar-besaran di Israel",
-     "src": "Inilah.com",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORWVIamN5VjI1VE5BNUdUd2swQi1yMkZvTmVhQlVHd2pKem1VaW1vdm51TEpqTVEyLXJSQ2p4R25DcXJkZl9vcTAzcHpNVWZtUnZEMkFTS3B5TzdXeUV2ejVYOF94R3dHSEhibEM1V2NKTXVJd2VHVnRIM19qaFJGUjd1TmdSdlFwVGlRaXhlYWU3VzNIdzFoSmYweW9GRi11OHpBdVphZ09rZHVDaHc?oc=5"
+     "t": "Polda DIY Pertimbangkan Mahasiswa Tersangka Demo Jadi Tahanan Kota",
+     "src": "Espos Indonesia",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTTVIY2FpQkRpZDR6VE1faG1SRTBnZUVVTG5zTFBLNDNORnV3R0xFTUR1RjJxQTZId3hQUXV5S1NhOVhtanp3ZU1IOEhFR3FqZXkyR0dNYnRhamV0NWxoX2lUMEhjeVY0S2FMTGFjOWVVQUg2UGJSbmJwOVFNdmF6a1lzZWR4M0ZOMkhjOHNUOWo3NDZUVTZQVzVqem1HZmxockhJTFpPUdIBpwFBVV95cUxNTTVIY2FpQkRpZDR6VE1faG1SRTBnZUVVTG5zTFBLNDNORnV3R0xFTUR1RjJxQTZId3hQUXV5S1NhOVhtanp3ZU1IOEhFR3FqZXkyR0dNYnRhamV0NWxoX2lUMEhjeVY0S2FMTGFjOWVVQUg2UGJSbmJwOVFNdmF6a1lzZWR4M0ZOMkhjOHNUOWo3NDZUVTZQVzVqem1HZmxockhJTFpPUQ?oc=5"
     }
    ]
   },
@@ -365,33 +377,53 @@
    ]
   },
   {
-   "id": "kesehatan-202611301833-d50c",
-   "cat": "kesehatan",
-   "label": "Wabah & darurat kesehatan",
-   "lang": "en",
-   "title": "Pennsylvania reports 1,707 measles cases as outbreak spreads",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT2tKNmxxaXRybk1rMEVfTGVEMk5qWEd1VGtjUUtlbUFjaEpDandfWS1hby1hS0haQ3lucnhMdHA5OU9nY0V1R0k2MENZajBGS2hNZ0dZVTBYTlVJXzFITWhUand4NTVMdWlBZF9KQ24yRm1zMUZ5RlJpbEFjU2FLWFRtM1BPRjM5MUhXYlFNUzQ1anlrV0Jwc3lHNDlMR29SSzk2bGpOcG1sYzJpRXc?oc=5",
+   "id": "indonesia-202612010250-ed15",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Setahun Pascabanjir di Aceh, Abdul Azis Desak Percepatan Pemulihan Penyintas",
+   "src": "Head Topics",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYUZ5Zm9IUnZtcENiZDhlV3Vfdkhnbmw2UGxEYmw4dnJtY0p2UFlRUFN3Sk1GVUt1QWZLZnpwVDZOenVYX3ZkLXZERHQyTXdiTzZHcEszZnhGS1ZxMXlVU2E0ekFJbnVzS3hDdXpBUXUwSS1YdUdmMXNRYzktcjVJWDNaSXdhR1VRTzIzZUtrVVFnMmZYcW5hYTRKUQ?oc=5",
    "sources": 2,
    "recent6h": 0,
    "score": 2.0,
    "level": "kecil",
-   "first": "2026-11-30T18:33:00Z",
-   "last": "2026-11-30T23:35:01Z",
-   "assets": "Saham farmasi, maskapai, pasar luas",
+   "first": "2026-12-01T02:50:09Z",
+   "last": "2026-12-01T02:55:00Z",
+   "assets": "IHSG, rupiah, SBN",
    "more": [
     {
-     "t": "Vermont measles outbreak hits 13 cases, state’s worst since 1993",
-     "src": "The Boston Globe",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaDJkVURzcmR5ZkR6a1U5dlFKbVJDMXlvS09ueVRsNkI1STIzVGM5djNNdUFOdjhSZWZSVklmaDV6SU5CZElDZk1Vc3VGc2lLa1FMblg1MWg3TkNrS1Z1UmlTd041QUtqSlVPNFZRbFozczg2TzlZVDk2ekNmcnlTd3hwZkNIVFZXbUZ5YzAxeXFvdmhoV1E4NUNpaWxNQzFyUy1NQ2ZfRVViQUY4WjVpNnZZWkQ?oc=5",
-     "t_id": "Wabah campak di Vermont mencapai 13 kasus, yang terburuk di negara bagian ini sejak 1993"
+     "t": "Setahun Pascabanjir di Aceh, Abdul Azis Desak Percepatan Pemulihan Penyintas",
+     "src": "JPNN.com",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQjRFUlRiOFNVMlMyWU8xVURDZEdWVVVsRDZnUWtVSGFsQm1ocGhLT0hJMFFnMjdGeDVqTEVhQ2I0ZjA3cm1jWEpTYlk3WGF1d3JIWkRtUVdmclFwQlZ5RXdtNVlzTUpnSFU4QmVCbkNfaTkxMmROUkhPYTRWeEZHUndKYjNNbFRFZjlIMFA4XzVMTURXT3pyQlhxNDhnVTdwQWhyY0pB0gGmAUFVX3lxTE1CNEVSVGI4U1UyUzJZTzFVRENkR1ZVVWxENmdRa1VIYWxCbWhwaEtPSEkwUWcyN0Z4NWpMRWFDYjRmMDdybWNYSlNiWTdYYXV3ckhaRG1RV2ZyUXBCVnlFd201WXNNSmdIVThCZUJuQ19pOTEyZE5SSE9hNFZ4RkdSd0piM01sVEVmOUgwUDhfNUxNRFdPenJCWHE0OGdVN3BBaHJjSkE?oc=5"
     }
-   ],
-   "title_id": "Pennsylvania melaporkan 1.707 kasus campak ketika wabah menyebar"
+   ]
+  },
+  {
+   "id": "indonesia-202611302300-1d85",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Pemuda Pancasila Pemalang Demo di Depan Pendopo: Sorot Dana Rp4 M dan Proyek Bankeudes - radartegal.disway.id",
+   "src": "Radartegal.com",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSXpORU42eGJNanpfNXRIVS1UMi1sbEtBMG5hYUEtTW1DMXNRRWduNzF0TE43YUNlYjdnUDQ4RTZ0NzNmMHdmeUthV1c2c2xOTjZOQXh6V0FPeWdtVFkzTGhKT1ZXSmhVcFpZdERDZVF0aXBJU0VoOGpHR1I5RVhQYWNsNmFqNW9ISHVERy1IbVBYMWNzeG1lSVJIeUpZaHE0ekM2MWhId1VaRG5tcVZMUDBBZERaZnlVVnVZR1BieEF5RGfSAcMBQVVfeXFMTUl6TkVONnhiTWp6XzV0SFUtVDItbGxLQTBuYWFBLU1tQzFzUUVnbjcxdExON2FDZWI3Z1A0OEU2dDczZjB3ZnlLYVdXNnNsTk42TkF4eldBT3lnbVRZM0xoSk9WV0poVXBaWXREQ2VRdGlwSVNFaDhqR0dSOUVYUGFjbDZhajVvSEh1REctSG1QWDFjc3htZUlSSHlKWWhxNHpDNjFoSHdVWkRubXFWTFAwQWREWmZ5VVZ1WUdQYnhBeURn?oc=5",
+   "sources": 2,
+   "recent6h": 0,
+   "score": 2.0,
+   "level": "kecil",
+   "first": "2026-11-30T23:00:00Z",
+   "last": "2026-12-01T00:00:00Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Demo Pemuda Pancasila Pemalang: Soroti Tata Kelola Proyek dan Anggaran Daerah",
+     "src": "Radar CBS",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQU3VZUzk3QVpLcWUwcmVPaDJXbWk2U3Flb0ZteFA2djJQbjg2Uld4RFpMT3ktMlpUeEM1VlBuY0dHalctWjJqYXljTE9YS05UbG94MGNiMGdQWEMydUJwVlgxU1VvNUszYWk3Q3NWWGZYeUVtN2Fhc2ZOb3M3RnJjSEJDaXhmbXgxTmZRSFRtRlJaS211WVpyNHhybUNEMUNfLXF1akt3ZU5iVFRGTnB3?oc=5"
+    }
+   ]
   }
  ],
  "errors": [
-  "kerusuhan: HTTP Error 429: Too Many Requests",
-  "korporat: HTTP Error 429: Too Many Requests"
+  "energi: HTTP Error 429: Too Many Requests"
  ]
 }
