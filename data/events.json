@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T18:45:57Z",
+ "updatedAt": "2026-12-01T18:58:41Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -11,8 +11,8 @@
    "src": "The Guardian",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tMUTBhX0hKWnFFeGxFWF9PaGpDVUhfWW4wRUY4U21PQnE5eFdBMlQ1bEx0bm8wb1o0UGJBbE1KcjBuMndSZVlOWVRwckZaQlFTVVNIZklLUlZLN09SdHkteF9vQXIwY2NTWGkwNzFQbm9BSHV1S040dENCNGhHUkEyT2hqSWlpQU8zSkdlTl9wc01sNXVqNkctMGlEUFZ3VU5DLXdB?oc=5",
    "sources": 23,
-   "recent6h": 15,
-   "score": 30.5,
+   "recent6h": 14,
+   "score": 30.0,
    "level": "besar",
    "first": "2026-11-30T18:07:29Z",
    "last": "2026-12-01T18:17:18Z",
@@ -170,43 +170,6 @@
    "title_id": "Pemberontak Houthi membunuh 60 tentara Yaman dalam serangan rudal di dekat perbatasan Saudi"
   },
   {
-   "id": "transportasi-202612011027-8301",
-   "cat": "transportasi",
-   "label": "Gangguan penerbangan & transportasi",
-   "lang": "en",
-   "title": "Faulty router caused rare nationwide ground stop of US flights, FAA chief says",
-   "src": "The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQmVnWXc3NVBMWjdiMlJSU3dFdjZ5bW56UlBHa3VzbHNPelhUS2pTMjNfcVFhVGJwdTJMVzdUcDlsWDJLUjlycnFsOW9jSXZmc1phZE1TRTRTUGhQa3FiZmczWGFIaFFPY3hZaVhFX1VRYjlJMVZteS1zWXhyRWFrMldmM0M?oc=5",
-   "sources": 4,
-   "recent6h": 2,
-   "score": 5.0,
-   "level": "sedang",
-   "first": "2026-12-01T10:27:12Z",
-   "last": "2026-12-01T18:36:00Z",
-   "assets": "Saham maskapai & pariwisata, minyak",
-   "more": [
-    {
-     "t": "FAA leader says ground stop caused by bad installation of new router and flaw in a fiber optic line",
-     "src": "AP News",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOanA4X3Y4bU5jck1ZbkhxREVMV0ZxdjFDVXQzWUZmY1ZhWVp1SlMtNFRYYThJeF9Bb3BxOGZJcTZteTdLN0s4U1hLdFZ1bkNzQkJPTHVXU3VhSkpObDBjX0o5NUpNRllsSHNzU194bWlYcVZlNTVETmREQmNrUFhFdnIxeVBURWJ1emd2TkZIOXE1QkE?oc=5",
-     "t_id": "Pemimpin FAA mengatakan ground stop disebabkan oleh pemasangan router baru yang buruk dan cacat pada jalur serat optik"
-    },
-    {
-     "t": "FAA Chief Says US Air Travel to Normalize by Sunday After Nationwide Ground Stop Blamed on Botched Cable Upgrade",
-     "src": "Avi-Go",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xWWxuRnV0SU5EaXFOZXdWUkNSOGc5bUdycW1Cc0U0dU5tSEk0U2ZRUnRPaHU2REJHNVhUUDFPM2hPTUk2M0NSbkUyX3ZfUno5c056UnhwTjRjcy1NdWFSQzZ5Rk5FTFhLMHdjQ3NvUTRuX1E?oc=5",
-     "t_id": "Ketua FAA Mengatakan Perjalanan Udara AS Akan Normal pada Minggu Setelah Ground Stop Nasional Disalahkan pada Peningkatan Kabel yang Rusak"
-    },
-    {
-     "t": "L3Harris Identifies Router Failure Behind FAA Ground Stop",
-     "src": "BeritaJejaring.co.id",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pSjJIM3A3R1oxSERtek5LM2dWRC15OEl4YjczQlJlaTY1YV8wQ1kxOXN4d29DR0k1SnAzZGIzNUdwUmRJN0VtQnRJMTZXcEhiQU9qUGNpRUJQRmF3OEhXeHNieEU0YTBwTHhv?oc=5",
-     "t_id": "L3Harris Mengidentifikasi Kegagalan Router Dibalik Ground Stop FAA"
-    }
-   ],
-   "title_id": "Router yang rusak menyebabkan penghentian penerbangan AS yang jarang terjadi secara nasional, kata kepala FAA"
-  },
-  {
    "id": "perang-202612010512-ceae",
    "cat": "perang",
    "label": "Perang & serangan militer",
@@ -250,41 +213,35 @@
    "title_id": "Di Kyiv, puluhan orang terluka dan tewas setelah serangan rudal dan drone Rusia"
   },
   {
-   "id": "kesehatan-202611302218-5743",
-   "cat": "kesehatan",
-   "label": "Wabah & darurat kesehatan",
+   "id": "transportasi-202612011027-8301",
+   "cat": "transportasi",
+   "label": "Gangguan penerbangan & transportasi",
    "lang": "en",
-   "title": "First vaccine targeting rare Ebola virus begins human testing in Congo after outbreak kills over 6,000",
-   "src": "The Times of India",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOWElxaGZoZ3FsOGYtUExOZ1VzT0JkWkJKckFGUzY1YmFaY3A4U01xUXF3bUhoLUpDOEtDM3NlekxZdHlWT1pLQ25weVRBLUlJQ0dOUUtma2pUMWRkS3FraVZydV8zUnI4RS1sUkkyRzAzMm9pdjZ2c1p3THRuaGlrMHJkNHFscF8xYnlPd2t1RmthWEZJclRaa1VpQ0JUSmVmYjJ1aUFSSGdQR0xZbzlhZmVNVV9pMVRuR0gtMktWUUdEamlLb3RmdzJBb3N6Qy1CdzFwc25RenBKU3ZZTzZ4V3pzdVJmOWlncmNDcm03S1AydmpGaDNGaU1jMUdhWEFj0gGGAkFVX3lxTFBId2RQblJpZTZRU1JxSWZ6cXRTc21PUkJfbmhyM2V6cVZMMlR3dGJqdDNMU3ZHVURSMnpqRUJHRFlWWU1wc1VOUW9YSGpEWVhnb2tDRS1UM0dONklYWUFsb0tNN2RiZ1Z3aUJJcGNBbXkxZHI5VFc4QXdhY1REbGU2VFZlX1d4OTdWUVEzb3NhSGhwdktBUFlpRm9IMWVXbnpYV1R4WldYd3I0eDRlN2pIRS16MUx0aUtBRkdqSWNna210WlJIRV9nUmhnQ2wyTmZmWVBSSXR6OWJXclVqR2pOTjRsRmNHaDVHaG1qMWcxc0dsTjFwMDN2blhZQjBOZVYtYlE1Y2c?oc=5",
-   "sources": 4,
+   "title": "FAA leader says ground stop caused by bad installation of new router and flaw in a fiber optic line",
+   "src": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOanA4X3Y4bU5jck1ZbkhxREVMV0ZxdjFDVXQzWUZmY1ZhWVp1SlMtNFRYYThJeF9Bb3BxOGZJcTZteTdLN0s4U1hLdFZ1bkNzQkJPTHVXU3VhSkpObDBjX0o5NUpNRllsSHNzU194bWlYcVZlNTVETmREQmNrUFhFdnIxeVBURWJ1emd2TkZIOXE1QkE?oc=5",
+   "sources": 3,
    "recent6h": 1,
-   "score": 4.5,
+   "score": 3.5,
    "level": "sedang",
-   "first": "2026-11-30T22:18:45Z",
-   "last": "2026-12-01T17:38:00Z",
-   "assets": "Saham farmasi, maskapai, pasar luas",
+   "first": "2026-12-01T10:27:12Z",
+   "last": "2026-12-01T17:20:00Z",
+   "assets": "Saham maskapai & pariwisata, minyak",
    "more": [
     {
-     "t": "12,000 Ebola Cases and 5,900 Deaths: WHO Intensifies Fight Against DRC Epidemic",
-     "src": "Devdiscourse",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSHZQV0h0ajUyRnJ3bXRTTWI5dlVKdzRWVjRaUDZiOUNTUzJUTFdPazJjQ1BLdkJKcEZjMkFGT0dWbjM4N1VGSlVpNTBOM2VETkZLSkZBMENfbVJKNnlBUEJhQjlxaGlvSW40cHE2di1YUExUZmNOMS1jUF9qZ0JmZ1RtTV8yVmZjUVFJcVNCaTRnTkxSMjdGYmtTaEgzeHBoa3BaVHpoZWVvOTBvRHlPVTlMdWdXVEs5OEtPTXBvQ0FiVmpiSlMxcWs3THFpaDZhQjM2OE1R0gHWAUFVX3lxTE5IdlBXSHRqNTJGcndtdFNNYjl2VUp3NFZWNFpQNmI5Q1NTMlRMV09rMmNDUEt2QkpwRmMyQUZPR1ZuMzg3VUZKVWk1ME4zZURORktKRkEwQ19tUko2eUFQQmFCOXFoaW9JbjRwcTZ2LVhQTFRmY04xLWNQX2pnQmZnVG1NXzJWZmNRUUlxU0JpNGdOTFIyN0Zia1NoSDN4cGhrcFpUemhlZW85MG9EeU9VOUx1Z1dUSzk4S09NcG9DQWJWamJKUzFxazdMcWloNmFCMzY4TVE?oc=5",
-     "t_id": "12.000 Kasus Ebola dan 5.900 Kematian: WHO Mengintensifkan Perjuangan Melawan Epidemi DRC"
+     "t": "FAA Chief Says US Air Travel to Normalize by Sunday After Nationwide Ground Stop Blamed on Botched Cable Upgrade",
+     "src": "Avi-Go",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xWWxuRnV0SU5EaXFOZXdWUkNSOGc5bUdycW1Cc0U0dU5tSEk0U2ZRUnRPaHU2REJHNVhUUDFPM2hPTUk2M0NSbkUyX3ZfUno5c056UnhwTjRjcy1NdWFSQzZ5Rk5FTFhLMHdjQ3NvUTRuX1E?oc=5",
+     "t_id": "Ketua FAA Mengatakan Perjalanan Udara AS Akan Normal pada Minggu Setelah Ground Stop Nasional Disalahkan pada Peningkatan Kabel yang Rusak"
     },
     {
-     "t": "The number of deaths from the Ebola outbreak in the DRC has exceeded 6,000",
-     "src": "open.kg",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbzZucVlpSlJHd01rcU1RX3FEdThIREg0UFdoQlRWYnQ5aHpnR09LRUJjU2ZJN1hPWGhaRTJYZEFrbTRmX0djbm9BTEh4SFg4SmtKRUxPUjNmRk1zTTN2MExTTW1vbktoN01HWGJnb3NySVF0VmhIZ3VlN0NGZUFmeklpZE1ETzhZYmZyZjhyUWl4d0EwQVRWMXFlTkEtREY0NTg5a3lLSkFySXBQSjAwQ2pYNVM1UHFqbEdwZDhmN1Zndw?oc=5",
-     "t_id": "Jumlah kematian akibat wabah Ebola di Kongo telah melampaui 6.000 orang"
-    },
-    {
-     "t": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
-     "src": "STAT",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY0lQdFRsY0xZNG5ub2pHNHRTbVFkaTJLNVNSMU1Tb2NKdi1fTDRwSmdxUmZwRVozNW1HNElmNUNDaGFmTnBESWVjRUh4TVMxR0xZV0hlclJjNXlFSi14UUU1aGJuSmZiUWlTalJhYjR6TFBMUmxqMlM4a2lLdkhaQlNzdVpXQ3ZSVGUzUDdaXzAwNXJfcFE?oc=5",
-     "t_id": "Kematian akibat wabah Ebola di Kongo mencapai 6.000 orang karena petugas kesehatan harus menanggung serangan"
+     "t": "L3Harris Identifies Router Failure Behind FAA Ground Stop",
+     "src": "BeritaJejaring.co.id",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pSjJIM3A3R1oxSERtek5LM2dWRC15OEl4YjczQlJlaTY1YV8wQ1kxOXN4d29DR0k1SnAzZGIzNUdwUmRJN0VtQnRJMTZXcEhiQU9qUGNpRUJQRmF3OEhXeHNieEU0YTBwTHhv?oc=5",
+     "t_id": "L3Harris Mengidentifikasi Kegagalan Router Dibalik Ground Stop FAA"
     }
    ],
-   "title_id": "Vaksin pertama yang menargetkan virus Ebola langka mulai diuji pada manusia di Kongo setelah wabah tersebut menewaskan lebih dari 6.000 orang"
+   "title_id": "Pemimpin FAA mengatakan ground stop disebabkan oleh pemasangan router baru yang buruk dan cacat pada jalur serat optik"
   },
   {
    "id": "perang-202612010854-386e",
@@ -347,6 +304,31 @@
     }
    ],
    "title_id": "Rusia menggunakan empat rudal balistik, 36 rudal jelajah, dan hampir 100 drone dalam serangan massal, kata Zelenskyy"
+  },
+  {
+   "id": "kesehatan-202611302218-5743",
+   "cat": "kesehatan",
+   "label": "Wabah & darurat kesehatan",
+   "lang": "en",
+   "title": "First vaccine targeting rare Ebola virus begins human testing in Congo after outbreak kills over 6,000",
+   "src": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOWElxaGZoZ3FsOGYtUExOZ1VzT0JkWkJKckFGUzY1YmFaY3A4U01xUXF3bUhoLUpDOEtDM3NlekxZdHlWT1pLQ25weVRBLUlJQ0dOUUtma2pUMWRkS3FraVZydV8zUnI4RS1sUkkyRzAzMm9pdjZ2c1p3THRuaGlrMHJkNHFscF8xYnlPd2t1RmthWEZJclRaa1VpQ0JUSmVmYjJ1aUFSSGdQR0xZbzlhZmVNVV9pMVRuR0gtMktWUUdEamlLb3RmdzJBb3N6Qy1CdzFwc25RenBKU3ZZTzZ4V3pzdVJmOWlncmNDcm03S1AydmpGaDNGaU1jMUdhWEFj0gGGAkFVX3lxTFBId2RQblJpZTZRU1JxSWZ6cXRTc21PUkJfbmhyM2V6cVZMMlR3dGJqdDNMU3ZHVURSMnpqRUJHRFlWWU1wc1VOUW9YSGpEWVhnb2tDRS1UM0dONklYWUFsb0tNN2RiZ1Z3aUJJcGNBbXkxZHI5VFc4QXdhY1REbGU2VFZlX1d4OTdWUVEzb3NhSGhwdktBUFlpRm9IMWVXbnpYV1R4WldYd3I0eDRlN2pIRS16MUx0aUtBRkdqSWNna210WlJIRV9nUmhnQ2wyTmZmWVBSSXR6OWJXclVqR2pOTjRsRmNHaDVHaG1qMWcxc0dsTjFwMDN2blhZQjBOZVYtYlE1Y2c?oc=5",
+   "sources": 2,
+   "recent6h": 1,
+   "score": 2.5,
+   "level": "kecil",
+   "first": "2026-11-30T22:01:24Z",
+   "last": "2026-12-01T17:38:00Z",
+   "assets": "Saham farmasi, maskapai, pasar luas",
+   "more": [
+    {
+     "t": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
+     "src": "KJCT",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb25saEQ4aWJnZi1QQzJXcGplQlNGR3JsdlNSeWFjUjRBT3lpMV80U2p3WlZJRE0yMUhWajUwTjBuSWN4OHZlRTNWaVdPaml0WXY0emtLREE2MjZsUE9qZ1dmTEJWQnRPcnduYUpSU0VKNlZNR0ExY1A3WUowTTdqWGIyZ0pSdFRCdWY0cGFydnVfYXZ0YUJYTWJWRllDcDZqd2Jxb0xBMW85Y0FrWjhQbWZkQmNvMmc?oc=5",
+     "t_id": "Kematian akibat wabah Ebola di Kongo mencapai 6.000 orang karena petugas kesehatan harus menanggung serangan"
+    }
+   ],
+   "title_id": "Vaksin pertama yang menargetkan virus Ebola langka mulai diuji pada manusia di Kongo setelah wabah tersebut menewaskan lebih dari 6.000 orang"
   },
   {
    "id": "indonesia-202612010901-ec47",
