@@ -1701,6 +1701,17 @@
    "ihsg": 5394.297,
    "usdidr": 18283.0,
    "ust10": 4.923
+  },
+  {
+   "t": "2026-12-01T04:05:00Z",
+   "risk": 70,
+   "btc": 60490.97,
+   "gold": 3646.1,
+   "brent": 89.2,
+   "spx": 7344.73,
+   "ihsg": 5408.379,
+   "usdidr": 18283.0,
+   "ust10": 4.923
   }
  ],
  "horizons": [
@@ -2147,6 +2158,14 @@
  },
  "news": [
   {
+   "t": "Iran dilaporkan kini menyerang kapal tunda yang menjaga Selat Hormuz tetap terbuka",
+   "src": "gCaptain",
+   "url": "https://gcaptain.com/four-more-ships-attacked-as-iran-widens-hormuz-crackdown-to-tugboats/",
+   "time": "2026-12-01T01:00:00Z",
+   "impact": "naik",
+   "assets": "Brent, rupiah"
+  },
+  {
    "t": "Wall Street naik, dipimpin rebound Alphabet dan saham AI lainnya",
    "src": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRlJmVlBoSVZOT3o1cWxPemdBdWhRWktXZWJLWDFXbTNTSXJvZUpteU93N0RSNmI4MURtUlBPVk1DX3p5dnRaV3oxM3ZrN25KRUpPMnhGWkFMbzVoQWVhTVliZTVmSEZtMGtlc3I2NEUxVTZXOUVNNWhOVXdocFdYVWxwM2NicU41LS1mM01OMTF3SzItYTJWWkFBRFFLclZOSXIyNGM0YngyTlloNlNR?oc=5",
@@ -2233,14 +2252,6 @@
    "time": "2026-11-30T03:50:00Z",
    "impact": "turun",
    "assets": "Emas, Dolar AS"
-  },
-  {
-   "t": "Iran: tanker ketiga terbakar setelah menabrak ranjau laut di Selat Hormuz",
-   "src": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON3pja2ZfSVVpTnowWXdXSjNFc0J6Y1JsRUxOT0R1TWNsNHBPTEV6RGpoLUNLTDc4U2lkdVpvMmZWbFcxTHBVR2otaUJBdVRUV2h5LUtmY2tXTWotZXpnZHVmOXV6ckhjZm1OWWIxTlFNWTNrNE1OcmFjbmUxbHpHRzNQcjdRYk5xdFNVUTNLdFY2OWhuLTdjQXJKLXE3VEZESkdaYVp2a2VyS0tQVTV3bTlBR3RoNjA5czZhRzhtRQ?oc=5",
-   "time": "2026-11-29T21:18:00Z",
-   "impact": "naik",
-   "assets": "Brent, emas, rupiah"
   }
  ],
  "readings": [
@@ -2265,24 +2276,24 @@
   },
   {
    "c": "pos",
-   "d": "-7,66% hari ini",
+   "d": "-6,75% hari ini",
    "h": "brent",
    "k": "Minyak Brent",
-   "v": "$88,13"
+   "v": "$89,20"
   },
   {
    "c": "neu",
-   "d": "-0,14% hari ini",
+   "d": "-0,54% hari ini",
    "h": "gold",
    "k": "Emas / oz",
-   "v": "$3.634"
+   "v": "$3.646"
   },
   {
    "c": "neu",
-   "d": "-0,98% hari ini",
+   "d": "+0,89% hari ini",
    "h": "btc",
    "k": "Bitcoin",
-   "v": "$59.373"
+   "v": "$60.491"
   },
   {
    "c": "neu",
@@ -2293,10 +2304,10 @@
   },
   {
    "c": "neu",
-   "d": "+1,05% hari ini",
+   "d": "+0,26% hari ini",
    "h": "ihsg",
    "k": "IHSG",
-   "v": "5.394"
+   "v": "5.408"
   },
   {
    "c": "neg",
@@ -2316,7 +2327,7 @@
  "regimeTitle": "Minyak turun, tetapi bunga AS dan rupiah masih menekan",
  "risk": 70,
  "riskNote": "Risiko tetap tinggi: bunga AS, rupiah lemah, Hormuz belum tenang; penurunan Brent dan rebound saham AI sedikit meredam.",
- "updatedAt": "2026-12-01T01:05:00Z",
+ "updatedAt": "2026-12-01T04:05:00Z",
  "cycles": [
   {
    "id": "ekonomi",
@@ -2607,7 +2618,7 @@
   {
    "k": "Geopolitik",
    "v": 78,
-   "note": "Brent turun, ranjau Hormuz tetap ada"
+   "note": "Brent turun, Hormuz masih diserang"
   },
   {
    "k": "Inflasi & suku bunga",
@@ -2627,18 +2638,18 @@
   {
    "k": "Indonesia",
    "v": 74,
-   "note": "Rupiah ~18.283, IHSG ~5.394"
+   "note": "Rupiah ~18.283, IHSG ~5.408"
   }
  ],
  "alerts": [],
  "brief": {
   "date": "2026-12-01",
   "points": [
-   "Brent anjlok ke sekitar $88,13 (-7.66%) karena harapan pembukaan Selat Hormuz lewat pembicaraan Oman-Iran; tanker ketiga terkena ranjau, jadi risiko pasokan belum hilang.",
-   "Wall Street naik dua hari beruntun berkat rebound saham AI (S&P 500 ~7.345); IHSG ~5.394, tetapi rupiah masih lemah di sekitar Rp18.283 per dolar AS.",
-   "Peluang kenaikan bunga Fed 9 Desember hampir pasti (~95-100%); imbal hasil AS 10 tahun ~4,92%, emas ~$3.634, Bitcoin ~$59.373.",
-   "Di luar pasar: Spanyol bergejolak setelah Sánchez mundur dari pimpinan Partai Sosialis, dan wabah Ebola di Kongo dilaporkan menewaskan sekitar 6.000 orang.",
-   "Pantau: inflasi RI hari ini (1/12), data tenaga kerja AS 4/12, rapat Fed 8–9 Des, RDG BI 15–16 Des."
+   "Brent turun ke sekitar $89,20 (-6,75%) karena harapan pembicaraan Oman-Iran soal Selat Hormuz, tetapi Iran dilaporkan kini juga menyerang kapal tunda dan tanker ketiga terkena ranjau, jadi risiko pasokan belum hilang.",
+   "Wall Street naik dua hari beruntun berkat rebound saham AI (S&P 500 ~7.345); IHSG ~5.408, rupiah masih lemah di sekitar Rp18.283 per dolar AS.",
+   "Peluang kenaikan bunga Fed 9 Desember hampir 100%; imbal hasil AS 10 tahun ~4,92%, emas ~$3.646, Bitcoin ~$60.491.",
+   "Inflasi RI November dirilis BPS hari ini; perkiraan analis sekitar 3,0–3,2% per tahun (Oktober 3,23%). Di luar pasar: Sánchez mundur dari pimpinan Partai Sosialis Spanyol dan wabah Ebola di Kongo berlanjut.",
+   "Pantau: data inflasi RI hari ini, tenaga kerja AS 4/12, rapat Fed 8–9 Des, RDG BI 15–16 Des."
   ]
  },
  "calendar": [
@@ -2713,6 +2724,18 @@
   }
  ],
  "events": [
+  {
+   "t": "Iran perluas serangan di Selat Hormuz ke kapal tunda",
+   "what": "Iran memasukkan 26 kapal tunda ke daftar hitam dan serangan terhadap kapal tunda serta tanker dilaporkan berlanjut, sementara pembicaraan Oman-Iran soal pembukaan selat masih berjalan.",
+   "impact": "Biaya dan risiko pelayaran naik sehingga harga minyak tetap rawan bergejolak; bagi Rupiah, minyak mahal menekan impor BBM dan neraca.",
+   "assets": "Brent, rupiah, inflasi",
+   "sev": "tinggi",
+   "status": "berlangsung",
+   "cat": "perang",
+   "time": "2026-11-28T12:00:00Z",
+   "src": "gCaptain",
+   "url": "https://gcaptain.com/four-more-ships-attacked-as-iran-widens-hormuz-crackdown-to-tugboats/"
+  },
   {
    "t": "Pennsylvania laporkan 1.707 kasus campak, wabah meluas",
    "what": "Otoritas negara bagian Pennsylvania melaporkan 1.707 kasus campak seiring penyebaran wabah.",
@@ -2844,18 +2867,6 @@
    "time": "2026-11-24T21:33:15Z",
    "src": "Anadolu Ajansı",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNY295Z0RRZXRLOHRFdVdTbzZUa2RweXRLVHBXLUJPV1NMcmRNSVhyQ2c1WDJWNmU5bzFjRzdCcE1NcEgwcFJrMmFPR1QtbHBlNklWUmQyQ3VidDF6aDctNHAycEZpUzFWR0RxMGNpd0NfZnRaN3Z4VlE2ZjNTSFNhNmtoR2JIRUdLTVZDTmc0dEoxM08tNDZKMmh0TlJvMzYzR2I5T2tnUEtENFE2dkZZenNIa3RPSHZGS1JfTFZBSzhRZVlEa0E?oc=5"
-  },
-  {
-   "t": "WHO peringatkan wabah Ebola 'belum pernah terjadi' tanpa obat bisa menyebar luas",
-   "what": "Kepala WHO memperingatkan wabah Ebola yang disebut belum pernah terjadi sebelumnya dan belum punya obat, dengan jumlah korban meningkat; dilaporkan oleh sedikitnya 4 media.",
-   "impact": "Dampak pasar masih kecil, tetapi penyebaran lintas negara bisa memicu sentimen risk-off dan menekan saham serta mata uang negara berkembang.",
-   "assets": "Saham global, Rupiah, emas",
-   "sev": "rendah",
-   "status": "berlangsung",
-   "cat": "kesehatan",
-   "time": "2026-11-24T12:09:00Z",
-   "src": "Media internasional",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcTVFQUs3VkN2TElTWV9vdXBLdXJ6Y2RQUk1sLVJkcTJvdmdGRDl5WHdsNkNtSFBMOHRwS1laSWNZUUNnRmxScU0wQU44ZER3VExqdlJxY0YzbGNRZzZnTGtQNHhucTVubFlzcVFoYnFNR3o5cW1OWllfX0lsTmg5QWFUSl9zb3BjcXZjem9B?oc=5"
   }
  ]
 }
