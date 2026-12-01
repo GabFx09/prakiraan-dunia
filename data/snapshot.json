@@ -148,25 +148,25 @@
  "drivers": [
   {
    "i": "Dampak: inflasi energi, harga BBM, saham energi, dan mata uang negara pengimpor minyak seperti Rupiah.",
-   "p": "Blokade AS terhadap Iran masih berlaku. Dua kapal tanker rusak terkena ranjau di Selat Hormuz. Minyak sempat anjlok ~20% karena harapan de-eskalasi, tapi sinyal dari Washington dan Teheran masih bertentangan.",
+   "p": "Blokade AS terhadap Iran masih berlaku. Tanker ketiga terkena ranjau di Selat Hormuz, sementara pembicaraan Oman-Iran soal pembukaan selat menekan Brent turun hampir 8% dalam sehari. Sinyal Washington dan Teheran masih bertentangan.",
    "sev": "tinggi",
    "t": "Perang Iran & Selat Hormuz"
   },
   {
    "i": "Dampak: obligasi tenor panjang dan saham bervaluasi tinggi tertekan; kas dan obligasi tenor pendek justru menarik.",
-   "p": "Inflasi AS 3,7%. Pasar sudah memperhitungkan kenaikan suku bunga Fed pada Desember, dan Nomura memperkirakan satu kenaikan lagi pada Maret. ECB juga diperkirakan naik.",
+   "p": "Inflasi PCE AS 3,8%. Pasar menghitung kenaikan bunga Fed 9 Desember hampir pasti (~95–100%), dan ECB juga diperkirakan naik. Imbal hasil AS 10 tahun ~4,92%.",
    "sev": "tinggi",
    "t": "Inflasi panas, bank sentral menaikkan bunga lagi"
   },
   {
    "i": "Dampak: koreksi teknologi bisa berlanjut beberapa bulan, tapi tren AI jangka panjang belum berakhir.",
-   "p": "Nasdaq turun 5,5% dalam sehari di tengah kekhawatiran belanja AI yang terlalu besar. Di China dan Hong Kong, saham AI mencakup lebih dari 40% nilai pasar. Nvidia melaporkan kinerja di atas perkiraan pada 17 November, tetapi pasar masih rapuh.",
+   "p": "Setelah koreksi November, saham AI rebound dua hari beruntun (Nasdaq +1,45%, Alphabet naik lebih dari 7%), tetapi Nvidia turun lebih dari 25% sepanjang November dan pasar masih rapuh.",
    "sev": "tinggi",
    "t": "Saham AI mulai retak"
   },
   {
    "i": "Dampak: IHSG murah tapi rawan dijual asing dalam waktu dekat; deposito dan SBN memberi bunga tinggi.",
-   "p": "Rupiah di sekitar 18.150–18.180 per dolar. MSCI mengeluarkan delapan saham Indonesia, berlaku setelah 30 November. Dana asing terus keluar, dan BI diperkirakan menaikkan bunga ke 6,00%.",
+   "p": "Rupiah di sekitar 18.283 per dolar dan sempat mendekati 18.400 di pasar. BI-Rate 6,00% dan BI memperkuat intervensi. Perubahan indeks MSCI (delapan saham Indonesia keluar) mulai berlaku 30 November. IHSG ~5.394.",
    "sev": "tinggi",
    "t": "Tekanan di Indonesia"
   },
@@ -1690,12 +1690,23 @@
    "ihsg": 5394.297,
    "usdidr": 18283.0,
    "ust10": 4.923
+  },
+  {
+   "t": "2026-12-01T01:05:00Z",
+   "risk": 70,
+   "btc": 59373.38,
+   "gold": 3634.4,
+   "brent": 88.13,
+   "spx": 7344.73,
+   "ihsg": 5394.297,
+   "usdidr": 18283.0,
+   "ust10": 4.923
   }
  ],
  "horizons": [
   {
    "id": "1b",
-   "s": "Des 2026",
+   "s": "Jan 2027",
    "sc": [
     {
      "d": "Fed naik 25 bps, BI naik ke 6,00%. IHSG bergerak 4.900–5.400, rupiah 17.900–18.500. Minyak $85–100.",
@@ -1746,34 +1757,34 @@
    "targets": [
     {
      "key": "ihsg",
-     "low": 4800,
-     "high": 5700
+     "low": 5000,
+     "high": 5750
     },
     {
      "key": "usdidr",
-     "low": 17950,
-     "high": 18950
+     "low": 17900,
+     "high": 18900
     },
     {
      "key": "gold",
-     "low": 3380,
-     "high": 3830
+     "low": 3420,
+     "high": 3880
     },
     {
      "key": "btc",
-     "low": 54000,
-     "high": 66500
+     "low": 53500,
+     "high": 65000
     },
     {
      "key": "spx",
-     "low": 6750,
-     "high": 7550
+     "low": 6900,
+     "high": 7700
     }
    ]
   },
   {
    "id": "3b",
-   "s": "Feb 2027",
+   "s": "Mar 2027",
    "sc": [
     {
      "d": "Tidak ada perang terbuka, tidak ada kesepakatan penuh. Minyak $80–95. Fed naik sekali lagi lalu berhenti. Saham bergerak datar.",
@@ -1823,34 +1834,34 @@
    "targets": [
     {
      "key": "brent",
-     "low": 74,
-     "high": 110
+     "low": 72,
+     "high": 108
     },
     {
      "key": "gold",
-     "low": 3200,
-     "high": 4000
+     "low": 3250,
+     "high": 4100
     },
     {
      "key": "usdidr",
      "low": 17400,
-     "high": 19400
+     "high": 19350
     },
     {
      "key": "ihsg",
-     "low": 4450,
-     "high": 6200
+     "low": 4800,
+     "high": 6050
     },
     {
      "key": "spx",
-     "low": 6500,
-     "high": 7900
+     "low": 6600,
+     "high": 8050
     }
    ]
   },
   {
    "id": "6b",
-   "s": "Mei 2027",
+   "s": "Jun 2027",
    "sc": [
     {
      "d": "Inflasi AS turun ke ~3%. Fed menahan bunga. Ekonomi AS melambat tapi tidak resesi. Saham mulai pulih secara selektif.",
@@ -1900,7 +1911,7 @@
   },
   {
    "id": "1t",
-   "s": "Nov 2027",
+   "s": "Des 2027",
    "sc": [
     {
      "d": "Fed dan BI mulai menurunkan bunga pada paruh kedua 2027. Saham global naik 8–15% dari level sekarang. Emas naik karena bunga riil turun.",
@@ -2136,6 +2147,46 @@
  },
  "news": [
   {
+   "t": "Wall Street naik, dipimpin rebound Alphabet dan saham AI lainnya",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRlJmVlBoSVZOT3o1cWxPemdBdWhRWktXZWJLWDFXbTNTSXJvZUpteU93N0RSNmI4MURtUlBPVk1DX3p5dnRaV3oxM3ZrN25KRUpPMnhGWkFMbzVoQWVhTVliZTVmSEZtMGtlc3I2NEUxVTZXOUVNNWhOVXdocFdYVWxwM2NicU41LS1mM01OMTF3SzItYTJWWkFBRFFLclZOSXIyNGM0YngyTlloNlNR?oc=5",
+   "time": "2026-11-30T23:51:41Z",
+   "impact": "naik",
+   "assets": "S&P 500, Nasdaq, IHSG"
+  },
+  {
+   "t": "Rupiah mendekati Rp18.400 per dolar AS meski BI menaikkan bunga",
+   "src": "Peradaban.id",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MckJ1eGd0eEJPM0ZDV3ZxaFdmY3JfT0RrN2JnQklnSkxmMlZ5YzZfVVZsNjBseDRqZmV3b1d2ZUlFUHFvNWJQZjF4bHdxemVZN2wwWG5CaGlCUXhMLU1PMg?oc=5",
+   "time": "2026-11-30T23:42:00Z",
+   "impact": "turun",
+   "assets": "Rupiah, IHSG, SBN"
+  },
+  {
+   "t": "AS akan memberlakukan tarif baru hingga 20% pada China dan negara lain",
+   "src": "Farmers' Advance",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWnlMNnhwdEtZdHpmZUw2bkFHWTc3X3hfd3ZQYURTWWZfZjJ2dzFvbnduSDd2dXZQbkUwWHpxc3N5WU5lRG4zRUlaRVRrR2RMdzRrNnJRck9SNXFIRVhNR2dDbXdTQUlaWGk4MHFmVEdsaTk0bjVmUXN4cndOOGM5S0FpYXdsMmRic2dWS3lrLTVfdEdZeDNVWnYySWRDdms5SUdkN0FveFlUeFp0bGo1Wmk1YUhrZjdhbEdobVhrS2xuUkNhNnVGUmY1cFprUU1ta215U3JUdDVOQQ?oc=5",
+   "time": "2026-11-30T21:32:00Z",
+   "impact": "turun",
+   "assets": "IHSG, komoditas, rupiah"
+  },
+  {
+   "t": "Peluang Fed menaikkan bunga 9 Desember mendekati 100% menurut pasar berjangka",
+   "src": "CFO Dive",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUtKZzhtLWliVXNrc1U3angxaHQ0SHJicTl3dW9HU09iMWhDR3E1RGJlbnJqTEpmQW1TaXZHYnJGdjNreTN6aDRpZWQxTl83aUF1cFV2clAyaTBRZFM1NVZRS21GZTJBdjRST1psU0l6ZDN4alJkQ0pISHItOG50NDBOQVh4Z2I0X2xrYjdfN3YtakE0d0FhOTloM2JiZXFGX3c?oc=5",
+   "time": "2026-11-30T21:18:49Z",
+   "impact": "turun",
+   "assets": "Emas, saham, rupiah"
+  },
+  {
+   "t": "Iran: tanker minyak ketiga terkena ranjau di Selat Hormuz",
+   "src": "upi",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFhZN2U1M29zQUxKSFNKWkkzYTFHNGg0ZDBwUS1iQVhVV3p1QkRrTzlteUhHQWQ0VENvbElIQ01Bendodzk5TVRuX2xXTVhCSXpiQTltajZJS2ZBbEtjVVNyMW5VSmVwNXB0WW5keUh2Z09hd2Nub1JHZjk1aXM4Qk9YbGlFTlY3NHNrejhXcFpUeXM2bmpGdkdMTnB2ZEhraFpTSTN3VUFEZFN0Z0lyMUxUenZSZHF2OV9iWdIBwgFBVV95cUxPN3R1dE1aWjQwSklfbnpGaFFheWpOYUpybmswTHZfaGdLVF9rbFVuR1NZRlJuYUdUQ1k3OEU5V0RZRzYyZmd1MWhfVTJGdHNCRGJ1UkZ0M3VyUkVYWENDdG1yaVVxUFJxMFJCV3ZBeEt2bzNzVWtLWGdRTE1FUWo3Z1psWFZoV0haYkhJdFBJenJELUEzNExXWi12a2pkM2lKYjZtX1RiVnl1UWxMbVlIV0hTVTJHaURobVJ6YjJjYTByUQ?oc=5",
+   "time": "2026-11-30T16:16:20Z",
+   "impact": "turun",
+   "assets": "Minyak, rupiah, emas"
+  },
+  {
    "t": "Imbal hasil dan data inflasi PCE memperkuat taruhan kenaikan bunga Fed pada Desember",
    "src": "The Motley Fool",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRFBoZzhsWmhLUTJsNkdnMVBvNHAtQkFWdndCRFRubm9ydHRtVEpDcGJ5TGZRejdJd3UyVWRlaHFZaUVWcTFjVUtXMWtIYW1TSGo5OXZxYmp2X0ZHMDg5ZkxhSTFmc1ZfclZUMkFnWEkwdXJUY1BxOF9qR0ctQTZxWENHWUk2blNjUWVNVVA3SHRvbmJsV1JBT1VmNDI4U01FZUk5ckxsUXd6WW5vcmlNVS1LUmdsTEhuRVB4dG9hemsyaHJaWUFfOEZnd0NlSnpYbFFocQ?oc=5",
@@ -2190,52 +2241,12 @@
    "time": "2026-11-29T21:18:00Z",
    "impact": "naik",
    "assets": "Brent, emas, rupiah"
-  },
-  {
-   "t": "Fed memasuki masa tenang; pejabat menilai inflasi makin meluas, peluang kenaikan Desember tetap tinggi",
-   "src": "www.thenationalnews.com",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdzlPUHF5bHAyM3ZnXzVlb2sxU1BmQzRpTmJ2TDVSM29zdll6VVpscFdWYkhXSXNKdmh3U0NSM3V1b0ZsVUpOZFo4U1FyMmtyTnpZeEtWZFJrUzQ2Ukc2d0xtZmZ1UlZPMURqTHRWMEdXMTRTZmczZ2cxOFA3NFRnNmhnYXFkMFNFYWhDMjRNSEdMdk9UWWdvX005bFhCbjVZX0NJX01taDUzc1BUa3JLcVhjbVo5TjVvMmF4M0ZuY1lhaGk0clhN?oc=5",
-   "time": "2026-11-29T17:27:54Z",
-   "impact": "turun",
-   "assets": "Obligasi AS, saham global, rupiah"
-  },
-  {
-   "t": "ETF Bitcoin AS catat arus keluar bulanan rekor $5,5 miliar sepanjang November",
-   "src": "Decrypt",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNajNmVElVS2VZSFF2R3RDeE9wTmJJSWc3UzEtV2gycFVIeU1aNE5YdFZXdmFSYzF6RU84ZHBzdEZMUnU4SG9yVF83TWdtRUE1ZXpSM3hCb3Q2RG9JYW5pVW9FZFpzOFRhS3BYUF8tUEZyMUREWVcxV3htb3JMNGZfM0tQdUU?oc=5",
-   "time": "2026-11-29T17:01:02Z",
-   "impact": "turun",
-   "assets": "Bitcoin, aset kripto"
-  },
-  {
-   "t": "OPEC+ menunda keputusan kuota produksi 2027 ke Juni 2027 di tengah perbedaan pendapat anggota",
-   "src": "Washington Post",
-   "url": "https://www.washingtonpost.com/world/2026/11/29/opec-set-oil-production-targets-2027-amid-internal-divisions/",
-   "time": "2026-11-29T15:00:00Z",
-   "impact": "netral",
-   "assets": "Brent, rupiah"
-  },
-  {
-   "t": "Kapal tanker minyak terbakar setelah menabrak ranjau laut di Selat Hormuz",
-   "src": "WANA News Agency",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLTBERE5hUjViVnMxTWxNdWhaaU1NSEdtY1o4WXlPc0VPNkRPbW9rd0w0Y0I3N25YVm9KZ1Rub29mU0h5UzZNMEgxaVZTdlhuaUt1RnloSmNHaEowdzV3OTM4UWNtQVA3ZDh2RXlheG5zWE93dmFXNk1WTHZfeUIxdGdVQThqcTkwUy1ZdW9uLU91dw?oc=5",
-   "time": "2026-11-29T06:22:39Z",
-   "impact": "naik",
-   "assets": "Brent, emas, rupiah"
-  },
-  {
-   "t": "AS membantah klaim angkatan laut Iran; ketegangan Selat Hormuz kembali menahan harga minyak",
-   "src": "Beinsure",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYXJtdXVuUWVLSzhFWklHcXdKZERSOF94a3hZRm1odVhSMF9iNUNqLUJmNnpqV2xOcF9CQUhobnZMa2w1STNxaEpNV0JKSERhYjNRaXVFUzRIU3hzdWluT0k2Tld2NVRJVDJxd01hcEhuc2xPLUlfa3BoOFFuTDQzM2FMYWtWb0pxWmxGR0RUNGZSdVJYcWNXMDRRR0ZYY0Nic2c?oc=5",
-   "time": "2026-11-28T20:59:31Z",
-   "impact": "naik",
-   "assets": "Brent, emas, rupiah"
   }
  ],
  "readings": [
   {
    "c": "neg",
-   "d": "Peluang naik Des ~93–99%",
+   "d": "Peluang naik Des ~95–100%",
    "k": "Suku bunga Fed",
    "v": "3,75–4,00%"
   },
@@ -2254,24 +2265,24 @@
   },
   {
    "c": "pos",
-   "d": "-7,68% hari ini",
+   "d": "-7,66% hari ini",
    "h": "brent",
    "k": "Minyak Brent",
-   "v": "$88,11"
+   "v": "$88,13"
   },
   {
    "c": "neu",
-   "d": "+0,37% hari ini",
+   "d": "-0,14% hari ini",
    "h": "gold",
    "k": "Emas / oz",
-   "v": "$3.653"
+   "v": "$3.634"
   },
   {
    "c": "neu",
-   "d": "-1,90% hari ini",
+   "d": "-0,98% hari ini",
    "h": "btc",
    "k": "Bitcoin",
-   "v": "$58.822"
+   "v": "$59.373"
   },
   {
    "c": "neu",
@@ -2289,7 +2300,7 @@
   },
   {
    "c": "neg",
-   "d": "+0,22% hari ini",
+   "d": "-0,36% hari ini",
    "h": "usdidr",
    "k": "USD/IDR",
    "v": "18.283"
@@ -2301,11 +2312,11 @@
    "v": "6,00%"
   }
  ],
- "regimeText": "Wall Street rebound dan Brent turun, tetapi imbal hasil obligasi AS ~4,94% dan peluang kenaikan Fed Desember menjaga tekanan. Rupiah di sekitar 18.385 dan Selat Hormuz belum aman meski Iran menawarkan rencana pembukaan bersyarat.",
- "regimeTitle": "Saham AI goyah, rupiah tertekan, Fed condong naik",
- "risk": 71,
- "riskNote": "Risiko tinggi: yield AS, rupiah lemah, Hormuz belum tenang; tawaran Iran membuka selat dan Brent turun sedikit meredam.",
- "updatedAt": "2026-11-30T21:58:00Z",
+ "regimeText": "Brent turun tajam dan saham AI rebound, namun peluang kenaikan Fed 9 Desember hampir penuh dan imbal hasil AS ~4,92% menjaga tekanan. Rupiah di sekitar 18.283 dan Selat Hormuz belum aman karena tanker ketiga terkena ranjau.",
+ "regimeTitle": "Minyak turun, tetapi bunga AS dan rupiah masih menekan",
+ "risk": 70,
+ "riskNote": "Risiko tetap tinggi: bunga AS, rupiah lemah, Hormuz belum tenang; penurunan Brent dan rebound saham AI sedikit meredam.",
+ "updatedAt": "2026-12-01T01:05:00Z",
  "cycles": [
   {
    "id": "ekonomi",
@@ -2595,49 +2606,42 @@
  "riskParts": [
   {
    "k": "Geopolitik",
-   "v": 80,
-   "note": "Hormuz tegang, tapi minyak turun"
+   "v": 78,
+   "note": "Brent turun, ranjau Hormuz tetap ada"
   },
   {
    "k": "Inflasi & suku bunga",
-   "v": 87,
-   "note": "Imbal hasil AS 4,98%, Fed condong naik"
+   "v": 85,
+   "note": "Fed hampir pasti naik 9 Des"
   },
   {
    "k": "Valuasi saham",
-   "v": 78,
-   "note": "Saham AI pulih sebagian dari lembah"
+   "v": 74,
+   "note": "Saham AI rebound dua hari"
   },
   {
    "k": "Likuiditas & dolar",
-   "v": 73,
-   "note": "Dolar kuat, emas turun, BTC ~$60 ribu"
+   "v": 72,
+   "note": "Dolar kuat, ETF Bitcoin keluar dana"
   },
   {
    "k": "Indonesia",
    "v": 74,
-   "note": "Rupiah ~18.283, IHSG rebound ~5.394"
+   "note": "Rupiah ~18.283, IHSG ~5.394"
   }
  ],
  "alerts": [],
  "brief": {
   "date": "2026-12-01",
   "points": [
-   "Brent turun tajam ke sekitar $88,11 (-7,68%) di tengah pembicaraan Oman-Iran; Iran melaporkan tanker ketiga terkena ranjau di Selat Hormuz, risiko pasokan masih ada.",
-   "Wall Street menguat (S&P 500 ~7.345); IHSG ~5.394 (+1,05%), rupiah lemah di sekitar Rp18.283 per dolar AS.",
-   "Imbal hasil obligasi AS 10 tahun ~4,92% dan peluang kenaikan bunga Fed Desember tinggi; emas ~$3.653, Bitcoin ~$58.822.",
-   "Di Eropa, Spanyol bergejolak setelah Sánchez mundur dari pimpinan Partai Sosialis; wabah Ebola di Kongo masih meluas.",
-   "Pantau: inflasi RI 1/12, data tenaga kerja AS 4/12, rapat Fed 8–9 Des."
+   "Brent anjlok ke sekitar $88,13 (-7.66%) karena harapan pembukaan Selat Hormuz lewat pembicaraan Oman-Iran; tanker ketiga terkena ranjau, jadi risiko pasokan belum hilang.",
+   "Wall Street naik dua hari beruntun berkat rebound saham AI (S&P 500 ~7.345); IHSG ~5.394, tetapi rupiah masih lemah di sekitar Rp18.283 per dolar AS.",
+   "Peluang kenaikan bunga Fed 9 Desember hampir pasti (~95-100%); imbal hasil AS 10 tahun ~4,92%, emas ~$3.634, Bitcoin ~$59.373.",
+   "Di luar pasar: Spanyol bergejolak setelah Sánchez mundur dari pimpinan Partai Sosialis, dan wabah Ebola di Kongo dilaporkan menewaskan sekitar 6.000 orang.",
+   "Pantau: inflasi RI hari ini (1/12), data tenaga kerja AS 4/12, rapat Fed 8–9 Des, RDG BI 15–16 Des."
   ]
  },
  "calendar": [
-  {
-   "d": "2026-11-30",
-   "t": "Perubahan indeks MSCI berlaku (saham Indonesia keluar)",
-   "c": "ID",
-   "imp": "sedang",
-   "url": "https://www.msci.com/"
-  },
   {
    "d": "2026-12-01",
    "t": "Data inflasi Indonesia (BPS, November)",
@@ -2710,76 +2714,40 @@
  ],
  "events": [
   {
-   "t": "OPEC+ tunda keputusan kuota produksi 2027 ke Juni 2027",
-   "what": "Rapat menteri OPEC+ 29 November tidak menyepakati kuota 2027 karena perbedaan pendapat soal kapasitas; target Q1 2027 dilaporkan tidak berubah.",
-   "impact": "Ketidakpastian pasokan minyak tetap ada; Brent cenderung bergerak dua arah, berpengaruh pada inflasi dan rupiah.",
-   "assets": "Brent, rupiah",
-   "sev": "sedang",
-   "status": "selesai",
-   "cat": "energi",
-   "time": "2026-11-29T12:00:00Z",
-   "src": "Washington Post",
-   "url": "https://www.washingtonpost.com/world/2026/11/29/opec-set-oil-production-targets-2027-amid-internal-divisions/"
-  },
-  {
-   "t": "Polda DIY tetapkan 8 tersangka dalam demo ricuh di Yogyakarta",
-   "what": "Polisi menetapkan delapan tersangka, termasuk mahasiswa, dalam unjuk rasa yang berujung ricuh di Yogyakarta, menyusul gelombang demo di sejumlah kota.",
-   "impact": "Dampak langsung ke pasar kecil; kerusuhan yang meluas dapat menambah kehati-hatian investor terhadap rupiah dan saham Indonesia.",
-   "assets": "Rupiah, IHSG",
-   "sev": "rendah",
-   "status": "berlangsung",
-   "cat": "indonesia",
-   "time": "2026-11-28T07:24:13Z",
-   "src": "tvOneNews",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYmI0b0VPSm5wcHEzdWVQV3M3X25IdGZRV3p4WHRCNWtSaVQzYTdVZENULUFQMTBvYjF0M01TSDU4TkRoN09FYUdKNzlOYWNvMnI3WjlXRkFVOGwzQVo0MXQwaGpsbXdqa3U2eWNDand5bVA3WFU5bTZUVnlxQlV4ajVGSUtPRFF4TTdtMVhVc19HQ3gxdkxMUnJaWm9RNFRDOFlEbGFWbmhJUm45cUZwSXMxcU1Kc1B5X0F1RXktdXpsQdIBxwFBVV95cUxQM0hhaGVhV0RzNFl3bHVjRVg0dmJmYUExMzMzdUp5RnFjWlpYWk1HUXpKUWVKMm1NMUJ2UXRidk5pNS1OWTFEVUZUUU1uZ3JrMFZGdTdtNlE5ak5QMWNkTWI1WUljdVBiZjB4aGFuckMzdjI5OWdvNEZVNV82YXdUelZEN1lKY0VSQXEzNXl5b2o2M1Z2MjhkWlRXdTA1RDV4RW4xVzhCT3N2U0FuY1N6blV3OVQxRVpIV2ZxOVNDM3YyTVU3Qkd3?oc=5"
-  },
-  {
-   "t": "172 orang diamankan dalam kerusuhan di depan Mapolresta Malang Kota",
-   "what": "Kerusuhan di depan Mapolresta Malang Kota dilaporkan dipicu kematian seorang siswi SMA; aparat mengamankan 172 orang.",
-   "impact": "Dampak pasar kecil, tetapi menambah sentimen kehati-hatian terhadap stabilitas politik domestik.",
-   "assets": "IHSG, rupiah",
-   "sev": "rendah",
-   "status": "berlangsung",
-   "cat": "indonesia",
-   "time": "2026-11-28T13:27:00Z",
-   "src": "Media nasional",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZVZBdncwQUhxU1lVdDdXTzNuWGx6VS04TnRkdUJHMW5FOFZuTFhRYlIxalpVUzlsMmkyMnhtWGdCMzBNelg5a0pTeXMwUFlOWndzbEo5NV91RHpMUHB5dFNOaGJvZGNlMFc1VlZoUDRuczdIWUlwT0tSbDVqMDlkS2xsVm8zUdIBhgFBVV95cUxQZVZBdncwQUhxU1lVdDdXTzNuWGx6VS04TnRkdUJHMW5FOFZuTFhRYlIxalpVUzlsMmkyMnhtWGdCMzBNelg5a0pTeXMwUFlOWndzbEo5NV91RHpMUHB5dFNOaGJvZGNlMFc1VlZoUDRuczdIWUlwT0tSbDVqMDlkS2xsVm8zUQ?oc=5"
-  },
-  {
-   "t": "Wabah Ebola di Kongo makin sulit dikendalikan akibat konflik bersenjata",
-   "what": "WHO dan media internasional melaporkan upaya menahan wabah Ebola terhambat konflik bersenjata di wilayah terdampak.",
-   "impact": "Dampak langsung ke pasar Indonesia kecil; hanya menambah sentimen hati-hati jika penyebaran meluas.",
-   "assets": "Saham global, emas",
+   "t": "Pennsylvania laporkan 1.707 kasus campak, wabah meluas",
+   "what": "Otoritas negara bagian Pennsylvania melaporkan 1.707 kasus campak seiring penyebaran wabah.",
+   "impact": "Dampak ke pasar dan rupiah sangat kecil.",
+   "assets": "Saham kesehatan",
    "sev": "rendah",
    "status": "berlangsung",
    "cat": "kesehatan",
-   "time": "2026-11-25T18:50:12Z",
-   "src": "Media internasional",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNzN5NWh1M285QTZJaG4yZWQyTlF0QVZMVXRRQnctUGpOQnJ0X3k0NHctcWxpaTYtSnBKVUJqN1hINnJHTXQ0eVloOXk0SGpvRGpVYmM2R0twVGc2am1iMFdseGE0ODliOF9fR0xhcHhBVTBLRGZjSTRMMjBZWWRGc015RFlNVVVnaDg0dFJ0ZnBqb3lnNlRYRGhCaDVDV0x3aFlMRk1TS3lfRzA?oc=5"
+   "time": "2026-11-30T20:12:59Z",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT2tKNmxxaXRybk1rMEVfTGVEMk5qWEd1VGtjUUtlbUFjaEpDandfWS1hby1hS0haQ3lucnhMdHA5OU9nY0V1R0k2MENZajBGS2hNZ0dZVTBYTlVJXzFITWhUand4NTVMdWlBZF9KQ24yRm1zMUZ5RlJpbEFjU2FLWFRtM1BPRjM5MUhXYlFNUzQ1anlrV0Jwc3lHNDlMR29SSzk2bGpOcG1sYzJpRXc?oc=5"
   },
   {
-   "t": "Dua warga Italia tewas dalam dugaan serangan drone Iran di Kuwait; Teheran membantah",
-   "what": "Dua warga Italia dilaporkan tewas dalam serangan drone yang diduga dari Iran ke Kuwait; Iran menyangkal terlibat. Belum ada konfirmasi independen penuh.",
-   "impact": "Menambah ketegangan Teluk bersama insiden Hormuz; berpotensi mengerek minyak dan menekan rupiah bila eskalasi berlanjut.",
-   "assets": "Brent, emas, rupiah",
-   "sev": "sedang",
+   "t": "Serangan drone Houthi picu kebakaran di SPBU Khamis Mushait, Arab Saudi",
+   "what": "Drone Houthi dilaporkan memicu kebakaran di sebuah SPBU di Khamis Mushait; serangan serupa ke Arab Saudi berlanjut sejak pekan lalu.",
+   "impact": "Menambah risiko pasokan minyak Timur Tengah, tetapi dampak pasar langsung kecil.",
+   "assets": "Minyak, emas",
+   "sev": "rendah",
    "status": "berlangsung",
    "cat": "perang",
-   "time": "2026-11-26T13:54:45Z",
-   "src": "Media internasional",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNUdlenhjamNKTzFaUG9EMVdzb0wwbmlNd1dYLU15Q2xDWDVuYVN6cWtrZlUyRTMxeGdKbVMzaXh0SXNRS1RGUUd1bnhIS3dtYXpLTi1BQkJjSm5SaUhWcENBTlRyZ2dlNEFnbUFOWkdxYlBYUC1sN2NUR0pDc2hDNjR3SF91ODVpOHRCUw?oc=5"
+   "time": "2026-11-30T19:34:15Z",
+   "src": "Al-Bawaba",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSzE5WndiamlDZkd3WlNEdkRub0tMMkVCeTFYc3loWi0wa0QzMkpjQXFoSTZoNlVUWFB6dk5FSDIyV0dqZWtITEpHbFV4Wnd0ZThqYU9QWWU5X0ZmTVFtR19ib0E5OFV4ZnhEak41MWQxZlgyYVNyYnpmSDVYa3RnLQ?oc=5"
   },
   {
-   "t": "Myanmar: sedikitnya 30 tewas dalam serangan udara di lokasi pesta pernikahan dan tempat lain",
-   "what": "Serangan udara di Myanmar dilaporkan menewaskan sedikitnya 30 orang, termasuk di sebuah tempat pernikahan.",
-   "impact": "Dampak ke pasar dan rupiah sangat kecil; hanya menambah sentimen geopolitik regional.",
-   "assets": "Tidak signifikan",
-   "sev": "rendah",
-   "status": "mereda",
+   "t": "Iran: tanker minyak ketiga terbakar setelah terkena ranjau laut di Selat Hormuz",
+   "what": "Iran menyebut tanker ketiga terbakar setelah menabrak ranjau laut di Selat Hormuz; UKMTO memperingatkan kemungkinan serangan tanker lanjutan. Menlu Iran menyatakan rencana dua hari membuka Hormuz tetap ada jika AS memenuhi syarat.",
+   "impact": "Jika terkonfirmasi, risiko gangguan pasokan minyak naik dan bisa mengerek Brent serta menekan rupiah; harga minyak sejauh ini masih turun.",
+   "assets": "Brent, Rupiah, emas",
+   "sev": "tinggi",
+   "status": "berlangsung",
    "cat": "perang",
-   "time": "2026-11-28T12:03:00Z",
-   "src": "Media internasional",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Pb0Zqdkp3Mk5SalBHQWRsMzVBYU0yTVhzZ0tZaEQyODVWaDJ2Mll2cmNCcXA1UFVBcTFFR0RxdkIzMllyeGFjMkxFNm5Sa2VOMGxn?oc=5"
+   "time": "2026-11-29T21:18:00Z",
+   "src": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON3pja2ZfSVVpTnowWXdXSjNFc0J6Y1JsRUxOT0R1TWNsNHBPTEV6RGpoLUNLTDc4U2lkdVpvMmZWbFcxTHBVR2otaUJBdVRUV2h5LUtmY2tXTWotZXpnZHVmOXV6ckhjZm1OWWIxTlFNWTNrNE1OcmFjbmUxbHpHRzNQcjdRYk5xdFNVUTNLdFY2OWhuLTdjQXJKLXE3VEZESkdaYVp2a2VyS0tQVTV3bTlBR3RoNjA5czZhRzhtRQ?oc=5"
   },
   {
    "t": "Spanyol: Sánchez mundur dari pimpinan Partai Sosialis setelah kalah pemilu; kubu kanan menuju kekuasaan",
@@ -2794,16 +2762,76 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uM3NWRExzc01XM3FrOGw3aTlOX0MzbVRmR2ktYjZRYnNpQ3ZPanhpRzdVUngzdDJkZllhOGFEZFQ4UGlpb3UtNjE5cGtYNmIyYTBiX1VDd0Q1bWc?oc=5"
   },
   {
-   "t": "Iran: tanker minyak ketiga terbakar setelah terkena ranjau laut di Selat Hormuz",
-   "what": "Iran menyebut tanker ketiga terbakar setelah menabrak ranjau laut di Selat Hormuz; UKMTO memperingatkan kemungkinan serangan tanker lanjutan. Menlu Iran menyatakan rencana dua hari membuka Hormuz tetap ada jika AS memenuhi syarat.",
-   "impact": "Jika terkonfirmasi, risiko gangguan pasokan minyak naik dan bisa mengerek Brent serta menekan rupiah; harga minyak sejauh ini masih turun.",
-   "assets": "Brent, Rupiah, emas",
-   "sev": "tinggi",
+   "t": "OPEC+ tunda keputusan kuota produksi 2027 ke Juni 2027",
+   "what": "Rapat menteri OPEC+ 29 November tidak menyepakati kuota 2027 karena perbedaan pendapat soal kapasitas; target Q1 2027 dilaporkan tidak berubah.",
+   "impact": "Ketidakpastian pasokan minyak tetap ada; Brent cenderung bergerak dua arah, berpengaruh pada inflasi dan rupiah.",
+   "assets": "Brent, rupiah",
+   "sev": "sedang",
+   "status": "selesai",
+   "cat": "energi",
+   "time": "2026-11-29T12:00:00Z",
+   "src": "Washington Post",
+   "url": "https://www.washingtonpost.com/world/2026/11/29/opec-set-oil-production-targets-2027-amid-internal-divisions/"
+  },
+  {
+   "t": "172 orang diamankan dalam kerusuhan di depan Mapolresta Malang Kota",
+   "what": "Kerusuhan di depan Mapolresta Malang Kota dilaporkan dipicu kematian seorang siswi SMA; aparat mengamankan 172 orang.",
+   "impact": "Dampak pasar kecil, tetapi menambah sentimen kehati-hatian terhadap stabilitas politik domestik.",
+   "assets": "IHSG, rupiah",
+   "sev": "rendah",
    "status": "berlangsung",
+   "cat": "indonesia",
+   "time": "2026-11-28T13:27:00Z",
+   "src": "Media nasional",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZVZBdncwQUhxU1lVdDdXTzNuWGx6VS04TnRkdUJHMW5FOFZuTFhRYlIxalpVUzlsMmkyMnhtWGdCMzBNelg5a0pTeXMwUFlOWndzbEo5NV91RHpMUHB5dFNOaGJvZGNlMFc1VlZoUDRuczdIWUlwT0tSbDVqMDlkS2xsVm8zUdIBhgFBVV95cUxQZVZBdncwQUhxU1lVdDdXTzNuWGx6VS04TnRkdUJHMW5FOFZuTFhRYlIxalpVUzlsMmkyMnhtWGdCMzBNelg5a0pTeXMwUFlOWndzbEo5NV91RHpMUHB5dFNOaGJvZGNlMFc1VlZoUDRuczdIWUlwT0tSbDVqMDlkS2xsVm8zUQ?oc=5"
+  },
+  {
+   "t": "Myanmar: sedikitnya 30 tewas dalam serangan udara di lokasi pesta pernikahan dan tempat lain",
+   "what": "Serangan udara di Myanmar dilaporkan menewaskan sedikitnya 30 orang, termasuk di sebuah tempat pernikahan.",
+   "impact": "Dampak ke pasar dan rupiah sangat kecil; hanya menambah sentimen geopolitik regional.",
+   "assets": "Tidak signifikan",
+   "sev": "rendah",
+   "status": "selesai",
    "cat": "perang",
-   "time": "2026-11-29T21:18:00Z",
-   "src": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON3pja2ZfSVVpTnowWXdXSjNFc0J6Y1JsRUxOT0R1TWNsNHBPTEV6RGpoLUNLTDc4U2lkdVpvMmZWbFcxTHBVR2otaUJBdVRUV2h5LUtmY2tXTWotZXpnZHVmOXV6ckhjZm1OWWIxTlFNWTNrNE1OcmFjbmUxbHpHRzNQcjdRYk5xdFNVUTNLdFY2OWhuLTdjQXJKLXE3VEZESkdaYVp2a2VyS0tQVTV3bTlBR3RoNjA5czZhRzhtRQ?oc=5"
+   "time": "2026-11-28T12:03:00Z",
+   "src": "Media internasional",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Pb0Zqdkp3Mk5SalBHQWRsMzVBYU0yTVhzZ0tZaEQyODVWaDJ2Mll2cmNCcXA1UFVBcTFFR0RxdkIzMllyeGFjMkxFNm5Sa2VOMGxn?oc=5"
+  },
+  {
+   "t": "Polda DIY tetapkan 8 tersangka dalam demo ricuh di Yogyakarta",
+   "what": "Polisi menetapkan delapan tersangka, termasuk mahasiswa, dalam unjuk rasa yang berujung ricuh di Yogyakarta, menyusul gelombang demo di sejumlah kota.",
+   "impact": "Dampak langsung ke pasar kecil; kerusuhan yang meluas dapat menambah kehati-hatian investor terhadap rupiah dan saham Indonesia.",
+   "assets": "Rupiah, IHSG",
+   "sev": "rendah",
+   "status": "berlangsung",
+   "cat": "indonesia",
+   "time": "2026-11-28T07:24:13Z",
+   "src": "tvOneNews",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYmI0b0VPSm5wcHEzdWVQV3M3X25IdGZRV3p4WHRCNWtSaVQzYTdVZENULUFQMTBvYjF0M01TSDU4TkRoN09FYUdKNzlOYWNvMnI3WjlXRkFVOGwzQVo0MXQwaGpsbXdqa3U2eWNDand5bVA3WFU5bTZUVnlxQlV4ajVGSUtPRFF4TTdtMVhVc19HQ3gxdkxMUnJaWm9RNFRDOFlEbGFWbmhJUm45cUZwSXMxcU1Kc1B5X0F1RXktdXpsQdIBxwFBVV95cUxQM0hhaGVhV0RzNFl3bHVjRVg0dmJmYUExMzMzdUp5RnFjWlpYWk1HUXpKUWVKMm1NMUJ2UXRidk5pNS1OWTFEVUZUUU1uZ3JrMFZGdTdtNlE5ak5QMWNkTWI1WUljdVBiZjB4aGFuckMzdjI5OWdvNEZVNV82YXdUelZEN1lKY0VSQXEzNXl5b2o2M1Z2MjhkWlRXdTA1RDV4RW4xVzhCT3N2U0FuY1N6blV3OVQxRVpIV2ZxOVNDM3YyTVU3Qkd3?oc=5"
+  },
+  {
+   "t": "Dua warga Italia tewas dalam dugaan serangan drone Iran di Kuwait; Teheran membantah",
+   "what": "Dua warga Italia dilaporkan tewas dalam serangan drone yang diduga dari Iran ke Kuwait; Iran menyangkal terlibat. Belum ada konfirmasi independen penuh.",
+   "impact": "Menambah ketegangan Teluk bersama insiden Hormuz; berpotensi mengerek minyak dan menekan rupiah bila eskalasi berlanjut.",
+   "assets": "Brent, emas, rupiah",
+   "sev": "sedang",
+   "status": "mereda",
+   "cat": "perang",
+   "time": "2026-11-26T13:54:45Z",
+   "src": "Media internasional",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNUdlenhjamNKTzFaUG9EMVdzb0wwbmlNd1dYLU15Q2xDWDVuYVN6cWtrZlUyRTMxeGdKbVMzaXh0SXNRS1RGUUd1bnhIS3dtYXpLTi1BQkJjSm5SaUhWcENBTlRyZ2dlNEFnbUFOWkdxYlBYUC1sN2NUR0pDc2hDNjR3SF91ODVpOHRCUw?oc=5"
+  },
+  {
+   "t": "Wabah Ebola di Kongo makin sulit dikendalikan akibat konflik bersenjata",
+   "what": "WHO dan media internasional melaporkan korban tewas wabah Ebola di Kongo mencapai sekitar 6.000 orang; upaya penanganan terhambat serangan terhadap petugas kesehatan dan konflik bersenjata.",
+   "impact": "Dampak langsung ke pasar Indonesia kecil; hanya menambah sentimen hati-hati jika penyebaran meluas.",
+   "assets": "Saham global, emas",
+   "sev": "rendah",
+   "status": "berlangsung",
+   "cat": "kesehatan",
+   "time": "2026-11-25T18:50:12Z",
+   "src": "Media internasional",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNzN5NWh1M285QTZJaG4yZWQyTlF0QVZMVXRRQnctUGpOQnJ0X3k0NHctcWxpaTYtSnBKVUJqN1hINnJHTXQ0eVloOXk0SGpvRGpVYmM2R0twVGc2am1iMFdseGE0ODliOF9fR0xhcHhBVTBLRGZjSTRMMjBZWWRGc015RFlNVVVnaDg0dFJ0ZnBqb3lnNlRYRGhCaDVDV0x3aFlMRk1TS3lfRzA?oc=5"
   },
   {
    "t": "Koalisi pimpinan Saudi cegat rudal jelajah dan drone Houthi di Saudi barat",
@@ -2828,30 +2856,6 @@
    "time": "2026-11-24T12:09:00Z",
    "src": "Media internasional",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcTVFQUs3VkN2TElTWV9vdXBLdXJ6Y2RQUk1sLVJkcTJvdmdGRDl5WHdsNkNtSFBMOHRwS1laSWNZUUNnRmxScU0wQU44ZER3VExqdlJxY0YzbGNRZzZnTGtQNHhucTVubFlzcVFoYnFNR3o5cW1OWllfX0lsTmg5QWFUSl9zb3BjcXZjem9B?oc=5"
-  },
-  {
-   "t": "Serangan drone Houthi lukai 11 orang di menara Riyadh, Arab Saudi",
-   "what": "Pertahanan sipil Saudi menyatakan 11 orang terluka akibat serangan drone Houthi di sebuah menara di Riyadh.",
-   "impact": "Menambah risiko geopolitik Teluk yang bisa mengerek harga minyak dan menekan rupiah.",
-   "assets": "Brent, Rupiah, emas",
-   "sev": "sedang",
-   "status": "berlangsung",
-   "cat": "perang",
-   "time": "2026-11-23T23:12:11Z",
-   "src": "Media internasional",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT3JsaU96a05ySk9rVHZIazNjQmt6Z2ZCZF9nRWFSVHVqa0s1LVhhRXhVc1VSMjNfWHhQTVZyZU9GZEtsZHRRVU5yVGVUYmVwZkRDNC1iSmYyWDc0UTdhV2pOenhuWDFkQ0ZWWkhwcTFoN2tsU3JjcllUWWJkcDBvUHU4MTAzSi0zX05oM0NLQVpua1VFNmJfcWE3cmh1al82V29SdDhCSkc4d9IBrwFBVV95cUxPQ1M5eHo1Rk9NaE5DM2hNbGF1akUxczVaekNKRWRUN3JxZ0ZJd05TYno2b2o2bVU0ZWJxWE5GWE5kT19lRHR6Z3k0TVpkaXFuY2dBMXNmaFE2YWpubno0VGZFUFlEbEJqY2NKODVWX09BVUpEUGZTXzRrY3RZWi1YUFdtaUN2amFOSm1sNXJRRzA3TW84Sk0wcUJYN1NCSEpKbV9ZZk8zNUtZSzJVdjFV?oc=5"
-  },
-  {
-   "t": "Polri usut dugaan makar terkait penyadapan Presiden; Listyo Sigit tersangka kasus sadap",
-   "what": "Bareskrim menetapkan eks Kapolri Listyo Sigit dan sejumlah jenderal sebagai tersangka penyadapan ilegal terhadap Presiden; dugaan makar masih diusut dan Kapolri menyatakan belum ada tersangka makar. Laporan media bahwa ia dikaitkan dengan demo besar belum terverifikasi.",
-   "impact": "Ketidakpastian politik dan hukum dapat memengaruhi sentimen IHSG, SBN, dan rupiah, tetapi dampak pasar sejauh ini terbatas.",
-   "assets": "IHSG, Rupiah, SBN",
-   "sev": "sedang",
-   "status": "berlangsung",
-   "cat": "indonesia",
-   "time": "2026-11-23T09:00:00Z",
-   "src": "Katadata",
-   "url": "https://katadata.co.id/berita/nasional/6afea95692b5b/usut-dugaan-makar-bareskrim-periksa-59-saksi-termasuk-tersangka-listyo-dkk"
   }
  ]
 }
