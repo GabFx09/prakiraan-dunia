@@ -1,7 +1,17 @@
 {
- "updatedAt": "2026-11-30T00:23:39Z",
+ "updatedAt": "2026-12-01T00:06:30Z",
  "channel": "Prakiraan Dunia",
  "items": [
+  {
+   "id": "px-brent-20261201-down",
+   "time": "2026-12-01T00:06:30Z",
+   "level": "penting",
+   "kind": "harga",
+   "key": "brent",
+   "title": "Minyak Brent anjlok 7,8% dalam sehari",
+   "body": "Harga terakhir 88,00. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
+   "url": "https://gabfx09.github.io/prakiraan-dunia/#brent"
+  },
   {
    "id": "ev-indonesia-202611290151-a561",
    "time": "2026-11-30T00:23:39Z",
@@ -588,15 +598,6 @@
    "title": "🌍 Siber/gangguan sistem: Gangguan dan Perbaikan Global Microsoft: Yang Kami Ketahui",
    "body": "Diberitakan 6 media (The New York Times). Biasanya berdampak ke: Saham teknologi & perusahaan terdampak. Judul asli: Microsoft’s Global Outage and Fixes: What We Know. Berita lain: Microsoft Outlook Masih Down? Microsoft Memulihkan Email Setelah Pemadaman Global Lebih Dari 24 Jam (International Business Times Australia); Pembaruan pemadaman Outlook: Microsoft meminta maaf atas gangguan email, mengatakan tidak ada peretasan (ABC News - Breaking News, Latest News and Videos)",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaV9OOFc4QTdHMUphOExTMjdyYUZNTm1HeUdLb0dBN0s1UENMTmJnMlV4SmVxTnhjclljQm53NXpwdkVBRXZXckZrYWtPWXhLNmxLcjRaZkc3ZUhHQkc2dGRUODY5N3dBa0lVUlE3UmZKU1hPVDhYUWlLbW52bEJqLXBqcHFhMnM?oc=5"
-  },
-  {
-   "id": "ev-transportasi-202611132107-1b92",
-   "time": "2026-11-14T14:26:33Z",
-   "level": "penting",
-   "kind": "peristiwa",
-   "title": "🌍 Penerbangan/transportasi: FAA lifts nationwide ground stop that disrupted thousands of flights; White House says no indication of \"nefario",
-   "body": "Diberitakan 8 media (CBS News). Biasanya berdampak ke: Saham maskapai & pariwisata, minyak. Berita lain: Nationwide FAA Ground Stop Leaves Travelers Stranded (https://www.thetraveler.org/); Microsoft denies role in FAA ground stop that caused 10,000+ flight delays and 6,600 cancellations; compa (The Times of India)",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1UWWt5d2haNGYwVGZGMXVYUjhjZjlKbkhYWnNidWhBQ000OFgxbExacDFTY2IwYi1FLS03WkZKS1RTRmJNZDBEOERadEpPTk1jNGxNUkktSmo1TE92VTkxaFJ1YS1QR1ZEYTNMVlFhSnQ?oc=5"
   }
  ],
  "sent": [
@@ -624,7 +625,6 @@
   "ev-siber-202611191056-564c",
   "ev-siber-202611221953-b54c",
   "ev-siber-202611222123-81e9",
-  "ev-transportasi-202611132107-1b92",
   "ev-transportasi-202611132141-927a",
   "ev-transportasi-202611151313-a343",
   "ev-transportasi-202611221057-4a3a",
@@ -637,6 +637,7 @@
   "px-brent-20261126-down",
   "px-brent-20261129-down",
   "px-brent-20261130-down",
+  "px-brent-20261201-down",
   "px-btc-20261115-down",
   "px-btc-20261121-down",
   "px-gold-20261118-down",
