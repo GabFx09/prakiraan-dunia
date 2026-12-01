@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T09:57:11Z",
+ "updatedAt": "2026-12-01T09:58:58Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -164,6 +164,41 @@
    ]
   },
   {
+   "id": "kesehatan-202611291319-cc19",
+   "cat": "kesehatan",
+   "label": "Wabah & darurat kesehatan",
+   "lang": "en",
+   "title": "12,000 Ebola Cases and 5,900 Deaths: WHO Intensifies Fight Against DRC Epidemic",
+   "src": "Devdiscourse",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSHZQV0h0ajUyRnJ3bXRTTWI5dlVKdzRWVjRaUDZiOUNTUzJUTFdPazJjQ1BLdkJKcEZjMkFGT0dWbjM4N1VGSlVpNTBOM2VETkZLSkZBMENfbVJKNnlBUEJhQjlxaGlvSW40cHE2di1YUExUZmNOMS1jUF9qZ0JmZ1RtTV8yVmZjUVFJcVNCaTRnTkxSMjdGYmtTaEgzeHBoa3BaVHpoZWVvOTBvRHlPVTlMdWdXVEs5OEtPTXBvQ0FiVmpiSlMxcWs3THFpaDZhQjM2OE1R0gHWAUFVX3lxTE5IdlBXSHRqNTJGcndtdFNNYjl2VUp3NFZWNFpQNmI5Q1NTMlRMV09rMmNDUEt2QkpwRmMyQUZPR1ZuMzg3VUZKVWk1ME4zZURORktKRkEwQ19tUko2eUFQQmFCOXFoaW9JbjRwcTZ2LVhQTFRmY04xLWNQX2pnQmZnVG1NXzJWZmNRUUlxU0JpNGdOTFIyN0Zia1NoSDN4cGhrcFpUemhlZW85MG9EeU9VOUx1Z1dUSzk4S09NcG9DQWJWamJKUzFxazdMcWloNmFCMzY4TVE?oc=5",
+   "sources": 4,
+   "recent6h": 0,
+   "score": 4.0,
+   "level": "sedang",
+   "first": "2026-11-29T13:19:17Z",
+   "last": "2026-12-01T03:50:13Z",
+   "assets": "Saham farmasi, maskapai, pasar luas",
+   "more": [
+    {
+     "t": "The number of deaths from the Ebola outbreak in the DRC has exceeded 6,000",
+     "src": "open.kg",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbzZucVlpSlJHd01rcU1RX3FEdThIREg0UFdoQlRWYnQ5aHpnR09LRUJjU2ZJN1hPWGhaRTJYZEFrbTRmX0djbm9BTEh4SFg4SmtKRUxPUjNmRk1zTTN2MExTTW1vbktoN01HWGJnb3NySVF0VmhIZ3VlN0NGZUFmeklpZE1ETzhZYmZyZjhyUWl4d0EwQVRWMXFlTkEtREY0NTg5a3lLSkFySXBQSjAwQ2pYNVM1UHFqbEdwZDhmN1Zndw?oc=5"
+    },
+    {
+     "t": "Congo's Ebola Outbreak Passes 6,000 Deaths as Fighting and Mistrust Slow the Emergency Response",
+     "src": "Nature World News",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQWphdGVGbWNxRmpBbEJKR1FWeFhTZ24tXzdHWEtRYkJYVDhrMUdTR1dVSnFHMnFfRnk2T3U4MWdFS3lIaS0yTE9Lb3M0SzA1YWRURUhNYWpGUkgxRDNSMDNHOUxoNGdCVV9PR2ltMTg2aWRBQVJtT0FzTmpTNW9TX3hnOVZzY1h2WFNwM3RhX2RmaXphcVVtX0ZLSWJmZzNXaklpd1MzNU90ZmMtR0NSem5wSXNNS0FPMm1zWkV6RG5aQTJwMDRhT2E5Q1VVV0s5emE5Wkx1TURIQQ?oc=5",
+     "t_id": "Wabah Ebola di Kongo Melewati 6.000 Kematian karena Pertikaian dan Ketidakpercayaan Memperlambat Tanggap Darurat"
+    },
+    {
+     "t": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
+     "src": "Boston Herald",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiYndJTlF2MkVFRDhoaVFPZFJ6VlhDNUtNMXNDZGJCNy14UEJ1Y0xaTTZuVFpDQVdVRkR0amc4MVVoazlhYlRUZFZCUXgySjUwM3p1YTdtYW82X2R1N3FGVld3?oc=5",
+     "t_id": "Kematian akibat wabah Ebola di Kongo mencapai 6.000 orang karena petugas kesehatan harus menanggung serangan"
+    }
+   ]
+  },
+  {
    "id": "perang-202611301606-6387",
    "cat": "perang",
    "label": "Perang & serangan militer",
@@ -214,37 +249,6 @@
    "title_id": "Pembaruan LANGSUNG: Kyiv menutup jembatan di tengah peringatan akan terjadinya serangan rudal Rusia"
   },
   {
-   "id": "kesehatan-202611291319-cc19",
-   "cat": "kesehatan",
-   "label": "Wabah & darurat kesehatan",
-   "lang": "en",
-   "title": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
-   "src": "STAT",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY0lQdFRsY0xZNG5ub2pHNHRTbVFkaTJLNVNSMU1Tb2NKdi1fTDRwSmdxUmZwRVozNW1HNElmNUNDaGFmTnBESWVjRUh4TVMxR0xZV0hlclJjNXlFSi14UUU1aGJuSmZiUWlTalJhYjR6TFBMUmxqMlM4a2lLdkhaQlNzdVpXQ3ZSVGUzUDdaXzAwNXJfcFE?oc=5",
-   "sources": 3,
-   "recent6h": 0,
-   "score": 3.0,
-   "level": "sedang",
-   "first": "2026-11-29T13:19:17Z",
-   "last": "2026-11-30T22:18:45Z",
-   "assets": "Saham farmasi, maskapai, pasar luas",
-   "more": [
-    {
-     "t": "Congo's Ebola Outbreak Passes 6,000 Deaths as Fighting and Mistrust Slow the Emergency Response",
-     "src": "Nature World News",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQWphdGVGbWNxRmpBbEJKR1FWeFhTZ24tXzdHWEtRYkJYVDhrMUdTR1dVSnFHMnFfRnk2T3U4MWdFS3lIaS0yTE9Lb3M0SzA1YWRURUhNYWpGUkgxRDNSMDNHOUxoNGdCVV9PR2ltMTg2aWRBQVJtT0FzTmpTNW9TX3hnOVZzY1h2WFNwM3RhX2RmaXphcVVtX0ZLSWJmZzNXaklpd1MzNU90ZmMtR0NSem5wSXNNS0FPMm1zWkV6RG5aQTJwMDRhT2E5Q1VVV0s5emE5Wkx1TURIQQ?oc=5",
-     "t_id": "Wabah Ebola di Kongo Melewati 6.000 Kematian karena Pertikaian dan Ketidakpercayaan Memperlambat Tanggap Darurat"
-    },
-    {
-     "t": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
-     "src": "Boston Herald",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiYndJTlF2MkVFRDhoaVFPZFJ6VlhDNUtNMXNDZGJCNy14UEJ1Y0xaTTZuVFpDQVdVRkR0amc4MVVoazlhYlRUZFZCUXgySjUwM3p1YTdtYW82X2R1N3FGVld3?oc=5",
-     "t_id": "Kematian akibat wabah Ebola di Kongo mencapai 6.000 orang karena petugas kesehatan harus menanggung serangan"
-    }
-   ],
-   "title_id": "Kematian akibat wabah Ebola di Kongo mencapai 6.000 orang karena petugas kesehatan harus menanggung serangan"
-  },
-  {
    "id": "siber-202612010253-7d56",
    "cat": "siber",
    "label": "Serangan siber & gangguan sistem",
@@ -270,31 +274,6 @@
    "title_id": "Pemadaman Enam Hari Menghantam Sistem AS"
   },
   {
-   "id": "perang-202611301035-5464",
-   "cat": "perang",
-   "label": "Perang & serangan militer",
-   "lang": "en",
-   "title": "Missile War Monitor: Sanctioned Russian cargo ship presumed sunk off Egypt after suspected drone attack",
-   "src": "IntelliNews",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ2ZxU3Rha205aGwzem9sbnV0Q2RSUnZhMklLV0t6SUo3UzgzdFQ2YnNqMGhqal9FSEY4V2dXNjYxY0xYUW0tanlnRFE1Z0RlWHpMOVZidXdZSUdBRHZJb0FQRGwzSHBudHFGRDNhTzlWM1ZTb2szUEpURHZzWkpMSi1ka2dTOE5Ub1ZmLWpyZHIxOGxuTEw0a1VfU3hTM2lGYlJqckExVFVTV19aZVVPb1E1dnVzajl5eUZrVW9NZWF1U0dGRFpwb01ycXdjcVBvWVNJaQ?oc=5",
-   "sources": 2,
-   "recent6h": 1,
-   "score": 2.5,
-   "level": "kecil",
-   "first": "2026-11-30T10:35:04Z",
-   "last": "2026-12-01T08:53:09Z",
-   "assets": "Minyak, emas, dolar AS, saham pertahanan",
-   "more": [
-    {
-     "t": "Iran upgrades missile and drone capabilities, prepares surprise plans for US attack",
-     "src": "Tehran Times",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMkx3N1Z6RzBHNEE0S1IyTldXTGp3V1pSSUJYcVEtTXdDbURlaXB5U1Z4T2kwUE9yYXludnROdC1tTUVQcXZRcldndExGSHdIUFd3NGw1WE1pQjN2UE01RXZPWGpmcGVtamVBSnFqNjVRdmQ2N3llRXVjcW54Q2NCRTRYYUw4bnl1SEJoNzR6YmY5X003M0NDTGNwTXBidE94aGVuNA?oc=5",
-     "t_id": "Iran meningkatkan kemampuan rudal dan drone, menyiapkan rencana kejutan untuk serangan AS"
-    }
-   ],
-   "title_id": "Pemantau Perang Rudal: Kapal kargo Rusia yang diberi sanksi diduga tenggelam di lepas pantai Mesir setelah dugaan serangan pesawat tak berawak"
-  },
-  {
    "id": "indonesia-202611300919-40d3",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
@@ -314,29 +293,6 @@
      "t": "6 Bulan Mati Lampu di Kukar, Massa Demo Tuntut PLN Hentikan Pemadaman dan Kompensasi",
      "src": "Tribunkaltim.co",
      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPclBjaTJEVW5NYUw4ZjdtMHM4RkljbGxGS0ZKaTd2bkNlX0ZMODBGaVM5Zl9wQlFpTm1uMlBiNDkyNmVsRlRNSTdzZWZQUF9fNW9lQzl0QlJkMklEV1NySTlPLTFqNlNRX0ZkSThCa25LT050QXNQanV6QmJ4M19WcVpXVVVaT2p4NU9NYndyZ29BN2RadG12cVpubEx6TzhPTGJySHFMSzI2bEFYdXV5RFcwcnVnOFhPRG5BaUVPTW93MDZpTWc0UUZGb1JGdw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "indonesia-202611301123-983d",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
-   "title": "Kecewa Tuntutan Tak Digubris, Warga Purabaya Sukabumi Ancam Aksi Demo ke Peternakan Ayam - Sukabumi Update",
-   "src": "Sukabumi Update",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOalpFanNGbFgtSElERkxHd182Vzh4NzdhbWhuSVl0Y2hhUjVEMmkzdVd4SERMbHFFSnMxcThRQnI0UHZUMDk5b2V6RzRnYW5GLW5LSGliWks0cDY0azBLWG16VVhOWnlGaG94UWZOUU15ZlJEaDJrRkRGcEs2anBWczN1QjJ6bjU4TmxFX2cySjJQN0UyQnFNa0tkR09ZTjVrdzJ5dFRpd3dXdmJidWJwcDNwWjVOTkNmUWV1OHFoMEZCcDR3SDQ2ZG5qamJzanfSAc8BQVVfeXFMTnduX3k0ZDd3M0pCbkVUU2ExTVlOdDZDYUxEbU1HYmVsZDFPVXl5Y3B2ZlAwbXducnR4SnQ2NmhhRXJsRGQyNGFDYVd2ckFOWFBZbUNXR3VYRVA3aFVra1gyQjFGS09jVDZlRFZVcWtrY2ZZRnhRMDR0aXNWT0RESXRiZHBYRGJ0YXA5V2d3WDIxUzVhV0piQXpDRFA3QXdyN01vX2NZd1ctSWtOUW1KUEhKUDQ4c1lkajZLMkhvYzZVTnNxVnYxWnQ4WjhDX3E4?oc=5",
-   "sources": 2,
-   "recent6h": 1,
-   "score": 2.5,
-   "level": "kecil",
-   "first": "2026-11-30T11:23:00Z",
-   "last": "2026-12-01T08:15:00Z",
-   "assets": "IHSG, rupiah, SBN",
-   "more": [
-    {
-     "t": "Warga Ancam Melakukan Aksi Demo Tuntut Participating Interest PT PHR WK Rokan Duri",
-     "src": "RiauPagi.com",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbVNKR0tSN0VEQ3N2NkJRM053cktPaFJPQm45Z3MteXBVWVRKelFFMzk1eHNtcmpFSkRveTNQdWlLdFZobEFJMm1nRk1DaWNfMThtOC1CaDlpekI4YWJ6MVNpaVlvRXN2aGN5bEVlZDZCcG9zRjF5UWdMYWR0azJQVENYMVI0TnlUSjBTcEhtbVJudE0ydkR3emdQSFdkVkhjbjdjcjU1UEpwU01TdEdzTmhuRnYwTHR0bk5mZjdMUQ?oc=5"
     }
    ]
   },
@@ -414,9 +370,9 @@
    "cat": "kesehatan",
    "label": "Wabah & darurat kesehatan",
    "lang": "en",
-   "title": "Vermont measles outbreak hits 13 cases, state’s worst since 1993",
-   "src": "The Boston Globe",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaDJkVURzcmR5ZkR6a1U5dlFKbVJDMXlvS09ueVRsNkI1STIzVGM5djNNdUFOdjhSZWZSVklmaDV6SU5CZElDZk1Vc3VGc2lLa1FMblg1MWg3TkNrS1Z1UmlTd041QUtqSlVPNFZRbFozczg2TzlZVDk2ekNmcnlTd3hwZkNIVFZXbUZ5YzAxeXFvdmhoV1E4NUNpaWxNQzFyUy1NQ2ZfRVViQUY4WjVpNnZZWkQ?oc=5",
+   "title": "Pennsylvania reports 1,707 measles cases as outbreak spreads",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT2tKNmxxaXRybk1rMEVfTGVEMk5qWEd1VGtjUUtlbUFjaEpDandfWS1hby1hS0haQ3lucnhMdHA5OU9nY0V1R0k2MENZajBGS2hNZ0dZVTBYTlVJXzFITWhUand4NTVMdWlBZF9KQ24yRm1zMUZ5RlJpbEFjU2FLWFRtM1BPRjM5MUhXYlFNUzQ1anlrV0Jwc3lHNDlMR29SSzk2bGpOcG1sYzJpRXc?oc=5",
    "sources": 2,
    "recent6h": 0,
    "score": 2.0,
@@ -426,13 +382,13 @@
    "assets": "Saham farmasi, maskapai, pasar luas",
    "more": [
     {
-     "t": "Measles outbreak is easing in New York state, but not in every area",
-     "src": "WRVO",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTWR6R2V4dzBnZVBCQ0FhTGdJZE0wRFdMMFJueU9heVNvU3pWLVJLcUNtWHZ3bmh4MUNuUm1FeWlWX21yWG9UbnJncTdoNjJIQTZtZE9iRnA2a1pkcEpNU3BwZUNrQml4dlRxZ092MnlrVDJ1QzZOd1V6bEJRanc1VW5ITWh6bEtUWGNHZVgzZjBYTDVub204MFNEbHRRdFk?oc=5",
-     "t_id": "Wabah campak mereda di negara bagian New York, namun tidak di semua wilayah"
+     "t": "Vermont measles outbreak hits 13 cases, state’s worst since 1993",
+     "src": "The Boston Globe",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMFlIcWpndzZ3SS1YQWdVbm91TXM4ZWRjWU5xemYyaVdzeEIzSGFZb1g0LV95ZXo4NFllSFJIUGd4RlFaanNBS01VaDhpZXFPeWpaaXpXVTF0M1RzZklFazZ6Z3hIcUlJUHdZcUVHcVlHa25hRUt2YUljd2JWbkZWWDZnelVpczNa?oc=5",
+     "t_id": "Wabah campak di Vermont mencapai 13 kasus, yang terburuk di negara bagian ini sejak 1993"
     }
    ],
-   "title_id": "Wabah campak di Vermont mencapai 13 kasus, yang terburuk di negara bagian ini sejak 1993"
+   "title_id": "Pennsylvania melaporkan 1.707 kasus campak ketika wabah menyebar"
   }
  ],
  "errors": []
