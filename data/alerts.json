@@ -1,7 +1,17 @@
 {
- "updatedAt": "2026-12-01T09:57:50Z",
+ "updatedAt": "2026-12-01T13:52:18Z",
  "channel": "Prakiraan Dunia",
  "items": [
+  {
+   "id": "ev-indonesia-202612010509-ab01",
+   "time": "2026-12-01T13:52:18Z",
+   "orig": "Negosiasi dengan Eisenkot Gagal, Netanyahu Serukan Demo di Israel",
+   "level": "kritis",
+   "kind": "peristiwa",
+   "title": "🌍 Indonesia: Negosiasi dengan Eisenkot Gagal, Netanyahu Serukan Demo di Israel",
+   "body": "Diberitakan 20 media (CNN Indonesia). Biasanya berdampak ke: IHSG, rupiah, SBN. Berita lain: Demo Ricuh di Yogyakarta, Sekolah Terdampak Gas Air Mata (Kompas.id); Negosiasi Kabinet dengan Eisenkot Buntu, Netanyahu Serukan Demo Besar-besaran di Israel (Inilah.com)",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNG1NYnVqS0xpbUVJQ3NPcmltYXR5MUdQdHlNXzdXYUdfYkxaUDFCOTZQTkRfWnZHWXhkQnF1a0dhcHRSc0Z0MXlqSTNCaXdodnJzeUFfLXRuZGtOWXZNdklQNzFXaURwaTUtSHZ2X2hGREtfQ2tEeVVVUFljc2dDTDVBOVNZREtpZkhzUUctVTUyUUYtbWFoSHBvbXRlelFsbnVvMmNRQm05MnpuVm4wY1hXN0NPYTd0ZUhhcnRpdlFWRkdvMTY0c09Kbk1MTFU?oc=5"
+  },
   {
    "id": "ev-perang-202612010512-ceae",
    "time": "2026-12-01T09:57:50Z",
@@ -588,16 +598,6 @@
    "title": "Bitcoin anjlok 7,1% dalam sehari",
    "body": "Harga terakhir 63.412. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
    "url": "https://gabfx09.github.io/prakiraan-dunia/#btc"
-  },
-  {
-   "id": "ev-transportasi-202611132141-927a",
-   "time": "2026-11-14T16:33:00Z",
-   "orig": "Old air traffic control equipment regularly disrupts US flights",
-   "level": "penting",
-   "kind": "peristiwa",
-   "title": "🌍 Penerbangan/transportasi: Peralatan pengatur lalu lintas udara yang lama sering mengganggu penerbangan AS",
-   "body": "Diberitakan 8 media (Reuters). Biasanya berdampak ke: Saham maskapai & pariwisata, minyak. Judul asli: Old air traffic control equipment regularly disrupts US flights. Berita lain: Krisis Kontrol Lalu Lintas Udara AS: Bagaimana Sistem Komunikasi yang Kelebihan Beban Menghentikan Penerbangan Secara Nasional (International Business Times, Singapore Edition); Floppy disk di balik kekacauan penerbangan AS? Pembaruan FAA pada Kontrol Lalu Lintas Udara mungkin menyebabkan sistem lama kelebihan beban (The Week)",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcjFpV2FkazZob0lCemtEVGdCdERFV3FFOWtsT3RaWEdLWkMwWWJpYkRRdlU1cy1LYXFKVTh6al9rQmF4bVh5YUtKaGpmbFU4Qjc4QS1JRVBqOGU2Yl9WNkY1N2tOclRldXl0aHgtc2FvaHdrbklsZ1pMaDktLXFjbXZEM085dXBtNDRnMjBnOGYyQ1JDaEdoM3k5RW9nYTZxb3AzSk02bGgtOFE2SVNUWWxZbTBvc1RlYW8wTFdPY0ZBRF9h?oc=5"
   }
  ],
  "sent": [
@@ -606,6 +606,7 @@
   "ev-indonesia-202611250416-0560",
   "ev-indonesia-202611280724-01f0",
   "ev-indonesia-202611290151-a561",
+  "ev-indonesia-202612010509-ab01",
   "ev-kerusuhan-202611271222-6e69",
   "ev-kesehatan-202611150642-094c",
   "ev-perang-202611141000-7732",
@@ -625,7 +626,6 @@
   "ev-siber-202611191056-564c",
   "ev-siber-202611221953-b54c",
   "ev-siber-202611222123-81e9",
-  "ev-transportasi-202611132141-927a",
   "ev-transportasi-202611151313-a343",
   "ev-transportasi-202611221057-4a3a",
   "news-2026111807-bi-rate-naik-6",
