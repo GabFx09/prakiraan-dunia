@@ -1800,6 +1800,17 @@
       "ihsg": 5458.654,
       "usdidr": 18300.0,
       "ust10": 5.054
+    },
+    {
+      "t": "2026-12-02T07:00:00Z",
+      "risk": 71,
+      "btc": 59859.33,
+      "gold": 3637.4,
+      "brent": 93.02,
+      "spx": 7404.2,
+      "ihsg": 5453.294,
+      "usdidr": 18395.0,
+      "ust10": 5.054
     }
   ],
   "horizons": [
@@ -2364,24 +2375,24 @@
     },
     {
       "c": "pos",
-      "d": "-2,53% hari ini",
+      "d": "-1,87% hari ini",
       "h": "brent",
       "k": "Minyak Brent",
-      "v": "$92,39"
+      "v": "$93,02"
     },
     {
       "c": "neu",
-      "d": "-0,77% hari ini",
+      "d": "+0,27% hari ini",
       "h": "gold",
       "k": "Emas / oz",
-      "v": "$3.600"
+      "v": "$3.637"
     },
     {
       "c": "neu",
-      "d": "+0,26% hari ini",
+      "d": "+0,54% hari ini",
       "h": "btc",
       "k": "Bitcoin",
-      "v": "$59.691"
+      "v": "$59.859"
     },
     {
       "c": "neu",
@@ -2392,17 +2403,17 @@
     },
     {
       "c": "neu",
-      "d": "-0,32% hari ini",
+      "d": "-0,42% hari ini",
       "h": "ihsg",
       "k": "IHSG",
-      "v": "5.459"
+      "v": "5.453"
     },
     {
       "c": "neg",
-      "d": "+0,28% hari ini",
+      "d": "+0,80% hari ini",
       "h": "usdidr",
       "k": "USD/IDR",
-      "v": "18.300"
+      "v": "18.395"
     },
     {
       "c": "neu",
@@ -2415,7 +2426,7 @@
   "regimeTitle": "Minyak turun, tetapi bunga AS dan rupiah masih menekan",
   "risk": 71,
   "riskNote": "Risiko tinggi: imbal hasil AS 10 tahun di atas 5%, Fed hampir pasti menaikkan bunga 9 Desember, Hormuz belum tenang, rupiah tertekan.",
-  "updatedAt": "2026-12-02T03:58:08Z",
+  "updatedAt": "2026-12-02T07:00:00Z",
   "cycles": [
     {
       "id": "ekonomi",
@@ -2726,17 +2737,17 @@
     {
       "k": "Indonesia",
       "v": 73,
-      "note": "Rupiah ~18.300-18.400, BI intervensi"
+      "note": "Rupiah ~18.400, BI intervensi"
     }
   ],
   "alerts": [],
   "brief": {
     "date": "2026-12-02",
     "points": [
-      "Harga minyak mentah bergerak naik lagi di pagi hari seiring serangan kapal di Selat Hormuz; Brent sekitar $92 (turun ~2,5% dari penutupan sebelumnya).",
-      "Rupiah sekitar Rp18.300 per dolar AS; Gubernur BI menyebut pelemahan dipicu dolar AS dan harga minyak, BI tetap intervensi dan menyiapkan insentif hedging.",
-      "IHSG dibuka menguat di ~5.480 setelah naik 1,5% kemarin; S&P 500 di 7.404 dan Wall Street mengawali Desember dengan kuat.",
-      "Imbal hasil obligasi AS 10 tahun ~5,05% dan peluang kenaikan bunga Fed 9 Desember hampir pasti; emas turun ke ~$3.600.",
+      "Ketegangan Selat Hormuz berlanjut; Brent sekitar $93, turun ~1,9% hari ini tetapi masih rawan melonjak bila ada serangan kapal baru.",
+      "Rupiah melemah ke sekitar Rp18.395 per dolar AS; Gubernur BI menyebut penyebabnya dolar kuat dan harga minyak, BI tetap intervensi dan menyiapkan insentif hedging.",
+      "IHSG sekitar 5.453 (-0,4%) setelah naik 1,5% kemarin; S&P 500 di 7.404 didorong saham AI.",
+      "Imbal hasil obligasi AS 10 tahun ~5,05% dan kenaikan bunga Fed 9 Desember diperkirakan hampir pasti; yen melemah melewati 160 per dolar, emas ~$3.637.",
       "Pantau: tenaga kerja AS 4/12, rapat Fed 8–9 Des, CPI AS 10/12, RDG BI 15–16 Des."
     ]
   },
