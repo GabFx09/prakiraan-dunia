@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T00:08:43Z",
+ "updatedAt": "2026-12-02T00:23:27Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -11,8 +11,8 @@
    "src": "The Guardian",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tMUTBhX0hKWnFFeGxFWF9PaGpDVUhfWW4wRUY4U21PQnE5eFdBMlQ1bEx0bm8wb1o0UGJBbE1KcjBuMndSZVlOWVRwckZaQlFTVVNIZklLUlZLN09SdHkteF9vQXIwY2NTWGkwNzFQbm9BSHV1S040dENCNGhHUkEyT2hqSWlpQU8zSkdlTl9wc01sNXVqNkctMGlEUFZ3VU5DLXdB?oc=5",
    "sources": 36,
-   "recent6h": 7,
-   "score": 39.5,
+   "recent6h": 6,
+   "score": 39.0,
    "level": "besar",
    "first": "2026-11-30T18:07:29Z",
    "last": "2026-12-01T21:39:10Z",
@@ -53,14 +53,19 @@
    "title": "Negosiasi dengan Eisenkot Gagal, Netanyahu Serukan Demo di Israel",
    "src": "CNN Indonesia",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNG1NYnVqS0xpbUVJQ3NPcmltYXR5MUdQdHlNXzdXYUdfYkxaUDFCOTZQTkRfWnZHWXhkQnF1a0dhcHRSc0Z0MXlqSTNCaXdodnJzeUFfLXRuZGtOWXZNdklQNzFXaURwaTUtSHZ2X2hGREtfQ2tEeVVVUFljc2dDTDVBOVNZREtpZkhzUUctVTUyUUYtbWFoSHBvbXRlelFsbnVvMmNRQm05MnpuVm4wY1hXN0NPYTd0ZUhhcnRpdlFWRkdvMTY0c09Kbk1MTFU?oc=5",
-   "sources": 22,
-   "recent6h": 0,
-   "score": 22.0,
+   "sources": 23,
+   "recent6h": 1,
+   "score": 23.5,
    "level": "besar",
    "first": "2026-11-30T23:21:16Z",
-   "last": "2026-12-01T17:41:00Z",
+   "last": "2026-12-01T18:27:00Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
+    {
+     "t": "Mahasiswa Papua Kendari Klaim Empat Orang Luka Saat Demo",
+     "src": "Limapagi",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGZThFSHpFdG9UVkRZWFpTR2VMbGxueWcyMFhQTVlJYmxObWtlSGNWRFpWUXJUUnVhVkY0VlBkSnBodVgteVBfY3VSdW80c1ZFNHJGcXF5LW80czY1enM2Sk9xV1RnaDdGS3VVRWNhRGJ5SE0?oc=5"
+    },
     {
      "t": "Demo Mahasiswa Papua Ricuh di Kendari, Polisi dan Warga Terluka",
      "src": "Lensa Hukum",
@@ -75,11 +80,6 @@
      "t": "Demo Mahasiswa Papua Ricuh di Kendari, Polisi dan Warga Terluka",
      "src": "INFOTODAY.ID",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RNGJQMTktN2N4U19nSGk0dVdNUlRLb1BSSFFOSnRWSl90cUpEM29LQ3BmRzF4bC0xMm5vdC1GZHgzTWlIaE10MGRHRW9QbnJ3OWo0elIzM0gxdWNRNkJ6cW9ieENHMUJXdkY0?oc=5"
-    },
-    {
-     "t": "Pewarta Foto Luka Kena Batu saat Liput Demo Mahasiswa Papua di Monas",
-     "src": "Jawa Pos",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQc2hfd2xSUzFLN1J1RkZmbVpuc3Q5VFJlbDBPdG5mb3dMeTQyNEF4QUNoZW40LUVpQ2xMTFdDS0t4YlhLRHNpQ1JzLW5FcE1wVWpaY1NTMjlOUkVBeDJhLVcyVjFDTE82bTRUbHZfMVN6RkhHRkVLY1FqSVNMLXp2QmNrVmtIck1nU2VxSUFubHFwZFZzc1o5QXJuSFZNUjFWS0RtejZJQmZrRldkSDVDTElkRE9EdlpHREVxSFd1bFlWZw?oc=5"
     }
    ]
   },
@@ -170,6 +170,123 @@
    "title_id": "Pertahanan Saudi mencegat rudal Houthi dan lima drone"
   },
   {
+   "id": "perang-202612010853-f378",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
+   "lang": "en",
+   "title": "Moscow authorities reported a massive drone attack and restricted operations at three airports",
+   "src": "Українські Національні Новини (УНН)",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb3RFWjZwczIwaENZejlLeHBRbVQ0ZDJ4S1cxY3hXdVdXMEowY29mdFAyR2tXWFFTRjRTejBwSXREUVgwS1V5aFppN0NTYWZ4OVIyNXFJZWdkSUFBby1UNkdhVmQ4OG9OcVdkalNabTZMZXA5V3lWNV9SbHlRNGtBUWxQY0ttQW45VGJ5VW90NzJHcUl3aFVOd0MyUVluaGcxZWd1NVY3MlNQVlB5NzVnd0x1UVNLU3ZO0gG3AUFVX3lxTE5kODR2WmZOVjM5Vk5tOHBkVUt2WlQ5SHdNSFdaa0tZS091Z1llcFRmdWNvcVZCSXNlOHpxMGRFOXBQNllQSk1xd3NwZTFkdDg0ZW5CUEZ3QWI2TjdONmoxOHBjZ2tIWEYydEpiMl9zMHJ4d2ZZaWRGX2FPQ191UUdkQTJSUG9NRTAwZTBZVmJ4eWY3bkVZZFNuT0pYc2laSnFOSkFFX3NxelFrSVBJaEhoWUUwbFY2RQ?oc=5",
+   "sources": 5,
+   "recent6h": 1,
+   "score": 5.5,
+   "level": "sedang",
+   "first": "2026-12-01T08:53:09Z",
+   "last": "2026-12-02T00:16:59Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "more": [
+    {
+     "t": "Russian cargo ship sunk off Egypt’s coast in suspected drone attack, weeks before Ukraine blitz on warship off Libya: report",
+     "src": "New York Post",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUmRnX09NdXZVZzZrcGxzOWI5NE9ITkhCcEtaaU1BeExqdzlfRG9NRnF4QXdsRk9PbG5CbjZQZVhURWdTYmhLS3NzZHBfUFJYaWJELU81NHItSHZKRzM0cGFFY2o1cFk4bjJhdWR2dzFlckhHUkpEREtFOHQwVVlMZzF6bXJaY21ndDM3WlVnU0tjNWdpOV9PY2REd1RyRzNzR2trOC1RNjFhLUVmZFlsX1JRWTgyTDUxd21UN1RBSC1jUGEtUC1NQzhIX05jVE5xSWRmdHVhYUFNWnpUWEF6UkZHa29KdF9lbExTT1hITmpGSXl1WkE?oc=5",
+     "t_id": "Kapal kargo Rusia tenggelam di lepas pantai Mesir karena dugaan serangan pesawat tak berawak, beberapa minggu sebelum Ukraina menyerang kapal perang di lepas pantai Libya: lapor"
+    },
+    {
+     "t": "Poland suspends operations at two airports due to Russian missile attack on Ukraine",
+     "src": "Українська правда",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mRFUydFZ3NFRaVnJhZ2sxS2p0V1g4NWFQbXNDaU1RLU1zcGFBNjl5ZkZiWF9rNHkzR19UajY3RUZvdlRobnFXXzhTZkZOVEpoQW1PYkhqY21Ec3BjVUh1UmtqTmLSAXBBVV95cUxPSm44WS1LRVk5cDBFbUtZSXFZUW1GaURrelZOU0lURTV1Q2VQWm5NZmhHS25iemlkS2NWa01seGc3Q1lNU3gzUUxjcU1mYWxBNFN2dTBLT0l5YjIyVk5vcG9XN1hXcGxlMjh1TTZVdGFY?oc=5",
+     "t_id": "Polandia menghentikan operasi di dua bandara karena serangan rudal Rusia ke Ukraina"
+    },
+    {
+     "t": "Missile War Monitor: Sanctioned Russian cargo ship presumed sunk off Egypt after suspected drone attack",
+     "src": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOGMzUnpFMHVwa2d2TTN5RnZ5cnpZNVoyODNDVjZ0Y0xGYllnWHhhNTF5UzVNRzdGNGZrSll1Rmk5RDFJMkVOXzJoRUw4MklpQWw1OUhVUXZ4OEZ3UlJ1cjRDc2VIU19MbFQwYTFraHNEU0hmdWtZbzNVbzllRm1YcHpvWHY2TVBvSm9rdE5JdjE5ZGNneTJFd283Nl9tWFlheDRNbnlMMGVpWU5yWXVkM1IxMDhQU2JDSUVsVFF0N25NLVU1SFVlbnhuSy1Nd0NqWDBuYUxOLTlYb3h0dURQa1BlRWhoV1ZObGY2bExReUM?oc=5",
+     "t_id": "Pemantau Perang Rudal: Kapal kargo Rusia yang diberi sanksi diduga tenggelam di lepas pantai Mesir setelah dugaan serangan pesawat tak berawak"
+    },
+    {
+     "t": "Missile War Monitor: Sanctioned Russian cargo ship presumed sunk off Egypt after suspected drone attack",
+     "src": "IntelliNews",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ2ZxU3Rha205aGwzem9sbnV0Q2RSUnZhMklLV0t6SUo3UzgzdFQ2YnNqMGhqal9FSEY4V2dXNjYxY0xYUW0tanlnRFE1Z0RlWHpMOVZidXdZSUdBRHZJb0FQRGwzSHBudHFGRDNhTzlWM1ZTb2szUEpURHZzWkpMSi1ka2dTOE5Ub1ZmLWpyZHIxOGxuTEw0a1VfU3hTM2lGYlJqckExVFVTV19aZVVPb1E1dnVzajl5eUZrVW9NZWF1U0dGRFpwb01ycXdjcVBvWVNJaQ?oc=5",
+     "t_id": "Pemantau Perang Rudal: Kapal kargo Rusia yang diberi sanksi diduga tenggelam di lepas pantai Mesir setelah dugaan serangan pesawat tak berawak"
+    }
+   ],
+   "title_id": "Pihak berwenang Moskow melaporkan serangan pesawat tak berawak besar-besaran dan membatasi operasi di tiga bandara"
+  },
+  {
+   "id": "kesehatan-202612010251-ecce",
+   "cat": "kesehatan",
+   "label": "Wabah & darurat kesehatan",
+   "lang": "en",
+   "title": "Ebola: A New Model of the Outbreak to Better Control the Spread of the Virus",
+   "src": "Salle de presse de l'Inserm",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcUlmNXBEbkRJTVNzZDhnNGo4dzJpWW1SU09SZ2lXTWNBQ1ZCRGxEZmtsRUZFUV9iMmNlZTZWMDlPTFY1TUpwNUU1X1FHSE9FWlhxSENtV2ZndDVaaENTZmdDUnYyd3E3TWczam56X2IzOXdBNnBfeFd4elhvaUFVbFgyT0FrRUpwS2dtUHdxOE5MSks4VXYyekFhSy1fYndWV3ZLRjk1UjdGd1J3UEp0R0N6YkpGYXFTMTdTX2drOWF5VTl0MGxjd29R?oc=5",
+   "sources": 4,
+   "recent6h": 1,
+   "score": 4.5,
+   "level": "sedang",
+   "first": "2026-12-01T02:51:50Z",
+   "last": "2026-12-01T19:32:39Z",
+   "assets": "Saham farmasi, maskapai, pasar luas",
+   "more": [
+    {
+     "t": "First vaccine targeting rare Ebola virus begins human testing in Congo after outbreak kills over 6,000",
+     "src": "The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOWElxaGZoZ3FsOGYtUExOZ1VzT0JkWkJKckFGUzY1YmFaY3A4U01xUXF3bUhoLUpDOEtDM3NlekxZdHlWT1pLQ25weVRBLUlJQ0dOUUtma2pUMWRkS3FraVZydV8zUnI4RS1sUkkyRzAzMm9pdjZ2c1p3THRuaGlrMHJkNHFscF8xYnlPd2t1RmthWEZJclRaa1VpQ0JUSmVmYjJ1aUFSSGdQR0xZbzlhZmVNVV9pMVRuR0gtMktWUUdEamlLb3RmdzJBb3N6Qy1CdzFwc25RenBKU3ZZTzZ4V3pzdVJmOWlncmNDcm03S1AydmpGaDNGaU1jMUdhWEFj0gGGAkFVX3lxTFBId2RQblJpZTZRU1JxSWZ6cXRTc21PUkJfbmhyM2V6cVZMMlR3dGJqdDNMU3ZHVURSMnpqRUJHRFlWWU1wc1VOUW9YSGpEWVhnb2tDRS1UM0dONklYWUFsb0tNN2RiZ1Z3aUJJcGNBbXkxZHI5VFc4QXdhY1REbGU2VFZlX1d4OTdWUVEzb3NhSGhwdktBUFlpRm9IMWVXbnpYV1R4WldYd3I0eDRlN2pIRS16MUx0aUtBRkdqSWNna210WlJIRV9nUmhnQ2wyTmZmWVBSSXR6OWJXclVqR2pOTjRsRmNHaDVHaG1qMWcxc0dsTjFwMDN2blhZQjBOZVYtYlE1Y2c?oc=5",
+     "t_id": "Vaksin pertama yang menargetkan virus Ebola langka mulai diuji pada manusia di Kongo setelah wabah tersebut menewaskan lebih dari 6.000 orang"
+    },
+    {
+     "t": "12,000 Ebola Cases and 5,900 Deaths: WHO Intensifies Fight Against DRC Epidemic",
+     "src": "Devdiscourse",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSHZQV0h0ajUyRnJ3bXRTTWI5dlVKdzRWVjRaUDZiOUNTUzJUTFdPazJjQ1BLdkJKcEZjMkFGT0dWbjM4N1VGSlVpNTBOM2VETkZLSkZBMENfbVJKNnlBUEJhQjlxaGlvSW40cHE2di1YUExUZmNOMS1jUF9qZ0JmZ1RtTV8yVmZjUVFJcVNCaTRnTkxSMjdGYmtTaEgzeHBoa3BaVHpoZWVvOTBvRHlPVTlMdWdXVEs5OEtPTXBvQ0FiVmpiSlMxcWs3THFpaDZhQjM2OE1R0gHWAUFVX3lxTE5IdlBXSHRqNTJGcndtdFNNYjl2VUp3NFZWNFpQNmI5Q1NTMlRMV09rMmNDUEt2QkpwRmMyQUZPR1ZuMzg3VUZKVWk1ME4zZURORktKRkEwQ19tUko2eUFQQmFCOXFoaW9JbjRwcTZ2LVhQTFRmY04xLWNQX2pnQmZnVG1NXzJWZmNRUUlxU0JpNGdOTFIyN0Zia1NoSDN4cGhrcFpUemhlZW85MG9EeU9VOUx1Z1dUSzk4S09NcG9DQWJWamJKUzFxazdMcWloNmFCMzY4TVE?oc=5",
+     "t_id": "12.000 Kasus Ebola dan 5.900 Kematian: WHO Mengintensifkan Perjuangan Melawan Epidemi DRC"
+    },
+    {
+     "t": "The number of deaths from the Ebola outbreak in the DRC has exceeded 6,000",
+     "src": "open.kg",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbzZucVlpSlJHd01rcU1RX3FEdThIREg0UFdoQlRWYnQ5aHpnR09LRUJjU2ZJN1hPWGhaRTJYZEFrbTRmX0djbm9BTEh4SFg4SmtKRUxPUjNmRk1zTTN2MExTTW1vbktoN01HWGJnb3NySVF0VmhIZ3VlN0NGZUFmeklpZE1ETzhZYmZyZjhyUWl4d0EwQVRWMXFlTkEtREY0NTg5a3lLSkFySXBQSjAwQ2pYNVM1UHFqbEdwZDhmN1Zndw?oc=5",
+     "t_id": "Jumlah kematian akibat wabah Ebola di Kongo telah melampaui 6.000 orang"
+    }
+   ],
+   "title_id": "Ebola: Model Wabah Baru untuk Mengendalikan Penyebaran Virus dengan Lebih Baik"
+  },
+  {
+   "id": "transportasi-202612011027-8301",
+   "cat": "transportasi",
+   "label": "Gangguan penerbangan & transportasi",
+   "lang": "en",
+   "title": "Faulty router caused rare nationwide ground stop of US flights, FAA chief says",
+   "src": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQmVnWXc3NVBMWjdiMlJSU3dFdjZ5bW56UlBHa3VzbHNPelhUS2pTMjNfcVFhVGJwdTJMVzdUcDlsWDJLUjlycnFsOW9jSXZmc1phZE1TRTRTUGhQa3FiZmczWGFIaFFPY3hZaVhFX1VRYjlJMVZteS1zWXhyRWFrMldmM0M?oc=5",
+   "sources": 4,
+   "recent6h": 1,
+   "score": 4.5,
+   "level": "sedang",
+   "first": "2026-12-01T02:52:56Z",
+   "last": "2026-12-01T18:36:00Z",
+   "assets": "Saham maskapai & pariwisata, minyak",
+   "more": [
+    {
+     "t": "WATCH: FAA administrator testifies on how faulty technology in Arkansas led to national ground stop",
+     "src": "PBS",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTzFMSkdoRlhMVndXSFBtMlM0RDFmV0ZMRzBjN2JHM0RzVEUxS1p6TTBxUFh6NDNjRHpNVWZxbEJpdXVDdXdXQ2ZRN3E1ZWVOcDlmanhfVEtRNWNkR0V1cm1aSHVyUlJ2b3ljSEtLVFJqNnAzSlJNVDlUT1NlSWdXQzRQb3B3Ynh1RXFubHhZSzJ4NUVMUnJsQjRvRXZTSGtfSTMwc1lhMUpnV0RtYXhDRzZRR3hkWWt4NDVKNThvYmsxa25pZjAySjdjcw?oc=5",
+     "t_id": "PERHATIKAN: Administrator FAA bersaksi tentang bagaimana kesalahan teknologi di Arkansas menyebabkan penghentian produksi secara nasional"
+    },
+    {
+     "t": "FAA Chief Says US Air Travel to Normalize by Sunday After Nationwide Ground Stop Blamed on Botched Cable Upgrade",
+     "src": "Avi-Go",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xWWxuRnV0SU5EaXFOZXdWUkNSOGc5bUdycW1Cc0U0dU5tSEk0U2ZRUnRPaHU2REJHNVhUUDFPM2hPTUk2M0NSbkUyX3ZfUno5c056UnhwTjRjcy1NdWFSQzZ5Rk5FTFhLMHdjQ3NvUTRuX1E?oc=5",
+     "t_id": "Ketua FAA Mengatakan Perjalanan Udara AS Akan Normal pada Minggu Setelah Ground Stop Nasional Disalahkan pada Peningkatan Kabel yang Rusak"
+    },
+    {
+     "t": "L3Harris Identifies Router Failure Behind FAA Ground Stop",
+     "src": "BeritaJejaring.co.id",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pSjJIM3A3R1oxSERtek5LM2dWRC15OEl4YjczQlJlaTY1YV8wQ1kxOXN4d29DR0k1SnAzZGIzNUdwUmRJN0VtQnRJMTZXcEhiQU9qUGNpRUJQRmF3OEhXeHNieEU0YTBwTHhv?oc=5",
+     "t_id": "L3Harris Mengidentifikasi Kegagalan Router Dibalik Ground Stop FAA"
+    }
+   ],
+   "title_id": "Router yang rusak menyebabkan penghentian penerbangan AS yang jarang terjadi secara nasional, kata kepala FAA"
+  },
+  {
    "id": "politik-202611302042-46a1",
    "cat": "politik",
    "label": "Guncangan politik",
@@ -207,120 +324,26 @@
    "title_id": "Pembicaraan mengenai pemerintahan baru Spanyol akan berlarut-larut setelah pemilu sela"
   },
   {
-   "id": "transportasi-202612011027-8301",
-   "cat": "transportasi",
-   "label": "Gangguan penerbangan & transportasi",
-   "lang": "en",
-   "title": "WATCH: FAA administrator testifies on how faulty technology in Arkansas led to national ground stop",
-   "src": "PBS",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTzFMSkdoRlhMVndXSFBtMlM0RDFmV0ZMRzBjN2JHM0RzVEUxS1p6TTBxUFh6NDNjRHpNVWZxbEJpdXVDdXdXQ2ZRN3E1ZWVOcDlmanhfVEtRNWNkR0V1cm1aSHVyUlJ2b3ljSEtLVFJqNnAzSlJNVDlUT1NlSWdXQzRQb3B3Ynh1RXFubHhZSzJ4NUVMUnJsQjRvRXZTSGtfSTMwc1lhMUpnV0RtYXhDRzZRR3hkWWt4NDVKNThvYmsxa25pZjAySjdjcw?oc=5",
-   "sources": 4,
-   "recent6h": 0,
-   "score": 4.0,
-   "level": "sedang",
-   "first": "2026-12-01T02:52:56Z",
-   "last": "2026-12-01T14:39:25Z",
-   "assets": "Saham maskapai & pariwisata, minyak",
-   "more": [
-    {
-     "t": "FAA leader to face Congress as contractor says incompatible routers caused nationwide ground stop",
-     "src": "Scranton Times-Tribune",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYXRLbTRhYjNuTVk4TnA4RkM5eUI1UXE2QjB5MDlVX0s0LVFjdDNBdy1uNXVpbWZvbl80STZSQzNmVndSMTgyaEQzREdVTjREdTQybHduSWZwYjdyMjBMa18wdlBQcGc1aVNaczhCelJYOWtsZWwwemFiMnU4UmFiUjZn?oc=5",
-     "t_id": "Pemimpin FAA yang akan menghadapi Kongres sebagai kontraktor mengatakan router yang tidak kompatibel menyebabkan penghentian produksi secara nasional"
-    },
-    {
-     "t": "FAA Chief Says US Air Travel to Normalize by Sunday After Nationwide Ground Stop Blamed on Botched Cable Upgrade",
-     "src": "Avi-Go",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xWWxuRnV0SU5EaXFOZXdWUkNSOGc5bUdycW1Cc0U0dU5tSEk0U2ZRUnRPaHU2REJHNVhUUDFPM2hPTUk2M0NSbkUyX3ZfUno5c056UnhwTjRjcy1NdWFSQzZ5Rk5FTFhLMHdjQ3NvUTRuX1E?oc=5",
-     "t_id": "Ketua FAA Mengatakan Perjalanan Udara AS Akan Normal pada Minggu Setelah Ground Stop Nasional Disalahkan pada Peningkatan Kabel yang Rusak"
-    },
-    {
-     "t": "L3Harris Identifies Router Failure Behind FAA Ground Stop",
-     "src": "BeritaJejaring.co.id",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pSjJIM3A3R1oxSERtek5LM2dWRC15OEl4YjczQlJlaTY1YV8wQ1kxOXN4d29DR0k1SnAzZGIzNUdwUmRJN0VtQnRJMTZXcEhiQU9qUGNpRUJQRmF3OEhXeHNieEU0YTBwTHhv?oc=5",
-     "t_id": "L3Harris Mengidentifikasi Kegagalan Router Dibalik Ground Stop FAA"
-    }
-   ],
-   "title_id": "PERHATIKAN: Administrator FAA bersaksi tentang bagaimana kesalahan teknologi di Arkansas menyebabkan penghentian produksi secara nasional"
-  },
-  {
-   "id": "perang-202612010854-386e",
-   "cat": "perang",
-   "label": "Perang & serangan militer",
-   "lang": "en",
-   "title": "Russian cargo ship sunk off Egypt’s coast in suspected drone attack, weeks before Ukraine blitz on warship off Libya: report",
-   "src": "New York Post",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUmRnX09NdXZVZzZrcGxzOWI5NE9ITkhCcEtaaU1BeExqdzlfRG9NRnF4QXdsRk9PbG5CbjZQZVhURWdTYmhLS3NzZHBfUFJYaWJELU81NHItSHZKRzM0cGFFY2o1cFk4bjJhdWR2dzFlckhHUkpEREtFOHQwVVlMZzF6bXJaY21ndDM3WlVnU0tjNWdpOV9PY2REd1RyRzNzR2trOC1RNjFhLUVmZFlsX1JRWTgyTDUxd21UN1RBSC1jUGEtUC1NQzhIX05jVE5xSWRmdHVhYUFNWnpUWEF6UkZHa29KdF9lbExTT1hITmpGSXl1WkE?oc=5",
-   "sources": 4,
-   "recent6h": 0,
-   "score": 4.0,
-   "level": "sedang",
-   "first": "2026-12-01T08:53:09Z",
-   "last": "2026-12-01T14:29:24Z",
-   "assets": "Minyak, emas, dolar AS, saham pertahanan",
-   "more": [
-    {
-     "t": "Poland suspends operations at two airports due to Russian missile attack on Ukraine",
-     "src": "Українська правда",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mRFUydFZ3NFRaVnJhZ2sxS2p0V1g4NWFQbXNDaU1RLU1zcGFBNjl5ZkZiWF9rNHkzR19UajY3RUZvdlRobnFXXzhTZkZOVEpoQW1PYkhqY21Ec3BjVUh1UmtqTmLSAXBBVV95cUxPSm44WS1LRVk5cDBFbUtZSXFZUW1GaURrelZOU0lURTV1Q2VQWm5NZmhHS25iemlkS2NWa01seGc3Q1lNU3gzUUxjcU1mYWxBNFN2dTBLT0l5YjIyVk5vcG9XN1hXcGxlMjh1TTZVdGFY?oc=5",
-     "t_id": "Polandia menghentikan operasi di dua bandara karena serangan rudal Rusia ke Ukraina"
-    },
-    {
-     "t": "Missile War Monitor: Sanctioned Russian cargo ship presumed sunk off Egypt after suspected drone attack",
-     "src": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOGMzUnpFMHVwa2d2TTN5RnZ5cnpZNVoyODNDVjZ0Y0xGYllnWHhhNTF5UzVNRzdGNGZrSll1Rmk5RDFJMkVOXzJoRUw4MklpQWw1OUhVUXZ4OEZ3UlJ1cjRDc2VIU19MbFQwYTFraHNEU0hmdWtZbzNVbzllRm1YcHpvWHY2TVBvSm9rdE5JdjE5ZGNneTJFd283Nl9tWFlheDRNbnlMMGVpWU5yWXVkM1IxMDhQU2JDSUVsVFF0N25NLVU1SFVlbnhuSy1Nd0NqWDBuYUxOLTlYb3h0dURQa1BlRWhoV1ZObGY2bExReUM?oc=5",
-     "t_id": "Pemantau Perang Rudal: Kapal kargo Rusia yang diberi sanksi diduga tenggelam di lepas pantai Mesir setelah dugaan serangan pesawat tak berawak"
-    },
-    {
-     "t": "Missile War Monitor: Sanctioned Russian cargo ship presumed sunk off Egypt after suspected drone attack",
-     "src": "IntelliNews",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ2ZxU3Rha205aGwzem9sbnV0Q2RSUnZhMklLV0t6SUo3UzgzdFQ2YnNqMGhqal9FSEY4V2dXNjYxY0xYUW0tanlnRFE1Z0RlWHpMOVZidXdZSUdBRHZJb0FQRGwzSHBudHFGRDNhTzlWM1ZTb2szUEpURHZzWkpMSi1ka2dTOE5Ub1ZmLWpyZHIxOGxuTEw0a1VfU3hTM2lGYlJqckExVFVTV19aZVVPb1E1dnVzajl5eUZrVW9NZWF1U0dGRFpwb01ycXdjcVBvWVNJaQ?oc=5",
-     "t_id": "Pemantau Perang Rudal: Kapal kargo Rusia yang diberi sanksi diduga tenggelam di lepas pantai Mesir setelah dugaan serangan pesawat tak berawak"
-    }
-   ],
-   "title_id": "Kapal kargo Rusia tenggelam di lepas pantai Mesir karena dugaan serangan pesawat tak berawak, beberapa minggu sebelum Ukraina menyerang kapal perang di lepas pantai Libya: lapor"
-  },
-  {
-   "id": "transportasi-202612011027-8301",
-   "cat": "transportasi",
-   "label": "Gangguan penerbangan & transportasi",
-   "lang": "en",
-   "title": "November's Nationwide Ground Stop Definitely Wasn't a Cyber Attack, Contractor Who Installed Faulty Routers Says",
-   "src": "PYOK",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOOGRMM3dPVTI4REN2YXZkci12Yk9aQXVPMUpaR3N3aExBNERLeTJDZ2QyUTRSeE81ZXJMMEZPTW1UaENoa0RUVm9pS29JVm04bmNlUnE1XzlpOExTODQ0Y0h1dzZ3by0tUkpWMlZlRWV4NjBvUnpwRElPclpHWUVxcVFmdm53R0E1N1dvNzJCWGVIOVJlVjdzVUdTTEVBLTlZelBBbTVyNDZHajFiMTRRdUE4azRUZ1oxRk40V2pHdjNvaGVpUTRYRG53RVJPcTNldTdIMEsxY2lSck5oV2k2dEhzdjE1UWVDcVg4OA?oc=5",
-   "sources": 2,
-   "recent6h": 1,
-   "score": 2.5,
-   "level": "kecil",
-   "first": "2026-12-01T02:52:56Z",
-   "last": "2026-12-01T21:47:38Z",
-   "assets": "Saham maskapai & pariwisata, minyak",
-   "more": [
-    {
-     "t": "Root cause of hourslong nationwide ground stop in November revealed",
-     "src": "THV11",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTmNpVDREY3JjeUc2aXVRX3A2aTItbi1DaDhzbjZMZUs5NmZaN1c0YVlqWmpxVlJfZHpBZkstcktEanl0RW11TWUta0pDSHNzeXRsU1VrV3ZWcmpSbDF5YS1XMTZmNTJuaDdZLTZnNDh4WnhOWF9DY3NhUW1NVVlpYk9kTUozeEZQVExGajZUZmQxVEJXelVLVTZxZGhiaTloaDdqQmVlTXc4OVY3dTJWaHg2bll2eGZGMTIxRUVadUduQlJMN2I1dGplSkdySnFyMWkzZ0JXWQ?oc=5",
-     "t_id": "Akar penyebab ground stop nasional selama berjam-jam pada bulan November terungkap"
-    }
-   ],
-   "title_id": "Ground Stop Nasional di Bulan November Jelas Bukan Serangan Cyber, Kata Kontraktor yang Memasang Router Rusak"
-  },
-  {
    "id": "indonesia-202612010901-ec47",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
    "lang": "id",
-   "title": "Polda DIY Tetapkan Dua Juru Parkir sebagai Tersangka Demo Ricuh",
-   "src": "MediaKompeten",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwdEZxYVVveWFYZzcxQUl3S25pdzU5eEltVTdveDlvdkpPTnhLSGlPQnk3SEw5ZHRLRGNPU29ZUlhxT1NKLUZUM0ZtaUpoNEFEOVd0MnlVTmZ3Z0FZTEhNb0h3cHZlUlh4T0p1VTNkZHVHeWpvdmxR?oc=5",
-   "sources": 2,
+   "title": "Dua Jukir Jadi Tersangka Demo Ricuh di Yogyakarta",
+   "src": "Tirto.id",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81czF4Mll1S08tLXBINERsZTZLTUdzR0RIbi1EalFvT0luQ0R2UXhRcVQ2ZW1tamR0VzZRQ0h1M0JWRnJyZlduNmEzSExNd1BSTk1HZnFaOGNJNzBpWGlCSFpoRU5xVEdvNExiakZvV1ZjTEM2VjFicnZiYw?oc=5",
+   "sources": 3,
    "recent6h": 0,
-   "score": 2.0,
-   "level": "kecil",
+   "score": 3.0,
+   "level": "sedang",
    "first": "2026-12-01T09:01:17Z",
-   "last": "2026-12-01T11:45:01Z",
+   "last": "2026-12-01T14:20:00Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
+    {
+     "t": "Polda DIY Tetapkan Dua Juru Parkir sebagai Tersangka Demo Ricuh",
+     "src": "MediaKompeten",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwdEZxYVVveWFYZzcxQUl3S25pdzU5eEltVTdveDlvdkpPTnhLSGlPQnk3SEw5ZHRLRGNPU29ZUlhxT1NKLUZUM0ZtaUpoNEFEOVd0MnlVTmZ3Z0FZTEhNb0h3cHZlUlh4T0p1VTNkZHVHeWpvdmxR?oc=5"
+    },
     {
      "t": "Polda DIY Pertimbangkan Mahasiswa Tersangka Demo Jadi Tahanan Kota",
      "src": "Espos Indonesia",
