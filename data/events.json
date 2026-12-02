@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T04:03:19Z",
+ "updatedAt": "2026-12-02T04:18:01Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -10,14 +10,20 @@
    "title": "UK ambassador’s Kyiv residence damaged amid Russian missile and drone strikes",
    "src": "The Guardian",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tMUTBhX0hKWnFFeGxFWF9PaGpDVUhfWW4wRUY4U21PQnE5eFdBMlQ1bEx0bm8wb1o0UGJBbE1KcjBuMndSZVlOWVRwckZaQlFTVVNIZklLUlZLN09SdHkteF9vQXIwY2NTWGkwNzFQbm9BSHV1S040dENCNGhHUkEyT2hqSWlpQU8zSkdlTl9wc01sNXVqNkctMGlEUFZ3VU5DLXdB?oc=5",
-   "sources": 39,
-   "recent6h": 2,
-   "score": 40.0,
+   "sources": 41,
+   "recent6h": 4,
+   "score": 43.0,
    "level": "besar",
    "first": "2026-11-30T18:07:29Z",
-   "last": "2026-12-02T02:37:11Z",
+   "last": "2026-12-02T03:55:00Z",
    "assets": "Minyak, emas, dolar AS, saham pertahanan",
    "more": [
+    {
+     "t": "Ukraine-Russia war latest: UK summons diplomat after ambassador’s residence hit in major daylight attack on Kyiv",
+     "src": "Yahoo News UK",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0wVGo1VkF3YkxiV3RVMjk2eVVpNWxEc20yUkdqN2Q5MXFiLXVQTEpjSEhKM0tYdmswelVPSllnV3k2Y1I0dk0yX3d5emctY3YwZFlPc0tmMmJFUzRkdGJQM0w1YmZxT2lucElEb0dhYlZ0cURlaTVxWA?oc=5",
+     "t_id": "Perang Ukraina-Rusia terbaru: Inggris memanggil diplomat setelah kediaman duta besar terkena serangan besar-besaran di siang hari di Kyiv"
+    },
     {
      "t": "Russian missile, drone strike cripples Ukraine’s longest bridge",
      "src": "Daily Observer",
@@ -31,16 +37,10 @@
      "t_id": "Rusia menyerang Kyiv dalam serangan drone dan rudal, menewaskan sedikitnya 5 orang, melukai 62 orang"
     },
     {
-     "t": "Burnham: British ambassador's residence in Kiev damaged during Russian drone and missile attack",
-     "src": "vijesti.me",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KLW1HR2NrMVYwckF1ZkUtMWVFdlJncW4wOXJxWkFEV19TMERqSXBlemFHV214clZzeFhHYlUxQ242aTZCZndmdUU5Q21hWEswNm1velkxVlPSAUpBVV95cUxQQ0hxQWswZHd0cE5YZGg5bllESWNJVWJQX29XeERFU05VTjRHZkNuS1lGcmVtV3dwM0o1LUpNdkVGN1VZSzRkZ3ZCdw?oc=5",
-     "t_id": "Burnham: Kediaman duta besar Inggris di Kiev rusak akibat serangan drone dan rudal Rusia"
-    },
-    {
-     "t": "Surviving Russia's strikes 'absolutely random,' says Kyiv resident after missile barrage kills 5",
-     "src": "CBC",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVW9KU2Y3UkszRDFQTWNPODVlQTdZOGZjbWZITjU2bUY5S0MwLXp6WmFQNEVkV2FTWGcyZEJSby1TV2VpZTg2eFc2Z1ZEZ1VjYWlORU92QjVMY2YtQWtEdXFxQWNpaUxBT21XQ3ZkcnZ2MVdjNHZMWWsxMVRrRUdBaTgtZ00?oc=5",
-     "t_id": "Bertahan dari serangan Rusia 'benar-benar acak', kata warga Kyiv setelah serangan rudal menewaskan 5 orang"
+     "t": "Ukraine-Russia war latest: Moscow denies attack on British ambassador’s residence in Kyiv",
+     "src": "Yahoo News Australia",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeDNXay1hTXFnWTFXRWR0UDlySG54TldaemF2TVVyMWRuYm0tWnVKZnRFVUtIOFlIUTA5UDY2M3VaMnhfbWM0Y2J2UnhIcjhCWlVRSmxFdzBsemVUMWhCM20wWHZFSkRWNkpLS2U4TUJvVUlrcHRiOUcwNWR0V3VIZg?oc=5",
+     "t_id": "Perang Ukraina-Rusia terbaru: Moskow membantah melakukan serangan terhadap kediaman duta besar Inggris di Kyiv"
     }
    ],
    "title_id": "Kediaman Duta Besar Inggris di Kyiv rusak akibat serangan rudal dan drone Rusia"
@@ -84,7 +84,7 @@
    ]
   },
   {
-   "id": "perang-202612010921-6949",
+   "id": "perang-202612010921-37d2",
    "cat": "perang",
    "label": "Perang & serangan militer",
    "lang": "en",
@@ -213,49 +213,6 @@
    "title_id": "Administrator FAA Bryan Bedford Menyalahkan Kesalahan Pemasangan Router untuk Ground Stop Nasional: 8 outlet dibandingkan"
   },
   {
-   "id": "politik-202611302042-46a1",
-   "cat": "politik",
-   "label": "Guncangan politik",
-   "lang": "en",
-   "title": "Talks on Spain's new government set to drag on after snap election",
-   "src": "Yahoo",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVjVkbUVqUzYzaWtZN3k1VU16a2s4Wk5adzl2amhzRThvLTBudnVyZ3BQZ3dLMUtMTGRNZVU1TGZFS2FuSm9HU3hMQzJuOU4zbHg3cVNpYVc3alBOek1ER2NQbmlVU0szYnhSdHdENGpoMWhPZ0Q5Rm1mNDd2RkMzMl9JOEE2d05UM1RsdzlUMkI3MGc?oc=5",
-   "sources": 5,
-   "recent6h": 0,
-   "score": 5.0,
-   "level": "sedang",
-   "first": "2026-11-30T20:42:32Z",
-   "last": "2026-12-01T18:33:55Z",
-   "assets": "Mata uang & obligasi negara terkait",
-   "more": [
-    {
-     "t": "Pedro Sánchez Resigns as Spanish Socialist Party Leader After Election Loss",
-     "src": "Breitbart",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQXzRONDg5ZEdIWmZjOXBFLTRWZmZzNU9QZVIzOVN2bWFBdkFpdmRDbDcxZ1lsX2VfSjU3endkaG9SWE5abGUwM0N0eGpHbF9IbUx1OUQ1dVZNXy1INTZTQ2tuQzBTQ3lfbDBCdV85dXRfVUpIc1JsTkhrdjNZMGhxQzAzQ05GQlFtN05GVVlVS1ZtNkpsTzRsWFNOdnVyZ1JCcnJKVjVoUVpPZzUyTXpBSGpUUFBVX29meXc3VQ?oc=5",
-     "t_id": "Pedro Sánchez Mengundurkan Diri sebagai Pemimpin Partai Sosialis Spanyol Setelah Kalah dalam Pemilu"
-    },
-    {
-     "t": "Spanish premier resigns as leader of Socialist Party",
-     "src": "The Arkansas Democrat-Gazette",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRi1hM2RWRnZoOERJVmFZemtRMldwNDc0djZGakpFY0hOZ0tXSEk5ZHdsRDU1TzBiOUQ0bjRsWmV3WU83WW1yd1I0U0hVcVpKeWdmbm4zRE5UQUVBQnJzcEpnOVppT0JMNU9NSDREWm5fS2J0MUhCUUphUW96WEFPSEZoZGdIMXFCSldXMHprd0ZIN1AxZE9hcEFjTQ?oc=5",
-     "t_id": "Perdana Menteri Spanyol mengundurkan diri sebagai pemimpin Partai Sosialis"
-    },
-    {
-     "t": "Spain’s Sanchez Resigns As Socialist Party Leader Following Election Defeat",
-     "src": "LEADERSHIP Newspapers",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdC1YbEwzTVB1QmxpNmhiakIweGlyLVdXcTN5XzZsOEdsdFMwUkJfRlJEd2lOY2c3b1ZmdjItcm5jT3A2YnQ3d2dGNmFWcWxndW1TYmhCX2VKMWRkYUlDQWREZFN0ZzZQYXZnVnVGWEVHTEw3UVNSZVNNQy1yc1BHbVlybGFuQ2hvY0NKSElmRUZXWTZKcTc4LVRIblFSZw?oc=5",
-     "t_id": "Sanchez dari Spanyol Mengundurkan Diri Sebagai Pemimpin Partai Sosialis Setelah Kalah dalam Pemilu"
-    },
-    {
-     "t": "Spain Election: Sanchez Resigns as Socialist Leader After Conservatives Win Snap Vote",
-     "src": "theopenpress.in",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNN016cll1Q3gxZFItRE5Bc1JsZDZTbFduRDYxdGJRYmFaekZrSFJpaUp4M1lVREVEeUZCTFdpTDlDSTBSNEZHcGNsM2ZlODBmcUZ4T2ZLXzNuZm9zcmZZelVNMlFnRHFaSG9tOW8wSUhtZEFBUk9OY0ROdVE3WU1NSDRVYl9hZ0FWWFV2ZjRJOA?oc=5",
-     "t_id": "Pemilu Spanyol: Sanchez Mengundurkan Diri sebagai Pemimpin Sosialis Setelah Konservatif Memenangkan Snap Vote"
-    }
-   ],
-   "title_id": "Pembicaraan mengenai pemerintahan baru Spanyol akan berlarut-larut setelah pemilu sela"
-  },
-  {
    "id": "perang-202611301606-6387",
    "cat": "perang",
    "label": "Perang & serangan militer",
@@ -297,6 +254,43 @@
     }
    ],
    "title_id": "Pemberontak Houthi membunuh 60 tentara Yaman dalam serangan rudal di dekat perbatasan Saudi"
+  },
+  {
+   "id": "politik-202611302042-46a1",
+   "cat": "politik",
+   "label": "Guncangan politik",
+   "lang": "en",
+   "title": "Talks on Spain's new government set to drag on after snap election",
+   "src": "Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVjVkbUVqUzYzaWtZN3k1VU16a2s4Wk5adzl2amhzRThvLTBudnVyZ3BQZ3dLMUtMTGRNZVU1TGZFS2FuSm9HU3hMQzJuOU4zbHg3cVNpYVc3alBOek1ER2NQbmlVU0szYnhSdHdENGpoMWhPZ0Q5Rm1mNDd2RkMzMl9JOEE2d05UM1RsdzlUMkI3MGc?oc=5",
+   "sources": 4,
+   "recent6h": 0,
+   "score": 4.0,
+   "level": "sedang",
+   "first": "2026-11-30T20:42:32Z",
+   "last": "2026-12-01T18:33:55Z",
+   "assets": "Mata uang & obligasi negara terkait",
+   "more": [
+    {
+     "t": "Pedro Sánchez Resigns as Spanish Socialist Party Leader After Election Loss",
+     "src": "Breitbart",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQXzRONDg5ZEdIWmZjOXBFLTRWZmZzNU9QZVIzOVN2bWFBdkFpdmRDbDcxZ1lsX2VfSjU3endkaG9SWE5abGUwM0N0eGpHbF9IbUx1OUQ1dVZNXy1INTZTQ2tuQzBTQ3lfbDBCdV85dXRfVUpIc1JsTkhrdjNZMGhxQzAzQ05GQlFtN05GVVlVS1ZtNkpsTzRsWFNOdnVyZ1JCcnJKVjVoUVpPZzUyTXpBSGpUUFBVX29meXc3VQ?oc=5",
+     "t_id": "Pedro Sánchez Mengundurkan Diri sebagai Pemimpin Partai Sosialis Spanyol Setelah Kalah dalam Pemilu"
+    },
+    {
+     "t": "Spain’s Sanchez Resigns As Socialist Party Leader Following Election Defeat",
+     "src": "LEADERSHIP Newspapers",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdC1YbEwzTVB1QmxpNmhiakIweGlyLVdXcTN5XzZsOEdsdFMwUkJfRlJEd2lOY2c3b1ZmdjItcm5jT3A2YnQ3d2dGNmFWcWxndW1TYmhCX2VKMWRkYUlDQWREZFN0ZzZQYXZnVnVGWEVHTEw3UVNSZVNNQy1yc1BHbVlybGFuQ2hvY0NKSElmRUZXWTZKcTc4LVRIblFSZw?oc=5",
+     "t_id": "Sanchez dari Spanyol Mengundurkan Diri Sebagai Pemimpin Partai Sosialis Setelah Kalah dalam Pemilu"
+    },
+    {
+     "t": "Spain Election: Sanchez Resigns as Socialist Leader After Conservatives Win Snap Vote",
+     "src": "theopenpress.in",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNN016cll1Q3gxZFItRE5Bc1JsZDZTbFduRDYxdGJRYmFaekZrSFJpaUp4M1lVREVEeUZCTFdpTDlDSTBSNEZHcGNsM2ZlODBmcUZ4T2ZLXzNuZm9zcmZZelVNMlFnRHFaSG9tOW8wSUhtZEFBUk9OY0ROdVE3WU1NSDRVYl9hZ0FWWFV2ZjRJOA?oc=5",
+     "t_id": "Pemilu Spanyol: Sanchez Mengundurkan Diri sebagai Pemimpin Sosialis Setelah Konservatif Memenangkan Snap Vote"
+    }
+   ],
+   "title_id": "Pembicaraan mengenai pemerintahan baru Spanyol akan berlarut-larut setelah pemilu sela"
   },
   {
    "id": "siber-202612010919-4fe3",
