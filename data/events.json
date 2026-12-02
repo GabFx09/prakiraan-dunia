@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T01:36:40Z",
+ "updatedAt": "2026-12-02T01:51:27Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -10,20 +10,14 @@
    "title": "UK ambassador’s Kyiv residence damaged amid Russian missile and drone strikes",
    "src": "The Guardian",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tMUTBhX0hKWnFFeGxFWF9PaGpDVUhfWW4wRUY4U21PQnE5eFdBMlQ1bEx0bm8wb1o0UGJBbE1KcjBuMndSZVlOWVRwckZaQlFTVVNIZklLUlZLN09SdHkteF9vQXIwY2NTWGkwNzFQbm9BSHV1S040dENCNGhHUkEyT2hqSWlpQU8zSkdlTl9wc01sNXVqNkctMGlEUFZ3VU5DLXdB?oc=5",
-   "sources": 38,
-   "recent6h": 7,
-   "score": 41.5,
+   "sources": 29,
+   "recent6h": 5,
+   "score": 31.5,
    "level": "besar",
    "first": "2026-11-30T18:07:29Z",
-   "last": "2026-12-02T00:01:27Z",
+   "last": "2026-12-01T21:39:10Z",
    "assets": "Minyak, emas, dolar AS, saham pertahanan",
    "more": [
-    {
-     "t": "Russia strikes Kyiv in drone and missile attack, killing at least 5, wounding 62",
-     "src": "Global News",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdktRWF9YQmN0N2ZNeUFucDhHY0ZhaUJZT0FNemxodGRnLTRWZHVMRnJGSFBZaENwSVowQ1ZBX2VaRGJmbzkwbF80WnA1aVFHNXFKb0ZUZ2pxM3dMX0JPWTdRaUJ1S252TXlzVW1hWUROaEVySm5feXBSazRtQ1JmbmJEUlNEN3pXRURXZE1TS0ZfbGhOT2hUOXFzVENLTmVobmR6ejNxMkkzQmZiMVpuc0xxZS12ZXM?oc=5",
-     "t_id": "Rusia menyerang Kyiv dalam serangan drone dan rudal, menewaskan sedikitnya 5 orang, melukai 62 orang"
-    },
     {
      "t": "Burnham: British ambassador's residence in Kiev damaged during Russian drone and missile attack",
      "src": "vijesti.me",
@@ -41,6 +35,12 @@
      "src": "Українські Національні Новини (УНН)",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVmdDZU5ESFJid2UzODVVS0JrYUdyYnI4bGhGb0x5NXdIa2dtejBDS0VZcnhGMkNObFBDb04zZVM5dXk1RjRFYm96V19FcENSQkN2clpnc0dOcWRfelJYeEgyUi1XQmhaTVBDUlFvR1dvOW10V3BGMktZd2duQTlrTFJZMEZ1QndPNmZzemVNbkgwQnFXeFpSb09ZaDlndlJiZ0Z2VkpLZzlRQV9XWFVEYWFxUHpJTWFFdGdqR3pKdUx2MUVWenEtRtIBxwFBVV95cUxOdHBodVp6bDZmNkFIc2taTWtDRmFSTnZMS3F4NlE4STlyVy1wWFpKc2hNcXVsQjJrVWpkcXZQNnNfMUFrNDZXVFpEOExYZDZ6NzZpY0x6UU4xNTV2U3hNRElYM2lMTUJUTnlHNTRVUlVkLWo4UUlEczkzV1lsZXZEcTFMOEFYT3g0b2xfeGNIQzA3LXllQ19iVHJKX0t1X1YxYzV0SFRwSjZKNGxIaUpaLUVfaFV1OERwQ01qT2tZak81SzRIc0ow?oc=5",
      "t_id": "NATO memperingatkan akan semakin intensifnya serangan rudal dan drone Rusia terhadap Ukraina selama enam bulan ke depan"
+    },
+    {
+     "t": "Russian Missile Attack Claims Five Lives in Kyiv, Hospital Races to Keep Lights On",
+     "src": "Forth.News",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9jbFNlZWV6LTNfNkd3MWxISFpkUFplQUZGcm5vMmZqbUlkTkxGX2FqR25NSmJyMmh5OEx5Zmp3eVZIdXBEaWtFQWloMWtOY3pHTUdFYUFfNkNWaGhZLWJ5Z0JB?oc=5",
+     "t_id": "Serangan Rudal Rusia Merenggut Lima Nyawa di Kyiv, Rumah Sakit Berlomba untuk Menyalakan Lampu"
     }
    ],
    "title_id": "Kediaman Duta Besar Inggris di Kyiv rusak akibat serangan rudal dan drone Rusia"
@@ -84,105 +84,19 @@
    ]
   },
   {
-   "id": "perang-202612010921-37d2",
-   "cat": "perang",
-   "label": "Perang & serangan militer",
-   "lang": "en",
-   "title": "Russia fires drones at Ukraine as Zelensky warns of possible ballistic missile attack",
-   "src": "Naharnet",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTnNRSTJ4R0RlcU1mdmNLNFRzVDE1RUhzUnV0elNlSnQtbkZyX2ZIUy1jR1pFVU9YYlpaTzVUVy1fTkUyY2hqNXc2ODRUTkZMWVF3OE83dGN4QTZKcVd0dWNUcUNiQVJDWk04TWVTcjhqenMza1haWnRia1NXRzhnZEVJaDlNSV9COV9QNW40b0dMRnZjcXBybVk2RllPU25JYnBvYzFPWXpRQWstSXRFR1BVRVdQVWluZzItTU81N1BpVVpw?oc=5",
-   "sources": 10,
-   "recent6h": 0,
-   "score": 10.0,
-   "level": "besar",
-   "first": "2026-12-01T09:21:27Z",
-   "last": "2026-12-01T16:20:06Z",
-   "assets": "Minyak, emas, dolar AS, saham pertahanan",
-   "more": [
-    {
-     "t": "Russia used four ballistic missiles, 36 cruise missiles, and nearly 100 drones in mass strike, Zelenskyy says",
-     "src": "The New Voice of Ukraine",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNDE1VnBqOU1oT3pOVUVSNXA3QVFCREVvaG1QQ29VeEpJUFpqcm1laG1IUFhaVEUyNlJ4aGV0NEFIaGx1am5oNjZMQnpVSk1NeWN0TllLSHVrcmRnZEY3c2tZVEZDVnVRelk4NFZmQ0tSbW00Y29iSTY3OUk3QXpfUU5aVUlQcEt0bzhUeEpOaEpMRTFnejNmcnhSUXhWZnluRW1FMlpQVW9fbEs5YjE0d0dHU2FvQ1Y0S3ktVU1hTXTSAbwBQVVfeXFMT0FVXzA2N1V5Z2hFV0w1MW5yV0xUa283VG1PZDFWNURLdVkwcVViQWFPRWlxS2pEQ1E4QS0ydGlHSVpLZWp2d2s2RWxHUjNaT2ZyT19UYUJCMjFTSlJZWmJXN3NYNHlNa0VRN1BMbVhZLVNKUENjOFFEaDE2RUNRRjF0cktTWGlCWkVkbVNHUmY4SVBaM1cwbDlXR1dDSEpGRWk4NDU5YVhGckZBOVAzVE80ZGpvNFFseEQ5Rng?oc=5",
-     "t_id": "Rusia menggunakan empat rudal balistik, 36 rudal jelajah, dan hampir 100 drone dalam serangan massal, kata Zelenskyy"
-    },
-    {
-     "t": "Russia fires drones at Ukraine as Zelenskyy warns of possible ballistic missile attack",
-     "src": "Daily Excelsior",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUm5fOWFHYTZEeDBodWh5dUtRNlVUX0toaHFIVWNvU01HaEUtaE5sd1BLZUJGbW1GamdVdXNqc2pseTQtT1YxWG1JNVZENEh2WlFEOFBxbE9yZWFVUk1aM0FqZ2hNdEpmSjRZc1hsdWVZYUc3cjM5M0Zia0ppZ2dRbTI1Zk5RbE9LaVJwV3NGakUtUWxKWkZHQmlWcVhhdHQ3SDZEU3ZUVlZYYlpBM093MWw4c3UybGxnU3dvZDFB0gG-AUFVX3lxTE1Sbl85YUdhNkR4MGh1aHl1S1E2VVRfS2hocUhVY29TTUdoRS1oTmx3UEtlQkZtbUZqZ1V1c2pzamx5NC1PVjFYbUk1VkQ0SHZaUUQ4UHFsT3JlYVVSTVozQWpnaE10SmZKNFlzWGx1ZVlhRzdyMzkzRmJrSmlnZ1FtMjVmTlFsT0tpUnBXc0ZqRS1RbEpaRkdCaVZxWGF0dDdINkRTdlRWVlhiWkEzT3cxbDhzdTJsbGdTd29kMUE?oc=5",
-     "t_id": "Rusia menembakkan drone ke Ukraina saat Zelensky memperingatkan kemungkinan serangan rudal balistik"
-    },
-    {
-     "t": "Ukrainian President warns of Russia's missile attack in broad daylight",
-     "src": "Laodong.vn",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWGgzU2xySFdUVnNaWVpfYnN0bmljaDE1d0FKTEtZTE1QZXk3a1QtX1l6WXZsNm0tcDZ4Z2xTa0pjQ0ZsN1dneFQ5amxoLThYLW11STM1cWpiWHREd1A0YXgxd2FvaDQyb0wxUzdsblJMWHVnVEsxdkV2SlFYLUltRjM5N2hjdjVaWmdPMUtEMFNuT2lZM25hT3MyeWNoem80VDRaeGlvSlAya3dFUzdoYXV1Sl9kdw?oc=5",
-     "t_id": "Presiden Ukraina memperingatkan serangan rudal Rusia di siang hari bolong"
-    },
-    {
-     "t": "Russia fires drones at Ukraine as Zelenskyy warns of a possible ballistic missile attack",
-     "src": "ABC News - Breaking News, Latest News and Videos",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOTJESnBiUGNsQjdYOFE5VXJTMGNqZWN5aHJyb3NReTdQZmItTGlycVpKTHNId2prTFYxZUhiVVdYWFlSdFJCSVk1OG5nWVlLemxWUm94SUV6S1VvZi02N1NPWEkzY0ljZko0RkFWbHVXaWJGZ0xQNklmNU9rcFcyZEtaQ1UwaXJ5TXlETl9BN1g0YUVKNUlsV1p0WVY4MVJGc1c1N1NiUExTd29VNDhNandlaTRLQdIBuwFBVV95cUxQNVRMRl92N1dGY2d2SXJJUkswZk9vZXVoaWdsRnFYNVp4d2NGS3hwRGh0eGJvdjVTenhmUm40UEpBcUlmVGNLUTRueTlzdzJqbXRMSk5tUkZfdTN2QXpMdXQ2S3dYYkd6YjlGWWxtOEFfTk9zWk5QbHo5T0ZDcGpJUFpLWXI3QUNYUzl6cjRnNGw2QU9kMEJWQndIWEM4ZmZiTXB4MXZJdHJzWjdzSFZUQ0tCQ3pWcndGeDQw?oc=5",
-     "t_id": "Rusia menembakkan drone ke Ukraina saat Zelensky memperingatkan kemungkinan serangan rudal balistik"
-    }
-   ],
-   "title_id": "Rusia menembakkan drone ke Ukraina saat Zelensky memperingatkan kemungkinan serangan rudal balistik"
-  },
-  {
-   "id": "politik-202611302042-46a1",
-   "cat": "politik",
-   "label": "Guncangan politik",
-   "lang": "en",
-   "title": "Talks on Spain's new government set to drag on after snap election",
-   "src": "Yahoo",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVjVkbUVqUzYzaWtZN3k1VU16a2s4Wk5adzl2amhzRThvLTBudnVyZ3BQZ3dLMUtMTGRNZVU1TGZFS2FuSm9HU3hMQzJuOU4zbHg3cVNpYVc3alBOek1ER2NQbmlVU0szYnhSdHdENGpoMWhPZ0Q5Rm1mNDd2RkMzMl9JOEE2d05UM1RsdzlUMkI3MGc?oc=5",
-   "sources": 5,
-   "recent6h": 0,
-   "score": 5.0,
-   "level": "sedang",
-   "first": "2026-11-30T20:42:32Z",
-   "last": "2026-12-01T18:33:55Z",
-   "assets": "Mata uang & obligasi negara terkait",
-   "more": [
-    {
-     "t": "Pedro Sánchez Resigns as Spanish Socialist Party Leader After Election Loss",
-     "src": "Breitbart",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQXzRONDg5ZEdIWmZjOXBFLTRWZmZzNU9QZVIzOVN2bWFBdkFpdmRDbDcxZ1lsX2VfSjU3endkaG9SWE5abGUwM0N0eGpHbF9IbUx1OUQ1dVZNXy1INTZTQ2tuQzBTQ3lfbDBCdV85dXRfVUpIc1JsTkhrdjNZMGhxQzAzQ05GQlFtN05GVVlVS1ZtNkpsTzRsWFNOdnVyZ1JCcnJKVjVoUVpPZzUyTXpBSGpUUFBVX29meXc3VQ?oc=5",
-     "t_id": "Pedro Sánchez Mengundurkan Diri sebagai Pemimpin Partai Sosialis Spanyol Setelah Kalah dalam Pemilu"
-    },
-    {
-     "t": "Spanish premier resigns as leader of Socialist Party",
-     "src": "The Arkansas Democrat-Gazette",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRi1hM2RWRnZoOERJVmFZemtRMldwNDc0djZGakpFY0hOZ0tXSEk5ZHdsRDU1TzBiOUQ0bjRsWmV3WU83WW1yd1I0U0hVcVpKeWdmbm4zRE5UQUVBQnJzcEpnOVppT0JMNU9NSDREWm5fS2J0MUhCUUphUW96WEFPSEZoZGdIMXFCSldXMHprd0ZIN1AxZE9hcEFjTQ?oc=5",
-     "t_id": "Perdana Menteri Spanyol mengundurkan diri sebagai pemimpin Partai Sosialis"
-    },
-    {
-     "t": "Spain’s Sanchez Resigns As Socialist Party Leader Following Election Defeat",
-     "src": "LEADERSHIP Newspapers",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdC1YbEwzTVB1QmxpNmhiakIweGlyLVdXcTN5XzZsOEdsdFMwUkJfRlJEd2lOY2c3b1ZmdjItcm5jT3A2YnQ3d2dGNmFWcWxndW1TYmhCX2VKMWRkYUlDQWREZFN0ZzZQYXZnVnVGWEVHTEw3UVNSZVNNQy1yc1BHbVlybGFuQ2hvY0NKSElmRUZXWTZKcTc4LVRIblFSZw?oc=5",
-     "t_id": "Sanchez dari Spanyol Mengundurkan Diri Sebagai Pemimpin Partai Sosialis Setelah Kalah dalam Pemilu"
-    },
-    {
-     "t": "Spain Election: Sanchez Resigns as Socialist Leader After Conservatives Win Snap Vote",
-     "src": "theopenpress.in",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNN016cll1Q3gxZFItRE5Bc1JsZDZTbFduRDYxdGJRYmFaekZrSFJpaUp4M1lVREVEeUZCTFdpTDlDSTBSNEZHcGNsM2ZlODBmcUZ4T2ZLXzNuZm9zcmZZelVNMlFnRHFaSG9tOW8wSUhtZEFBUk9OY0ROdVE3WU1NSDRVYl9hZ0FWWFV2ZjRJOA?oc=5",
-     "t_id": "Pemilu Spanyol: Sanchez Mengundurkan Diri sebagai Pemimpin Sosialis Setelah Konservatif Memenangkan Snap Vote"
-    }
-   ],
-   "title_id": "Pembicaraan mengenai pemerintahan baru Spanyol akan berlarut-larut setelah pemilu sela"
-  },
-  {
    "id": "perang-202611301606-6387",
    "cat": "perang",
    "label": "Perang & serangan militer",
    "lang": "en",
-   "title": "Houthi rebels kill 60 Yemeni soldiers in missile attack near Saudi border",
-   "src": "Modern Ghana",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdVU0R1BfVTZ5R2k1cWVfckdzMEhmNUU3eXFIS0tHS1d6ajNfR3hLN1lLRGVFRzhmRUpIT1hUVWJqZjMyMElReE9CSUN1ZlNGOW1RODYzVU96TnoxSG1XaHBLX3lDZXdHOTdaTnpfQl9NVHM1T3AzTXE0WmJub05SNEhFME9xQkNCcXFpU0pmUUlsaldSYnBWddIBmAFBVV95cUxOdVU0R1BfVTZ5R2k1cWVfckdzMEhmNUU3eXFIS0tHS1d6ajNfR3hLN1lLRGVFRzhmRUpIT1hUVWJqZjMyMElReE9CSUN1ZlNGOW1RODYzVU96TnoxSG1XaHBLX3lDZXdHOTdaTnpfQl9NVHM1T3AzTXE0WmJub05SNEhFME9xQkNCcXFpU0pmUUlsaldSYnBWdQ?oc=5",
-   "sources": 5,
-   "recent6h": 0,
-   "score": 5.0,
-   "level": "sedang",
+   "title": "Saudi defenses intercept Houthi missile and five drones",
+   "src": "Al-Bawaba",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa1FOMnl3a3RBcW45RllCeDNtMDlXajdHYVRSaGdaVFVmOGhpcTM3SDd0aG9LWXc0R1N6ak92dVU1VVllWTRuN19WSS05QWpreTd5UGZqMWJyUHpObWhmYm5weWNhQ25MdW1xTnZXNFJjYWNrQU1VdXJjaGwzWHltZmRTbw?oc=5",
+   "sources": 6,
+   "recent6h": 1,
+   "score": 6.5,
+   "level": "besar",
    "first": "2026-11-30T16:06:55Z",
-   "last": "2026-12-01T17:47:00Z",
+   "last": "2026-12-01T22:49:22Z",
    "assets": "Minyak, emas, dolar AS, saham pertahanan",
    "more": [
     {
@@ -204,50 +118,136 @@
      "t_id": "Tentara Yaman Tewas dalam Serangan Rudal Houthi di Perbatasan Saudi"
     },
     {
-     "t": "Houthi Missile Attack Kills 60 Yemeni Soldiers, Wounds Over 150",
-     "src": "The Asian Age",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSHFZU0Z3Mk1vTjgtenN3OGd0SVN4Q0x2aFlDN3VvcXVUMHdQLXcwaDBIeENrY2R3cmlaQ0R2ZVk4QzhkNXE4eERMdl9RazRtTjBRRXBZY1g3eXRES1BlTGozN3NTejFhcGZCbkotQy1YQTFVV0hjQTJiUWI5dFdUZXpJRXhiV3d5Y0s0WnhaZkJmTWVXMmRNQy1iQUU0bHR0WVd3MmhXQnFxMmRVV3QzN09pZ9IBuAFBVV95cUxPOHBNdE9hSjQzZkdnS2ttVjZpMDIxT0pFcS16VWNudlBydFlzUl9Qb0hWYmFQcVNFOVI1dFJuZnNVeFh6czlWc0NBc3ZpX2h3aE1COTZTSWwtdTBiZExQaDIwWE5maV9pZXJSQzJ4UFR0Y0ZuU01NbUtxWHRBVUpCTUVVVk56T0VrcnVzMzZvYnRnTVd1M0dwckkyXy16b09IdkRodk1FMEt0MWRfUGFfb0h6MUFKVzZH?oc=5",
-     "t_id": "Serangan Rudal Houthi Tewaskan 60 Tentara Yaman, Lebih dari 150 Luka-luka"
+     "t": "Houthi attack kills 60 Yemeni soldiers, injures over 150: Three missiles fired at military base near Saudi ...",
+     "src": "Bhaskar English",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRW1Oc3NSVlV0ejVrUVNwbXFrZ3E5dHdXTll4cG1FYWZhXzRyX1d1ZVFOdTNqSC1yNWtXU3JhQUJROExPbnRXVTl2OXVzd2lQM0VzU3BiLWd5c3Z1V0wtTWQ1Vjh4VndfWk11TXctc29hdTBfN2dEX09jMHAyOThhRDVvZ2JpNzJKUDI5UmdKUURpQXZmUjRKd2U0cFRGNFNVem41bGc1RVhrSUpPR01BZXJxY0Y0ME8yZWfSAb8BQVVfeXFMTkMzcEtfS2VUNU1Qd2hlU1hSU21YbkkzWkZsSTJiR0w1OGI5dUZsalRXaTdtV2xybWxqYTZyRVhEcE91LVVPR3Z2a3Ffc3lpeXdBQ25tREFqZkIzbmdueTBlbXdSRHhIaU1oWjFpdW5QcUV0UTVBTTVpWWMySXpXM3JOU29sQzhOZzktU3g4VzhzUS1JamZER3pSN0w0Q0sxQ244c1Vxd19MX2JqcUlYSEFoNHIzcWN5UEtDcV80OTg?oc=5",
+     "t_id": "Serangan Houthi membunuh 60 tentara Yaman, melukai lebih dari 150 orang: Tiga rudal ditembakkan ke pangkalan militer dekat Saudi ..."
     }
    ],
-   "title_id": "Pemberontak Houthi membunuh 60 tentara Yaman dalam serangan rudal di dekat perbatasan Saudi"
+   "title_id": "Pertahanan Saudi mencegat rudal Houthi dan lima drone"
   },
   {
-   "id": "transportasi-202612011027-8301",
-   "cat": "transportasi",
-   "label": "Gangguan penerbangan & transportasi",
+   "id": "perang-202612010512-ceae",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
    "lang": "en",
-   "title": "Faulty router caused rare nationwide ground stop of US flights, FAA chief says",
-   "src": "The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQmVnWXc3NVBMWjdiMlJSU3dFdjZ5bW56UlBHa3VzbHNPelhUS2pTMjNfcVFhVGJwdTJMVzdUcDlsWDJLUjlycnFsOW9jSXZmc1phZE1TRTRTUGhQa3FiZmczWGFIaFFPY3hZaVhFX1VRYjlJMVZteS1zWXhyRWFrMldmM0M?oc=5",
+   "title": "Combined missile and drone attack on Kyiv leaves at least 5 dead and 37 injured",
+   "src": "ipn.md",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ2FKZF90VUpsSEVFUEREYVFlZFp0RTVrek1QWm9hZmdhZ3dLZTZmWE5CUWY0d1d0XzNpQmQyVGhDMW1PbzBKU0tubWpxZFcyZlE3eXhMTVdrWlE4RGNMYnVMeW4zM3RjTWZEbGJzMmEyN3hsdXlhbldTbURMNlc1MnRlSjhsVnZrZUxCZ0pfNWtxemlNN2hTQUt2WnAxazQ?oc=5",
+   "sources": 6,
+   "recent6h": 0,
+   "score": 6.0,
+   "level": "besar",
+   "first": "2026-11-30T18:07:29Z",
+   "last": "2026-12-01T16:05:21Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "more": [
+    {
+     "t": "In Kyiv, dozens injured and fatalities after Russia's missile and drone attack",
+     "src": "LIGA.net",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYkZlaXIxa2VDLUFZcDBtOFVhNXlaekhBdWRGZ0UwSFhveDhtYjRDTkdabUpqVmMxQ1VpT1ptNU1oVHBXcGdvdC1xRHJaR2xad1d2QmlRa056bWtvQjgzV09Cb2hzTFhsY3pBRkxob1JObjVrdnVHMVpaWHNhM2pHLUhPUHMwTDUtVXBmbDN3TkRTOU5QWmVJRjdoaHZ5U1FCWE5GQV9OSHNVRmxIVnI2NkJRTm82eXBtYTM4ZVVmeFdXRDl0MFcxMVBfOERzSGZOR3J1cWFsSUxmempram9EMEFn?oc=5",
+     "t_id": "Di Kyiv, puluhan orang terluka dan tewas setelah serangan rudal dan drone Rusia"
+    },
+    {
+     "t": "Russia Drone and Missile Attack Kills 5 in Kyiv as Zelenskyy Warns of Ballistic Strikes: how 10 outlets framed it",
+     "src": "NewsCord",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdDlGN0htNG1SZGJmWUdEYUh6VHJzV0M4YWJkZThXVTBJVnhUcVVBQmxtNnhKeHpaLVBqZFJOM21hdHc2QnJHSkRDeGFEaHFNNjRGVWFabkNrT2pla0RPU3VSdXpfYmduRFpYN2lzRDVySEpmZDNGVEhEUkFPYjBUaXF6ay11M2ducmtpRUFqQnRiazJTYkRiR2VjQk92dE0xRHB0ZUpPLVR4VWxBNEUtV1YyOXo5WE1JT25aQmE3WHUyeTNPRXp6X0tfMFNyRnJlam9KRmNBM1haODlKMzYtVDhzNmp4YXd4?oc=5",
+     "t_id": "Serangan Drone dan Rudal Rusia Tewaskan 5 Orang di Kyiv Saat Zelensky Peringatkan Tentang Serangan Balistik: Bagaimana 10 Media Membingkainya"
+    },
+    {
+     "t": "Russia Launches Ballistic Missile And Drone Attack On Kyiv And Other Cities",
+     "src": "Radio Free Europe/Radio Liberty",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONXZhWS1kSzhIOW4yRXhXUGx5WGl4cW1mS2RocWJ0MzB4STJPcVFabERvVWttZ1lLbGxkVTJTOGlTUGswTjQ3QUVIUnIydmJBUTVSQlZvSGZHaENPdnRhdVFUdzRVUmdjSmxtc0RhOWN3S3BESlcteDROTDlmeG9LOW9JYWt0Z3B5T1J4R3dpS3F3ZDBNaDdSZFl1V0ZKVkV5WHNr0gGjAUFVX3lxTE41dmFZLWRLOEg5bjJFeFdQbHlYaXhxbWZLZGhxYnQzMHhJMk9xUVpsRG9Va21nWUtsbGRVMlM4aVNQazBONDdBRUhScjJ2YkFRNVJCVm9IZkdoQ092dGF1UVR3NFVSZ2NKbG1zRGE5Y3dLcERKVy14NE5MOWZ4b0s5b0lha3RncHlPUnhHd2lLcXdkME1oN1JkWXVXRkpWRXlYc2s?oc=5",
+     "t_id": "Rusia Meluncurkan Serangan Rudal Balistik dan Drone ke Kyiv dan Kota-Kota Lain"
+    },
+    {
+     "t": "Four Killed and 23 Injured as Russia Launches Missile and Drone Attack on Kyiv",
+     "src": "EU Today",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0waTNiOWs4ZFFJVE1PSTZUeFM2NW1tWHN3NkVmMGdESk1ZQUEwQXBjSzZmZ2VRX0hibksyTUNvQ3NhLS1tdWQtWVBTZGtzMG51LW95QmdxQ1dfME1QSTJIc2ZfMjQ1WVBBWjF3UThsRnQ?oc=5",
+     "t_id": "Empat Tewas dan 23 Terluka saat Rusia Meluncurkan Serangan Rudal dan Drone ke Kyiv"
+    }
+   ],
+   "title_id": "Serangan gabungan rudal dan drone di Kyiv menyebabkan sedikitnya 5 orang tewas dan 37 lainnya luka-luka"
+  },
+  {
+   "id": "perang-202612010921-37d2",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
+   "lang": "en",
+   "title": "Russia used four ballistic missiles, 36 cruise missiles, and nearly 100 drones in mass strike, Zelenskyy says",
+   "src": "The New Voice of Ukraine",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNDE1VnBqOU1oT3pOVUVSNXA3QVFCREVvaG1QQ29VeEpJUFpqcm1laG1IUFhaVEUyNlJ4aGV0NEFIaGx1am5oNjZMQnpVSk1NeWN0TllLSHVrcmRnZEY3c2tZVEZDVnVRelk4NFZmQ0tSbW00Y29iSTY3OUk3QXpfUU5aVUlQcEt0bzhUeEpOaEpMRTFnejNmcnhSUXhWZnluRW1FMlpQVW9fbEs5YjE0d0dHU2FvQ1Y0S3ktVU1hTXTSAbwBQVVfeXFMT0FVXzA2N1V5Z2hFV0w1MW5yV0xUa283VG1PZDFWNURLdVkwcVViQWFPRWlxS2pEQ1E4QS0ydGlHSVpLZWp2d2s2RWxHUjNaT2ZyT19UYUJCMjFTSlJZWmJXN3NYNHlNa0VRN1BMbVhZLVNKUENjOFFEaDE2RUNRRjF0cktTWGlCWkVkbVNHUmY4SVBaM1cwbDlXR1dDSEpGRWk4NDU5YVhGckZBOVAzVE80ZGpvNFFseEQ5Rng?oc=5",
+   "sources": 5,
+   "recent6h": 0,
+   "score": 5.0,
+   "level": "sedang",
+   "first": "2026-12-01T09:21:27Z",
+   "last": "2026-12-01T13:25:00Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "more": [
+    {
+     "t": "Ukrainian President warns of Russia's missile attack in broad daylight",
+     "src": "Laodong.vn",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWGgzU2xySFdUVnNaWVpfYnN0bmljaDE1d0FKTEtZTE1QZXk3a1QtX1l6WXZsNm0tcDZ4Z2xTa0pjQ0ZsN1dneFQ5amxoLThYLW11STM1cWpiWHREd1A0YXgxd2FvaDQyb0wxUzdsblJMWHVnVEsxdkV2SlFYLUltRjM5N2hjdjVaWmdPMUtEMFNuT2lZM25hT3MyeWNoem80VDRaeGlvSlAya3dFUzdoYXV1Sl9kdw?oc=5",
+     "t_id": "Presiden Ukraina memperingatkan serangan rudal Rusia di siang hari bolong"
+    },
+    {
+     "t": "Ukraine hit by drones as Zelensky warns of possible ballistic missile attack",
+     "src": "www.essexcountynews.co.uk",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVXJDSkhlaUtDbGw2cE9EcWR3WGZxREcwZnd6RW53d2ZGenFqT21XenJuMWp0LVFaR2tNZ3VDRWl3Y1ZneHNPM0VpcXVGeHdYYy1sTzFNb2wzcl9SNm9tSC1NYnZZdEFFb1RVRU93VHpZemxmMXVvUFMyRWFud0lqTHVrc2VjR2pfLUJrUHoyOVNBOTN2aXVpUThDM1ZMUDdUNlhkNXdVRGNzX1BwRW9DZFZ0dXJnd0t1bEExLXhaUEgwVEE?oc=5",
+     "t_id": "Ukraina dihantam drone saat Zelensky memperingatkan kemungkinan serangan rudal balistik"
+    },
+    {
+     "t": "Russia fires drones at Ukraine as Zelenskyy warns of a possible ballistic missile attack",
+     "src": "ABC News - Breaking News, Latest News and Videos",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOTJESnBiUGNsQjdYOFE5VXJTMGNqZWN5aHJyb3NReTdQZmItTGlycVpKTHNId2prTFYxZUhiVVdYWFlSdFJCSVk1OG5nWVlLemxWUm94SUV6S1VvZi02N1NPWEkzY0ljZko0RkFWbHVXaWJGZ0xQNklmNU9rcFcyZEtaQ1UwaXJ5TXlETl9BN1g0YUVKNUlsV1p0WVY4MVJGc1c1N1NiUExTd29VNDhNandlaTRLQdIBuwFBVV95cUxQNVRMRl92N1dGY2d2SXJJUkswZk9vZXVoaWdsRnFYNVp4d2NGS3hwRGh0eGJvdjVTenhmUm40UEpBcUlmVGNLUTRueTlzdzJqbXRMSk5tUkZfdTN2QXpMdXQ2S3dYYkd6YjlGWWxtOEFfTk9zWk5QbHo5T0ZDcGpJUFpLWXI3QUNYUzl6cjRnNGw2QU9kMEJWQndIWEM4ZmZiTXB4MXZJdHJzWjdzSFZUQ0tCQ3pWcndGeDQw?oc=5",
+     "t_id": "Rusia menembakkan drone ke Ukraina saat Zelensky memperingatkan kemungkinan serangan rudal balistik"
+    },
+    {
+     "t": "Russia fires drones at Ukraine as Zelenskyy warns of a possible ballistic missile attack",
+     "src": "Bozeman Daily Chronicle",
+     "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNWlJlRHZ3TDlTQ2I3NlFOWFhpYjZzRy1fa0lCNGs2ZVFTVS1MTjdWQjdTTGVwRC03V05Xd2M0d2NlUG9JbkI2dDI4MDg1cVA1Vk5xSjA3U1p6WF9SNVRZZ0pWbVpwOUJIVEdmNHp2cG14blk5UEhNbmxrZXltQWQ4ZmlsVEZaTmozS2Z2a2RQcm5PcFlsWHFmVVo0aDNCclR4SFJkdXZhUmtHU21ObTNmTzBxYnNWc1ZDbjAzLUFWQjJGOXFiM3hBclY1WTBMOUhvRU1WUl9jeDM1UmNrbUY0R0tpaktFUlJEVVdkRXRRRlY4SVloRng2YWhYSVVDRXY3WXFOX2RkaHJIZG1OVXBQeU1rYWs1a2ZpV2h2RmE4dkk?oc=5",
+     "t_id": "Rusia menembakkan drone ke Ukraina saat Zelensky memperingatkan kemungkinan serangan rudal balistik"
+    }
+   ],
+   "title_id": "Rusia menggunakan empat rudal balistik, 36 rudal jelajah, dan hampir 100 drone dalam serangan massal, kata Zelenskyy"
+  },
+  {
+   "id": "politik-202611302042-46a1",
+   "cat": "politik",
+   "label": "Guncangan politik",
+   "lang": "en",
+   "title": "Talks on Spain's new government set to drag on after snap election",
+   "src": "Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVjVkbUVqUzYzaWtZN3k1VU16a2s4Wk5adzl2amhzRThvLTBudnVyZ3BQZ3dLMUtMTGRNZVU1TGZFS2FuSm9HU3hMQzJuOU4zbHg3cVNpYVc3alBOek1ER2NQbmlVU0szYnhSdHdENGpoMWhPZ0Q5Rm1mNDd2RkMzMl9JOEE2d05UM1RsdzlUMkI3MGc?oc=5",
    "sources": 4,
    "recent6h": 0,
    "score": 4.0,
    "level": "sedang",
-   "first": "2026-12-01T02:06:00Z",
-   "last": "2026-12-01T18:36:00Z",
-   "assets": "Saham maskapai & pariwisata, minyak",
+   "first": "2026-11-30T20:42:32Z",
+   "last": "2026-12-01T18:33:55Z",
+   "assets": "Mata uang & obligasi negara terkait",
    "more": [
     {
-     "t": "FAA leader to face Congress as contractor says incompatible routers caused nationwide ground stop",
-     "src": "Scranton Times-Tribune",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYXRLbTRhYjNuTVk4TnA4RkM5eUI1UXE2QjB5MDlVX0s0LVFjdDNBdy1uNXVpbWZvbl80STZSQzNmVndSMTgyaEQzREdVTjREdTQybHduSWZwYjdyMjBMa18wdlBQcGc1aVNaczhCelJYOWtsZWwwemFiMnU4UmFiUjZn?oc=5",
-     "t_id": "Pemimpin FAA yang akan menghadapi Kongres sebagai kontraktor mengatakan router yang tidak kompatibel menyebabkan penghentian produksi secara nasional"
+     "t": "Pedro Sánchez Resigns as Spanish Socialist Party Leader After Election Loss",
+     "src": "Breitbart",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQXzRONDg5ZEdIWmZjOXBFLTRWZmZzNU9QZVIzOVN2bWFBdkFpdmRDbDcxZ1lsX2VfSjU3endkaG9SWE5abGUwM0N0eGpHbF9IbUx1OUQ1dVZNXy1INTZTQ2tuQzBTQ3lfbDBCdV85dXRfVUpIc1JsTkhrdjNZMGhxQzAzQ05GQlFtN05GVVlVS1ZtNkpsTzRsWFNOdnVyZ1JCcnJKVjVoUVpPZzUyTXpBSGpUUFBVX29meXc3VQ?oc=5",
+     "t_id": "Pedro Sánchez Mengundurkan Diri sebagai Pemimpin Partai Sosialis Spanyol Setelah Kalah dalam Pemilu"
     },
     {
-     "t": "FAA Chief Says US Air Travel to Normalize by Sunday After Nationwide Ground Stop Blamed on Botched Cable Upgrade",
-     "src": "Avi-Go",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xWWxuRnV0SU5EaXFOZXdWUkNSOGc5bUdycW1Cc0U0dU5tSEk0U2ZRUnRPaHU2REJHNVhUUDFPM2hPTUk2M0NSbkUyX3ZfUno5c056UnhwTjRjcy1NdWFSQzZ5Rk5FTFhLMHdjQ3NvUTRuX1E?oc=5",
-     "t_id": "Ketua FAA Mengatakan Perjalanan Udara AS Akan Normal pada Minggu Setelah Ground Stop Nasional Disalahkan pada Peningkatan Kabel yang Rusak"
+     "t": "Spain’s Sanchez Resigns As Socialist Party Leader Following Election Defeat",
+     "src": "LEADERSHIP Newspapers",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdC1YbEwzTVB1QmxpNmhiakIweGlyLVdXcTN5XzZsOEdsdFMwUkJfRlJEd2lOY2c3b1ZmdjItcm5jT3A2YnQ3d2dGNmFWcWxndW1TYmhCX2VKMWRkYUlDQWREZFN0ZzZQYXZnVnVGWEVHTEw3UVNSZVNNQy1yc1BHbVlybGFuQ2hvY0NKSElmRUZXWTZKcTc4LVRIblFSZw?oc=5",
+     "t_id": "Sanchez dari Spanyol Mengundurkan Diri Sebagai Pemimpin Partai Sosialis Setelah Kalah dalam Pemilu"
     },
     {
-     "t": "L3Harris Identifies Router Failure Behind FAA Ground Stop",
-     "src": "BeritaJejaring.co.id",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pSjJIM3A3R1oxSERtek5LM2dWRC15OEl4YjczQlJlaTY1YV8wQ1kxOXN4d29DR0k1SnAzZGIzNUdwUmRJN0VtQnRJMTZXcEhiQU9qUGNpRUJQRmF3OEhXeHNieEU0YTBwTHhv?oc=5",
-     "t_id": "L3Harris Mengidentifikasi Kegagalan Router Dibalik Ground Stop FAA"
+     "t": "Spain Election: Sanchez Resigns as Socialist Leader After Conservatives Win Snap Vote",
+     "src": "theopenpress.in",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNN016cll1Q3gxZFItRE5Bc1JsZDZTbFduRDYxdGJRYmFaekZrSFJpaUp4M1lVREVEeUZCTFdpTDlDSTBSNEZHcGNsM2ZlODBmcUZ4T2ZLXzNuZm9zcmZZelVNMlFnRHFaSG9tOW8wSUhtZEFBUk9OY0ROdVE3WU1NSDRVYl9hZ0FWWFV2ZjRJOA?oc=5",
+     "t_id": "Pemilu Spanyol: Sanchez Mengundurkan Diri sebagai Pemimpin Sosialis Setelah Konservatif Memenangkan Snap Vote"
     }
    ],
-   "title_id": "Router yang rusak menyebabkan penghentian penerbangan AS yang jarang terjadi secara nasional, kata kepala FAA"
+   "title_id": "Pembicaraan mengenai pemerintahan baru Spanyol akan berlarut-larut setelah pemilu sela"
   },
   {
    "id": "perang-202612010854-b2ec",
@@ -257,9 +257,9 @@
    "title": "Russian cargo ship sunk off Egypt’s coast in suspected drone attack, weeks before Ukraine blitz on warship off Libya: report",
    "src": "New York Post",
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUmRnX09NdXZVZzZrcGxzOWI5NE9ITkhCcEtaaU1BeExqdzlfRG9NRnF4QXdsRk9PbG5CbjZQZVhURWdTYmhLS3NzZHBfUFJYaWJELU81NHItSHZKRzM0cGFFY2o1cFk4bjJhdWR2dzFlckhHUkpEREtFOHQwVVlMZzF6bXJaY21ndDM3WlVnU0tjNWdpOV9PY2REd1RyRzNzR2trOC1RNjFhLUVmZFlsX1JRWTgyTDUxd21UN1RBSC1jUGEtUC1NQzhIX05jVE5xSWRmdHVhYUFNWnpUWEF6UkZHa29KdF9lbExTT1hITmpGSXl1WkE?oc=5",
-   "sources": 4,
+   "sources": 3,
    "recent6h": 0,
-   "score": 4.0,
+   "score": 3.0,
    "level": "sedang",
    "first": "2026-12-01T08:53:09Z",
    "last": "2026-12-01T14:29:24Z",
@@ -276,15 +276,40 @@
      "src": "TradingView",
      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOGMzUnpFMHVwa2d2TTN5RnZ5cnpZNVoyODNDVjZ0Y0xGYllnWHhhNTF5UzVNRzdGNGZrSll1Rmk5RDFJMkVOXzJoRUw4MklpQWw1OUhVUXZ4OEZ3UlJ1cjRDc2VIU19MbFQwYTFraHNEU0hmdWtZbzNVbzllRm1YcHpvWHY2TVBvSm9rdE5JdjE5ZGNneTJFd283Nl9tWFlheDRNbnlMMGVpWU5yWXVkM1IxMDhQU2JDSUVsVFF0N25NLVU1SFVlbnhuSy1Nd0NqWDBuYUxOLTlYb3h0dURQa1BlRWhoV1ZObGY2bExReUM?oc=5",
      "t_id": "Pemantau Perang Rudal: Kapal kargo Rusia yang diberi sanksi diduga tenggelam di lepas pantai Mesir setelah dugaan serangan pesawat tak berawak"
-    },
-    {
-     "t": "Missile War Monitor: Sanctioned Russian cargo ship presumed sunk off Egypt after suspected drone attack",
-     "src": "IntelliNews",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ2ZxU3Rha205aGwzem9sbnV0Q2RSUnZhMklLV0t6SUo3UzgzdFQ2YnNqMGhqal9FSEY4V2dXNjYxY0xYUW0tanlnRFE1Z0RlWHpMOVZidXdZSUdBRHZJb0FQRGwzSHBudHFGRDNhTzlWM1ZTb2szUEpURHZzWkpMSi1ka2dTOE5Ub1ZmLWpyZHIxOGxuTEw0a1VfU3hTM2lGYlJqckExVFVTV19aZVVPb1E1dnVzajl5eUZrVW9NZWF1U0dGRFpwb01ycXdjcVBvWVNJaQ?oc=5",
-     "t_id": "Pemantau Perang Rudal: Kapal kargo Rusia yang diberi sanksi diduga tenggelam di lepas pantai Mesir setelah dugaan serangan pesawat tak berawak"
     }
    ],
    "title_id": "Kapal kargo Rusia tenggelam di lepas pantai Mesir karena dugaan serangan pesawat tak berawak, beberapa minggu sebelum Ukraina menyerang kapal perang di lepas pantai Libya: lapor"
+  },
+  {
+   "id": "transportasi-202612011027-8301",
+   "cat": "transportasi",
+   "label": "Gangguan penerbangan & transportasi",
+   "lang": "en",
+   "title": "FAA leader to face Congress as contractor says incompatible routers caused nationwide ground stop",
+   "src": "Scranton Times-Tribune",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYXRLbTRhYjNuTVk4TnA4RkM5eUI1UXE2QjB5MDlVX0s0LVFjdDNBdy1uNXVpbWZvbl80STZSQzNmVndSMTgyaEQzREdVTjREdTQybHduSWZwYjdyMjBMa18wdlBQcGc1aVNaczhCelJYOWtsZWwwemFiMnU4UmFiUjZn?oc=5",
+   "sources": 3,
+   "recent6h": 0,
+   "score": 3.0,
+   "level": "sedang",
+   "first": "2026-12-01T02:06:00Z",
+   "last": "2026-12-01T12:53:55Z",
+   "assets": "Saham maskapai & pariwisata, minyak",
+   "more": [
+    {
+     "t": "FAA Chief Says US Air Travel to Normalize by Sunday After Nationwide Ground Stop Blamed on Botched Cable Upgrade",
+     "src": "Avi-Go",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xWWxuRnV0SU5EaXFOZXdWUkNSOGc5bUdycW1Cc0U0dU5tSEk0U2ZRUnRPaHU2REJHNVhUUDFPM2hPTUk2M0NSbkUyX3ZfUno5c056UnhwTjRjcy1NdWFSQzZ5Rk5FTFhLMHdjQ3NvUTRuX1E?oc=5",
+     "t_id": "Ketua FAA Mengatakan Perjalanan Udara AS Akan Normal pada Minggu Setelah Ground Stop Nasional Disalahkan pada Peningkatan Kabel yang Rusak"
+    },
+    {
+     "t": "L3Harris Identifies Router Failure Behind FAA Ground Stop",
+     "src": "BeritaJejaring.co.id",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pSjJIM3A3R1oxSERtek5LM2dWRC15OEl4YjczQlJlaTY1YV8wQ1kxOXN4d29DR0k1SnAzZGIzNUdwUmRJN0VtQnRJMTZXcEhiQU9qUGNpRUJQRmF3OEhXeHNieEU0YTBwTHhv?oc=5",
+     "t_id": "L3Harris Mengidentifikasi Kegagalan Router Dibalik Ground Stop FAA"
+    }
+   ],
+   "title_id": "Pemimpin FAA yang akan menghadapi Kongres sebagai kontraktor mengatakan router yang tidak kompatibel menyebabkan penghentian produksi secara nasional"
   },
   {
    "id": "siber-202612010919-4fe3",
@@ -335,31 +360,6 @@
    ]
   },
   {
-   "id": "perang-202612011023-b13a",
-   "cat": "perang",
-   "label": "Perang & serangan militer",
-   "lang": "en",
-   "title": "Russia attacked the Cherkasy region with missiles and drones; reports on the aftermath have emerged",
-   "src": "UA.NEWS",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbjUyMzF4R1o5Skx6bWJLbDhRZGRDREE4VEtWdy1Zb19RSVEyQVcycGphQzRocXpHRklqQlBYNmZadU42Uy0tSnpVSVJuY0hqdDFmV2drOWtUbC12U2dLSW84WDRncmNpV0JRWGV3YjMwYzJaSnBpQm1zR1JXRGVVWF9xeGM5dlo1bTEtcW1jaWxHTmdob2hwZUFlOTgtcUpIbGZ2VHRZRTBjUQ?oc=5",
-   "sources": 2,
-   "recent6h": 0,
-   "score": 2.0,
-   "level": "kecil",
-   "first": "2026-12-01T10:23:00Z",
-   "last": "2026-12-01T11:27:56Z",
-   "assets": "Minyak, emas, dolar AS, saham pertahanan",
-   "more": [
-    {
-     "t": "Fires break out in Cherkasy after morning waves of Russian jet drones and missiles",
-     "src": "The New Voice of Ukraine",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOTgxZkljeWJMOE9ETHpETFdaWjY0NnBuQ2M2bTM1c3BCSTBZeFJ6QVBMdjZ4enFlbUExODdVRUhUXzdlbnQta0dIWEdfRkMxMDcxd1VKa3M0S3dQLVlURG13cWd2eDNtMW5sX2lJVlFSVGszOUhBRkJjU2pHTXF2d3pLZ0Iwd1JNMGhjNm5UMF9aZVQxdWs2S3I2MGM5Ym1CamtxZmIzbnk2dHJFS2ZXb21ydHpPdUVG0gG4AUFVX3lxTFA5ODFmSWN5Ykw4T0RMekRMV1paNjQ2cG5DYzZtMzVzcEJJMFl4UnpBUEx2Nnh6cWVtQTE4N1VFSFRfN2VudC1rR0hYR19GQzEwNzF3VUprczRLd1AtWVREbXdxZ3Z4M20xbmxfaUlWUVJUazM5SEFGQmNTakdNcXZ3ektnQjB3Uk0waGM2blQwX1plVDF1azZLcjYwYzlibUJqa3FmYjNueTZ0ckVLZldvbXJ0ek91RUY?oc=5",
-     "t_id": "Kebakaran terjadi di Cherkasy setelah gelombang pagi hari dari jet drone dan rudal Rusia"
-    }
-   ],
-   "title_id": "Rusia menyerang wilayah Cherkasy dengan rudal dan drone; laporan mengenai dampaknya telah muncul"
-  },
-  {
    "id": "indonesia-202612010330-40d3",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
@@ -381,6 +381,31 @@
      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPclBjaTJEVW5NYUw4ZjdtMHM4RkljbGxGS0ZKaTd2bkNlX0ZMODBGaVM5Zl9wQlFpTm1uMlBiNDkyNmVsRlRNSTdzZWZQUF9fNW9lQzl0QlJkMklEV1NySTlPLTFqNlNRX0ZkSThCa25LT050QXNQanV6QmJ4M19WcVpXVVVaT2p4NU9NYndyZ29BN2RadG12cVpubEx6TzhPTGJySHFMSzI2bEFYdXV5RFcwcnVnOFhPRG5BaUVPTW93MDZpTWc0UUZGb1JGdw?oc=5"
     }
    ]
+  },
+  {
+   "id": "kesehatan-202612010251-3cf9",
+   "cat": "kesehatan",
+   "label": "Wabah & darurat kesehatan",
+   "lang": "en",
+   "title": "12,000 Ebola Cases and 5,900 Deaths: WHO Intensifies Fight Against DRC Epidemic",
+   "src": "Devdiscourse",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSHZQV0h0ajUyRnJ3bXRTTWI5dlVKdzRWVjRaUDZiOUNTUzJUTFdPazJjQ1BLdkJKcEZjMkFGT0dWbjM4N1VGSlVpNTBOM2VETkZLSkZBMENfbVJKNnlBUEJhQjlxaGlvSW40cHE2di1YUExUZmNOMS1jUF9qZ0JmZ1RtTV8yVmZjUVFJcVNCaTRnTkxSMjdGYmtTaEgzeHBoa3BaVHpoZWVvOTBvRHlPVTlMdWdXVEs5OEtPTXBvQ0FiVmpiSlMxcWs3THFpaDZhQjM2OE1R0gHWAUFVX3lxTE5IdlBXSHRqNTJGcndtdFNNYjl2VUp3NFZWNFpQNmI5Q1NTMlRMV09rMmNDUEt2QkpwRmMyQUZPR1ZuMzg3VUZKVWk1ME4zZURORktKRkEwQ19tUko2eUFQQmFCOXFoaW9JbjRwcTZ2LVhQTFRmY04xLWNQX2pnQmZnVG1NXzJWZmNRUUlxU0JpNGdOTFIyN0Zia1NoSDN4cGhrcFpUemhlZW85MG9EeU9VOUx1Z1dUSzk4S09NcG9DQWJWamJKUzFxazdMcWloNmFCMzY4TVE?oc=5",
+   "sources": 2,
+   "recent6h": 0,
+   "score": 2.0,
+   "level": "kecil",
+   "first": "2026-12-01T02:51:50Z",
+   "last": "2026-12-01T03:50:13Z",
+   "assets": "Saham farmasi, maskapai, pasar luas",
+   "more": [
+    {
+     "t": "The number of deaths from the Ebola outbreak in the DRC has exceeded 6,000",
+     "src": "open.kg",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbzZucVlpSlJHd01rcU1RX3FEdThIREg0UFdoQlRWYnQ5aHpnR09LRUJjU2ZJN1hPWGhaRTJYZEFrbTRmX0djbm9BTEh4SFg4SmtKRUxPUjNmRk1zTTN2MExTTW1vbktoN01HWGJnb3NySVF0VmhIZ3VlN0NGZUFmeklpZE1ETzhZYmZyZjhyUWl4d0EwQVRWMXFlTkEtREY0NTg5a3lLSkFySXBQSjAwQ2pYNVM1UHFqbEdwZDhmN1Zndw?oc=5",
+     "t_id": "Jumlah kematian akibat wabah Ebola di Kongo telah melampaui 6.000 orang"
+    }
+   ],
+   "title_id": "12.000 Kasus Ebola dan 5.900 Kematian: WHO Mengintensifkan Perjuangan Melawan Epidemi DRC"
   },
   {
    "id": "indonesia-202612010330-6a2c",
