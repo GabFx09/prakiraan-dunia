@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T07:11:40Z",
+ "updatedAt": "2026-12-02T07:26:22Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -10,9 +10,9 @@
    "title": "UK ambassador’s Kyiv residence damaged amid Russian missile and drone strikes",
    "src": "The Guardian",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tMUTBhX0hKWnFFeGxFWF9PaGpDVUhfWW4wRUY4U21PQnE5eFdBMlQ1bEx0bm8wb1o0UGJBbE1KcjBuMndSZVlOWVRwckZaQlFTVVNIZklLUlZLN09SdHkteF9vQXIwY2NTWGkwNzFQbm9BSHV1S040dENCNGhHUkEyT2hqSWlpQU8zSkdlTl9wc01sNXVqNkctMGlEUFZ3VU5DLXdB?oc=5",
-   "sources": 40,
+   "sources": 37,
    "recent6h": 3,
-   "score": 41.5,
+   "score": 38.5,
    "level": "besar",
    "first": "2026-11-30T18:07:29Z",
    "last": "2026-12-02T04:19:50Z",
@@ -46,128 +46,80 @@
    "title_id": "Kediaman Duta Besar Inggris di Kyiv rusak akibat serangan rudal dan drone Rusia"
   },
   {
-   "id": "perang-202612010921-6949",
-   "cat": "perang",
-   "label": "Perang & serangan militer",
-   "lang": "en",
-   "title": "Russia fires drones at Ukraine as Zelensky warns of possible ballistic missile attack",
-   "src": "Naharnet",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTnNRSTJ4R0RlcU1mdmNLNFRzVDE1RUhzUnV0elNlSnQtbkZyX2ZIUy1jR1pFVU9YYlpaTzVUVy1fTkUyY2hqNXc2ODRUTkZMWVF3OE83dGN4QTZKcVd0dWNUcUNiQVJDWk04TWVTcjhqenMza1haWnRia1NXRzhnZEVJaDlNSV9COV9QNW40b0dMRnZjcXBybVk2RllPU25JYnBvYzFPWXpRQWstSXRFR1BVRVdQVWluZzItTU81N1BpVVpw?oc=5",
-   "sources": 10,
-   "recent6h": 0,
-   "score": 10.0,
-   "level": "besar",
-   "first": "2026-12-01T09:21:27Z",
-   "last": "2026-12-01T16:20:06Z",
-   "assets": "Minyak, emas, dolar AS, saham pertahanan",
-   "more": [
-    {
-     "t": "Russia used four ballistic missiles, 36 cruise missiles, and nearly 100 drones in mass strike, Zelenskyy says",
-     "src": "The New Voice of Ukraine",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNDE1VnBqOU1oT3pOVUVSNXA3QVFCREVvaG1QQ29VeEpJUFpqcm1laG1IUFhaVEUyNlJ4aGV0NEFIaGx1am5oNjZMQnpVSk1NeWN0TllLSHVrcmRnZEY3c2tZVEZDVnVRelk4NFZmQ0tSbW00Y29iSTY3OUk3QXpfUU5aVUlQcEt0bzhUeEpOaEpMRTFnejNmcnhSUXhWZnluRW1FMlpQVW9fbEs5YjE0d0dHU2FvQ1Y0S3ktVU1hTXTSAbwBQVVfeXFMT0FVXzA2N1V5Z2hFV0w1MW5yV0xUa283VG1PZDFWNURLdVkwcVViQWFPRWlxS2pEQ1E4QS0ydGlHSVpLZWp2d2s2RWxHUjNaT2ZyT19UYUJCMjFTSlJZWmJXN3NYNHlNa0VRN1BMbVhZLVNKUENjOFFEaDE2RUNRRjF0cktTWGlCWkVkbVNHUmY4SVBaM1cwbDlXR1dDSEpGRWk4NDU5YVhGckZBOVAzVE80ZGpvNFFseEQ5Rng?oc=5",
-     "t_id": "Rusia menggunakan empat rudal balistik, 36 rudal jelajah, dan hampir 100 drone dalam serangan massal, kata Zelenskyy"
-    },
-    {
-     "t": "Russia fires drones at Ukraine as Zelenskyy warns of possible ballistic missile attack",
-     "src": "Daily Excelsior",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUm5fOWFHYTZEeDBodWh5dUtRNlVUX0toaHFIVWNvU01HaEUtaE5sd1BLZUJGbW1GamdVdXNqc2pseTQtT1YxWG1JNVZENEh2WlFEOFBxbE9yZWFVUk1aM0FqZ2hNdEpmSjRZc1hsdWVZYUc3cjM5M0Zia0ppZ2dRbTI1Zk5RbE9LaVJwV3NGakUtUWxKWkZHQmlWcVhhdHQ3SDZEU3ZUVlZYYlpBM093MWw4c3UybGxnU3dvZDFB0gG-AUFVX3lxTE1Sbl85YUdhNkR4MGh1aHl1S1E2VVRfS2hocUhVY29TTUdoRS1oTmx3UEtlQkZtbUZqZ1V1c2pzamx5NC1PVjFYbUk1VkQ0SHZaUUQ4UHFsT3JlYVVSTVozQWpnaE10SmZKNFlzWGx1ZVlhRzdyMzkzRmJrSmlnZ1FtMjVmTlFsT0tpUnBXc0ZqRS1RbEpaRkdCaVZxWGF0dDdINkRTdlRWVlhiWkEzT3cxbDhzdTJsbGdTd29kMUE?oc=5",
-     "t_id": "Rusia menembakkan drone ke Ukraina saat Zelensky memperingatkan kemungkinan serangan rudal balistik"
-    },
-    {
-     "t": "Ukrainian President warns of Russia's missile attack in broad daylight",
-     "src": "Laodong.vn",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWGgzU2xySFdUVnNaWVpfYnN0bmljaDE1d0FKTEtZTE1QZXk3a1QtX1l6WXZsNm0tcDZ4Z2xTa0pjQ0ZsN1dneFQ5amxoLThYLW11STM1cWpiWHREd1A0YXgxd2FvaDQyb0wxUzdsblJMWHVnVEsxdkV2SlFYLUltRjM5N2hjdjVaWmdPMUtEMFNuT2lZM25hT3MyeWNoem80VDRaeGlvSlAya3dFUzdoYXV1Sl9kdw?oc=5",
-     "t_id": "Presiden Ukraina memperingatkan serangan rudal Rusia di siang hari bolong"
-    },
-    {
-     "t": "Russia fires drones at Ukraine as Zelenskyy warns of a possible ballistic missile attack",
-     "src": "ABC News - Breaking News, Latest News and Videos",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOTJESnBiUGNsQjdYOFE5VXJTMGNqZWN5aHJyb3NReTdQZmItTGlycVpKTHNId2prTFYxZUhiVVdYWFlSdFJCSVk1OG5nWVlLemxWUm94SUV6S1VvZi02N1NPWEkzY0ljZko0RkFWbHVXaWJGZ0xQNklmNU9rcFcyZEtaQ1UwaXJ5TXlETl9BN1g0YUVKNUlsV1p0WVY4MVJGc1c1N1NiUExTd29VNDhNandlaTRLQdIBuwFBVV95cUxQNVRMRl92N1dGY2d2SXJJUkswZk9vZXVoaWdsRnFYNVp4d2NGS3hwRGh0eGJvdjVTenhmUm40UEpBcUlmVGNLUTRueTlzdzJqbXRMSk5tUkZfdTN2QXpMdXQ2S3dYYkd6YjlGWWxtOEFfTk9zWk5QbHo5T0ZDcGpJUFpLWXI3QUNYUzl6cjRnNGw2QU9kMEJWQndIWEM4ZmZiTXB4MXZJdHJzWjdzSFZUQ0tCQ3pWcndGeDQw?oc=5",
-     "t_id": "Rusia menembakkan drone ke Ukraina saat Zelensky memperingatkan kemungkinan serangan rudal balistik"
-    }
-   ],
-   "title_id": "Rusia menembakkan drone ke Ukraina saat Zelensky memperingatkan kemungkinan serangan rudal balistik"
-  },
-  {
-   "id": "indonesia-202612011109-3603",
+   "id": "indonesia-202612010525-ab01",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
    "lang": "id",
-   "title": "Kapolda Sultra Jenguk Personel Polri-TNI yang Terluka Saat Amankan Demo Mahasiswa Papua",
-   "src": "Tribratanews",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONGE4OFZQMjR6aTNNMFlSQkVFRFlGWU9Vdm81aU5aOS16Q2FWMHZJbDNRWF9Bb3pRNzhmT3Y1MWN4MzJaeUt0X1A5X0tmZER3dWVPUlVZZ1I3OFJtQndrbGQydnc5RUlsSllHU0RZUE1IV0lBcHQzRjdOajc3ZGVZNEdjWmx5RUVGbEZpdDFEcFhMbWlqVWREbEJ1d0VGdHdZMHo1X1I5bWFKdmYzS1BhUXoxaUJIQzlIWXQzZjNReDkzbUJlTlNj?oc=5",
-   "sources": 6,
-   "recent6h": 3,
-   "score": 7.5,
+   "title": "Negosiasi dengan Eisenkot Gagal, Netanyahu Serukan Demo di Israel",
+   "src": "CNN Indonesia",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNG1NYnVqS0xpbUVJQ3NPcmltYXR5MUdQdHlNXzdXYUdfYkxaUDFCOTZQTkRfWnZHWXhkQnF1a0dhcHRSc0Z0MXlqSTNCaXdodnJzeUFfLXRuZGtOWXZNdklQNzFXaURwaTUtSHZ2X2hGREtfQ2tEeVVVUFljc2dDTDVBOVNZREtpZkhzUUctVTUyUUYtbWFoSHBvbXRlelFsbnVvMmNRQm05MnpuVm4wY1hXN0NPYTd0ZUhhcnRpdlFWRkdvMTY0c09Kbk1MTFU?oc=5",
+   "sources": 18,
+   "recent6h": 6,
+   "score": 21.0,
    "level": "besar",
-   "first": "2026-12-01T11:09:05Z",
+   "first": "2026-12-01T05:25:00Z",
    "last": "2026-12-02T06:00:00Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
     {
+     "t": "Kapolda Sultra Jenguk Personel Polri-TNI yang Terluka Saat Amankan Demo Mahasiswa Papua",
+     "src": "Tribratanews",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONGE4OFZQMjR6aTNNMFlSQkVFRFlGWU9Vdm81aU5aOS16Q2FWMHZJbDNRWF9Bb3pRNzhmT3Y1MWN4MzJaeUt0X1A5X0tmZER3dWVPUlVZZ1I3OFJtQndrbGQydnc5RUlsSllHU0RZUE1IV0lBcHQzRjdOajc3ZGVZNEdjWmx5RUVGbEZpdDFEcFhMbWlqVWREbEJ1d0VGdHdZMHo1X1I5bWFKdmYzS1BhUXoxaUJIQzlIWXQzZjNReDkzbUJlTlNj?oc=5"
+    },
+    {
      "t": "Demo Ricuh Kendari Berujung 1 Tewas, Polri Terjunkan Intelijen",
-     "src": "tvbangsa.id",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbkFqUXcwRWo3MXlVRTFLdTZXQXZBYkdXM2x1ejl6N1pyd3owYTNsOHV0Rmx5TGRDQloxcXdvcmR6cnIxTjFXbjYwWHNnb0FkdkUtUkt3WTVURzljUk1Tazc2ejMwQ3BVWUgwd3pYLUlKeEVNcXFhcmhkRXo0Q2x0SUxjLTV6T1luTTc5ZDczeDI4eENnNnVZSnR6OHpaUnRpUjc0?oc=5"
+     "src": "شبكة تواصل الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rU1VXUVJXR3l4Z0FzWUFsdFZoeVZNekpqSWFxdURFTUlEcWRDUG42ZjlMSTdldU4tV3lWMEg2Ym44VG9NdHVxU0F6LWtTamFZTWRn?oc=5"
+    },
+    {
+     "t": "Demo Mahasiswa Papua di Kendari Ricuh, Satu Orang Tewas dan 29 Luka-luka - Konteks.co.id",
+     "src": "Konteks.co.id",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUjJWX285d2RaYjh2d093Y3dyUzBKM3BpaHBtcGFZUnhtVlhfSE9qR0RyNTNuQnl3MGxNdkpqZ29OVmhTX2xkZTlTQ2RkRWNOLWl5NGZLRDBqSjVLdk9RLTZLNTBHaDNjbklrRFlNWm1jQXhHMWo3dWQ5Zzd2TXhLS2VId3BvSFQ5d2gzN0dvQjdCZGxTMk5mczJKNlEtY0FwYmtMdnRPRkpPRDhxZC14aGlCSU1LZUdTTXZZ0gG7AUFVX3lxTFBSMlZfbzl3ZFpiOHZ3T3djd3JTMEozcGlocG1wYVlSeG1WWF9IT2pHRHI1M25CeXcwbE12Smpnb05WaFNfbGRlOVNDZGRFY04taXk0ZktEMGpKNUt2T1EtNks1MEdoM2NuSWtEWU1abWNBeEcxajd1ZDlnN3ZNeEtLZUh3cG9IVDl3aDM3R29CN0JkbFMyTmZzMko2US1jQXBia0x2dE9GSk9EOHFkLXhoaUJJTUtlR1NNdlk?oc=5"
     },
     {
      "t": "Ricuh Demo Mahasiswa Papua di Kendari: 1 Tewas, 29 Luka, 72 Dievakuasi ke Polda",
      "src": "tvbangsa.id",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWGQ2dE1fT0RyVkt5a2MzQjRndFlEQUQwU0s0MktFd2VzcTZ2c3pWVmRGSWFXcE5kMjczcDZjMnpPRFZMQjB6cVZIZkhkemstQmVuVi1USWxlNnFLQ210YlY4OHdOdTJHZkhlSi1FNU9Pb25QU01uUnNQUlhnck1xNTFTQ0dHR0drcGFmTUxDMUdDa25tN3l3d0owTGUtcEg4dW5ZcDNYUFJhYXBLRUYxd0hFUmxNaGs?oc=5"
-    },
-    {
-     "t": "Mahasiswa Papua Kendari Klaim Empat Orang Luka Saat Demo",
-     "src": "Limapagi",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGZThFSHpFdG9UVkRZWFpTR2VMbGxueWcyMFhQTVlJYmxObWtlSGNWRFpWUXJUUnVhVkY0VlBkSnBodVgteVBfY3VSdW80c1ZFNHJGcXF5LW80czY1enM2Sk9xV1RnaDdGS3VVRWNhRGJ5SE0?oc=5"
-    },
-    {
-     "t": "Demo Mahasiswa Papua Ricuh di Kendari, Polisi dan Warga Terluka",
-     "src": "bsinews.id",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN0Q5T3B5UkNhb0ptQTNtOVVxX3JjcndDWTdLb0lIYUtlZnhOVm5CRENrV3d1Z1NRSmFCUFljVVVPMVl3TW1kU1NVRGVDek51dkYweHNTMWRPa1Jpd3NqbDFEbTNnYUxSNW9iTlYxTm1yTVVWdV82ZXBVbnNWOWlpUlotNjVPLU1K?oc=5"
     }
    ]
   },
   {
-   "id": "transportasi-202612011027-8301",
-   "cat": "transportasi",
-   "label": "Gangguan penerbangan & transportasi",
-   "lang": "en",
-   "title": "FAA chief Bedford criticizes Congress over stalled ADS-B In bill, details cause of 13 November ground stop",
-   "src": "Avi-Go",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UU0VQU0lWZllRTXNCTTJfNXNkUk80Zk8yV1N2MUIxWTl2OEpncDRQcXVKYTlvR1hMTkdXSXRWMVhkbmYyR1VrS0hMeUtETGFGVi1vMnpQZHgyaUFwVVJZTEdSdTdvMW40d2FmMjduaXVVY0U?oc=5",
+   "id": "indonesia-202612020432-8450",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Tujuh Warga Tewas Dalam Kerusuhan di Papua dan Sulawesi Tenggara",
+   "src": "republika.co.id",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS01EZm1WSXNDZjdVclFzVkF4UnQtQ0JIR2dZdVp3amFxWTVCeFBhczZZNHdKMmRQUzZOaHpOT09oV3doVl9aOUFMRGUta1NUV3lxXzdobEIzeXMtTnpZNVdlOGFZRzUwaklZNEZVWXRXSWZtRk5jaUViX1hMV2tWT0x2YnA2a1ZxVDNIOUFhZ1FKVlV0dWFQYTdidkE4Tlp6UkxMZDZQRDZkbU1tbEIw?oc=5",
    "sources": 5,
-   "recent6h": 1,
-   "score": 5.5,
+   "recent6h": 5,
+   "score": 7.5,
    "level": "sedang",
-   "first": "2026-12-01T02:06:00Z",
-   "last": "2026-12-02T04:56:00Z",
-   "assets": "Saham maskapai & pariwisata, minyak",
+   "first": "2026-12-02T04:32:26Z",
+   "last": "2026-12-02T05:41:49Z",
+   "assets": "IHSG, rupiah, SBN",
    "more": [
     {
-     "t": "FAA Administrator Bryan Bedford Blames Router Installation Fault for Nationwide Ground Stop: 8 outlets compared",
-     "src": "NewsCord",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOT3VxWURFZExJYVotXzVjaTVTczRpSHgyMTFNZE96OTFZR3ZhWTNJX2RvdkdtYmNWMmdhWWYtNG5SOFBOdVpMdUlJR29JU3d5ZnFHMnlYMFhodUlkZE43cUhXX2JrcjVsd1drQmZtYlNFQmNBOE01cld4VHk3RUxlNzhWbEkwckxkek5kVlJxVHpzNEJfTElNREVQazlEaVVqLXFuRHBkVWdEanFycllpV1lfMndCYjVzSENFUS00VDE0b1JGV1hKNUZTUnpFazdOTDJ5Q3RrVFBkRTE0WXJmZ2hMRDYyZm5i?oc=5",
-     "t_id": "Administrator FAA Bryan Bedford Menyalahkan Kesalahan Pemasangan Router untuk Ground Stop Nasional: 8 outlet dibandingkan"
+     "t": "Kerusuhan di Waena dan Perumnas 3 Jayapura Tewaskan 6 Orang, Termasuk Satu Polisi dan Satu Keluarga - Konteks.co.id",
+     "src": "Konteks.co.id",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTkZhbG45ZmdwbGMwVkduc19ZVWxlLWZBOElsLU96RTJ2MEI1VG93bVRobnpQRXFfYmdWVER1aUxqUlpaMFVHcFRBSzJuRWhvSWpYQzR2RGIyVzlUcjBlV1BEcFNpak52VVVvR25DZm5SUElqdE5yZ0dPck1hNTljM1gyWGl3enotVE5FTkQ1ZTZBeEZfZkJieHp1QlBtZE5TazlsTlQtUWxOelB3Ym1lWnFJQzZ6cng5TnVVYTlpZm5UcDU3ZEd2Mmtrai1mUGtWZExEZFZBa3VaZ9IB3wFBVV95cUxQLUhLMld4Yy1uNC1fNGUxVmpleTJxZmV4dVZvc2xpaGJxcm4zY3lDczN6NEtTSE9ENnhkZUZRbHJhWHZpSkE4X0VTdkI2ZG42Rm5wazBYb2ZQNU1JdmRkUDBjYnZWS2RWYzRtVjJCV3NnVWl1cnJHazdlUk1JZm04NHVTdkdLbDlzMTd2NC1yOVQyNHhXV3NNZDg1VVVQY1hRTXNtVXYxeUFfc2phejFQczdXSnR1cEE4UFc2cGsxU05GTHpTTThJWGdRZ0NFQm1JYk03bktDc0NuNHo3ZXdJ?oc=5"
     },
     {
-     "t": "November's Nationwide Ground Stop Definitely Wasn't a Cyber Attack, Contractor Who Installed Faulty Routers Says",
-     "src": "PYOK",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOOGRMM3dPVTI4REN2YXZkci12Yk9aQXVPMUpaR3N3aExBNERLeTJDZ2QyUTRSeE81ZXJMMEZPTW1UaENoa0RUVm9pS29JVm04bmNlUnE1XzlpOExTODQ0Y0h1dzZ3by0tUkpWMlZlRWV4NjBvUnpwRElPclpHWUVxcVFmdm53R0E1N1dvNzJCWGVIOVJlVjdzVUdTTEVBLTlZelBBbTVyNDZHajFiMTRRdUE4azRUZ1oxRk40V2pHdjNvaGVpUTRYRG53RVJPcTNldTdIMEsxY2lSck5oV2k2dEhzdjE1UWVDcVg4OA?oc=5",
-     "t_id": "Ground Stop Nasional di Bulan November Jelas Bukan Serangan Cyber, Kata Kontraktor yang Memasang Router Rusak"
+     "t": "Kerusuhan Diduga Meluas ke Papua usai Insiden Kendari, Kantor Pemerintahan Dibakar",
+     "src": "Jatim TIMES",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZndPdGx6MmxBNkt1MnlqVV95Ym50bnFfVHRDbllOVXNiTDhpZ2tkajVwYl9sbDdtV1RCZ3Y3SEw0VWVibmNyUkpaLTZnUHdGSmlNSzRiV3o5b0hCWklTRXI1OHhXb0xYODFfeXkwVGlheUJjVVZvdzdOQXhrZjJzTmR1UkpoQ1JlNFZCQWlaUXJPUlAxWExQaFpveVhDNmJqT2lOQnZrZS1Ia1JtTE5ubG8zLTgyRG5iRXc4a3dGeGx4d2NPa29QU192TDdocU9FQXc?oc=5"
     },
     {
-     "t": "FAA leader to face Congress as contractor says incompatible routers caused nationwide ground stop",
-     "src": "Scranton Times-Tribune",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYXRLbTRhYjNuTVk4TnA4RkM5eUI1UXE2QjB5MDlVX0s0LVFjdDNBdy1uNXVpbWZvbl80STZSQzNmVndSMTgyaEQzREdVTjREdTQybHduSWZwYjdyMjBMa18wdlBQcGc1aVNaczhCelJYOWtsZWwwemFiMnU4UmFiUjZn?oc=5",
-     "t_id": "Pemimpin FAA yang akan menghadapi Kongres sebagai kontraktor mengatakan router yang tidak kompatibel menyebabkan penghentian produksi secara nasional"
+     "t": "Kerusuhan Papua, Jayapura hingga Sorong Membara",
+     "src": "rayatimes.id",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeGlWNE85U1JkM0s2cjJxMWZSWXhTOHFQQV9pcjZxUG1wUExldTlJX2ZyUjFYanQ3MmY0VkloY2Z6eWR6ckoyc2xMakxYYUxFbWRLYWlxU2M1cmpnUG1CNFlpYzl1YWduVGM1YWN5cWQ4RmJ6RTNudmVnb1VCdFJ6MkJmNA?oc=5"
     },
     {
-     "t": "FAA Chief Says US Air Travel to Normalize by Sunday After Nationwide Ground Stop Blamed on Botched Cable Upgrade",
-     "src": "Avi-Go",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xWWxuRnV0SU5EaXFOZXdWUkNSOGc5bUdycW1Cc0U0dU5tSEk0U2ZRUnRPaHU2REJHNVhUUDFPM2hPTUk2M0NSbkUyX3ZfUno5c056UnhwTjRjcy1NdWFSQzZ5Rk5FTFhLMHdjQ3NvUTRuX1E?oc=5",
-     "t_id": "Ketua FAA Mengatakan Perjalanan Udara AS Akan Normal pada Minggu Setelah Ground Stop Nasional Disalahkan pada Peningkatan Kabel yang Rusak"
+     "t": "Kerusuhan di Papua Tewaskan Enam Warga",
+     "src": "Kompas.id",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN3hQTUhzVmltcGdmYWxxUTdmQnU5Zkk5ZVJqYXBURFlXUWRkaFJXT2lWMS1BcEZkQWFJaE9SV2xBUHZtWnlKWkc3VEVNbVVnNW1CN0dFaFJ5dWZxVUtjX1lrT3FvZDNjdnBUaHl3MHVoMjh3Zm1RUVRHX1Z0Q3BSWlpwTWdUbkplQW04OGxTTVNzOXE5NGhidTRFX2k3dkxmc2pQXw?oc=5"
     }
-   ],
-   "title_id": "Ketua FAA Bedford mengkritik Kongres atas terhentinya RUU ADS-B, merinci penyebab penghentian 13 November"
+   ]
   },
   {
    "id": "perang-202612010853-f378",
@@ -206,7 +158,7 @@
     {
      "t": "Missile War Monitor: Sanctioned Russian cargo ship presumed sunk off Egypt after suspected drone attack",
      "src": "IntelliNews",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZ0xMck1IejZsRWZWeFJyN1p2aDRfUko5VHpXUTVRZjBXTUppTlo4a05pZVlXaWpCcTAtLW01OEQ3cVhyYUZ0OUpPdHNlSnh3V0o5ek9zbTV4eGkwOFhYd2dSeFNFdnBaUmMxdFh3MnJ4eTVvYnFzTGpSTmhzLUs5OVhaSm9pckkxaDZtUEMwN2NtWGliZ0ZpbkV5VUhrN05WSU8wTVdCNDFFWWhjRUNTMVdSbW01cVFpWi1FS1ZVQ0RadHVwRWRvOUwwSEtMNE9LQl9ja2QzQ2ZudEtKYjRkZU1YQXNhdw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ2ZxU3Rha205aGwzem9sbnV0Q2RSUnZhMklLV0t6SUo3UzgzdFQ2YnNqMGhqal9FSEY4V2dXNjYxY0xYUW0tanlnRFE1Z0RlWHpMOVZidXdZSUdBRHZJb0FQRGwzSHBudHFGRDNhTzlWM1ZTb2szUEpURHZzWkpMSi1ka2dTOE5Ub1ZmLWpyZHIxOGxuTEw0a1VfU3hTM2lGYlJqckExVFVTV19aZVVPb1E1dnVzajl5eUZrVW9NZWF1U0dGRFpwb01ycXdjcVBvWVNJaQ?oc=5",
      "t_id": "Pemantau Perang Rudal: Kapal kargo Rusia yang diberi sanksi diduga tenggelam di lepas pantai Mesir setelah dugaan serangan pesawat tak berawak"
     }
    ],
@@ -256,32 +208,47 @@
    "title_id": "Pemberontak Houthi membunuh 60 tentara Yaman dalam serangan rudal di dekat perbatasan Saudi"
   },
   {
-   "id": "indonesia-202612020432-4234",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
-   "title": "Kerusuhan di Waena dan Perumnas 3 Jayapura Tewaskan 6 Orang, Termasuk Satu Polisi dan Satu Keluarga - Konteks.co.id",
-   "src": "Konteks.co.id",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTkZhbG45ZmdwbGMwVkduc19ZVWxlLWZBOElsLU96RTJ2MEI1VG93bVRobnpQRXFfYmdWVER1aUxqUlpaMFVHcFRBSzJuRWhvSWpYQzR2RGIyVzlUcjBlV1BEcFNpak52VVVvR25DZm5SUElqdE5yZ0dPck1hNTljM1gyWGl3enotVE5FTkQ1ZTZBeEZfZkJieHp1QlBtZE5TazlsTlQtUWxOelB3Ym1lWnFJQzZ6cng5TnVVYTlpZm5UcDU3ZEd2Mmtrai1mUGtWZExEZFZBa3VaZ9IB3wFBVV95cUxQLUhLMld4Yy1uNC1fNGUxVmpleTJxZmV4dVZvc2xpaGJxcm4zY3lDczN6NEtTSE9ENnhkZUZRbHJhWHZpSkE4X0VTdkI2ZG42Rm5wazBYb2ZQNU1JdmRkUDBjYnZWS2RWYzRtVjJCV3NnVWl1cnJHazdlUk1JZm04NHVTdkdLbDlzMTd2NC1yOVQyNHhXV3NNZDg1VVVQY1hRTXNtVXYxeUFfc2phejFQczdXSnR1cEE4UFc2cGsxU05GTHpTTThJWGdRZ0NFQm1JYk03bktDc0NuNHo3ZXdJ?oc=5",
-   "sources": 3,
-   "recent6h": 3,
+   "id": "transportasi-202612011027-8301",
+   "cat": "transportasi",
+   "label": "Gangguan penerbangan & transportasi",
+   "lang": "en",
+   "title": "FAA chief Bedford criticizes Congress over stalled ADS-B In bill, details cause of 13 November ground stop",
+   "src": "Avi-Go",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UU0VQU0lWZllRTXNCTTJfNXNkUk80Zk8yV1N2MUIxWTl2OEpncDRQcXVKYTlvR1hMTkdXSXRWMVhkbmYyR1VrS0hMeUtETGFGVi1vMnpQZHgyaUFwVVJZTEdSdTdvMW40d2FmMjduaXVVY0U?oc=5",
+   "sources": 4,
+   "recent6h": 1,
    "score": 4.5,
    "level": "sedang",
-   "first": "2026-12-02T04:32:26Z",
-   "last": "2026-12-02T05:13:32Z",
-   "assets": "IHSG, rupiah, SBN",
+   "first": "2026-12-01T02:06:00Z",
+   "last": "2026-12-02T04:56:00Z",
+   "assets": "Saham maskapai & pariwisata, minyak",
    "more": [
     {
-     "t": "Kerusuhan Papua, Jayapura hingga Sorong Membara",
-     "src": "rayatimes.id",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeGlWNE85U1JkM0s2cjJxMWZSWXhTOHFQQV9pcjZxUG1wUExldTlJX2ZyUjFYanQ3MmY0VkloY2Z6eWR6ckoyc2xMakxYYUxFbWRLYWlxU2M1cmpnUG1CNFlpYzl1YWduVGM1YWN5cWQ4RmJ6RTNudmVnb1VCdFJ6MkJmNA?oc=5"
+     "t": "November's Nationwide Ground Stop Definitely Wasn't a Cyber Attack, Contractor Who Installed Faulty Routers Says",
+     "src": "PYOK",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOOGRMM3dPVTI4REN2YXZkci12Yk9aQXVPMUpaR3N3aExBNERLeTJDZ2QyUTRSeE81ZXJMMEZPTW1UaENoa0RUVm9pS29JVm04bmNlUnE1XzlpOExTODQ0Y0h1dzZ3by0tUkpWMlZlRWV4NjBvUnpwRElPclpHWUVxcVFmdm53R0E1N1dvNzJCWGVIOVJlVjdzVUdTTEVBLTlZelBBbTVyNDZHajFiMTRRdUE4azRUZ1oxRk40V2pHdjNvaGVpUTRYRG53RVJPcTNldTdIMEsxY2lSck5oV2k2dEhzdjE1UWVDcVg4OA?oc=5",
+     "t_id": "Ground Stop Nasional di Bulan November Jelas Bukan Serangan Cyber, Kata Kontraktor yang Memasang Router Rusak"
     },
     {
-     "t": "Kerusuhan di Papua Tewaskan Enam Warga",
-     "src": "Kompas.id",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN3hQTUhzVmltcGdmYWxxUTdmQnU5Zkk5ZVJqYXBURFlXUWRkaFJXT2lWMS1BcEZkQWFJaE9SV2xBUHZtWnlKWkc3VEVNbVVnNW1CN0dFaFJ5dWZxVUtjX1lrT3FvZDNjdnBUaHl3MHVoMjh3Zm1RUVRHX1Z0Q3BSWlpwTWdUbkplQW04OGxTTVNzOXE5NGhidTRFX2k3dkxmc2pQXw?oc=5"
+     "t": "FAA leader to face Congress as contractor says incompatible routers caused nationwide ground stop",
+     "src": "Scranton Times-Tribune",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYXRLbTRhYjNuTVk4TnA4RkM5eUI1UXE2QjB5MDlVX0s0LVFjdDNBdy1uNXVpbWZvbl80STZSQzNmVndSMTgyaEQzREdVTjREdTQybHduSWZwYjdyMjBMa18wdlBQcGc1aVNaczhCelJYOWtsZWwwemFiMnU4UmFiUjZn?oc=5",
+     "t_id": "Pemimpin FAA yang akan menghadapi Kongres sebagai kontraktor mengatakan router yang tidak kompatibel menyebabkan penghentian produksi secara nasional"
+    },
+    {
+     "t": "FAA Chief Says US Air Travel to Normalize by Sunday After Nationwide Ground Stop Blamed on Botched Cable Upgrade",
+     "src": "Avi-Go",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xWWxuRnV0SU5EaXFOZXdWUkNSOGc5bUdycW1Cc0U0dU5tSEk0U2ZRUnRPaHU2REJHNVhUUDFPM2hPTUk2M0NSbkUyX3ZfUno5c056UnhwTjRjcy1NdWFSQzZ5Rk5FTFhLMHdjQ3NvUTRuX1E?oc=5",
+     "t_id": "Ketua FAA Mengatakan Perjalanan Udara AS Akan Normal pada Minggu Setelah Ground Stop Nasional Disalahkan pada Peningkatan Kabel yang Rusak"
+    },
+    {
+     "t": "L3Harris Identifies Router Failure Behind FAA Ground Stop",
+     "src": "BeritaJejaring.co.id",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pSjJIM3A3R1oxSERtek5LM2dWRC15OEl4YjczQlJlaTY1YV8wQ1kxOXN4d29DR0k1SnAzZGIzNUdwUmRJN0VtQnRJMTZXcEhiQU9qUGNpRUJQRmF3OEhXeHNieEU0YTBwTHhv?oc=5",
+     "t_id": "L3Harris Mengidentifikasi Kegagalan Router Dibalik Ground Stop FAA"
     }
-   ]
+   ],
+   "title_id": "Ketua FAA Bedford mengkritik Kongres atas terhentinya RUU ADS-B, merinci penyebab penghentian 13 November"
   },
   {
    "id": "politik-202612010732-46a1",
@@ -344,25 +311,25 @@
    ]
   },
   {
-   "id": "indonesia-202612010525-ab01",
+   "id": "indonesia-202612010901-c042",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
    "lang": "id",
-   "title": "Negosiasi dengan Eisenkot Gagal, Netanyahu Serukan Demo di Israel",
-   "src": "CNN Indonesia",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNG1NYnVqS0xpbUVJQ3NPcmltYXR5MUdQdHlNXzdXYUdfYkxaUDFCOTZQTkRfWnZHWXhkQnF1a0dhcHRSc0Z0MXlqSTNCaXdodnJzeUFfLXRuZGtOWXZNdklQNzFXaURwaTUtSHZ2X2hGREtfQ2tEeVVVUFljc2dDTDVBOVNZREtpZkhzUUctVTUyUUYtbWFoSHBvbXRlelFsbnVvMmNRQm05MnpuVm4wY1hXN0NPYTd0ZUhhcnRpdlFWRkdvMTY0c09Kbk1MTFU?oc=5",
+   "title": "UGM Fasilitasi Kuliah Daring Empat Mahasiswa Tersangka Demo",
+   "src": "MediaKompeten",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1vZ21xeUxxbzlKaU82V1IwRTJ0d2dEQ2E1NG01dUZPaXhxUkNxa2VZemNsXzZJN25mNU13X1E5dXJQTHV3ZWhRVkJ2RXQwdUMwSFhoeXpzQjdPV3EzQi16VFU0aFI5eXZNTTFIaVNpODUwbEJleGRFT1Vn?oc=5",
    "sources": 2,
    "recent6h": 0,
    "score": 2.0,
    "level": "kecil",
-   "first": "2026-12-01T05:25:00Z",
-   "last": "2026-12-01T12:35:00Z",
+   "first": "2026-12-01T09:01:17Z",
+   "last": "2026-12-01T11:34:10Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
     {
-     "t": "Negosiasi Kabinet dengan Eisenkot Buntu, Netanyahu Serukan Demo Besar-besaran di Israel",
-     "src": "Inilah.com",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORWVIamN5VjI1VE5BNUdUd2swQi1yMkZvTmVhQlVHd2pKem1VaW1vdm51TEpqTVEyLXJSQ2p4R25DcXJkZl9vcTAzcHpNVWZtUnZEMkFTS3B5TzdXeUV2ejVYOF94R3dHSEhibEM1V2NKTXVJd2VHVnRIM19qaFJGUjd1TmdSdlFwVGlRaXhlYWU3VzNIdzFoSmYweW9GRi11OHpBdVphZ09rZHVDaHc?oc=5"
+     "t": "Polda DIY Pertimbangkan Mahasiswa Tersangka Demo Jadi Tahanan Kota",
+     "src": "Espos Indonesia",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTTVIY2FpQkRpZDR6VE1faG1SRTBnZUVVTG5zTFBLNDNORnV3R0xFTUR1RjJxQTZId3hQUXV5S1NhOVhtanp3ZU1IOEhFR3FqZXkyR0dNYnRhamV0NWxoX2lUMEhjeVY0S2FMTGFjOWVVQUg2UGJSbmJwOVFNdmF6a1lzZWR4M0ZOMkhjOHNUOWo3NDZUVTZQVzVqem1HZmxockhJTFpPUdIBpwFBVV95cUxNTTVIY2FpQkRpZDR6VE1faG1SRTBnZUVVTG5zTFBLNDNORnV3R0xFTUR1RjJxQTZId3hQUXV5S1NhOVhtanp3ZU1IOEhFR3FqZXkyR0dNYnRhamV0NWxoX2lUMEhjeVY0S2FMTGFjOWVVQUg2UGJSbmJwOVFNdmF6a1lzZWR4M0ZOMkhjOHNUOWo3NDZUVTZQVzVqem1HZmxockhJTFpPUQ?oc=5"
     }
    ]
   }
