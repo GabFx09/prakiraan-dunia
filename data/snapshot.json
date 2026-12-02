@@ -1811,6 +1811,17 @@
       "ihsg": 5453.294,
       "usdidr": 18395.0,
       "ust10": 5.054
+    },
+    {
+      "t": "2026-12-02T09:58:00Z",
+      "risk": 72,
+      "btc": 59615.58,
+      "gold": 3648.7,
+      "brent": 95.94,
+      "spx": 7404.2,
+      "ihsg": 5434.582,
+      "usdidr": 18395.0,
+      "ust10": 5.054
     }
   ],
   "horizons": [
@@ -2257,6 +2268,30 @@
   },
   "news": [
     {
+      "t": "IHSG ditutup melemah 0,76% ke level 5.434",
+      "src": "Pasardana",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUGFCWjZNc09GbzhKX29FUzl4eDV0eTNGY29OaU55Y3hqMHg5WFhxV2o4YnFMTy1Gc0h4MXIzVk9KcGw0TUNaWVc4SzBLNkFKOE5pRFNRU2Y5a1R1cURJUlBGR2cxdWFHd19OSjhJek9DUTM2MWFod2hEWjduTFJCRnU2dVl6VWVXWHU3d2d2TUtNUQ?oc=5",
+      "time": "2026-12-02T09:45:00Z",
+      "impact": "turun",
+      "assets": "IHSG, saham Indonesia"
+    },
+    {
+      "t": "Investor asing memborong obligasi Indonesia, tertinggi dalam 18 bulan",
+      "src": "IDNFinancials",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSnJfdTNaUVdNVlg2M0tqNHlmVlBJWWNDUDNycDFSRi1nMnJ4ZlplOEFiYzJ2cEktM0NWYV80RlVTRmlraDBnbTdpRk55N3dvLW9SYklnUHZfSFE1MWRCUERmeDJidlZQUkJZZFlvYzBzRnQxVjlTcVVROW0xNENQbU1FTXNqeDVTbWxKQ2ZkekpNZ1BxenNDZTBHYUJtOFNXRnlVVS1IU3pDTGxxM0E?oc=5",
+      "time": "2026-12-02T08:00:00Z",
+      "impact": "turun",
+      "assets": "SBN, rupiah"
+    },
+    {
+      "t": "Iran menyebut dua tanker minyak meledak setelah menabrak ranjau laut di Selat Hormuz",
+      "src": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ1pmM0VwU090YUNHX2lnTDZMUFBjS3pIZlI3N0lJREVMZ0tBcDBwWS1KTklrSEtJeG81LTNFTjFYRVo1OWE4eXNhdEN1UGZVX1VQUlNOMkhibG1SNmhjNXhIdHVKTE1RSTl6dXBNTTBLcTZtS1lORWVmd2RJQkh0WjVNcUUyMnFRbFpuWWl1c3BPMk44ZXg4WlJpQU55OEF1N0p2TThMbWQ0ZmtMTFZZdVMtcXAzRVNqYkxzZnk3ZGtJZw?oc=5",
+      "time": "2026-12-02T07:36:46Z",
+      "impact": "naik",
+      "assets": "Minyak, emas, inflasi"
+    },
+    {
       "t": "Gubernur BI: pelemahan rupiah dipicu dolar AS dan harga minyak, insentif hedging disiapkan",
       "src": "Digivestasi",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObjhvc051VnIyTXkzd1g3NWlhWlhELTVaT3dYTGxmODZDLWpkdzUzS05Oc0NRbVZZR0tvOWdCX1REeVFtYTNtX2dwdU1UUkFCQVE4TmM0MWhBU2wybEpqclZOUmtfdk1PQ1FYZndnVlJRRXFFNFRvLVA0OFVtVWlLemJ0Mzl1MDBzaDA0ckxsX3ExRm5wdkRHaW5NWHNXcWNJek85NWl5YVAydjVUQk1LQWVQMlpkUjF0S0ptRERnS0lLQnlVNkpCVVJhRkc?oc=5",
@@ -2327,30 +2362,6 @@
       "time": "2026-12-01T01:00:00Z",
       "impact": "naik",
       "assets": "Brent, rupiah"
-    },
-    {
-      "t": "Wall Street naik, dipimpin rebound Alphabet dan saham AI lainnya",
-      "src": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRlJmVlBoSVZOT3o1cWxPemdBdWhRWktXZWJLWDFXbTNTSXJvZUpteU93N0RSNmI4MURtUlBPVk1DX3p5dnRaV3oxM3ZrN25KRUpPMnhGWkFMbzVoQWVhTVliZTVmSEZtMGtlc3I2NEUxVTZXOUVNNWhOVXdocFdYVWxwM2NicU41LS1mM01OMTF3SzItYTJWWkFBRFFLclZOSXIyNGM0YngyTlloNlNR?oc=5",
-      "time": "2026-11-30T23:51:41Z",
-      "impact": "naik",
-      "assets": "S&P 500, Nasdaq, IHSG"
-    },
-    {
-      "t": "Rupiah mendekati Rp18.400 per dolar AS meski BI menaikkan bunga",
-      "src": "Peradaban.id",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MckJ1eGd0eEJPM0ZDV3ZxaFdmY3JfT0RrN2JnQklnSkxmMlZ5YzZfVVZsNjBseDRqZmV3b1d2ZUlFUHFvNWJQZjF4bHdxemVZN2wwWG5CaGlCUXhMLU1PMg?oc=5",
-      "time": "2026-11-30T23:42:00Z",
-      "impact": "turun",
-      "assets": "Rupiah, IHSG, SBN"
-    },
-    {
-      "t": "AS akan memberlakukan tarif baru hingga 20% pada China dan negara lain",
-      "src": "Farmers' Advance",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWnlMNnhwdEtZdHpmZUw2bkFHWTc3X3hfd3ZQYURTWWZfZjJ2dzFvbnduSDd2dXZQbkUwWHpxc3N5WU5lRG4zRUlaRVRrR2RMdzRrNnJRck9SNXFIRVhNR2dDbXdTQUlaWGk4MHFmVEdsaTk0bjVmUXN4cndOOGM5S0FpYXdsMmRic2dWS3lrLTVfdEdZeDNVWnYySWRDdms5SUdkN0FveFlUeFp0bGo1Wmk1YUhrZjdhbEdobVhrS2xuUkNhNnVGUmY1cFprUU1ta215U3JUdDVOQQ?oc=5",
-      "time": "2026-11-30T21:32:00Z",
-      "impact": "turun",
-      "assets": "IHSG, komoditas, rupiah"
     }
   ],
   "readings": [
@@ -2374,25 +2385,25 @@
       "v": "5,05%"
     },
     {
-      "c": "pos",
-      "d": "-1,87% hari ini",
+      "c": "neg",
+      "d": "+1,21% hari ini",
       "h": "brent",
       "k": "Minyak Brent",
-      "v": "$93,02"
+      "v": "$95,94"
     },
     {
       "c": "neu",
-      "d": "+0,27% hari ini",
+      "d": "+0,58% hari ini",
       "h": "gold",
       "k": "Emas / oz",
-      "v": "$3.637"
+      "v": "$3.649"
     },
     {
       "c": "neu",
-      "d": "+0,54% hari ini",
+      "d": "-0,01% hari ini",
       "h": "btc",
       "k": "Bitcoin",
-      "v": "$59.859"
+      "v": "$59.616"
     },
     {
       "c": "neu",
@@ -2403,10 +2414,10 @@
     },
     {
       "c": "neu",
-      "d": "-0,42% hari ini",
+      "d": "-0,76% hari ini",
       "h": "ihsg",
       "k": "IHSG",
-      "v": "5.453"
+      "v": "5.435"
     },
     {
       "c": "neg",
@@ -2422,11 +2433,11 @@
       "v": "6,00%"
     }
   ],
-  "regimeText": "Saham AI dan IHSG rebound, sementara inflasi RI melandai ke 3,01%. Namun imbal hasil AS menembus 5%, kenaikan Fed 9 Desember hampir pasti dan rupiah masih lemah di atas Rp18.300.",
-  "regimeTitle": "Minyak turun, tetapi bunga AS dan rupiah masih menekan",
-  "risk": 71,
-  "riskNote": "Risiko tinggi: imbal hasil AS 10 tahun di atas 5%, Fed hampir pasti menaikkan bunga 9 Desember, Hormuz belum tenang, rupiah tertekan.",
-  "updatedAt": "2026-12-02T07:00:00Z",
+  "regimeText": "Serangan ranjau pada tanker di Selat Hormuz mendorong Brent kembali ke sekitar $96, sementara imbal hasil AS di atas 5% dan kenaikan Fed 9 Desember masih diperkirakan. Saham AI menopang Wall Street, tetapi IHSG melemah dan rupiah bertahan di sekitar Rp18.400.",
+  "regimeTitle": "Hormuz memanas lagi, bunga AS dan rupiah menekan",
+  "risk": 72,
+  "riskNote": "Risiko tinggi: Hormuz kembali tegang, imbal hasil AS 10 tahun di atas 5%, dan rupiah tertekan.",
+  "updatedAt": "2026-12-02T09:58:00Z",
   "cycles": [
     {
       "id": "ekonomi",
@@ -2716,8 +2727,8 @@
   "riskParts": [
     {
       "k": "Geopolitik",
-      "v": 79,
-      "note": "Hormuz: serangan kapal berlanjut"
+      "v": 81,
+      "note": "Hormuz: tanker kena ranjau, Brent naik"
     },
     {
       "k": "Inflasi & suku bunga",
@@ -2736,18 +2747,18 @@
     },
     {
       "k": "Indonesia",
-      "v": 73,
-      "note": "Rupiah ~18.400, BI intervensi"
+      "v": 74,
+      "note": "Rupiah ~18.400; kerusuhan Papua"
     }
   ],
   "alerts": [],
   "brief": {
     "date": "2026-12-02",
     "points": [
-      "Ketegangan Selat Hormuz berlanjut; Brent sekitar $93, turun ~1,9% hari ini tetapi masih rawan melonjak bila ada serangan kapal baru.",
-      "Rupiah melemah ke sekitar Rp18.395 per dolar AS; Gubernur BI menyebut penyebabnya dolar kuat dan harga minyak, BI tetap intervensi dan menyiapkan insentif hedging.",
-      "IHSG sekitar 5.453 (-0,4%) setelah naik 1,5% kemarin; S&P 500 di 7.404 didorong saham AI.",
-      "Imbal hasil obligasi AS 10 tahun ~5,05% dan kenaikan bunga Fed 9 Desember diperkirakan hampir pasti; yen melemah melewati 160 per dolar, emas ~$3.637.",
+      "Selat Hormuz kembali panas: Iran menyebut dua tanker meledak terkena ranjau; Brent naik ke sekitar $96 (+1,2%).",
+      "Rupiah tertekan di sekitar Rp18.395 per dolar AS; IHSG ditutup melemah 0,76% ke 5.434 setelah naik kemarin.",
+      "Imbal hasil obligasi AS 10 tahun sekitar 5,05% dan kenaikan bunga Fed 9 Desember masih diperkirakan; S&P 500 di 7.404 ditopang saham AI.",
+      "Investor asing dilaporkan memborong obligasi Indonesia, tertinggi dalam 18 bulan; kerusuhan di Papua dan Sulawesi Tenggara menelan 7 korban jiwa.",
       "Pantau: tenaga kerja AS 4/12, rapat Fed 8–9 Des, CPI AS 10/12, RDG BI 15–16 Des."
     ]
   },
@@ -2824,6 +2835,18 @@
     }
   ],
   "events": [
+    {
+      "t": "Tujuh warga tewas dalam kerusuhan di Papua dan Sulawesi Tenggara",
+      "what": "Demo mahasiswa Papua berujung kerusuhan; dilaporkan tujuh orang tewas, kendaraan dan bangunan dibakar di Sorong, dan aparat terluka.",
+      "impact": "Dampak pasar langsung kecil, tetapi risiko politik domestik bisa menambah kehati-hatian investor asing pada aset Indonesia.",
+      "assets": "IHSG, rupiah",
+      "sev": "rendah",
+      "status": "berlangsung",
+      "cat": "indonesia",
+      "time": "2026-12-02T04:32:26Z",
+      "src": "republika.co.id",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS01EZm1WSXNDZjdVclFzVkF4UnQtQ0JIR2dZdVp3amFxWTVCeFBhczZZNHdKMmRQUzZOaHpOT09oV3doVl9aOUFMRGUta1NUV3lxXzdobEIzeXMtTnpZNVdlOGFZRzUwaklZNEZVWXRXSWZtRk5jaUViX1hMV2tWT0x2YnA2a1ZxVDNIOUFhZ1FKVlV0dWFQYTdidkE4Tlp6UkxMZDZQRDZkbU1tbEIw?oc=5"
+    },
     {
       "t": "Iran perluas serangan di Selat Hormuz ke kapal tunda",
       "what": "Iran memasukkan 26 kapal tunda ke daftar hitam dan serangan terhadap kapal tunda serta tanker dilaporkan berlanjut, sementara pembicaraan Oman-Iran soal pembukaan selat masih berjalan.",
@@ -2955,18 +2978,6 @@
       "time": "2026-11-30T18:07:29Z",
       "src": "The Guardian",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tMUTBhX0hKWnFFeGxFWF9PaGpDVUhfWW4wRUY4U21PQnE5eFdBMlQ1bEx0bm8wb1o0UGJBbE1KcjBuMndSZVlOWVRwckZaQlFTVVNIZklLUlZLN09SdHkteF9vQXIwY2NTWGkwNzFQbm9BSHV1S040dENCNGhHUkEyT2hqSWlpQU8zSkdlTl9wc01sNXVqNkctMGlEUFZ3VU5DLXdB?oc=5"
-    },
-    {
-      "t": "AS hentikan penerbangan nasional sementara akibat router rusak",
-      "what": "Kepala FAA menyebut penghentian penerbangan (ground stop) nasional yang jarang terjadi disebabkan router baru yang salah dipasang dan gangguan jalur serat optik.",
-      "impact": "Gangguan singkat dan sudah ditangani; dampak pasar kecil, hanya saham maskapai yang sempat sensitif.",
-      "assets": "Saham maskapai, pariwisata",
-      "sev": "rendah",
-      "status": "selesai",
-      "cat": "transportasi",
-      "time": "2026-12-01T10:27:12Z",
-      "src": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQmVnWXc3NVBMWjdiMlJSU3dFdjZ5bW56UlBHa3VzbHNPelhUS2pTMjNfcVFhVGJwdTJMVzdUcDlsWDJLUjlycnFsOW9jSXZmc1phZE1TRTRTUGhQa3FiZmczWGFIaFFPY3hZaVhFX1VRYjlJMVZteS1zWXhyRWFrMldmM0M?oc=5"
     }
   ]
 }
