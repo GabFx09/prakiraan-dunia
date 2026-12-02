@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T05:02:05Z",
+ "updatedAt": "2026-12-02T05:16:47Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -11,8 +11,8 @@
    "src": "The Guardian",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ0tMUTBhX0hKWnFFeGxFWF9PaGpDVUhfWW4wRUY4U21PQnE5eFdBMlQ1bEx0bm8wb1o0UGJBbE1KcjBuMndSZVlOWVRwckZaQlFTVVNIZklLUlZLN09SdHkteF9vQXIwY2NTWGkwNzFQbm9BSHV1S040dENCNGhHUkEyT2hqSWlpQU8zSkdlTl9wc01sNXVqNkctMGlEUFZ3VU5DLXdB?oc=5",
    "sources": 38,
-   "recent6h": 6,
-   "score": 41.0,
+   "recent6h": 4,
+   "score": 40.0,
    "level": "besar",
    "first": "2026-11-30T18:07:29Z",
    "last": "2026-12-02T04:19:50Z",
@@ -31,16 +31,16 @@
      "t_id": "Perang Ukraina-Rusia terbaru: Inggris memanggil diplomat setelah kediaman duta besar terkena serangan besar-besaran di siang hari di Kyiv"
     },
     {
-     "t": "Explosion Interrupts Kyiv Court Hearing as Russian Drone, Missile Attack Hits Ukraine",
-     "src": "NTD News",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQlQ5R1JjRE90Ukg0U0kzdk00dWhsRV9GM0lGel9jYk92ZFNCcVFjWl9FMWJReDE0c1BKQUkwNjdhdHc4eC1kTUZCamVCeWlEOVdpRnBFOXNIYW9yMk96MXRRZHprSUNSRDRpNWVNNWpvTHBGQkZJTG1SZU1FQl96YTJ4OF9rNkJMT0Y1T0w4Szc3S2F1X2tPb2R5NV9vWlBrTU5nUktNa3Y3cUZfQmlZbkt1M1J6eEZPN1p3TnB6dkgtLWM?oc=5",
-     "t_id": "Ledakan Mengganggu Sidang Pengadilan Kyiv saat Drone Rusia, Serangan Rudal Menghantam Ukraina"
-    },
-    {
      "t": "Russian missile, drone strike cripples Ukraine’s longest bridge",
      "src": "Daily Observer",
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE13dEdwdVFMZk9aaWZxQnoxeFBmQTZkSHJjNGFRS1BnTGFKRWRSUE1FUlRQTE14bkt2YjU5NTdWYU0tRm04TGgtN3ZB?oc=5",
      "t_id": "Rudal Rusia dan serangan drone melumpuhkan jembatan terpanjang di Ukraina"
+    },
+    {
+     "t": "Russia strikes Kyiv in drone and missile attack, killing at least 5, wounding 62",
+     "src": "Global News",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdktRWF9YQmN0N2ZNeUFucDhHY0ZhaUJZT0FNemxodGRnLTRWZHVMRnJGSFBZaENwSVowQ1ZBX2VaRGJmbzkwbF80WnA1aVFHNXFKb0ZUZ2pxM3dMX0JPWTdRaUJ1S252TXlzVW1hWUROaEVySm5feXBSazRtQ1JmbmJEUlNEN3pXRURXZE1TS0ZfbGhOT2hUOXFzVENLTmVobmR6ejNxMkkzQmZiMVpuc0xxZS12ZXM?oc=5",
+     "t_id": "Rusia menyerang Kyiv dalam serangan drone dan rudal, menewaskan sedikitnya 5 orang, melukai 62 orang"
     }
    ],
    "title_id": "Kediaman Duta Besar Inggris di Kyiv rusak akibat serangan rudal dan drone Rusia"
@@ -53,14 +53,19 @@
    "title": "Negosiasi dengan Eisenkot Gagal, Netanyahu Serukan Demo di Israel",
    "src": "CNN Indonesia",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNG1NYnVqS0xpbUVJQ3NPcmltYXR5MUdQdHlNXzdXYUdfYkxaUDFCOTZQTkRfWnZHWXhkQnF1a0dhcHRSc0Z0MXlqSTNCaXdodnJzeUFfLXRuZGtOWXZNdklQNzFXaURwaTUtSHZ2X2hGREtfQ2tEeVVVUFljc2dDTDVBOVNZREtpZkhzUUctVTUyUUYtbWFoSHBvbXRlelFsbnVvMmNRQm05MnpuVm4wY1hXN0NPYTd0ZUhhcnRpdlFWRkdvMTY0c09Kbk1MTFU?oc=5",
-   "sources": 25,
-   "recent6h": 3,
-   "score": 26.5,
+   "sources": 23,
+   "recent6h": 4,
+   "score": 25.0,
    "level": "besar",
    "first": "2026-12-01T05:25:00Z",
-   "last": "2026-12-02T04:15:00Z",
+   "last": "2026-12-02T05:12:07Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
+    {
+     "t": "Demo Mahasiswa Papua di Sultra Ricuh, 1 Orang Meninggal Dunia dan Puluhan Luka-Luka",
+     "src": "tvbangsa.id",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQW5Ta0t3WDB2cHlXZ1lSSFVTaDVRWGQzTlhyZzZuVkJDZXUwRWtxdHdWeVBVSk9RR0NzUnZtVGgtVWxKRERjMUloaVRQQms1akJ0VTBGRjB5ajZzV1hmUkZpZnUtaVNJcGlIRFhMN19BT3ZaWkU4amFwYzN5QlpjYkJoQ0ZMVHgtVFlzOS1TaXFvV1VsT01LOGF1R2RJN0FGQ2xjN3hvcWhJOXo3OXY0enlLMm1SX0htTUtoTDRnMA?oc=5"
+    },
     {
      "t": "Satu Mahasiswa Papua Tewas dalam Demo 1 Desember Berakhir Ricuh di Kendari",
      "src": "REQnews.com",
@@ -75,11 +80,6 @@
      "t": "Demo Mahasiswa Papua di Kendari: Polda Sultra Sesalkan Kekerasan Terhadap Aparat",
      "src": "Jawa Pos",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSUxnSVFvU1lWd1RObXV5dmhEbV9nLUFLbldheFVpSkhET212T1pZTjM2OWZ6TWJUTFE5UmxIRzE5WDhpeVRORXZxWVl3MDUyc3FZNVd4RzZmbk91bjZlODNpTlJia2J4NWRWNjZSaUdaTVBGWTcwaXpvWGJRRDcwVUlOUkpXQUJqbF9qRDFQM2tUck44TWpZTWFpZi1RNEZOb1JuN1l6Q0o3ZmplckFnYk53d21mT09ad2RkaEZYWEFYd2picVdYZVE2dzVpRVhOWGlR?oc=5"
-    },
-    {
-     "t": "Mahasiswa Papua Kendari Klaim Empat Orang Luka Saat Demo",
-     "src": "Limapagi",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGZThFSHpFdG9UVkRZWFpTR2VMbGxueWcyMFhQTVlJYmxObWtlSGNWRFpWUXJUUnVhVkY0VlBkSnBodVgteVBfY3VSdW80c1ZFNHJGcXF5LW80czY1enM2Sk9xV1RnaDdGS3VVRWNhRGJ5SE0?oc=5"
     }
    ]
   },
@@ -88,17 +88,23 @@
    "cat": "transportasi",
    "label": "Gangguan penerbangan & transportasi",
    "lang": "en",
-   "title": "FAA chief Bedford criticizes Congress over stalled ADS-B In bill, details cause of 13 November ground stop",
-   "src": "Avi-Go",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UU0VQU0lWZllRTXNCTTJfNXNkUk80Zk8yV1N2MUIxWTl2OEpncDRQcXVKYTlvR1hMTkdXSXRWMVhkbmYyR1VrS0hMeUtETGFGVi1vMnpQZHgyaUFwVVJZTEdSdTdvMW40d2FmMjduaXVVY0U?oc=5",
-   "sources": 5,
+   "title": "Faulty router caused rare nationwide ground stop of US flights, FAA chief says",
+   "src": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQmVnWXc3NVBMWjdiMlJSU3dFdjZ5bW56UlBHa3VzbHNPelhUS2pTMjNfcVFhVGJwdTJMVzdUcDlsWDJLUjlycnFsOW9jSXZmc1phZE1TRTRTUGhQa3FiZmczWGFIaFFPY3hZaVhFX1VRYjlJMVZteS1zWXhyRWFrMldmM0M?oc=5",
+   "sources": 6,
    "recent6h": 2,
-   "score": 6.0,
-   "level": "sedang",
+   "score": 7.0,
+   "level": "besar",
    "first": "2026-12-01T02:06:00Z",
    "last": "2026-12-02T04:56:00Z",
    "assets": "Saham maskapai & pariwisata, minyak",
    "more": [
+    {
+     "t": "FAA chief Bedford criticizes Congress over stalled ADS-B In bill, details cause of 13 November ground stop",
+     "src": "Avi-Go",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UU0VQU0lWZllRTXNCTTJfNXNkUk80Zk8yV1N2MUIxWTl2OEpncDRQcXVKYTlvR1hMTkdXSXRWMVhkbmYyR1VrS0hMeUtETGFGVi1vMnpQZHgyaUFwVVJZTEdSdTdvMW40d2FmMjduaXVVY0U?oc=5",
+     "t_id": "Ketua FAA Bedford mengkritik Kongres atas terhentinya RUU ADS-B, merinci penyebab penghentian 13 November"
+    },
     {
      "t": "FAA Administrator Bryan Bedford Blames Router Installation Fault for Nationwide Ground Stop: 8 outlets compared",
      "src": "NewsCord",
@@ -116,30 +122,67 @@
      "src": "Scranton Times-Tribune",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYXRLbTRhYjNuTVk4TnA4RkM5eUI1UXE2QjB5MDlVX0s0LVFjdDNBdy1uNXVpbWZvbl80STZSQzNmVndSMTgyaEQzREdVTjREdTQybHduSWZwYjdyMjBMa18wdlBQcGc1aVNaczhCelJYOWtsZWwwemFiMnU4UmFiUjZn?oc=5",
      "t_id": "Pemimpin FAA yang akan menghadapi Kongres sebagai kontraktor mengatakan router yang tidak kompatibel menyebabkan penghentian produksi secara nasional"
-    },
-    {
-     "t": "FAA Chief Says US Air Travel to Normalize by Sunday After Nationwide Ground Stop Blamed on Botched Cable Upgrade",
-     "src": "Avi-Go",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xWWxuRnV0SU5EaXFOZXdWUkNSOGc5bUdycW1Cc0U0dU5tSEk0U2ZRUnRPaHU2REJHNVhUUDFPM2hPTUk2M0NSbkUyX3ZfUno5c056UnhwTjRjcy1NdWFSQzZ5Rk5FTFhLMHdjQ3NvUTRuX1E?oc=5",
-     "t_id": "Ketua FAA Mengatakan Perjalanan Udara AS Akan Normal pada Minggu Setelah Ground Stop Nasional Disalahkan pada Peningkatan Kabel yang Rusak"
     }
    ],
-   "title_id": "Ketua FAA Bedford mengkritik Kongres atas terhentinya RUU ADS-B, merinci penyebab penghentian 13 November"
+   "title_id": "Router yang rusak menyebabkan penghentian penerbangan AS yang jarang terjadi secara nasional, kata kepala FAA"
+  },
+  {
+   "id": "perang-202612010853-f378",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
+   "lang": "en",
+   "title": "Moscow authorities reported a massive drone attack and restricted operations at three airports",
+   "src": "Українські Національні Новини (УНН)",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb3RFWjZwczIwaENZejlLeHBRbVQ0ZDJ4S1cxY3hXdVdXMEowY29mdFAyR2tXWFFTRjRTejBwSXREUVgwS1V5aFppN0NTYWZ4OVIyNXFJZWdkSUFBby1UNkdhVmQ4OG9OcVdkalNabTZMZXA5V3lWNV9SbHlRNGtBUWxQY0ttQW45VGJ5VW90NzJHcUl3aFVOd0MyUVluaGcxZWd1NVY3MlNQVlB5NzVnd0x1UVNLU3ZO0gG3AUFVX3lxTE5kODR2WmZOVjM5Vk5tOHBkVUt2WlQ5SHdNSFdaa0tZS091Z1llcFRmdWNvcVZCSXNlOHpxMGRFOXBQNllQSk1xd3NwZTFkdDg0ZW5CUEZ3QWI2TjdONmoxOHBjZ2tIWEYydEpiMl9zMHJ4d2ZZaWRGX2FPQ191UUdkQTJSUG9NRTAwZTBZVmJ4eWY3bkVZZFNuT0pYc2laSnFOSkFFX3NxelFrSVBJaEhoWUUwbFY2RQ?oc=5",
+   "sources": 5,
+   "recent6h": 1,
+   "score": 5.5,
+   "level": "sedang",
+   "first": "2026-12-01T08:53:09Z",
+   "last": "2026-12-02T00:16:59Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "more": [
+    {
+     "t": "Russian cargo ship sunk off Egypt’s coast in suspected drone attack, weeks before Ukraine blitz on warship off Libya: report",
+     "src": "New York Post",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUmRnX09NdXZVZzZrcGxzOWI5NE9ITkhCcEtaaU1BeExqdzlfRG9NRnF4QXdsRk9PbG5CbjZQZVhURWdTYmhLS3NzZHBfUFJYaWJELU81NHItSHZKRzM0cGFFY2o1cFk4bjJhdWR2dzFlckhHUkpEREtFOHQwVVlMZzF6bXJaY21ndDM3WlVnU0tjNWdpOV9PY2REd1RyRzNzR2trOC1RNjFhLUVmZFlsX1JRWTgyTDUxd21UN1RBSC1jUGEtUC1NQzhIX05jVE5xSWRmdHVhYUFNWnpUWEF6UkZHa29KdF9lbExTT1hITmpGSXl1WkE?oc=5",
+     "t_id": "Kapal kargo Rusia tenggelam di lepas pantai Mesir karena dugaan serangan pesawat tak berawak, beberapa minggu sebelum Ukraina menyerang kapal perang di lepas pantai Libya: lapor"
+    },
+    {
+     "t": "Poland suspends operations at two airports due to Russian missile attack on Ukraine",
+     "src": "Українська правда",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mRFUydFZ3NFRaVnJhZ2sxS2p0V1g4NWFQbXNDaU1RLU1zcGFBNjl5ZkZiWF9rNHkzR19UajY3RUZvdlRobnFXXzhTZkZOVEpoQW1PYkhqY21Ec3BjVUh1UmtqTmLSAXBBVV95cUxPSm44WS1LRVk5cDBFbUtZSXFZUW1GaURrelZOU0lURTV1Q2VQWm5NZmhHS25iemlkS2NWa01seGc3Q1lNU3gzUUxjcU1mYWxBNFN2dTBLT0l5YjIyVk5vcG9XN1hXcGxlMjh1TTZVdGFY?oc=5",
+     "t_id": "Polandia menghentikan operasi di dua bandara karena serangan rudal Rusia ke Ukraina"
+    },
+    {
+     "t": "Missile War Monitor: Sanctioned Russian cargo ship presumed sunk off Egypt after suspected drone attack",
+     "src": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOGMzUnpFMHVwa2d2TTN5RnZ5cnpZNVoyODNDVjZ0Y0xGYllnWHhhNTF5UzVNRzdGNGZrSll1Rmk5RDFJMkVOXzJoRUw4MklpQWw1OUhVUXZ4OEZ3UlJ1cjRDc2VIU19MbFQwYTFraHNEU0hmdWtZbzNVbzllRm1YcHpvWHY2TVBvSm9rdE5JdjE5ZGNneTJFd283Nl9tWFlheDRNbnlMMGVpWU5yWXVkM1IxMDhQU2JDSUVsVFF0N25NLVU1SFVlbnhuSy1Nd0NqWDBuYUxOLTlYb3h0dURQa1BlRWhoV1ZObGY2bExReUM?oc=5",
+     "t_id": "Pemantau Perang Rudal: Kapal kargo Rusia yang diberi sanksi diduga tenggelam di lepas pantai Mesir setelah dugaan serangan pesawat tak berawak"
+    },
+    {
+     "t": "Missile War Monitor: Sanctioned Russian cargo ship presumed sunk off Egypt after suspected drone attack",
+     "src": "IntelliNews",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ2ZxU3Rha205aGwzem9sbnV0Q2RSUnZhMklLV0t6SUo3UzgzdFQ2YnNqMGhqal9FSEY4V2dXNjYxY0xYUW0tanlnRFE1Z0RlWHpMOVZidXdZSUdBRHZJb0FQRGwzSHBudHFGRDNhTzlWM1ZTb2szUEpURHZzWkpMSi1ka2dTOE5Ub1ZmLWpyZHIxOGxuTEw0a1VfU3hTM2lGYlJqckExVFVTV19aZVVPb1E1dnVzajl5eUZrVW9NZWF1U0dGRFpwb01ycXdjcVBvWVNJaQ?oc=5",
+     "t_id": "Pemantau Perang Rudal: Kapal kargo Rusia yang diberi sanksi diduga tenggelam di lepas pantai Mesir setelah dugaan serangan pesawat tak berawak"
+    }
+   ],
+   "title_id": "Pihak berwenang Moskow melaporkan serangan pesawat tak berawak besar-besaran dan membatasi operasi di tiga bandara"
   },
   {
    "id": "perang-202611301606-6387",
    "cat": "perang",
    "label": "Perang & serangan militer",
    "lang": "en",
-   "title": "Saudi defenses intercept Houthi missile and five drones",
-   "src": "Al-Bawaba",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa1FOMnl3a3RBcW45RllCeDNtMDlXajdHYVRSaGdaVFVmOGhpcTM3SDd0aG9LWXc0R1N6ak92dVU1VVllWTRuN19WSS05QWpreTd5UGZqMWJyUHpObWhmYm5weWNhQ25MdW1xTnZXNFJjYWNrQU1VdXJjaGwzWHltZmRTbw?oc=5",
-   "sources": 6,
+   "title": "Houthi rebels kill 60 Yemeni soldiers in missile attack near Saudi border",
+   "src": "Modern Ghana",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdVU0R1BfVTZ5R2k1cWVfckdzMEhmNUU3eXFIS0tHS1d6ajNfR3hLN1lLRGVFRzhmRUpIT1hUVWJqZjMyMElReE9CSUN1ZlNGOW1RODYzVU96TnoxSG1XaHBLX3lDZXdHOTdaTnpfQl9NVHM1T3AzTXE0WmJub05SNEhFME9xQkNCcXFpU0pmUUlsaldSYnBWddIBmAFBVV95cUxOdVU0R1BfVTZ5R2k1cWVfckdzMEhmNUU3eXFIS0tHS1d6ajNfR3hLN1lLRGVFRzhmRUpIT1hUVWJqZjMyMElReE9CSUN1ZlNGOW1RODYzVU96TnoxSG1XaHBLX3lDZXdHOTdaTnpfQl9NVHM1T3AzTXE0WmJub05SNEhFME9xQkNCcXFpU0pmUUlsaldSYnBWdQ?oc=5",
+   "sources": 5,
    "recent6h": 0,
-   "score": 6.0,
-   "level": "besar",
+   "score": 5.0,
+   "level": "sedang",
    "first": "2026-11-30T16:06:55Z",
-   "last": "2026-12-01T22:49:22Z",
+   "last": "2026-12-01T17:47:00Z",
    "assets": "Minyak, emas, dolar AS, saham pertahanan",
    "more": [
     {
@@ -161,56 +204,13 @@
      "t_id": "Tentara Yaman Tewas dalam Serangan Rudal Houthi di Perbatasan Saudi"
     },
     {
-     "t": "Houthi attack kills 60 Yemeni soldiers, injures over 150: Three missiles fired at military base near Saudi ...",
-     "src": "Bhaskar English",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRW1Oc3NSVlV0ejVrUVNwbXFrZ3E5dHdXTll4cG1FYWZhXzRyX1d1ZVFOdTNqSC1yNWtXU3JhQUJROExPbnRXVTl2OXVzd2lQM0VzU3BiLWd5c3Z1V0wtTWQ1Vjh4VndfWk11TXctc29hdTBfN2dEX09jMHAyOThhRDVvZ2JpNzJKUDI5UmdKUURpQXZmUjRKd2U0cFRGNFNVem41bGc1RVhrSUpPR01BZXJxY0Y0ME8yZWfSAb8BQVVfeXFMTkMzcEtfS2VUNU1Qd2hlU1hSU21YbkkzWkZsSTJiR0w1OGI5dUZsalRXaTdtV2xybWxqYTZyRVhEcE91LVVPR3Z2a3Ffc3lpeXdBQ25tREFqZkIzbmdueTBlbXdSRHhIaU1oWjFpdW5QcUV0UTVBTTVpWWMySXpXM3JOU29sQzhOZzktU3g4VzhzUS1JamZER3pSN0w0Q0sxQ244c1Vxd19MX2JqcUlYSEFoNHIzcWN5UEtDcV80OTg?oc=5",
-     "t_id": "Serangan Houthi membunuh 60 tentara Yaman, melukai lebih dari 150 orang: Tiga rudal ditembakkan ke pangkalan militer dekat Saudi ..."
+     "t": "Houthi Missile Attack Kills 60 Yemeni Soldiers, Wounds Over 150",
+     "src": "The Asian Age",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSHFZU0Z3Mk1vTjgtenN3OGd0SVN4Q0x2aFlDN3VvcXVUMHdQLXcwaDBIeENrY2R3cmlaQ0R2ZVk4QzhkNXE4eERMdl9RazRtTjBRRXBZY1g3eXRES1BlTGozN3NTejFhcGZCbkotQy1YQTFVV0hjQTJiUWI5dFdUZXpJRXhiV3d5Y0s0WnhaZkJmTWVXMmRNQy1iQUU0bHR0WVd3MmhXQnFxMmRVV3QzN09pZ9IBuAFBVV95cUxPOHBNdE9hSjQzZkdnS2ttVjZpMDIxT0pFcS16VWNudlBydFlzUl9Qb0hWYmFQcVNFOVI1dFJuZnNVeFh6czlWc0NBc3ZpX2h3aE1COTZTSWwtdTBiZExQaDIwWE5maV9pZXJSQzJ4UFR0Y0ZuU01NbUtxWHRBVUpCTUVVVk56T0VrcnVzMzZvYnRnTVd1M0dwckkyXy16b09IdkRodk1FMEt0MWRfUGFfb0h6MUFKVzZH?oc=5",
+     "t_id": "Serangan Rudal Houthi Tewaskan 60 Tentara Yaman, Lebih dari 150 Luka-luka"
     }
    ],
-   "title_id": "Pertahanan Saudi mencegat rudal Houthi dan lima drone"
-  },
-  {
-   "id": "perang-202612010921-37d2",
-   "cat": "perang",
-   "label": "Perang & serangan militer",
-   "lang": "en",
-   "title": "Russia used four ballistic missiles, 36 cruise missiles, and nearly 100 drones in mass strike, Zelenskyy says",
-   "src": "The New Voice of Ukraine",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNDE1VnBqOU1oT3pOVUVSNXA3QVFCREVvaG1QQ29VeEpJUFpqcm1laG1IUFhaVEUyNlJ4aGV0NEFIaGx1am5oNjZMQnpVSk1NeWN0TllLSHVrcmRnZEY3c2tZVEZDVnVRelk4NFZmQ0tSbW00Y29iSTY3OUk3QXpfUU5aVUlQcEt0bzhUeEpOaEpMRTFnejNmcnhSUXhWZnluRW1FMlpQVW9fbEs5YjE0d0dHU2FvQ1Y0S3ktVU1hTXTSAbwBQVVfeXFMT0FVXzA2N1V5Z2hFV0w1MW5yV0xUa283VG1PZDFWNURLdVkwcVViQWFPRWlxS2pEQ1E4QS0ydGlHSVpLZWp2d2s2RWxHUjNaT2ZyT19UYUJCMjFTSlJZWmJXN3NYNHlNa0VRN1BMbVhZLVNKUENjOFFEaDE2RUNRRjF0cktTWGlCWkVkbVNHUmY4SVBaM1cwbDlXR1dDSEpGRWk4NDU5YVhGckZBOVAzVE80ZGpvNFFseEQ5Rng?oc=5",
-   "sources": 6,
-   "recent6h": 0,
-   "score": 6.0,
-   "level": "besar",
-   "first": "2026-12-01T09:21:27Z",
-   "last": "2026-12-01T13:25:00Z",
-   "assets": "Minyak, emas, dolar AS, saham pertahanan",
-   "more": [
-    {
-     "t": "Ukrainian President warns of Russia's missile attack in broad daylight",
-     "src": "Laodong.vn",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWGgzU2xySFdUVnNaWVpfYnN0bmljaDE1d0FKTEtZTE1QZXk3a1QtX1l6WXZsNm0tcDZ4Z2xTa0pjQ0ZsN1dneFQ5amxoLThYLW11STM1cWpiWHREd1A0YXgxd2FvaDQyb0wxUzdsblJMWHVnVEsxdkV2SlFYLUltRjM5N2hjdjVaWmdPMUtEMFNuT2lZM25hT3MyeWNoem80VDRaeGlvSlAya3dFUzdoYXV1Sl9kdw?oc=5",
-     "t_id": "Presiden Ukraina memperingatkan serangan rudal Rusia di siang hari bolong"
-    },
-    {
-     "t": "Ukraine hit by drones as Zelensky warns of possible ballistic missile attack",
-     "src": "www.essexcountynews.co.uk",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVXJDSkhlaUtDbGw2cE9EcWR3WGZxREcwZnd6RW53d2ZGenFqT21XenJuMWp0LVFaR2tNZ3VDRWl3Y1ZneHNPM0VpcXVGeHdYYy1sTzFNb2wzcl9SNm9tSC1NYnZZdEFFb1RVRU93VHpZemxmMXVvUFMyRWFud0lqTHVrc2VjR2pfLUJrUHoyOVNBOTN2aXVpUThDM1ZMUDdUNlhkNXdVRGNzX1BwRW9DZFZ0dXJnd0t1bEExLXhaUEgwVEE?oc=5",
-     "t_id": "Ukraina dihantam drone saat Zelensky memperingatkan kemungkinan serangan rudal balistik"
-    },
-    {
-     "t": "Russia fires drones at Ukraine as Zelenskyy warns of a possible ballistic missile attack",
-     "src": "ABC News - Breaking News, Latest News and Videos",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOTJESnBiUGNsQjdYOFE5VXJTMGNqZWN5aHJyb3NReTdQZmItTGlycVpKTHNId2prTFYxZUhiVVdYWFlSdFJCSVk1OG5nWVlLemxWUm94SUV6S1VvZi02N1NPWEkzY0ljZko0RkFWbHVXaWJGZ0xQNklmNU9rcFcyZEtaQ1UwaXJ5TXlETl9BN1g0YUVKNUlsV1p0WVY4MVJGc1c1N1NiUExTd29VNDhNandlaTRLQdIBuwFBVV95cUxQNVRMRl92N1dGY2d2SXJJUkswZk9vZXVoaWdsRnFYNVp4d2NGS3hwRGh0eGJvdjVTenhmUm40UEpBcUlmVGNLUTRueTlzdzJqbXRMSk5tUkZfdTN2QXpMdXQ2S3dYYkd6YjlGWWxtOEFfTk9zWk5QbHo5T0ZDcGpJUFpLWXI3QUNYUzl6cjRnNGw2QU9kMEJWQndIWEM4ZmZiTXB4MXZJdHJzWjdzSFZUQ0tCQ3pWcndGeDQw?oc=5",
-     "t_id": "Rusia menembakkan drone ke Ukraina saat Zelensky memperingatkan kemungkinan serangan rudal balistik"
-    },
-    {
-     "t": "Russia fires drones at Ukraine as Zelenskyy warns of a possible ballistic missile attack",
-     "src": "KIRO 7 News Seattle",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdUE3d3lBSFZUYVRNRkU2Y3RydUc5dlZ3YUtVeWItT2RtNjNmXy1lbHUweUVPT0hnRU9NbDFLMzU0VXlmWkh4NnhnZEluSEpReU5IT2FZU1BYZEFNQTg5Y3JDalg2N2h4S20xWlVSUnozalFHZHZ6Vmk0YlUwWTBVQ3RveTdBakVEZTNxSnYwVkNQcGgwV3NFRlBwTdIBmwFBVV95cUxOdUE3d3lBSFZUYVRNRkU2Y3RydUc5dlZ3YUtVeWItT2RtNjNmXy1lbHUweUVPT0hnRU9NbDFLMzU0VXlmWkh4NnhnZEluSEpReU5IT2FZU1BYZEFNQTg5Y3JDalg2N2h4S20xWlVSUnozalFHZHZ6Vmk0YlUwWTBVQ3RveTdBakVEZTNxSnYwVkNQcGgwV3NFRlBwTQ?oc=5",
-     "t_id": "Rusia menembakkan drone ke Ukraina saat Zelensky memperingatkan kemungkinan serangan rudal balistik"
-    }
-   ],
-   "title_id": "Rusia menggunakan empat rudal balistik, 36 rudal jelajah, dan hampir 100 drone dalam serangan massal, kata Zelenskyy"
+   "title_id": "Pemberontak Houthi membunuh 60 tentara Yaman dalam serangan rudal di dekat perbatasan Saudi"
   },
   {
    "id": "politik-202611302042-46a1",
@@ -250,61 +250,25 @@
    "title_id": "Pembicaraan mengenai pemerintahan baru Spanyol akan berlarut-larut setelah pemilu sela"
   },
   {
-   "id": "perang-202612010854-b2ec",
-   "cat": "perang",
-   "label": "Perang & serangan militer",
-   "lang": "en",
-   "title": "Russian cargo ship sunk off Egypt’s coast in suspected drone attack, weeks before Ukraine blitz on warship off Libya: report",
-   "src": "New York Post",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUmRnX09NdXZVZzZrcGxzOWI5NE9ITkhCcEtaaU1BeExqdzlfRG9NRnF4QXdsRk9PbG5CbjZQZVhURWdTYmhLS3NzZHBfUFJYaWJELU81NHItSHZKRzM0cGFFY2o1cFk4bjJhdWR2dzFlckhHUkpEREtFOHQwVVlMZzF6bXJaY21ndDM3WlVnU0tjNWdpOV9PY2REd1RyRzNzR2trOC1RNjFhLUVmZFlsX1JRWTgyTDUxd21UN1RBSC1jUGEtUC1NQzhIX05jVE5xSWRmdHVhYUFNWnpUWEF6UkZHa29KdF9lbExTT1hITmpGSXl1WkE?oc=5",
-   "sources": 3,
-   "recent6h": 0,
-   "score": 3.0,
-   "level": "sedang",
-   "first": "2026-12-01T08:54:25Z",
-   "last": "2026-12-01T14:29:24Z",
-   "assets": "Minyak, emas, dolar AS, saham pertahanan",
-   "more": [
-    {
-     "t": "Poland suspends operations at two airports due to Russian missile attack on Ukraine",
-     "src": "Українська правда",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mRFUydFZ3NFRaVnJhZ2sxS2p0V1g4NWFQbXNDaU1RLU1zcGFBNjl5ZkZiWF9rNHkzR19UajY3RUZvdlRobnFXXzhTZkZOVEpoQW1PYkhqY21Ec3BjVUh1UmtqTmLSAXBBVV95cUxPSm44WS1LRVk5cDBFbUtZSXFZUW1GaURrelZOU0lURTV1Q2VQWm5NZmhHS25iemlkS2NWa01seGc3Q1lNU3gzUUxjcU1mYWxBNFN2dTBLT0l5YjIyVk5vcG9XN1hXcGxlMjh1TTZVdGFY?oc=5",
-     "t_id": "Polandia menghentikan operasi di dua bandara karena serangan rudal Rusia ke Ukraina"
-    },
-    {
-     "t": "Missile War Monitor: Sanctioned Russian cargo ship presumed sunk off Egypt after suspected drone attack",
-     "src": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOGMzUnpFMHVwa2d2TTN5RnZ5cnpZNVoyODNDVjZ0Y0xGYllnWHhhNTF5UzVNRzdGNGZrSll1Rmk5RDFJMkVOXzJoRUw4MklpQWw1OUhVUXZ4OEZ3UlJ1cjRDc2VIU19MbFQwYTFraHNEU0hmdWtZbzNVbzllRm1YcHpvWHY2TVBvSm9rdE5JdjE5ZGNneTJFd283Nl9tWFlheDRNbnlMMGVpWU5yWXVkM1IxMDhQU2JDSUVsVFF0N25NLVU1SFVlbnhuSy1Nd0NqWDBuYUxOLTlYb3h0dURQa1BlRWhoV1ZObGY2bExReUM?oc=5",
-     "t_id": "Pemantau Perang Rudal: Kapal kargo Rusia yang diberi sanksi diduga tenggelam di lepas pantai Mesir setelah dugaan serangan pesawat tak berawak"
-    }
-   ],
-   "title_id": "Kapal kargo Rusia tenggelam di lepas pantai Mesir karena dugaan serangan pesawat tak berawak, beberapa minggu sebelum Ukraina menyerang kapal perang di lepas pantai Libya: lapor"
-  },
-  {
-   "id": "indonesia-202612010901-477f",
+   "id": "indonesia-202612020432-cff3",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
    "lang": "id",
-   "title": "Dua Jukir Jadi Tersangka Demo Ricuh di Yogyakarta",
-   "src": "Tirto.id",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81czF4Mll1S08tLXBINERsZTZLTUdzR0RIbi1EalFvT0luQ0R2UXhRcVQ2ZW1tamR0VzZRQ0h1M0JWRnJyZlduNmEzSExNd1BSTk1HZnFaOGNJNzBpWGlCSFpoRU5xVEdvNExiakZvV1ZjTEM2VjFicnZiYw?oc=5",
-   "sources": 3,
-   "recent6h": 0,
+   "title": "Kerusuhan Papua, Jayapura hingga Sorong Membara",
+   "src": "rayatimes.id",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeGlWNE85U1JkM0s2cjJxMWZSWXhTOHFQQV9pcjZxUG1wUExldTlJX2ZyUjFYanQ3MmY0VkloY2Z6eWR6ckoyc2xMakxYYUxFbWRLYWlxU2M1cmpnUG1CNFlpYzl1YWduVGM1YWN5cWQ4RmJ6RTNudmVnb1VCdFJ6MkJmNA?oc=5",
+   "sources": 2,
+   "recent6h": 2,
    "score": 3.0,
-   "level": "sedang",
-   "first": "2026-12-01T09:01:17Z",
-   "last": "2026-12-01T14:20:00Z",
+   "level": "kecil",
+   "first": "2026-12-02T04:32:26Z",
+   "last": "2026-12-02T04:33:59Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
     {
-     "t": "Polda DIY Tetapkan Dua Juru Parkir sebagai Tersangka Demo Ricuh",
-     "src": "MediaKompeten",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwdEZxYVVveWFYZzcxQUl3S25pdzU5eEltVTdveDlvdkpPTnhLSGlPQnk3SEw5ZHRLRGNPU29ZUlhxT1NKLUZUM0ZtaUpoNEFEOVd0MnlVTmZ3Z0FZTEhNb0h3cHZlUlh4T0p1VTNkZHVHeWpvdmxR?oc=5"
-    },
-    {
-     "t": "Polda DIY Pertimbangkan Mahasiswa Tersangka Demo Jadi Tahanan Kota",
-     "src": "Espos Indonesia",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTTVIY2FpQkRpZDR6VE1faG1SRTBnZUVVTG5zTFBLNDNORnV3R0xFTUR1RjJxQTZId3hQUXV5S1NhOVhtanp3ZU1IOEhFR3FqZXkyR0dNYnRhamV0NWxoX2lUMEhjeVY0S2FMTGFjOWVVQUg2UGJSbmJwOVFNdmF6a1lzZWR4M0ZOMkhjOHNUOWo3NDZUVTZQVzVqem1HZmxockhJTFpPUdIBpwFBVV95cUxNTTVIY2FpQkRpZDR6VE1faG1SRTBnZUVVTG5zTFBLNDNORnV3R0xFTUR1RjJxQTZId3hQUXV5S1NhOVhtanp3ZU1IOEhFR3FqZXkyR0dNYnRhamV0NWxoX2lUMEhjeVY0S2FMTGFjOWVVQUg2UGJSbmJwOVFNdmF6a1lzZWR4M0ZOMkhjOHNUOWo3NDZUVTZQVzVqem1HZmxockhJTFpPUQ?oc=5"
+     "t": "Kerusuhan di Papua Tewaskan Enam Warga",
+     "src": "Kompas.id",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN3hQTUhzVmltcGdmYWxxUTdmQnU5Zkk5ZVJqYXBURFlXUWRkaFJXT2lWMS1BcEZkQWFJaE9SV2xBUHZtWnlKWkc3VEVNbVVnNW1CN0dFaFJ5dWZxVUtjX1lrT3FvZDNjdnBUaHl3MHVoMjh3Zm1RUVRHX1Z0Q3BSWlpwTWdUbkplQW04OGxTTVNzOXE5NGhidTRFX2k3dkxmc2pQXw?oc=5"
     }
    ]
   },
@@ -332,6 +296,29 @@
     }
    ],
    "title_id": "Pencuri tembaga menyerang jalur Telus di barat daya Edmonton yang menyebabkan pemadaman listrik bagi pelanggan"
+  },
+  {
+   "id": "indonesia-202612010901-477f",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Polda DIY Tetapkan Dua Juru Parkir sebagai Tersangka Demo Ricuh",
+   "src": "MediaKompeten",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwdEZxYVVveWFYZzcxQUl3S25pdzU5eEltVTdveDlvdkpPTnhLSGlPQnk3SEw5ZHRLRGNPU29ZUlhxT1NKLUZUM0ZtaUpoNEFEOVd0MnlVTmZ3Z0FZTEhNb0h3cHZlUlh4T0p1VTNkZHVHeWpvdmxR?oc=5",
+   "sources": 2,
+   "recent6h": 0,
+   "score": 2.0,
+   "level": "kecil",
+   "first": "2026-12-01T09:01:17Z",
+   "last": "2026-12-01T11:45:01Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Polda DIY Pertimbangkan Mahasiswa Tersangka Demo Jadi Tahanan Kota",
+     "src": "Espos Indonesia",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTTVIY2FpQkRpZDR6VE1faG1SRTBnZUVVTG5zTFBLNDNORnV3R0xFTUR1RjJxQTZId3hQUXV5S1NhOVhtanp3ZU1IOEhFR3FqZXkyR0dNYnRhamV0NWxoX2lUMEhjeVY0S2FMTGFjOWVVQUg2UGJSbmJwOVFNdmF6a1lzZWR4M0ZOMkhjOHNUOWo3NDZUVTZQVzVqem1HZmxockhJTFpPUdIBpwFBVV95cUxNTTVIY2FpQkRpZDR6VE1faG1SRTBnZUVVTG5zTFBLNDNORnV3R0xFTUR1RjJxQTZId3hQUXV5S1NhOVhtanp3ZU1IOEhFR3FqZXkyR0dNYnRhamV0NWxoX2lUMEhjeVY0S2FMTGFjOWVVQUg2UGJSbmJwOVFNdmF6a1lzZWR4M0ZOMkhjOHNUOWo3NDZUVTZQVzVqem1HZmxockhJTFpPUQ?oc=5"
+    }
+   ]
   }
  ],
  "errors": []
