@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T01:51:10Z",
+ "updatedAt": "2026-12-02T02:05:47Z",
  "source": "Yahoo Finance (data dapat tertunda hingga 15 menit)",
  "quotes": {
   "spx": {
@@ -1047,10 +1047,10 @@
    "ok": true
   },
   "gold": {
-   "price": 3608.9,
+   "price": 3605.0,
    "prev": 3627.7,
-   "chg": -0.52,
-   "time": "2026-12-02T01:41:09Z",
+   "chg": -0.63,
+   "time": "2026-12-02T01:55:39Z",
    "series": [
     [
      "2026-06-01",
@@ -1566,7 +1566,7 @@
     ],
     [
      "2026-12-02",
-     3608.8999
+     3605.0
     ]
    ],
    "currency": "USD",
@@ -1575,10 +1575,10 @@
    "ok": true
   },
   "brent": {
-   "price": 92.36,
+   "price": 92.3,
    "prev": 95.66,
-   "chg": -3.45,
-   "time": "2026-12-02T01:38:07Z",
+   "chg": -3.51,
+   "time": "2026-12-02T01:55:06Z",
    "series": [
     [
      "2026-06-01",
@@ -2090,7 +2090,7 @@
     ],
     [
      "2026-12-02",
-     92.36
+     92.3
     ]
    ],
    "currency": "USD",
@@ -2102,7 +2102,7 @@
    "price": 18300.0,
    "prev": 18249.0,
    "chg": 0.28,
-   "time": "2026-12-02T01:35:03Z",
+   "time": "2026-12-02T01:58:55Z",
    "series": [
     [
      "2026-06-01",
@@ -3115,10 +3115,10 @@
    "ok": true
   },
   "btc": {
-   "price": 59666.86,
+   "price": 59650.0,
    "prev": 59535.6602,
-   "chg": 0.22,
-   "time": "2026-12-02T01:51:06Z",
+   "chg": 0.19,
+   "time": "2026-12-02T02:05:43Z",
    "series": [
     [
      "2026-07-25",
@@ -3638,7 +3638,7 @@
     ],
     [
      "2026-12-02",
-     59666.8594
+     59650.0
     ]
    ],
    "currency": "USD",
@@ -8864,16 +8864,16 @@
  "errors": [],
  "local": {
   "antam": {
-   "price": 2497000,
-   "prev": 2519000,
-   "chg": -0.87,
-   "date": "1 Desember 2026",
-   "prevDate": "30 November 2026",
+   "price": 2495000,
+   "prev": 2497000,
+   "chg": -0.08,
+   "date": "2 Desember 2026",
+   "prevDate": "1 Desember 2026",
    "ok": true,
    "name": "Emas Antam 1 gram (harga beli)",
    "src": "emasantam.id",
    "url": "https://emasantam.id/harga-emas-antam-harian/",
-   "fetchedAt": "2026-12-02T01:51:12Z"
+   "fetchedAt": "2026-12-02T02:05:49Z"
   }
  }
 }
