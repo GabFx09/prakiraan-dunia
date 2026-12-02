@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T17:28:10Z",
+ "updatedAt": "2026-12-02T17:42:48Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -10,9 +10,9 @@
    "title": "Russia unleashes deadly drone attack on central Kyiv",
    "src": "France 24",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcjljM3dMYW9aOTVVTVhvRTQ2QjRzc1FoTHNUaUMtWFJVcEJvMEVQeEIteXBYZzJnbEtHQVpZODNkYlFOV29LLWN5STBQMUM3U0tnbzB4RmdOSFpKX0gtdXBDZjFETnd0alU4YXR1c05qR1lpcmx0eVJYeUtycXNYYTg3R25zcUc0WThKVTVlUUlpbFZDem80bG80NzI?oc=5",
-   "sources": 28,
-   "recent6h": 7,
-   "score": 31.5,
+   "sources": 27,
+   "recent6h": 6,
+   "score": 30.0,
    "level": "besar",
    "first": "2026-12-01T16:57:09Z",
    "last": "2026-12-02T16:30:06Z",
@@ -53,9 +53,9 @@
    "title": "Papua: Demo dan kericuhan terjadi di beberapa kota, 'buntut kekerasan terhadap mahasiswa di Kendari'",
    "src": "BBC",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1uUFhWRlZWemRwT2xTVEVtWEpwMU5ndXV6QkRhM3NUUzQyRWx4NDZnOTVnb1VmQlpzUmVsdFJNeEFUQURlYXltR0xQZ09mZ0l0OVFOX2JHTzRoU3NvcmEySkZn0gFnQVVfeXFMTW9ZWW1LV2I5NnJEbVcyRkxXMnpUUTMwd1doMl9tUzN0NUZINGtFMW53dWVwOEgzNkIyNmhBRHI1RGdNSHg5QnpzNFgyVU95REpJUE8zLTFjMW9tX3RJQ0VmZzRlaXVLNA?oc=5",
-   "sources": 15,
+   "sources": 14,
    "recent6h": 1,
-   "score": 15.5,
+   "score": 14.5,
    "level": "besar",
    "first": "2026-12-01T13:10:25Z",
    "last": "2026-12-02T12:44:39Z",
@@ -214,6 +214,37 @@
    "title_id": "Ketua FAA Bedford mengkritik Kongres atas terhentinya RUU ADS-B, merinci penyebab penghentian 13 November"
   },
   {
+   "id": "transportasi-202612011907-273a",
+   "cat": "transportasi",
+   "label": "Gangguan penerbangan & transportasi",
+   "lang": "en",
+   "title": "FAA leader explains how faulty technology in Arkansas disrupted air traffic across the US",
+   "src": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOanA4X3Y4bU5jck1ZbkhxREVMV0ZxdjFDVXQzWUZmY1ZhWVp1SlMtNFRYYThJeF9Bb3BxOGZJcTZteTdLN0s4U1hLdFZ1bkNzQkJPTHVXU3VhSkpObDBjX0o5NUpNRllsSHNzU194bWlYcVZlNTVETmREQmNrUFhFdnIxeVBURWJ1emd2TkZIOXE1QkE?oc=5",
+   "sources": 2,
+   "recent6h": 1,
+   "score": 2.5,
+   "level": "kecil",
+   "first": "2026-12-01T19:07:35Z",
+   "last": "2026-12-02T17:26:16Z",
+   "assets": "Saham maskapai & pariwisata, minyak",
+   "more": [
+    {
+     "t": "Transportation Secretary Duffy blames contractor for FAA outage that grounded thousands of flights, acknowledges oversight failures",
+     "src": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPOGk4SU9fSFhZQjFpZG5GMEZ5NG5XT1l4WlFPLXhHc05jd1lISHhYYkt3cUtjQjdqWmJyVU9reENJQV9VODlKdkpMd3pkTFNqQ3hNN01HeHo1UFRfNHZfN0V5bWJsX29Wb2ozUUNBaGtzcU14XzQ2THNGQlJMNzgtTkJiclBTQThlSkZHX3BHaHEzWWE1Z0hhdjU2Qi1KWkVHTkVrcGI0WGVyMjh1Ul9paEJBY1JadFN4NEJzLXFpV0d3UkpqRjZ0a2ZkNHdNb0xZUUhycEQ1c1VZWjZMV3JBeVVGQXdkOGFTM0NiVWhTMVB2cVQ2NVFuM2RCTi0yR3B5R0h6ZW5oSjB2Q0NSb1JoQg?oc=5",
+     "t_id": "Menteri Transportasi Duffy menyalahkan kontraktor atas pemadaman FAA yang menghentikan ribuan penerbangan, dan mengakui kegagalan pengawasan"
+    },
+    {
+     "t": "Cause of air traffic control systems failure that grounded flights nationwide detailed by FAA and contractor",
+     "src": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc2U1aWE0R1pZcndwZXNFUUt2WFNNdTVrRTZLMnVPQkNnd2xKenBHU3V4TUd6MkNuUExkWVg0ZmNKRWtXQ194Rk9nUloxWlhja0JRVE5Hb0luVXJOOFBra0daREczaVFTaVVpVzB0bzlaXzZIQWZhZi0tNVdEWEx5cE5HRjN6Q1IyQmxObVdPRGUyUQ?oc=5",
+     "t_id": "Penyebab kegagalan sistem kontrol lalu lintas udara yang menghentikan penerbangan secara nasional dirinci oleh FAA dan kontraktor"
+    }
+   ],
+   "title_id": "Pemimpin FAA menjelaskan bagaimana kesalahan teknologi di Arkansas mengganggu lalu lintas udara di seluruh AS"
+  },
+  {
    "id": "kesehatan-202612020225-56b2",
    "cat": "kesehatan",
    "label": "Wabah & darurat kesehatan",
@@ -299,7 +330,7 @@
    "score": 2.0,
    "level": "kecil",
    "first": "2026-12-01T23:12:34Z",
-   "last": "2026-12-02T08:52:26Z",
+   "last": "2026-12-02T07:53:39Z",
    "assets": "Saham teknologi & perusahaan terdampak",
    "more": [
     {
@@ -360,31 +391,6 @@
     }
    ],
    "title_id": "Koalisi pimpinan Saudi mengatakan pihaknya menghancurkan dua peluncur rudal balistik di Yaman"
-  },
-  {
-   "id": "transportasi-202612011907-273a",
-   "cat": "transportasi",
-   "label": "Gangguan penerbangan & transportasi",
-   "lang": "en",
-   "title": "FAA leader explains how faulty technology in Arkansas disrupted air traffic across the US",
-   "src": "AP News",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOanA4X3Y4bU5jck1ZbkhxREVMV0ZxdjFDVXQzWUZmY1ZhWVp1SlMtNFRYYThJeF9Bb3BxOGZJcTZteTdLN0s4U1hLdFZ1bkNzQkJPTHVXU3VhSkpObDBjX0o5NUpNRllsSHNzU194bWlYcVZlNTVETmREQmNrUFhFdnIxeVBURWJ1emd2TkZIOXE1QkE?oc=5",
-   "sources": 2,
-   "recent6h": 0,
-   "score": 2.0,
-   "level": "kecil",
-   "first": "2026-12-01T19:07:35Z",
-   "last": "2026-12-01T23:03:00Z",
-   "assets": "Saham maskapai & pariwisata, minyak",
-   "more": [
-    {
-     "t": "Cause of air traffic control systems failure that grounded flights nationwide detailed by FAA and contractor",
-     "src": "Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc2U1aWE0R1pZcndwZXNFUUt2WFNNdTVrRTZLMnVPQkNnd2xKenBHU3V4TUd6MkNuUExkWVg0ZmNKRWtXQ194Rk9nUloxWlhja0JRVE5Hb0luVXJOOFBra0daREczaVFTaVVpVzB0bzlaXzZIQWZhZi0tNVdEWEx5cE5HRjN6Q1IyQmxObVdPRGUyUQ?oc=5",
-     "t_id": "Penyebab kegagalan sistem kontrol lalu lintas udara yang menghentikan penerbangan secara nasional dirinci oleh FAA dan kontraktor"
-    }
-   ],
-   "title_id": "Pemimpin FAA menjelaskan bagaimana kesalahan teknologi di Arkansas mengganggu lalu lintas udara di seluruh AS"
   }
  ],
  "errors": []
