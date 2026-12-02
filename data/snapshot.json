@@ -1778,6 +1778,17 @@
       "ihsg": 5476.179,
       "usdidr": 18300.0,
       "ust10": 5.054
+    },
+    {
+      "t": "2026-12-02T01:00:00Z",
+      "risk": 70,
+      "btc": 59638.0,
+      "gold": 3615.0,
+      "brent": 91.82,
+      "spx": 7404.2,
+      "ihsg": 5476.179,
+      "usdidr": 18300.0,
+      "ust10": 5.054
     }
   ],
   "horizons": [
@@ -2342,24 +2353,24 @@
     },
     {
       "c": "pos",
-      "d": "-3,78% hari ini",
+      "d": "-4,01% hari ini",
       "h": "brent",
       "k": "Minyak Brent",
-      "v": "$92,04"
+      "v": "$91,82"
     },
     {
       "c": "neu",
-      "d": "-0,96% hari ini",
+      "d": "-1,39% hari ini",
       "h": "gold",
       "k": "Emas / oz",
-      "v": "$3.631"
+      "v": "$3.615"
     },
     {
       "c": "neu",
-      "d": "+1,28% hari ini",
+      "d": "+0,17% hari ini",
       "h": "btc",
       "k": "Bitcoin",
-      "v": "$60.299"
+      "v": "$59.638"
     },
     {
       "c": "neu",
@@ -2393,7 +2404,7 @@
   "regimeTitle": "Minyak turun, tetapi bunga AS dan rupiah masih menekan",
   "risk": 70,
   "riskNote": "Risiko tinggi: imbal hasil AS 10 tahun di atas 5%, Fed hampir pasti menaikkan bunga 9 Desember, Hormuz belum tenang.",
-  "updatedAt": "2026-12-01T22:00:00Z",
+  "updatedAt": "2026-12-02T01:00:00Z",
   "cycles": [
     {
       "id": "ekonomi",
@@ -2694,12 +2705,12 @@
     {
       "k": "Valuasi saham",
       "v": 74,
-      "note": "Saham AI rebound dua hari"
+      "note": "Saham AI rebound tiga sesi"
     },
     {
       "k": "Likuiditas & dolar",
       "v": 72,
-      "note": "Dolar kuat, ETF Bitcoin keluar dana"
+      "note": "Dolar kuat, UST10 di atas 5%"
     },
     {
       "k": "Indonesia",
@@ -2711,21 +2722,14 @@
   "brief": {
     "date": "2026-12-02",
     "points": [
-      "Wall Street naik tiga sesi beruntun (S&P 500 ~7.404) berkat saham AI/Nvidia; IHSG kemarin ditutup naik 1,52% ke 5.476.",
-      "Rupiah sekitar Rp18.300 per dolar AS; BI menyatakan tetap intervensi, sementara inflasi November turun ke 3,01%.",
-      "Iran menyebut ranjau mengenai tiga tanker di Selat Hormuz; Brent turun ke sekitar $92 tetapi tetap rawan bergejolak.",
-      "Imbal hasil obligasi AS 10 tahun ~5,05% dan peluang kenaikan bunga Fed 9 Desember mendekati 100%, menekan emas (~$3.631) dan rupiah.",
+      "Wall Street naik tiga sesi beruntun (S&P 500 ~7.404) berkat rebound saham AI/Nvidia; IHSG naik empat hari ke 5.476.",
+      "Rupiah sekitar Rp18.300 per dolar AS; BI menegaskan akan terus intervensi, inflasi November turun ke 3,01%.",
+      "Brent turun ke sekitar $92 setelah klaim Iran soal ranjau mengenai tiga tanker di Selat Hormuz; risiko pasokan tetap tinggi.",
+      "Imbal hasil obligasi AS 10 tahun ~5,05% dan peluang kenaikan bunga Fed 9 Desember hampir 100%, menekan emas (~$3.615).",
       "Pantau: tenaga kerja AS 4/12, rapat Fed 8–9 Des, CPI AS 10/12, RDG BI 15–16 Des."
     ]
   },
   "calendar": [
-    {
-      "d": "2026-12-01",
-      "t": "Data inflasi Indonesia (BPS, November)",
-      "c": "ID",
-      "imp": "sedang",
-      "url": "https://www.bps.go.id/"
-    },
     {
       "d": "2026-12-04",
       "time": "20:30",
@@ -2786,6 +2790,14 @@
       "t": "Risalat rapat FOMC Desember dirilis",
       "c": "AS",
       "imp": "sedang",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "d": "2027-01-28",
+      "time": "02:00",
+      "t": "Keputusan suku bunga Fed (FOMC 26–27 Januari, jadwal tentatif)",
+      "c": "AS",
+      "imp": "tinggi",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
     }
   ],
