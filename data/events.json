@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T00:38:07Z",
+ "updatedAt": "2026-12-02T00:52:42Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -192,6 +192,12 @@
      "t_id": "Pedro Sánchez Mengundurkan Diri sebagai Pemimpin Partai Sosialis Spanyol Setelah Kalah dalam Pemilu"
     },
     {
+     "t": "Spanish premier resigns as leader of Socialist Party",
+     "src": "The Arkansas Democrat-Gazette",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRi1hM2RWRnZoOERJVmFZemtRMldwNDc0djZGakpFY0hOZ0tXSEk5ZHdsRDU1TzBiOUQ0bjRsWmV3WU83WW1yd1I0U0hVcVpKeWdmbm4zRE5UQUVBQnJzcEpnOVppT0JMNU9NSDREWm5fS2J0MUhCUUphUW96WEFPSEZoZGdIMXFCSldXMHprd0ZIN1AxZE9hcEFjTQ?oc=5",
+     "t_id": "Perdana Menteri Spanyol mengundurkan diri sebagai pemimpin Partai Sosialis"
+    },
+    {
      "t": "Spain’s Sanchez Resigns As Socialist Party Leader Following Election Defeat",
      "src": "LEADERSHIP Newspapers",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdC1YbEwzTVB1QmxpNmhiakIweGlyLVdXcTN5XzZsOEdsdFMwUkJfRlJEd2lOY2c3b1ZmdjItcm5jT3A2YnQ3d2dGNmFWcWxndW1TYmhCX2VKMWRkYUlDQWREZFN0ZzZQYXZnVnVGWEVHTEw3UVNSZVNNQy1yc1BHbVlybGFuQ2hvY0NKSElmRUZXWTZKcTc4LVRIblFSZw?oc=5",
@@ -202,12 +208,6 @@
      "src": "theopenpress.in",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNN016cll1Q3gxZFItRE5Bc1JsZDZTbFduRDYxdGJRYmFaekZrSFJpaUp4M1lVREVEeUZCTFdpTDlDSTBSNEZHcGNsM2ZlODBmcUZ4T2ZLXzNuZm9zcmZZelVNMlFnRHFaSG9tOW8wSUhtZEFBUk9OY0ROdVE3WU1NSDRVYl9hZ0FWWFV2ZjRJOA?oc=5",
      "t_id": "Pemilu Spanyol: Sanchez Mengundurkan Diri sebagai Pemimpin Sosialis Setelah Konservatif Memenangkan Snap Vote"
-    },
-    {
-     "t": "Emmanuel Mwamba. . Spanish Prime Minister Pedro Sánchez and his ruling Socialist Party (PSOE) were defeated in a snap general election on Sunday, November 29, 2026, leading to a historic rightward shift in Spanish politics. \n\nFollowing the clear defeat, Sánchez announced his resignation as leader of the Socialist Party and stated he will not take up his seat in parliament.\n\nThe election results pave the way for a right-wing coalition government, putting Spain on track to have its most conservative leadership since the end of Francisco Franco's dictatorship in 1975",
-     "src": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeEZvQW0yeUI5S0ZkeDdHM3pUZDU3YS1yMkhMRS1pby1iOEE3NkRZNFVSOXNTZUJfYVV2MmJHcGRkUTVOWjVuN2VQV3V1RmY3Mjhmd2ZVSlpleTlfemVWazJYYV82Vm9VOS1uTmU3bElaU08tRVZKSUtLWVVBeFJVUkFvd3Y3RXk2NFYwR01memR0YmxBLTJZa2pUdlZhWjhleEl6VEM5WkdrdDRDbHVsSUJHRDY0WkcyUFhOT2p2U3BmbVBGYV9qS1JucGVva2JBOXNRa1dKQnpkV3NmNXNJVTFYVm5LdXBmVnc?oc=5",
-     "t_id": "Emmanuel Mwamba. . Perdana Menteri Spanyol Pedro Sánchez dan Partai Sosialis (PSOE) yang berkuasa dikalahkan dalam pemilihan umum cepat pada hari Minggu, 29 November 2026, yang menyebabkan pergeseran bersejarah ke arah kanan dalam politik Spanyol. Menyusul kekalahan telak tersebut, Sánchez mengumumkan pengunduran dirinya sebagai pemimpin Partai Sosialis dan menyatakan dia tidak akan menduduki kursinya di parlemen. Hasil pemilu membuka jalan bagi pemerintahan koalisi sayap kanan, menempatkan Spanyol pada jalur untuk memiliki kepemimpinan paling konservatif sejak berakhirnya kediktatoran Francisco Franco pada tahun 1975."
     }
    ],
    "title_id": "Pembicaraan mengenai pemerintahan baru Spanyol akan berlarut-larut setelah pemilu sela"
@@ -254,43 +254,6 @@
     }
    ],
    "title_id": "Rusia menggunakan empat rudal balistik, 36 rudal jelajah, dan hampir 100 drone dalam serangan massal, kata Zelenskyy"
-  },
-  {
-   "id": "kesehatan-202612010251-ecce",
-   "cat": "kesehatan",
-   "label": "Wabah & darurat kesehatan",
-   "lang": "en",
-   "title": "Ebola: A New Model of the Outbreak to Better Control the Spread of the Virus",
-   "src": "Salle de presse de l'Inserm",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcUlmNXBEbkRJTVNzZDhnNGo4dzJpWW1SU09SZ2lXTWNBQ1ZCRGxEZmtsRUZFUV9iMmNlZTZWMDlPTFY1TUpwNUU1X1FHSE9FWlhxSENtV2ZndDVaaENTZmdDUnYyd3E3TWczam56X2IzOXdBNnBfeFd4elhvaUFVbFgyT0FrRUpwS2dtUHdxOE5MSks4VXYyekFhSy1fYndWV3ZLRjk1UjdGd1J3UEp0R0N6YkpGYXFTMTdTX2drOWF5VTl0MGxjd29R?oc=5",
-   "sources": 4,
-   "recent6h": 1,
-   "score": 4.5,
-   "level": "sedang",
-   "first": "2026-12-01T02:51:50Z",
-   "last": "2026-12-01T19:32:39Z",
-   "assets": "Saham farmasi, maskapai, pasar luas",
-   "more": [
-    {
-     "t": "First vaccine targeting rare Ebola virus begins human testing in Congo after outbreak kills over 6,000",
-     "src": "The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOWElxaGZoZ3FsOGYtUExOZ1VzT0JkWkJKckFGUzY1YmFaY3A4U01xUXF3bUhoLUpDOEtDM3NlekxZdHlWT1pLQ25weVRBLUlJQ0dOUUtma2pUMWRkS3FraVZydV8zUnI4RS1sUkkyRzAzMm9pdjZ2c1p3THRuaGlrMHJkNHFscF8xYnlPd2t1RmthWEZJclRaa1VpQ0JUSmVmYjJ1aUFSSGdQR0xZbzlhZmVNVV9pMVRuR0gtMktWUUdEamlLb3RmdzJBb3N6Qy1CdzFwc25RenBKU3ZZTzZ4V3pzdVJmOWlncmNDcm03S1AydmpGaDNGaU1jMUdhWEFj0gGGAkFVX3lxTFBId2RQblJpZTZRU1JxSWZ6cXRTc21PUkJfbmhyM2V6cVZMMlR3dGJqdDNMU3ZHVURSMnpqRUJHRFlWWU1wc1VOUW9YSGpEWVhnb2tDRS1UM0dONklYWUFsb0tNN2RiZ1Z3aUJJcGNBbXkxZHI5VFc4QXdhY1REbGU2VFZlX1d4OTdWUVEzb3NhSGhwdktBUFlpRm9IMWVXbnpYV1R4WldYd3I0eDRlN2pIRS16MUx0aUtBRkdqSWNna210WlJIRV9nUmhnQ2wyTmZmWVBSSXR6OWJXclVqR2pOTjRsRmNHaDVHaG1qMWcxc0dsTjFwMDN2blhZQjBOZVYtYlE1Y2c?oc=5",
-     "t_id": "Vaksin pertama yang menargetkan virus Ebola langka mulai diuji pada manusia di Kongo setelah wabah tersebut menewaskan lebih dari 6.000 orang"
-    },
-    {
-     "t": "12,000 Ebola Cases and 5,900 Deaths: WHO Intensifies Fight Against DRC Epidemic",
-     "src": "Devdiscourse",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSHZQV0h0ajUyRnJ3bXRTTWI5dlVKdzRWVjRaUDZiOUNTUzJUTFdPazJjQ1BLdkJKcEZjMkFGT0dWbjM4N1VGSlVpNTBOM2VETkZLSkZBMENfbVJKNnlBUEJhQjlxaGlvSW40cHE2di1YUExUZmNOMS1jUF9qZ0JmZ1RtTV8yVmZjUVFJcVNCaTRnTkxSMjdGYmtTaEgzeHBoa3BaVHpoZWVvOTBvRHlPVTlMdWdXVEs5OEtPTXBvQ0FiVmpiSlMxcWs3THFpaDZhQjM2OE1R0gHWAUFVX3lxTE5IdlBXSHRqNTJGcndtdFNNYjl2VUp3NFZWNFpQNmI5Q1NTMlRMV09rMmNDUEt2QkpwRmMyQUZPR1ZuMzg3VUZKVWk1ME4zZURORktKRkEwQ19tUko2eUFQQmFCOXFoaW9JbjRwcTZ2LVhQTFRmY04xLWNQX2pnQmZnVG1NXzJWZmNRUUlxU0JpNGdOTFIyN0Zia1NoSDN4cGhrcFpUemhlZW85MG9EeU9VOUx1Z1dUSzk4S09NcG9DQWJWamJKUzFxazdMcWloNmFCMzY4TVE?oc=5",
-     "t_id": "12.000 Kasus Ebola dan 5.900 Kematian: WHO Mengintensifkan Perjuangan Melawan Epidemi DRC"
-    },
-    {
-     "t": "The number of deaths from the Ebola outbreak in the DRC has exceeded 6,000",
-     "src": "open.kg",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbzZucVlpSlJHd01rcU1RX3FEdThIREg0UFdoQlRWYnQ5aHpnR09LRUJjU2ZJN1hPWGhaRTJYZEFrbTRmX0djbm9BTEh4SFg4SmtKRUxPUjNmRk1zTTN2MExTTW1vbktoN01HWGJnb3NySVF0VmhIZ3VlN0NGZUFmeklpZE1ETzhZYmZyZjhyUWl4d0EwQVRWMXFlTkEtREY0NTg5a3lLSkFySXBQSjAwQ2pYNVM1UHFqbEdwZDhmN1Zndw?oc=5",
-     "t_id": "Jumlah kematian akibat wabah Ebola di Kongo telah melampaui 6.000 orang"
-    }
-   ],
-   "title_id": "Ebola: Model Wabah Baru untuk Mengendalikan Penyebaran Virus dengan Lebih Baik"
   },
   {
    "id": "transportasi-202612011027-8301",
@@ -359,6 +322,31 @@
     }
    ],
    "title_id": "Kapal kargo Rusia tenggelam di lepas pantai Mesir karena dugaan serangan pesawat tak berawak, beberapa minggu sebelum Ukraina menyerang kapal perang di lepas pantai Libya: lapor"
+  },
+  {
+   "id": "siber-202612010919-4fe3",
+   "cat": "siber",
+   "label": "Serangan siber & gangguan sistem",
+   "lang": "en",
+   "title": "Copper thieves hit Telus line in southwest Edmonton causing outages for customers",
+   "src": "CTV News",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdDh0bnFRenRuUFRmbkMyTUh1ZmFSRl9LdXNNdkZRUTBKWms1LTZVanhyTlZxbGUwYUt2QXJydGNId0QzRENFbkw4dEpsaDFSMERvR20xdklPNWQ1bTJGSUpVdG02N1V4T1phaUtGMW5UWTlOWVpQbXRjOUhtUl9jU2hpTG93UzdLMzd2cEFVS2JGc2FrcmduWldQN0RBby1WeHVKMnEyT21IY3EtUU5BeHRmNUtKU18ySXdsemZicw?oc=5",
+   "sources": 2,
+   "recent6h": 1,
+   "score": 2.5,
+   "level": "kecil",
+   "first": "2026-12-01T09:19:35Z",
+   "last": "2026-12-01T20:17:49Z",
+   "assets": "Saham teknologi & perusahaan terdampak",
+   "more": [
+    {
+     "t": "Six Days of Outages Hit U.S. Systems",
+     "src": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTmJDMVZQZDhrQmE2OGpiSHV2R3hkMEFzenZURHh4VXJaUDFGNlY2d0hydW9lbEY1MjliUnVRWHhYN29ENnJNSlN2OWdQX1pkOXlweC03LUZFZGVTWTFTdlRZSTF0VWd1eHJQTUZqdndHRUprVVdhR2YtMjN5UWJvWVAyMnoyTFpzWE0wclYtT0lmVFRzakVFV3B3?oc=5",
+     "t_id": "Pemadaman Enam Hari Menghantam Sistem AS"
+    }
+   ],
+   "title_id": "Pencuri tembaga menyerang jalur Telus di barat daya Edmonton yang menyebabkan pemadaman listrik bagi pelanggan"
   },
   {
    "id": "indonesia-202612010509-ab01",
