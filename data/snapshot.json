@@ -1822,6 +1822,17 @@
       "ihsg": 5434.582,
       "usdidr": 18395.0,
       "ust10": 5.054
+    },
+    {
+      "t": "2026-12-02T15:58:00Z",
+      "risk": 71,
+      "btc": 59320.38,
+      "gold": 3668.6,
+      "brent": 93.21,
+      "spx": 7393.2,
+      "ihsg": 5434.582,
+      "usdidr": 18300.0,
+      "ust10": 5.064
     }
   ],
   "horizons": [
@@ -2268,6 +2279,46 @@
   },
   "news": [
     {
+      "t": "Reli saham teknologi tersendat setelah anggota parlemen AS mengkritik CEO Nvidia",
+      "src": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYkVSR004MDlTSlE2Uzc3YVdnTnY4VzZJV2N6aERUWF95Vk14Y0E4V3ZLTUZKS3JTdWdXVUVhVUJlSF9YSmpqWjB3YjlwY0FKckFNQ3dlWGtlZHVUak5xX043T2J0cEFLR1BkTHZDVFhNc0lyMHMtRURGUFBZVDRrTThkSEo1bng1Q2l6cGZfWG1mVXM3?oc=5",
+      "time": "2026-12-02T14:46:23Z",
+      "impact": "turun",
+      "assets": "Saham AS, Saham AI"
+    },
+    {
+      "t": "Dua kapal tanker meledak terkena ranjau di Hormuz; lima belas orang hilang di kapal kargo yang tenggelam di pelabuhan",
+      "src": "The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TbHhicFBjRHlRRnJaVDg0WmRHS2wwd2VBcjBwSjAtR3BDZzRBUzVIaDFCbDlzYnJGNUFsWVhMTUxWWUphSHJVR29UVm9nQ2xxSEwtVDcyZjQtdkVYZWRtcFJOT0loZUVZdHc?oc=5",
+      "time": "2026-12-02T14:00:55Z",
+      "impact": "naik",
+      "assets": "Minyak, Emas"
+    },
+    {
+      "t": "Survei Reuters: Fed diperkirakan naik bunga bulan ini dan sekali lagi awal 2027",
+      "src": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNnhKS25mWWg1TEpHZXVWN2hkRDdaQk55R0hyM1Baa1hpVW1QZ2Rnak1TNVVOWk8zUGZYdzhGU1BoVWRKbFJ5SUg5WnpzUExSWlBDSVUxRlFoXzFMU2JzLVlTLTNSQ3VMbXhCb2hLU0VnVU1jX1JodU9QbkVFMmhnOGFQMjFidzZ1ZklDX2lhN1MyVVpSQU1lLURSMW5RRzM0QTlvNA?oc=5",
+      "time": "2026-12-02T13:49:09Z",
+      "impact": "turun",
+      "assets": "Saham, Obligasi, Rupiah"
+    },
+    {
+      "t": "Kompas: rupiah di titik terendah, BI disebut tak bisa mengatasi sendirian",
+      "src": "Kompas.id",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbkFZSFFJUnJOTkJRZWZtQU1FYzhxSDVpZ19aMktCOVhyQW5uRjlPQjNsX05UM0dacXN1bFZmdmlWRzRMUlRSQXl1N0VqZEx4cEdZYnRTdEhyYVJSSlJSaHJ3eVVlMmVYN0JyRVQzRjJKb3dnc1pmRDBhc0s3aXJobmdheFkxN194WEhZc0tzT2hkOURsZGc?oc=5",
+      "time": "2026-12-02T13:26:36Z",
+      "impact": "turun",
+      "assets": "Rupiah, IHSG"
+    },
+    {
+      "t": "ADP: 76 ribu pekerjaan tercipta pada November, emas bertahan dekat level tinggi sesi",
+      "src": "Kitco",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWVhoYTMxdlp6SDZlb21wZGFSSE9zUVJQT2xGbWZwYU5UaWlwYkhSckFweXpabE1INTMyN0czSnBpZkFWeWdGeHpNa0g3MWRsN3BMYVU2ckdqQ2NpWHMwaTdLdXNjRzBmbjBWSGhwSlpfUV9QTHRGT194UlFRMGtfOWFQQ2hjb2x2anc3a3dmWVJKS1hiN3VJdG5NdlVmNVNQcGR3WHpjRlpJbnJFLVppWDhUaVBISjhSZ0VJ?oc=5",
+      "time": "2026-12-02T13:21:56Z",
+      "impact": "netral",
+      "assets": "Emas, Dolar AS"
+    },
+    {
       "t": "IHSG ditutup melemah 0,76% ke level 5.434",
       "src": "Pasardana",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUGFCWjZNc09GbzhKX29FUzl4eDV0eTNGY29OaU55Y3hqMHg5WFhxV2o4YnFMTy1Gc0h4MXIzVk9KcGw0TUNaWVc4SzBLNkFKOE5pRFNRU2Y5a1R1cURJUlBGR2cxdWFHd19OSjhJek9DUTM2MWFod2hEWjduTFJCRnU2dVl6VWVXWHU3d2d2TUtNUQ?oc=5",
@@ -2322,52 +2373,12 @@
       "time": "2026-12-01T15:32:49Z",
       "impact": "naik",
       "assets": "Brent, rupiah, emas"
-    },
-    {
-      "t": "IHSG ditutup menguat 1,52% ke level 5.476 pada perdagangan Selasa",
-      "src": "Pasardana",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWWxwbHhDbHB5R2J3Rk9TaE00NWM3U0dzUVlyR0l4dkhnWkdLU21TbE4tUDhicjZ3MXFaVGtfYzlmVEJnRUFvMU0teTdkSHBBM2E3MUtQdldLdFFuMmtWYW1wdktrbjZQZnpreXk0dXVfa0pPZUphSUpHdFk0RklIbEwwZHc2NzhhcUYxUzY4OEx1dWhZ?oc=5",
-      "time": "2026-12-01T09:36:00Z",
-      "impact": "naik",
-      "assets": "IHSG, saham Indonesia"
-    },
-    {
-      "t": "Bank Indonesia memastikan tetap intervensi pasar untuk menjaga stabilitas rupiah",
-      "src": "Tirto.id",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNR3dhMGpCbTNMaHFMNjRwZG9pVGNfakJlWEFvdW4wRlFlRVlyMjQ2c0VBSl90V0ZNS1g1M2ZQY05RMDVJbG04NzRqaGlOTVR0cnZMV2RWMGkxWUpHLURUT01GNXppSEdOa1VoajJxTjdhMGM5S3dSYkxnbmRJdUtZTzlfSnc?oc=5",
-      "time": "2026-12-01T09:05:00Z",
-      "impact": "netral",
-      "assets": "Rupiah, SBN"
-    },
-    {
-      "t": "Dolar AS tembus Rp18.400 lagi; Gubernur BI sebut banyak hal di luar kendali, BI intervensi pasar",
-      "src": "detikFinance",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcnRZVTE0TC02QXo3cTdZQlh5ejJ4bmZ3YnFreVNjYzVJMEJNYlRPd2tfcGZ0aEU3SUtFUC1fLU5ZTFRGcmsyWDc3WmhOYnRKbEtQbEpmaHVSV1JiSk8yaHRfWDhaRUttcC1DUU16clQyd1VSZTdrWEVIRHMtdDlEaUVrQ3Q2NWtKaVczUjFFNF94ay1XczVnVVA1RVNndmpJWVMtcEUzaUVpVTZHT0VtNVdVRllVcFAyd2xtLVNn0gHDAUFVX3lxTE40ajcySjhKV3VycWQ5SDkxUEMxMHpVdEMyRGxWOXpfUlFNRkk2TEtNcTl2emtKc1N0ZHdmTEJzVjh4TEoyZzNrWWZUY1ItSFk1RDdDbWFHZ0M2RDBXdk5lV1BrTGZWcXh5YTJBYy16R01lb3FQSk9fVzRmU3o2U2NtdUFNU3V4MzJkbVpIa0REeG1nMVpfQ09Xc0QxLTdNclcxdEg2VzRfWjE4QzhDRGJlVHI4TmpBVGVlQUYwQkd1Y1lVMA?oc=5",
-      "time": "2026-12-01T06:35:47Z",
-      "impact": "turun",
-      "assets": "Rupiah, IHSG, SBN"
-    },
-    {
-      "t": "Inflasi RI November turun ke 3,01% per tahun, deflasi 0,04% bulanan",
-      "src": "CNBC Indonesia",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWDdlNUJEY2s4TTg4TDhmUXdIVTdzaUdwbHZ0U2JuNTZ5UF9NdjltM2N0bmVRU1p6aXNMdVE1RWZEZFljNXFmTWRQc2dZX29VcVJUNTlLcUczZkgwOWprYzU1STlmX3ZNak1pSVNZV2JoRUlxVXJ4SlpjdkhSYWt0ZW5Jdm1OSzd0ZW1PT1pmenMxMHhvWkR4THlpeUZfY0YzMXAyaHU0RnBFd9IBrwFBVV95cUxNR2Z2WnBtVlZ0dTJMXzZ0OEt4VFlPaksxVml4cXZwQlgxSDJIVXNVSk1MY3JFRUkwOXRwdko2WmdXcGhoeEh3aGM3b0tEd0hkbmRRUkE1T0xyZmRIUWdCYTN3THBuLXJ2S1hTelByN0JKb1hlOGpLZEJwbHE3dWpyUnZOcHJLTnJGTXFPS05COGxMUVBHSXU5S2pPVjZwQ3pNQmNVM3pvVUN1QnFYeUZj?oc=5",
-      "time": "2026-12-01T04:05:46Z",
-      "impact": "netral",
-      "assets": "Rupiah, SBN, IHSG"
-    },
-    {
-      "t": "Iran dilaporkan kini menyerang kapal tunda yang menjaga Selat Hormuz tetap terbuka",
-      "src": "gCaptain",
-      "url": "https://gcaptain.com/four-more-ships-attacked-as-iran-widens-hormuz-crackdown-to-tugboats/",
-      "time": "2026-12-01T01:00:00Z",
-      "impact": "naik",
-      "assets": "Brent, rupiah"
     }
   ],
   "readings": [
     {
       "c": "neg",
-      "d": "Peluang naik Des ~95–100%",
+      "d": "Reuters: naik Des & awal 2027",
       "k": "Suku bunga Fed",
       "v": "3,75–4,00%"
     },
@@ -2379,38 +2390,38 @@
     },
     {
       "c": "neg",
-      "d": "+2,66% hari ini",
+      "d": "+0,20% hari ini",
       "h": "ust10",
       "k": "Obligasi AS 10 thn",
-      "v": "5,05%"
+      "v": "5,06%"
     },
     {
       "c": "neg",
-      "d": "+1,21% hari ini",
+      "d": "-1,67% hari ini",
       "h": "brent",
       "k": "Minyak Brent",
-      "v": "$95,94"
+      "v": "$93,21"
     },
     {
       "c": "neu",
-      "d": "+0,58% hari ini",
+      "d": "+1,13% hari ini",
       "h": "gold",
       "k": "Emas / oz",
-      "v": "$3.649"
+      "v": "$3.669"
     },
     {
       "c": "neu",
-      "d": "-0,01% hari ini",
+      "d": "-0,51% hari ini",
       "h": "btc",
       "k": "Bitcoin",
-      "v": "$59.616"
+      "v": "$59.320"
     },
     {
       "c": "neu",
-      "d": "+0,81% hari ini",
+      "d": "-0,15% hari ini",
       "h": "spx",
       "k": "S&P 500",
-      "v": "7.404"
+      "v": "7.393"
     },
     {
       "c": "neu",
@@ -2421,10 +2432,10 @@
     },
     {
       "c": "neg",
-      "d": "+0,80% hari ini",
+      "d": "+0,28% hari ini",
       "h": "usdidr",
       "k": "USD/IDR",
-      "v": "18.395"
+      "v": "18.300"
     },
     {
       "c": "neu",
@@ -2435,9 +2446,9 @@
   ],
   "regimeText": "Serangan ranjau pada tanker di Selat Hormuz mendorong Brent kembali ke sekitar $96, sementara imbal hasil AS di atas 5% dan kenaikan Fed 9 Desember masih diperkirakan. Saham AI menopang Wall Street, tetapi IHSG melemah dan rupiah bertahan di sekitar Rp18.400.",
   "regimeTitle": "Hormuz memanas lagi, bunga AS dan rupiah menekan",
-  "risk": 72,
-  "riskNote": "Risiko tinggi: Hormuz kembali tegang, imbal hasil AS 10 tahun di atas 5%, dan rupiah tertekan.",
-  "updatedAt": "2026-12-02T09:58:00Z",
+  "risk": 71,
+  "riskNote": "Risiko tetap tinggi: bunga AS naik, rupiah tertekan dan Hormuz rapuh, namun harga minyak sedikit mereda.",
+  "updatedAt": "2026-12-02T15:58:00Z",
   "cycles": [
     {
       "id": "ekonomi",
@@ -2727,18 +2738,18 @@
   "riskParts": [
     {
       "k": "Geopolitik",
-      "v": 81,
-      "note": "Hormuz: tanker kena ranjau, Brent naik"
+      "v": 80,
+      "note": "Hormuz rapuh; Brent turun ke $93"
     },
     {
       "k": "Inflasi & suku bunga",
       "v": 87,
-      "note": "Fed hampir pasti naik; UST10 5,04%"
+      "note": "Fed naik Des; UST10 5,06%"
     },
     {
       "k": "Valuasi saham",
-      "v": 74,
-      "note": "Saham AI rebound tiga sesi"
+      "v": 73,
+      "note": "Reli AI tersendat, Nvidia dikritik"
     },
     {
       "k": "Likuiditas & dolar",
@@ -2748,18 +2759,18 @@
     {
       "k": "Indonesia",
       "v": 74,
-      "note": "Rupiah ~18.400; kerusuhan Papua"
+      "note": "Rupiah ~18.300; kerusuhan Papua"
     }
   ],
   "alerts": [],
   "brief": {
     "date": "2026-12-02",
     "points": [
-      "Selat Hormuz kembali panas: Iran menyebut dua tanker meledak terkena ranjau; Brent naik ke sekitar $96 (+1,2%).",
-      "Rupiah tertekan di sekitar Rp18.395 per dolar AS; IHSG ditutup melemah 0,76% ke 5.434 setelah naik kemarin.",
-      "Imbal hasil obligasi AS 10 tahun sekitar 5,05% dan kenaikan bunga Fed 9 Desember masih diperkirakan; S&P 500 di 7.404 ditopang saham AI.",
-      "Investor asing dilaporkan memborong obligasi Indonesia, tertinggi dalam 18 bulan; kerusuhan di Papua dan Sulawesi Tenggara menelan 7 korban jiwa.",
-      "Pantau: tenaga kerja AS 4/12, rapat Fed 8–9 Des, CPI AS 10/12, RDG BI 15–16 Des."
+      "Selat Hormuz masih rapuh: dua tanker meledak kena ranjau, tetapi Brent turun ke sekitar $93 (-1,7%) karena minyak masih mengalir.",
+      "Rupiah di sekitar Rp18.300 per dolar AS setelah menyentuh titik terendah; BI menyatakan terus intervensi dan menyiapkan insentif hedging. IHSG ditutup turun 0,76% ke 5.434.",
+      "Survei Reuters: Fed diperkirakan naik bunga bulan ini dan sekali lagi awal tahun depan; imbal hasil UST 10 tahun bertahan di atas 5% dan Bitcoin di bawah $60.000.",
+      "Wall Street campuran: reli saham AI tersendat setelah anggota parlemen AS mengkritik bos Nvidia; ADP mencatat 76 ribu pekerjaan baru November.",
+      "Pantau: data tenaga kerja AS 4/12, rapat Fed 8–9 Des, CPI AS 10/12, RDG BI 15–16 Des; kerusuhan Papua masih berlangsung."
     ]
   },
   "calendar": [
@@ -2836,7 +2847,7 @@
   ],
   "events": [
     {
-      "t": "Tujuh warga tewas dalam kerusuhan di Papua dan Sulawesi Tenggara",
+      "t": "Kerusuhan di Papua meluas; korban jiwa bertambah, demo di beberapa kota",
       "what": "Demo mahasiswa Papua berujung kerusuhan; dilaporkan tujuh orang tewas, kendaraan dan bangunan dibakar di Sorong, dan aparat terluka.",
       "impact": "Dampak pasar langsung kecil, tetapi risiko politik domestik bisa menambah kehati-hatian investor asing pada aset Indonesia.",
       "assets": "IHSG, rupiah",
