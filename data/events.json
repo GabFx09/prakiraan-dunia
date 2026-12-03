@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T20:43:36Z",
+ "updatedAt": "2026-12-03T20:58:21Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -10,9 +10,9 @@
    "title": "Menhan meminta TNI tangani dampak kerusuhan yang terjadi di Papua",
    "src": "ANTARA News",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdkZvLW5mUWJ6VzlhejE0NHR4ZEVPdWlXallIWG9zcGpzdl8ybDYyZDhQbkh4eW1XbWR5cEFVbUVaRjdQWnlBT1hINDN1MTJ4YzI0U0FpRmRXZlZxeVBPWnpidVRNRDlTdkFBc0IwcElMZ3IyVDBkRnpQUzJmX0Y3TlVKcFBuRE5JQ0JMR2ZGMVd6RFB2SWhQelVfVzFjT0pQWGtfWVBxTkRsam9manc?oc=5",
-   "sources": 18,
+   "sources": 17,
    "recent6h": 2,
-   "score": 19.0,
+   "score": 18.0,
    "level": "besar",
    "first": "2026-12-02T23:00:00Z",
    "last": "2026-12-03T16:45:59Z",
@@ -48,9 +48,9 @@
    "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
    "src": "Al Jazeera",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORy1nUXVuY3FRenVkclFPampWUFdqY096dXNkTUtORGthR2EtV1lOZl90WWNRQnVKSS1ZYUNFVkhtTjRyYVdnbVl2LW9HVnI5cnZlVzJzZUM2MEN0WDlldTQ0SVhxZjVpXzNKRXg1clFTQWRDbEVGVlp6WXowQVBzV3lLYXoxZ1FpbjJYZVBLeFFMZnE0bDdreENFVjNodkdJNWZuc3A3M3E4TEx6MzJIV0x0Yk7SAboBQVVfeXFMTjNQTWlLY21iNkFjaVpLZk8zSnRYS2p2cXAyUUJ3QzVNaVhXejhmMzl6VllUWlhjNWxWVEEtUFdNSENqWXlVOFNqMnFmQ3lmQ2lRY2J3TDMwM0FlelBBdDhNU2x3Z1Y3X2dURzRKOXZacjNlVEd1SmJpQWtkcEpydWxNMGxtcHVwazJ6MVE5SzQ1bGU1WDRQcFhrQTNmb1N3TTdKTHVQalM5S25IcFBHamxldXdLSlFCLTdR?oc=5",
-   "sources": 8,
+   "sources": 9,
    "recent6h": 4,
-   "score": 10.0,
+   "score": 11.0,
    "level": "besar",
    "first": "2026-12-02T19:50:39Z",
    "last": "2026-12-03T20:03:45Z",
@@ -91,14 +91,20 @@
    "title": "Berlin summons Russian envoy and announces new missile supply to Kyiv",
    "src": "Yahoo News Singapore",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYkFZdUVNUnBhRksyLW02UjBxeHFMckg5SHh4UXJwX3hLLWp1aU1ra2JtODZmem1hVUV0TUpoak5HODk1TnhOandEaFRNNFB0OHM4YTNNdWFDWU1LWTdzUEU1RGJ4RW84WUc1VHdEMkZrRHEzd2FndFdZc3lGalpMeGRB?oc=5",
-   "sources": 9,
+   "sources": 10,
    "recent6h": 1,
-   "score": 9.5,
+   "score": 10.5,
    "level": "besar",
    "first": "2026-12-03T02:52:34Z",
    "last": "2026-12-03T19:06:39Z",
    "assets": "Minyak, emas, dolar AS, saham pertahanan",
    "more": [
+    {
+     "t": "Missile War Monitor: Russian jet drones kill 10 in a daylight attack on Kyiv",
+     "src": "IntelliNews",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONGF5Si15QXl5YkdUVGVvb0QwUV9UUVJlbXI0bVhUZ25SQ2xvbWFBM1p6MkNFYjVOYTZYTzFLR1RxbG1KUW5Ebkc0VDdFbENVV2Vxa3A2elBVZWxtMG85ZnRoUlVFajljR19BUkNCaGZ2dHNnQUFJeE1FN01RbEZUUmlTbUhnazVQZ2hOVksxSGxwTld5VmN2ZEFRdXNPSG1ZSlNEYmlaejNieVpja21NTg?oc=5",
+     "t_id": "Monitor Perang Rudal: Drone jet Rusia membunuh 10 orang dalam serangan siang hari di Kyiv"
+    },
     {
      "t": "4 killed, 23 injured in Russian drone attacks on Kyiv, including shopping center",
      "src": "ABC News - Breaking News, Latest News and Videos",
@@ -116,12 +122,6 @@
      "src": "France 24",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOFVSUnRwNjJLNkx0RDBPVVlva21WbUdKZ1pwOHhmTlFuZ2RwZ3NuOEx1ZVR1MVRUTjdZbm54aWRPeFdsWW5ETDZ2ZE9aZURvcHRfRHhMX0xKLTRpY09OSHNfdWlGQWdyQl9paF90djN5Vl9Yc3FvQktlMGJYOFdCanVLaWdQYzV0cFFQUUFRcV9tR3NKd0pMZlNkZXU3cWxKcVV0dGJjYURYRkgxZlpBSDMwWTFMUGs0QU8wVg?oc=5",
      "t_id": "Serangan Rusia menewaskan empat orang di Kyiv saat Ukraina melancarkan serangan pesawat tak berawak besar-besaran"
-    },
-    {
-     "t": "Fire near Dubai airport under control after drone attack, flights suspended",
-     "src": "DD News",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWWJ4TGJfYjZncVdFcVJuaU1DRVRQLVNxN2pEaVJ1UkQ3RDIxMjc5ZlZ3Rk1waUV2alhfTERvSnlhcGNDQ0FpbmlLdWdWOHdJdzllSFl4b2pMNTlDbmF6SW96VDR0eVg5akthUXNRX2JOa0xZM3k3NFlLd2lrQ0Fid2tIeXNOUjNSOXZEckFDMHRVM3pFOXJPbk1kd3llTC1fWlE?oc=5",
-     "t_id": "Kebakaran di dekat bandara Dubai terkendali setelah serangan pesawat tak berawak, penerbangan ditangguhkan"
     }
    ],
    "title_id": "Berlin memanggil utusan Rusia dan mengumumkan pasokan rudal baru ke Kyiv"
