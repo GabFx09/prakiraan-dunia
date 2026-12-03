@@ -1855,6 +1855,17 @@
       "ihsg": 5434.582,
       "usdidr": 18300.0,
       "ust10": 5.076
+    },
+    {
+      "t": "2026-12-03T01:05:00Z",
+      "risk": 73,
+      "btc": 59157.47,
+      "gold": 3669.8,
+      "brent": 92.77,
+      "spx": 7401.26,
+      "ihsg": 5434.582,
+      "usdidr": 18300.0,
+      "ust10": 5.076
     }
   ],
   "horizons": [
@@ -2301,6 +2312,22 @@
   },
   "news": [
     {
+      "t": "Saham Nvidia turun 3% setelah tuduhan kebocoran ke China dan panggilan pengadilan, menekan saham cip",
+      "src": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zS29Rc3k4YW9VaE11YXBGYWtpSFlTbzNEU1BBeHBZNUlldTNnRnBJSm5ac2VFamlHbk1ZdW9JeEJNOHU1dWY5Nm1XODhWNEpwUmZMVkVjaVdiQjJSa1N6N3N4RHhpZlc5dEc2eEhpNkVkV1JZU3c?oc=5",
+      "time": "2026-12-02T22:25:00Z",
+      "impact": "turun",
+      "assets": "Saham AS, Saham AI"
+    },
+    {
+      "t": "Iran mengancam terminal minyak Teluk agar Selat Hormuz tak lagi menentukan",
+      "src": "https://houseofsaud.com/",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9DaExna1Q0QU1jNkhpanpqSHF0ZVVUTEVuSWRLaHptZjVCQk1HcmhYM2FXZm5FNXJLVU4yQk1iWjNmQzc1M05adGVtRE8zaVpLYkhLeGpPZFBnV3UzelRUMlNQd3RlYWRyYTJzczAzT2E1aFkzWjZuNzJmYWJtZw?oc=5",
+      "time": "2026-12-02T22:03:38Z",
+      "impact": "naik",
+      "assets": "Minyak, Emas, Rupiah"
+    },
+    {
       "t": "Trump menolak kesepakatan dengan Iran; AS membantah tuduhan serangan tanker di Selat Hormuz",
       "src": "Beinsure",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWUdkd21DcTdvdEgxOVFyNkNsc1gxa1IxRXlGNmx4ZUFzd1YzX1BSVHdVYWRMUjZ2WFJmd2NZMEgxNk5VRV9mZmROQlhxSS1rTTE5U2xFbm1EU1lZSkEzNF84bkZRZFpiZlBqU01za0RsbVlmNEg1a0RteXN4V2hIbklBRk52eDhhZlhxOWtONXg5RmNvbjI2SjFXUkFKcG9rckFpVkVB?oc=5",
@@ -2379,22 +2406,6 @@
       "time": "2026-12-02T07:36:46Z",
       "impact": "naik",
       "assets": "Minyak, emas, inflasi"
-    },
-    {
-      "t": "Gubernur BI: pelemahan rupiah dipicu dolar AS dan harga minyak, insentif hedging disiapkan",
-      "src": "Digivestasi",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObjhvc051VnIyTXkzd1g3NWlhWlhELTVaT3dYTGxmODZDLWpkdzUzS05Oc0NRbVZZR0tvOWdCX1REeVFtYTNtX2dwdU1UUkFCQVE4TmM0MWhBU2wybEpqclZOUmtfdk1PQ1FYZndnVlJRRXFFNFRvLVA0OFVtVWlLemJ0Mzl1MDBzaDA0ckxsX3ExRm5wdkRHaW5NWHNXcWNJek85NWl5YVAydjVUQk1LQWVQMlpkUjF0S0ptRERnS0lLQnlVNkpCVVJhRkc?oc=5",
-      "time": "2026-12-02T03:36:43Z",
-      "impact": "netral",
-      "assets": "Rupiah, SBN"
-    },
-    {
-      "t": "Harga minyak kembali menguat karena serangan kapal di Selat Hormuz",
-      "src": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcEVoM21IS29VaHgzLVJ1Z1VtWUdrOE5RcnVCN21JMkw3bUxESmwtdVZzYzNuYnladW1icDZjQlhCVWVSQjdSYndoNkQ3RUxYX0tCOGZnZnAwSWRHN1NabF9tQXNfTnluNWFPXzVfdnk5STlKcW5VcEQzRHE1WmNHT1F5NUVMZ2pPa3djcEhtcEZ1Z0k3QV9CaGZCeDg2NHd4dURQRlpHQXBsZw?oc=5",
-      "time": "2026-12-02T02:21:00Z",
-      "impact": "naik",
-      "assets": "Brent, rupiah"
     }
   ],
   "readings": [
@@ -2419,24 +2430,24 @@
     },
     {
       "c": "neg",
-      "d": "-1,80% hari ini",
+      "d": "-2,13% hari ini",
       "h": "brent",
       "k": "Minyak Brent",
-      "v": "$93,08"
+      "v": "$92,77"
     },
     {
       "c": "neu",
-      "d": "+1,63% hari ini",
+      "d": "+1,16% hari ini",
       "h": "gold",
       "k": "Emas / oz",
-      "v": "$3.687"
+      "v": "$3.670"
     },
     {
       "c": "neu",
-      "d": "-0,79% hari ini",
+      "d": "-0,78% hari ini",
       "h": "btc",
       "k": "Bitcoin",
-      "v": "$59.149"
+      "v": "$59.157"
     },
     {
       "c": "neu",
@@ -2454,7 +2465,7 @@
     },
     {
       "c": "neg",
-      "d": "+0,28% hari ini",
+      "d": "-0,27% hari ini",
       "h": "usdidr",
       "k": "USD/IDR",
       "v": "18.300"
@@ -2468,9 +2479,9 @@
   ],
   "regimeText": "Serangan ranjau di Selat Hormuz dan serangan Rusia ke Kyiv menjaga premi risiko geopolitik, sementara imbal hasil AS di atas 5% dan prospek kenaikan Fed menekan rupiah di sekitar Rp18.300. Saham AI menopang Wall Street tetapi reli mulai tersendat.",
   "regimeTitle": "Hormuz memanas lagi, bunga AS dan rupiah menekan",
-  "risk": 74,
+  "risk": 73,
   "riskNote": "Risiko tinggi: bunga AS naik, rupiah tertekan, Hormuz dan Ukraina rapuh; minyak sedikit mereda.",
-  "updatedAt": "2026-12-02T21:58:26Z",
+  "updatedAt": "2026-12-03T01:05:00Z",
   "cycles": [
     {
       "id": "ekonomi",
@@ -2770,7 +2781,7 @@
     },
     {
       "k": "Valuasi saham",
-      "v": 73,
+      "v": 72,
       "note": "Reli AI tersendat, Nvidia dikritik"
     },
     {
@@ -2788,10 +2799,10 @@
   "brief": {
     "date": "2026-12-03",
     "points": [
-      "Trump menutup pintu kesepakatan dengan Iran dan Hormuz tetap rapuh setelah dua tanker kena ranjau; Brent turun ke sekitar $93.",
-      "Rupiah di sekitar Rp18.300 per dolar AS dan IHSG ditutup turun 0,76% ke 5.434; kerusuhan Papua masih meluas.",
-      "Pejabat Fed Waller menyebut kenaikan setengah poin mungkin perlu di Desember; UST 10 tahun 5,08%, emas naik ke $3.687.",
-      "Wall Street campuran karena saham Nvidia menekan Nasdaq; Bitcoin bertahan di bawah $60.000.",
+      "Trump menutup pintu kesepakatan dengan Iran, dan Iran mengancam terminal minyak Teluk; Hormuz tetap rapuh. Brent turun ke sekitar $93.",
+      "Rupiah di sekitar Rp18.300 per dolar AS; IHSG ditutup turun 0,76% ke 5.434 dan kerusuhan Papua meluas ke beberapa kota.",
+      "Pejabat Fed Waller menyebut kenaikan setengah poin mungkin perlu pada Desember; UST 10 tahun 5,08%, emas naik ke sekitar $3.670.",
+      "Saham Nvidia turun 3% karena tuduhan kebocoran ke China dan panggilan pengadilan; Wall Street campuran, Bitcoin di bawah $60.000.",
       "Pantau: data tenaga kerja AS 4/12, rapat Fed 8–9 Des, CPI AS 10/12, RDG BI 15–16 Des."
     ]
   },
@@ -2879,6 +2890,18 @@
       "time": "2026-12-02T04:32:26Z",
       "src": "republika.co.id",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS01EZm1WSXNDZjdVclFzVkF4UnQtQ0JIR2dZdVp3amFxWTVCeFBhczZZNHdKMmRQUzZOaHpOT09oV3doVl9aOUFMRGUta1NUV3lxXzdobEIzeXMtTnpZNVdlOGFZRzUwaklZNEZVWXRXSWZtRk5jaUViX1hMV2tWT0x2YnA2a1ZxVDNIOUFhZ1FKVlV0dWFQYTdidkE4Tlp6UkxMZDZQRDZkbU1tbEIw?oc=5"
+    },
+    {
+      "t": "Serangan rudal dan drone siang hari di Ukraina tewaskan 21 orang",
+      "what": "Serangan rudal dan drone Rusia menghantam beberapa kota Ukraina; 21 orang tewas dan Kedutaan Jerman rusak, menurut laporan media.",
+      "impact": "Memperkuat premi risiko geopolitik; dampak langsung ke pasar Indonesia kecil, energi dan emas bisa terdorong.",
+      "assets": "Minyak, emas, dolar AS",
+      "sev": "sedang",
+      "status": "berlangsung",
+      "cat": "perang",
+      "time": "2026-12-02T23:08:43Z",
+      "src": "CBC",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5RLUR0cEJPemNFUmR4cDdxTFpNYlMyQUFJOHkzVmNVQ1AzelMzdzdTWWxwTElLcW9GLWNLd3JpMko5cFBaZS0wZ0Z5VWQzc3dOWHZ5ZF9RdW04MG1MNUg1b25HSktEMjZwZ0UwbWxQRGVvYlpQaE55TU9kLVRkUQ?oc=5"
     },
     {
       "t": "Rusia serang pusat Kyiv dengan drone; korban jiwa dilaporkan",
@@ -2994,23 +3017,11 @@
       "impact": "Menambah ketegangan Teluk bersama insiden Hormuz; berpotensi mengerek minyak dan menekan rupiah bila eskalasi berlanjut.",
       "assets": "Brent, emas, rupiah",
       "sev": "sedang",
-      "status": "mereda",
+      "status": "selesai",
       "cat": "perang",
       "time": "2026-11-26T13:54:45Z",
       "src": "Media internasional",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNUdlenhjamNKTzFaUG9EMVdzb0wwbmlNd1dYLU15Q2xDWDVuYVN6cWtrZlUyRTMxeGdKbVMzaXh0SXNRS1RGUUd1bnhIS3dtYXpLTi1BQkJjSm5SaUhWcENBTlRyZ2dlNEFnbUFOWkdxYlBYUC1sN2NUR0pDc2hDNjR3SF91ODVpOHRCUw?oc=5"
-    },
-    {
-      "t": "Wabah Ebola di Kongo makin sulit dikendalikan akibat konflik bersenjata",
-      "what": "WHO dan media internasional melaporkan korban tewas wabah Ebola di Kongo mencapai sekitar 6.000 orang; upaya penanganan terhambat serangan terhadap petugas kesehatan dan konflik bersenjata.",
-      "impact": "Dampak langsung ke pasar Indonesia kecil; hanya menambah sentimen hati-hati jika penyebaran meluas.",
-      "assets": "Saham global, emas",
-      "sev": "rendah",
-      "status": "berlangsung",
-      "cat": "kesehatan",
-      "time": "2026-11-25T18:50:12Z",
-      "src": "Media internasional",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNzN5NWh1M285QTZJaG4yZWQyTlF0QVZMVXRRQnctUGpOQnJ0X3k0NHctcWxpaTYtSnBKVUJqN1hINnJHTXQ0eVloOXk0SGpvRGpVYmM2R0twVGc2am1iMFdseGE0ODliOF9fR0xhcHhBVTBLRGZjSTRMMjBZWWRGc015RFlNVVVnaDg0dFJ0ZnBqb3lnNlRYRGhCaDVDV0x3aFlMRk1TS3lfRzA?oc=5"
     }
   ]
 }
