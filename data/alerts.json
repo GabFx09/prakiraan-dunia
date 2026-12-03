@@ -1,7 +1,17 @@
 {
- "updatedAt": "2026-12-03T08:01:31Z",
+ "updatedAt": "2026-12-03T09:43:55Z",
  "channel": "Prakiraan Dunia",
  "items": [
+  {
+   "id": "px-btc-20261203-down",
+   "time": "2026-12-03T09:43:55Z",
+   "level": "penting",
+   "kind": "harga",
+   "key": "btc",
+   "title": "Bitcoin anjlok 8,0% dalam sehari",
+   "body": "Harga terakhir 54.175. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
+   "url": "https://gabfx09.github.io/prakiraan-dunia/#btc"
+  },
   {
    "id": "ev-indonesia-202612021536-2a4c",
    "time": "2026-12-03T08:01:31Z",
@@ -588,16 +598,6 @@
    "title": "🌍 Perang/militer: Russian Missile Strikes Hit Two Major Kyiv Bridges",
    "body": "Diberitakan 6 media (Arise News). Biasanya berdampak ke: Minyak, emas, dolar AS, saham pertahanan. Berita lain: Kyiv bridges hit in Russian ballistic missile attack on 16 November (Цензор.НЕТ); Kyiv Bridges Reportedly Hit in Russian Missile Attack (Oz Arab Media)",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4wYXZqLUM2UVRsRDg1OTlVT081UDc1ODVQUjRhM2JlQXBpckZWdG1vajBSWXhFanVVeENuR3pLZTJaNnplb0xkcUFVb3QzZ2lKanlwR243c2hBc2xBQmpTazBCQzBHVXR4UUtQUEh3TEk5bFhBN2s2NDJnaVA?oc=5"
-  },
-  {
-   "id": "ev-siber-202611161838-ae67",
-   "time": "2026-11-16T22:35:47Z",
-   "orig": "Major U.S. banks report widespread service outages",
-   "level": "penting",
-   "kind": "peristiwa",
-   "title": "🌍 Siber/gangguan sistem: Major U.S. banks report widespread service outages",
-   "body": "Diberitakan 7 media (CBS News). Biasanya berdampak ke: Saham teknologi & perusahaan terdampak. Berita lain: Chase says a software bug, not a cyberattack, caused the outage that spread to customers of other big US banks (MLQ.ai); Chase, Bank of America, and other major banks suffer online outages (Yahoo Finance UK)",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX1d2eVdIR1IwREpOWHRfSlJsSURCZjN1Y2hjQVQtYWN3ejJwWUVaZkg3SXVVRm5FNXFPOTJaZng5UjdvZTh2RElDWnp6cktHTUZTOTg5YWdsY2NnU0tzcGJweVJ3TXdZNERkbUZhOFhIRDZEYWRKYWtmd19xREtBVWJRNXZ0Y1ExYnBKUFFCbkZfT3ZFZnJhZTlHQWlJSXVjSVdN?oc=5"
   }
  ],
  "sent": [
@@ -621,7 +621,6 @@
   "ev-perang-202611290359-51cf",
   "ev-perang-202612010512-ceae",
   "ev-politik-202611231527-08cd",
-  "ev-siber-202611161838-ae67",
   "ev-siber-202611171550-26ba",
   "ev-siber-202611171550-7a26",
   "ev-siber-202611191056-564c",
@@ -640,6 +639,7 @@
   "px-brent-20261130-down",
   "px-brent-20261201-down",
   "px-btc-20261121-down",
+  "px-btc-20261203-down",
   "px-gold-20261118-down",
   "px-gold-20261119-down",
   "px-gold-20261120-down",
