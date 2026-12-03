@@ -1,7 +1,17 @@
 {
- "updatedAt": "2026-12-03T15:06:35Z",
+ "updatedAt": "2026-12-03T19:16:00Z",
  "channel": "Prakiraan Dunia",
  "items": [
+  {
+   "id": "ev-indonesia-202612021826-c768",
+   "time": "2026-12-03T19:16:00Z",
+   "orig": "Kerusuhan Papua Meluas, Ratusan Warga Mengungsi",
+   "level": "kritis",
+   "kind": "peristiwa",
+   "title": "🌍 Indonesia: Kerusuhan Papua Meluas, Ratusan Warga Mengungsi",
+   "body": "Diberitakan 21 media (Tempo.co). Biasanya berdampak ke: IHSG, rupiah, SBN. Berita lain: Kerusuhan Meluas, Prabowo Menyebut Papua Masih Keluarga Besar Indonesia (timur media); Kapolri dan Panglima TNI Tinjau Korban Kerusuhan di Wamena Papua (Ujaran)",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOUp3Wk5uYnU3TnA5eUZpSGRPVjR4WVhKbE1CU0htQjB5TXFFU19tVTQzYUY1eFZGQzhscUlSdklGV3daX2Jkb1h0TlkyeXZWbWd1ZzdTSktPVWJ1ZEVfa0k3MlRaUjVpRHdscTJtRFlZcnp5c3J0ajgwSVRrdE9PdERTUVF4OElWRTV4OWY0cUpVS1Ut?oc=5"
+  },
   {
    "id": "px-brent-20261203-down",
    "time": "2026-12-03T15:06:35Z",
@@ -588,16 +598,6 @@
    "title": "BI kejutkan pasar: BI-Rate naik 25 bps ke 6,00%",
    "body": "Bank Indonesia menaikkan BI-Rate dari 5,75% ke 6,00%, di atas ekspektasi, demi menjaga rupiah. IHSG ditutup -1,07%; rupiah, SBN, deposito dan saham perbankan terdampak.",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcklSTERhZ09JZnJaRnJzZUpNVk5fSTB3Vld2Z1NOU2RwUWFaM1JYbHNBckZjcHNrQmhlMndFd3NFcVNFT1lPTDUzYk5ncVEzaFJTZnAtQXdGazJVbHRpSFc2YmhaTmVRXzFIZHlQdGtzaDlYcE41M21ZeUh6R2h5V0JGd1NvQ2gtbGFta2J5UjdHR01idVJNRHUyTFJPbzlNU2c?oc=5"
-  },
-  {
-   "id": "ev-siber-202611171550-7a26",
-   "time": "2026-11-17T22:03:32Z",
-   "orig": "Classified US communication network back up after outage hit system",
-   "level": "penting",
-   "kind": "peristiwa",
-   "title": "🌍 Siber/gangguan sistem: Jaringan komunikasi rahasia AS kembali aktif setelah sistem padam",
-   "body": "Diberitakan 7 media (New York Post). Biasanya berdampak ke: Saham teknologi & perusahaan terdampak. Judul asli: Classified US communication network back up after outage hit system. Berita lain: How to Tell If It’s a Cyberattack or Just an Outage (WIRED); NSA Down: Spokesperson Addresses Outage as Cyberattack Ruled Out (Newsweek)",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNY2pLM2tRU2VEaElMS1hhbXNvLUNjR1RDdks2NnlhT2FVWU9ObTlfZ3JsbDc0bE5fN3hYVHNEQUx6UmN6Z0psZVJCakZldUtvemFwX0l1QURxVzJtRHZPRWRQT284eDdoZkNOTllTYVlWaHhMblN2MG1SNlZUSHFLZVFMYmV1eHhyWWJ1VDNqR1BLbkNKblN0WnZVOThHNkRjazQzSW9TRm5aMjc1Sk1QdDJJeTdCWkNTX09qNWlKRFFHUVJuSTloV1Nn?oc=5"
   }
  ],
  "sent": [
@@ -611,6 +611,7 @@
   "ev-indonesia-202612020432-2c3a",
   "ev-indonesia-202612020432-8ced",
   "ev-indonesia-202612021536-2a4c",
+  "ev-indonesia-202612021826-c768",
   "ev-kerusuhan-202611271222-6e69",
   "ev-perang-202611170849-3a79",
   "ev-perang-202611191305-88d5",
@@ -620,7 +621,6 @@
   "ev-perang-202611290359-51cf",
   "ev-perang-202612010512-ceae",
   "ev-politik-202611231527-08cd",
-  "ev-siber-202611171550-7a26",
   "ev-siber-202611191056-564c",
   "ev-siber-202611221953-b54c",
   "ev-siber-202611222123-81e9",
