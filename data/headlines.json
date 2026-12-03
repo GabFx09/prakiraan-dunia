@@ -1,7 +1,16 @@
 {
- "updatedAt": "2026-12-03T14:21:42Z",
+ "updatedAt": "2026-12-03T14:36:29Z",
  "source": "Google News RSS",
  "items": [
+  {
+   "topic": "bank-sentral",
+   "lang": "en",
+   "t": "Federal Reserve interest rate decision expected soon",
+   "src": "WZZM13.com",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVFNFcUYzVDRhT2gtOXVJR2t4YVJEOVdhNDJtaVREalRDRzJSeV9TTUxJYjljZkRxNU95dVI0bWpya29sYU1UMkVaa3VEUmRTRG5Xa1lCakdOLXpDWXRZVmFMNXFvQ0QwMVhaOFotd3JnZVpMUVQ5N09EcFhfTHJuaTBiWnN5aGw5XzR2RFhGMjY3MmQ5Nk5qaEdxQS1KS3RaZ2hmVmVqbkpWMlNfbHVldVY0WUY2QWduYlhUMDFNdzdOTnZiQVE?oc=5",
+   "time": "2026-12-03T14:27:00Z",
+   "t_id": "Keputusan suku bunga Federal Reserve diharapkan segera"
+  },
   {
    "topic": "emas",
    "lang": "en",
@@ -10,15 +19,6 @@
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeVNBeVdWS01GVUZ0dDZ2bjBiRzZTWUl1SkExTjB6V2lHdTBhbW9RWWktb1ZvQXZPTU1DcDB2WXZXZGswdXIzMWduUmZubHhTeExReFJYLTJpM3dQeHBnVjRBbWYxTmsxc3dreG5TSnB2bEZpY250bFg2TW1xRTNZYXVvbE8tMFktWU5pVHBzRjBQVzA?oc=5",
    "time": "2026-12-03T14:03:45Z",
    "t_id": "Emas Mungkin Rebound, Tapi Perlu Kesabaran"
-  },
-  {
-   "topic": "geopolitik",
-   "lang": "en",
-   "t": "Oil Retreats as Trading Thins, Hormuz Clashes Remain in Focus",
-   "src": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWlM5aExlSkk5NG4za0xZZUdjaXhYSGVNZjFHdWxfUFFWMVVfQU1XTDI2TGt6eUZFTEhvSEVoNzc5OXZfVDhyTVJwb0NZbTVuMV8yUzJxT3dBX3lmSWxtWm9laDFSNjFFcDVyVFBlT1ZHZWFZeV90SEl4cEJ5Rmp3cklsS2tpMWVGWWRRcS1aa09rQW1kY2FPTGp1aGo?oc=5",
-   "time": "2026-12-03T13:56:30Z",
-   "t_id": "Minyak Turun karena Perdagangan Menipis, Bentrokan Hormuz Tetap Menjadi Fokus"
   },
   {
    "topic": "geopolitik",
@@ -73,6 +73,24 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82RUNUd3pFMlJCYUVVbDZJZWpHTExKVnpEMG5Pa2VwV19XbjRURU96bEpLaEczNERTUHd0ZzVlcU5xY0RKdXE1NC1ncUtiSmstd3V5T2dRY081NGNDekJMQkJSSmxKSlJZSlFaX0JETmtZc1d4cWV1Q3hrWDZWM28?oc=5",
    "time": "2026-12-03T12:41:09Z",
    "t_id": "Harga Bitcoin Turun 15% ke Level Terendah Dua Tahun karena Ketakutan Kuantum Menyebar"
+  },
+  {
+   "topic": "ai-teknologi",
+   "lang": "en",
+   "t": "Bitcoin Hits Two-Year Low on AI Security Fears; Huang Faces Public Senate Hearing",
+   "src": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeWEyUUliZjdDb2Y0ZTl0b3IwRHcyZmh5YzNicUp5a3gwUThjcS1HTi1rSi1pRjZIUTBPZThuODIzOVVJWDRYNDBPTjRBTGtXRy1SV1NhWVQ0MW40ZjRqTHFjZWR5Z2gtWmZ5OERsUEp6ckRoYW5hY0FMb2I4VVRlN29ra2pwNEpHZGpDdG1Hb3FBRVY0ZE5DSXdpWUVRUQ?oc=5",
+   "time": "2026-12-03T12:39:48Z",
+   "t_id": "Bitcoin Mencapai Titik Terendah dalam Dua Tahun karena Kekhawatiran Keamanan AI; Huang Menghadapi Sidang Senat Publik"
+  },
+  {
+   "topic": "kripto",
+   "lang": "en",
+   "t": "Bitcoin Price Forecast: BTC slips to a new yearly low as crypto liquidations exceed $1.80 billion",
+   "src": "FXStreet",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUHV1Vi1UMTItY1pYSGk3c2RxVFBBMXEteHQxeWU4bXpIWXNzTVJ5X2NwTlhLR2hFOFFoTmlXOFQzNHVVWFF2ZzFUcjduY0RyZXdNRkhzTkNOUHVuZHBqam5IRkoxdldrVG9LWnF1czRPQ2pKYUdVanFOU2JXaU5SU1dIYmFLdnhNTHNsakJpMEl4Mlh1aVhCNGoxSzBlVTNvcW5jU19idWtJenJMZWlZZUlyVUxWRGR2cXh3dUtfVXFaREJPazMwVHRSYjFjM05jMnRvS0c4a292ZjNzaGlpUTNqeGd0emZ4b3c?oc=5",
+   "time": "2026-12-03T12:33:40Z",
+   "t_id": "Perkiraan Harga Bitcoin: BTC merosot ke level terendah tahunan baru karena likuidasi kripto melebihi $1,80 miliar"
   },
   {
    "topic": "kripto",
@@ -162,6 +180,15 @@
    "t_id": "Harga Emas Hari Ini di India, 03 Des 2026 - Harga Emas 18K, 22K & 24K Langsung"
   },
   {
+   "topic": "kripto",
+   "lang": "en",
+   "t": "Bitcoin Plummets More Than 10% As Tech Giants And NSA Issue Encryption Warnings",
+   "src": "Forbes",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOT3Z5cl82XzduVm1ZeW5FZGRCYWM5T3Y4RVJIZ2h3LXNBUzc0cXhrckdLbWhOcVpIcUE4bzZfQWUzZXEySUtNQkZJNnZfTFA4dDdxV1p0eVlzMjI1OWJZbkZ5ZXliT0g4MEdfNWplOXU2N1J3YkxRd3IwdjdYY2NYOUFQWVp2RHlrMXJqaGJ6N2JaWnNaTF9oYmR4cVUtcndqcnNnMmlNYkMyTmpKTFQzWUJSOWdxaGpqeERfNzNaWmMtVkFzTkJFMVVRaDI?oc=5",
+   "time": "2026-12-03T11:30:26Z",
+   "t_id": "Bitcoin Anjlok Lebih Dari 10% Karena Raksasa Teknologi dan NSA Mengeluarkan Peringatan Enkripsi"
+  },
+  {
    "topic": "emas",
    "lang": "en",
    "t": "Gold Price Today: Gold Rises 2.60% on December 03, 2026",
@@ -208,24 +235,6 @@
   {
    "topic": "kripto",
    "lang": "en",
-   "t": "Why Is Bitcoin Price Falling Today? 5 Key Reasons Behind the Crypto Market Sell-Off",
-   "src": "Coinpedia",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUx4YXhtaW0yMUstVDBpcW9MZ2FsNVJqd0RJOWZMVkVIdzlJckZ3LS04Vlg1Zlp4bzhma3F1Zl9xTHNPUW8yaTdOTnpOeGlGeG9KblNlQzlvb0xuclJ5eW1GZEowT1lrYTk4MWM3TVJRWEVVY1hhSmRIT0lrbEdLMVhVSmdwNjgwOEJHcS1FR0JEVEhHLVQ4SFE3bVI4c25rQjZZSkNvRTNjaFU4WDJ3NlJjS1dmQzB2SS1JeNIBwgFBVV95cUxQZDdKWTZTTDZpaHpHSHhZWHk2eFc0UzFuY1RNaXdNMnZIZy1pSnhIY1dTTkxWRXEyYTNLRWtTVG0wWElaOWRzYzNsN3NzLXNZeTVjNkkxR25SVXlxU2pPbGN1R2s3djJPRG9EMVNTdndVMlFQdFliNWNObFFIVTVfLVhVYS1IZ05WbVZHMnBRdXlMOVpEckVIc3pYVUJhMU41cVdlV0FFdGZXdEdnUzk3dWgybUU5eFhDQVVNeFpiU1pxZw?oc=5",
-   "time": "2026-12-03T10:19:36Z",
-   "t_id": "Mengapa Harga Bitcoin Turun Saat Ini? 5 Alasan Utama Dibalik Penjualan Pasar Crypto"
-  },
-  {
-   "topic": "kripto",
-   "lang": "en",
-   "t": "Bitcoin plunges 13% as quantum security worries grow",
-   "src": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbDN1a2pLRnBWaTRtOFlabEg3ZlFZdEVwT21tcGk5ajZSX1lVbjdpaG0tOFBrbjlNWHRaR2w4SkhXMmZkNDVxWEVXUDQtWm9Lb3RaMUYtREk5Z0lHUTFiV3h4akFkODFPQ2k5cTBaRXZxdGpTSlhwQlJHM0FMdTIzaUlQenjSAYoBQVVfeXFMTTR0Nm5HYkZxc0dlNHNTRWV4Y0I3UkNnbkNaS2lod2pXZGQzWWFpVkdnX0FZMy15RklZZTdpUWxOMk5XSFBsbkRGdk1IS0RjTkhzeTVaSHFoSFg2U2FCWmhaZ3owZjZweVk3MXFFY3YyZlhKMmlTdWZuY3ktODg5aFg3Y2Y1WU41bF93?oc=5",
-   "time": "2026-12-03T10:19:36Z",
-   "t_id": "Bitcoin anjlok 13% seiring meningkatnya kekhawatiran akan keamanan kuantum"
-  },
-  {
-   "topic": "kripto",
-   "lang": "en",
    "t": "Elon Musk just perfectly explained why bitcoin prices have plunged",
    "src": "Yahoo Finance",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQM080eHFacUVZQjMzNXJheU0yQlFuVkJyUTQ1WEFUYWgzV3hlX0Q5MjJxZzNzTVFwZ2IwdzJndk5MbHBiN3pXU0FNNHZKTjBxZGJCNUtsSTloNi1aNmt5cEp5VWo4RUVNRUthQzhqSVNfRkp5dWR3VXJVZWJtbmYxdXJSeGZGYi1HWm1KUmhia0h3OWdoWkwtMndURjJ3Y1ZqY2tGZnQtRlU2YlNBc1VveFpqeWJUMjZwQ2lCRXB1WjJBMVhRaXBzOEdB?oc=5",
@@ -239,6 +248,15 @@
    "src": "IDNFinancials",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMzJrWmJiTUVLX1RHcGh5WnFxcVN4WG9YckVwM1VzR0t3a0c4aU5yeDVCNTBBV0JBMzZ1WTYySEFKc0FyTDhFb1lJbGtoU2dWQjRKSjJlOEVqU19hdDVsRHQyY0hzQXU3clFFMXJiZVh6dHQzdlVWX1hiRGplUnRzNXVzWlNuSzhOSS1yNm5DSVFDYVJzWTdFdHROSkpMSHN4aXNtMg?oc=5",
    "time": "2026-12-03T10:00:00Z"
+  },
+  {
+   "topic": "bank-sentral",
+   "lang": "en",
+   "t": "Treasury, Eurozone Bond Yields Fall; Rally in French Bonds Fades",
+   "src": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNy1oWHBhYjF5aHlBVzJtODNuaWRuRXpENHFkaG5fTjFFa01ja0dZZlo4R0tyaUdYNU15NV9NU2xJUFZFNnVSdHRRdkdOY1B3emRDNG8yZTlIQmlFTEdZOE9TRVdneEZEREltQVBQRUIzclJnV3FKZGRLLWJhbjUtd2VVVVREVTFQVTgwYkdFaTFFMENtVlFTdko2c0FZTmhrVmtobDU4bDVKYVE2a0Q3M3dwTGxOaER3eDdJ?oc=5",
+   "time": "2026-12-03T09:53:00Z",
+   "t_id": "Treasury, Imbal Hasil Obligasi Zona Euro Turun; Reli Obligasi Perancis Memudar"
   },
   {
    "topic": "indonesia",
@@ -255,6 +273,15 @@
    "src": "Databoks",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ3JvRVU5VTJHZEVnMkY3bW5yQlhVYWlFZmdObTZuVnJZR28tcFowdFBuUDZzejZOdUVpRVRCUzROQlNZdENHbzNXallmMUhsUTdZUHp2Mm5IdHdscHhncHdXazlaYmtWR0pqY1VmU1hRdFZka2FWTW5MVF9pZXAwVVA2SExGV1haVXNpNlZhS1FWNFlpcDF0MmlGaUwzeDBfczlwMU5XZEh0b09ydEtmTUFGTzI3S1RtQnVFNVRhbw?oc=5",
    "time": "2026-12-03T09:51:49Z"
+  },
+  {
+   "topic": "bank-sentral",
+   "lang": "en",
+   "t": "Treasury yields ease as traders look ahead to jobs data, Fed's rates decision",
+   "src": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42YUdGS3VxbmZLWUt4Z21tR2JtMXRQZ1hwRWZEcFZiRTZnOHctUWZEaGtQOEt6ZmtfRmUtOWpPZzlJNktKRlZQWHZVVGtTcDRKUmJiMGJJZFNfYm5YZkt3dGRkRkM4cWd1VzhhRnZqSdIBdEFVX3lxTFB3R2FLSVU0bHg1bjdMc0VJUERHZHNlX2JNUllQYjdfMEtyYXRuYTVhUG95b2x2TkNZQzdoU19LMW93MXpxNlVLcHNCOTdwS3JvRzRQZE1XYUdOX3Z3ZVRyOWxsS0ZZT0x4Vi15ZEdlZGZacHpi?oc=5",
+   "time": "2026-12-03T09:48:19Z",
+   "t_id": "Imbal hasil Treasury menurun karena para pedagang menantikan data pekerjaan dan keputusan suku bunga Fed"
   },
   {
    "topic": "geopolitik",
@@ -300,6 +327,15 @@
    "t_id": "Kamboja yang ‘bijaksana’ menunda keluarnya negara-negara kurang berkembang di PBB untuk mengulur lebih banyak waktu perdagangan"
   },
   {
+   "topic": "geopolitik",
+   "lang": "en",
+   "t": "China benefitting from US military efforts to watch Strait of Hormuz",
+   "src": "Northwest Arkansas Democrat-Gazette",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV2k3T1lzX2lZLVd2MG5tM2Z6eHliWExHZWJDaDdVX3JaX242M201LXAwMUlSZjc1d2xsd1BzSU1pWmsxODJMVHBXb2Ryc3REZk5GRDBjZ2FIVUZGN2ZKSU9sZUVXVVRiczFVa1I5RXY4TlpaNGRrWDF4dGM5YXlhT2o5bThVVFZkZ3UxeDl3VUVNM0E?oc=5",
+   "time": "2026-12-03T07:47:00Z",
+   "t_id": "Tiongkok mendapat manfaat dari upaya militer AS untuk mengawasi Selat Hormuz"
+  },
+  {
    "topic": "indonesia",
    "lang": "id",
    "t": "El Nino dan Rupiah Tertekan, BI Rate Berpotensi Tembus 6,50% pada 2027",
@@ -339,15 +375,6 @@
    "src": "KDP Kota Sukabumi",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQanJ5NEV5YzNES0tENnBGUm8xSGx4UW9Yc0tRVUdaQ3RoSmp2d1ZhWExHOUIyMm1JRjFiZnVXaGx4TFNFblRoWm93U3ljQkJxNGt1UHJpXzJwLTRTOE81bVVtejBGYnVhNGJVOXZWZ08tR0p2S3JWbWlrZXRFN2VwR3E2eS0?oc=5",
    "time": "2026-12-03T06:45:00Z"
-  },
-  {
-   "topic": "bank-sentral",
-   "lang": "en",
-   "t": "Gold extends gains as markets brace for key U.S. jobs report",
-   "src": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORjJCd1ZPNTBuLTJNaS1na3drZUhGRU54em9KUlFiUGh0VFVhVkhmSklMblBmT1FTcGZWTVR3Sl9uZ0Q4YjE3NEpOU0VaWGI4R0VMcVgzWjRfZEtoS01sYWQxUW1iXzhESi02STJiTWxvS3R6d2FqVThjREo1c0RDRHF0bWpQTXhWM0h5SU9aT2xMMl9VUDJN0gGcAUFVX3lxTE9XS2xTS0NYZmhob3dyM1dqN1FTT2I2SmxtMDRVZWdrN3NsQVhyUGF3WGJFLVZDOUJBQXdOR2FfZ2xlX1hidHRmdWpmYURIUFFMenVUY0oyczUwMC1OZmM1WjV3TVBKd2tJeFZsRkN1bjY0UzdURkNEVVBBQmp5NjhjTlFUY2dnZXZLd05BajRZUS1qNFR0NENQVjhuUg?oc=5",
-   "time": "2026-12-03T06:40:51Z",
-   "t_id": "Emas melanjutkan kenaikannya seiring pasar bersiap menyambut laporan utama ketenagakerjaan AS"
   },
   {
    "topic": "emas",
@@ -441,22 +468,12 @@
    "time": "2026-12-03T00:29:43Z"
   },
   {
-   "topic": "bank-sentral",
-   "lang": "en",
-   "t": "'Real' rates at zero show Fed has room to hike",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZldJNFBYZHJwaU1HWXRabi1WeXgweF9LMkR6NDZ1bTMwRWhKVWFlZ1l4ZFFJcWY1NXhoNUtub0gtVUN3MGI2MFd2RjRfNDByZUQ3b0FsTFItSVpTWU5CQmRuYlVNUzJmTWhva2NHQU8zWktoUXZRZVJ4STZLVGp5N2xRQThKbE1VNHRuMXlMcGR5bVNNNU9hT1NIUTdiU1JWalBJNGhER1lRMlI0LVZfTVFHQ0pKekdIeS15ZTIwY2JveGpBNzRtMkRnVkM0dURwS3dJdW0wRk9DVGpIZHc?oc=5",
-   "time": "2026-12-02T23:30:29Z",
-   "t_id": "Suku bunga 'riil' di angka nol menunjukkan bahwa Fed mempunyai ruang untuk menaikkan suku bunga"
-  },
-  {
-   "topic": "geopolitik",
-   "lang": "en",
-   "t": "Iran’s Army Says Oil Tanker on Fire in the Strait of Hormuz",
-   "src": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSGhGYXU5R3A3QURLVnFJel9QbEczUC1nS1ZVcGZjenRMaTROTWl1aHhJeG5ZdFFmYnhOZnFrMzBOV08tQWlFM0J2RGQtTDBqZEs2THhJQkFzUnJyT1B6VXJMeEZFVTVyanZxZm1KbGppSjJ1YWk3RHVrdVNPZFVKcjRpcTNGWmt0bGVtRkVCZ09jbzQ?oc=5",
-   "time": "2026-12-02T23:28:38Z",
-   "t_id": "Tentara Iran Mengatakan Tanker Minyak Terbakar di Selat Hormuz"
+   "topic": "indonesia",
+   "lang": "id",
+   "t": "Bank Permata dan Danamon Beda Proyeksi Rupiah 2027",
+   "src": "Demokratis.co.id",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0tYU5oMXNyZlkzTXJSX2gwV05PbGJtc2FaN1h2M3EtYVJJVm5DWXpLbm1LRy0xU2I0d2JMUXN6RDJuNjVhcV9OMURuVTMzV0tCeENzT3hUcDlmbXFFYXh2UGJMZDFldFM4MFNrSlFKbW1UZXZW?oc=5",
+   "time": "2026-12-03T00:05:18Z"
   },
   {
    "topic": "saham-as",
@@ -501,24 +518,6 @@
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbWRxN05rMTFyWTRFbkJJMFNvbFFySHMyVFZWTTZka3JEdWpLb29wWE4tN2NBb19TbnFQamV0VGVsNjZMcXhMenFtQ1hiUExpRFZtcDJtM0xIOHk1anB5VDQtWHRzcDJGT0t5cHpVREtteXI5X0xiZVZVSjVCeFhFV1ozVVlkbWpHbmt1ZUV1aXE4bXVReE9oNUxURmN6VTJKcXZEcGtRTUhxbjZOX0FueHZ0RHVpbVI5SUlzRGdRQloxcW9HMnc?oc=5",
    "time": "2026-12-02T21:22:57Z",
    "t_id": "LONCENG PENUTUP: Sebagian besar saham Wall Street menguat, namun penurunan Nvidia membuat pasar saham AS tetap terkendali"
-  },
-  {
-   "topic": "geopolitik",
-   "lang": "en",
-   "t": "Gulf oil exports edge down in November as ship attacks stay near record high",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY1ZCTnhCbGRFOGljUWhYSXFtOHA1cXY0X2Q5QkNuVmJlamtJcmJ5UG5xZlVxTjdzTUFSWWQwNjdOMUxxWm92VDFNQ0dCa0h0dGU2LUhuQzhfbWt4OFNvX0ExcGc5WGxybDhMM1hNVGNxX2hVM1R0Tnl3RWIyUDVLX09YN3RGa1I0MllkaVJ0R3lvazMyb1lUN3k5VTRGSVVXU0g5SFUteTYwUlR0eUtBMXpvMXliaDB5VWRzejJnZw?oc=5",
-   "time": "2026-12-02T18:37:36Z",
-   "t_id": "Ekspor minyak Teluk turun pada bulan November karena serangan kapal terus mendekati rekor tertinggi"
-  },
-  {
-   "topic": "china",
-   "lang": "en",
-   "t": "China’s Exports in 2026: What the Latest Customs Data Reveal for Businesses",
-   "src": "China Briefing",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTmlhSVFIQS1jNDVjaFpvT3BJbnZBTkJSQnlMbHhZS1dkTTd0dWl1amdlR014dkxiWWVEZzFSVkFYTGpScE82dTBZWUU0eDBOV2ZUR3pXLTFGdHhkTUkzdk1RcjhhX0liRHlrRE9kYnZJYW11TXQ1N0tVRlBYNHA0RnlBSmsxbzA3dnRQbjVZUWZpNTVfODU0a21XVE45SmQzVk9seHJDaWJNV0ZFME40?oc=5",
-   "time": "2026-12-02T18:31:55Z",
-   "t_id": "Ekspor Tiongkok pada tahun 2026: Apa yang Diungkapkan Data Kepabeanan Terbaru untuk Dunia Usaha"
   }
  ],
  "errors": []
