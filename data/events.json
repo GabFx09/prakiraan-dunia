@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T14:36:45Z",
+ "updatedAt": "2026-12-03T14:51:22Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -278,6 +278,29 @@
    ]
   },
   {
+   "id": "indonesia-202612030036-5a4e",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Pemadaman Listrik Bergilir Masih Terjadi, Aliansi Masyarakat Demo PLN Kalselteng",
+   "src": "PojokBanua.com",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQV9XMUxkSzBaRzJXaUR0Y2w4UGVpTmpBcnltS213aFRtYTZLM2w0UnNKOTlZOE1JQjhrYW9xemlFYVcyNzNCSExkc2NONWlJVVo3emZWeGtCaC1ObTMwam84OHdoZm5zQjdVa05GR3kzUEk0dmJyNkJ5dEhPRzVnaGJBR1oyZGlJZnhOWUNoa2d4TVd1R0tHWHpKaC0yM1NSTTZlQVdn?oc=5",
+   "sources": 2,
+   "recent6h": 1,
+   "score": 2.5,
+   "level": "kecil",
+   "first": "2026-12-03T00:36:09Z",
+   "last": "2026-12-03T11:15:53Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Warga Demo ke PLN Tanjung, Pasokan Listrik Dijanjikan Normal Sebelum Natal",
+     "src": "tvtabalong",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFIzWE42cGVKSkNDa0ItQXA1Yzk0bjFUU3gwazZzWk1OekRCckxGRTNTTnZnRHFaRFJESUVrQUNtdXNhQlZjWHMwV0dydWxEQ2Z1M0RiVldGNWtnZS14MDd1RDdmVXE2Z2RaaG1UTXFXa25DMEpyYVE1a1FWYkZJcjRyRWxHNUpuaHRsemFIZEFnMFdNaE1XMjRGSXA2dw?oc=5"
+    }
+   ]
+  },
+  {
    "id": "indonesia-202612022330-9459",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
@@ -340,13 +363,38 @@
    "assets": "Saham teknologi & perusahaan terdampak",
    "more": [
     {
-     "t": "Banking outage hits Wells Fargo as users report losing access to money",
+     "t": "Banking outage hits Wells Fargo as customers report losing access to their money",
      "src": "Daily Mail",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYjNFZXdDLXVJSGRkOV80ekRJQzdYM0QtV1lkVDFwaEQyWXJSRDlnajlXajBsblVXSWFyeUQ1SzN0X3QzaktkMkZWTXZlWkRyOTNtMjBJRzM3a2llN3h5Nmc5aVFxbmlSNWpCWHgxME9LRkRxUFJYb29Ic2lvZFBESGl4blExc2hTNE1RX1NESQ?oc=5",
-     "t_id": "Pemadaman perbankan melanda Wells Fargo karena pengguna melaporkan kehilangan akses terhadap uang"
+     "t_id": "Gangguan perbankan melanda Wells Fargo ketika pelanggan melaporkan kehilangan akses terhadap uang mereka"
     }
    ],
    "title_id": "Pemadaman Wells Fargo Mengunci Rekening Pelanggan Secara Nasional: Masalah Perbankan Amerika Berlanjut"
+  },
+  {
+   "id": "kesehatan-202612021914-3886",
+   "cat": "kesehatan",
+   "label": "Wabah & darurat kesehatan",
+   "lang": "en",
+   "title": "Where Chester County Measles Cases Stand With Outbreak Ongoing",
+   "src": "Patch",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcWVzTG11bFo4Y0tUcWp0Qk1MR0FpSXpEc1VSbzZ0aGlkVjVhSWdkYXF4VlBQVkVPdUlVY3pmV3FTUTZfYW1XWURyV2pTal9Tb3MxckFYbHRsU2NqNmgyY21VbU9NMzJuQ016OWlzVEo4RndfNlFoaHlGaHN4SnQ1b2lZOVprd1QwRXZhb3plbk03RmEtbTMtVl8wOVZjZC05MXfSAboBQVVfeXFMUHF4YkRXalZPVXlVUXlzR2w5YndmcGJiQ2QyWldRZ01lN2NqV0R1RXA3M1VYY1djajZDa1hrOGdNQWduRFpxVEsyTXkxOHJnUmd1TzBUdFF2c2I0TU9xOHZMeUtqb0hyTWNWUV9IWnhMakxxQ0Z5NHNsNUQ1azBTaTc4U2JTWEJxeUVLQXQyYUFqcGZtLXJMMkVSY1FDQUJTeXpIc3IyWlVJbjNraUticWFrcmQtMkp5NjJB?oc=5",
+   "sources": 2,
+   "recent6h": 0,
+   "score": 2.0,
+   "level": "kecil",
+   "first": "2026-12-02T19:14:57Z",
+   "last": "2026-12-02T20:19:25Z",
+   "assets": "Saham farmasi, maskapai, pasar luas",
+   "more": [
+    {
+     "t": "Pennsylvania measles outbreak reaches 1,771 cases across 46 counties with 64 new infections",
+     "src": "FOX 29 Philadelphia",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd2VKUkdsTmZUdEdmNkNPdkFYZV84Ukl3VDRZWWpMY1lwbzVGT19TcDFwQklSNWxCZ2s5SFl4V0tQSHlFVmJUaWJRTGtJYURIa1U3MmlJMEtaNUY1U1FERlZHcEpkandycThmR3VwbmF4RlJMZ1ltYVFIY2JkeWFzM2RGLWVDUnp2N01wXzduQ0hWODBLWjd1THNqVlpWTG5Za1FmS3BUcFdGbEZBU0VKOWxR?oc=5",
+     "t_id": "Wabah campak di Pennsylvania mencapai 1.771 kasus di 46 kabupaten dengan 64 infeksi baru"
+    }
+   ],
+   "title_id": "Posisi Kasus Campak Chester County Saat Wabah Sedang Berlangsung"
   }
  ],
  "errors": []
