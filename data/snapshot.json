@@ -1899,6 +1899,17 @@
    "ihsg": 5413.136,
    "usdidr": 18410.0,
    "ust10": 5.076
+  },
+  {
+   "t": "2026-12-03T13:05:00Z",
+   "risk": 78,
+   "btc": 51028.07,
+   "gold": 3780.0,
+   "brent": 91.23,
+   "spx": 7401.26,
+   "ihsg": 5413.136,
+   "usdidr": 18410.0,
+   "ust10": 5.076
   }
  ],
  "horizons": [
@@ -1965,13 +1976,13 @@
     },
     {
      "key": "gold",
-     "low": 3420,
-     "high": 3880
+     "low": 3450,
+     "high": 3950
     },
     {
      "key": "btc",
-     "low": 49500,
-     "high": 60500
+     "low": 43000,
+     "high": 60000
     },
     {
      "key": "spx",
@@ -2345,6 +2356,30 @@
  },
  "news": [
   {
+   "t": "Bitcoin anjlok sekitar 13% ke terendah sejak Agustus 2024 setelah peringatan NSA soal kriptografi dan kuantum",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+   "time": "2026-12-03T11:30:00Z",
+   "impact": "turun",
+   "assets": "Bitcoin, aset kripto, saham teknologi"
+  },
+  {
+   "t": "Citi memangkas target emas 0–3 bulan ke $3.700 dari $4.500 per ons",
+   "src": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOa3hOUlFvWkl1NDNIY09HU01Jb21tVkExMjBwcW5Ka0x6MlFLMDZtNy11SWlmMUt4N21wNG16QkdBVnZpX2JCMmdtUHFQcC1FUmVlYmJXYzFZUTNrNHBSYXlwcm9TVkpwRmdXVkNVTjRFZEo1NDJaam1ITDZMRjlEcWJxb3ZqQzVsdWlhMnI5V2NMSkUwUndQazJCeDB4Q2NLRHZyaFBSWWtxTnY5YlViRi1LaXNKMk5oQ05USGlxRXo3NFRrQnRhTFZnQTM4Zw?oc=5",
+   "time": "2026-12-03T09:57:00Z",
+   "impact": "turun",
+   "assets": "Emas"
+  },
+  {
+   "t": "El Nino mengancam harga pangan; inflasi Indonesia diprediksi naik hingga semester I 2027",
+   "src": "Kompas.com",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLUstNlZab2ZyZjd6UkFUZllpYnhwTnRmTjNBdG9vWW5FM2ZPaGlBR2EtUjdFOXdaRmh2YWlWLXhTc05EanpOZXNzVmpnYmhDckVQSVpJRzRyRV85bFFKYkJkRlBIeDNLNTdnekptdVZmQ2dqd2tHR21QOWZYaDBJSEVrc1dfdzM1OEotZlMyQ1JaSzI2NERGWkNUWlVxeHFKZy1ndkVnNXk4WENKajdwWER5U2lEY2xWR1VkZHhNc2t3dw?oc=5",
+   "time": "2026-12-03T12:00:00Z",
+   "impact": "naik",
+   "assets": "Rupiah, SBN, deposito"
+  },
+  {
    "t": "Ekspor minyak Teluk dilaporkan turun 61% akibat perang di Selat Hormuz",
    "src": "https://houseofsaud.com/",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WSnNVX2tVMnF4LU9jTTRxQzVSajhSWk9zaTNKV0xaTlJ3eUJmQUgtZ05GXy1uX0JmVGRDZzVZSzN1cF9NYWZ0WlE5WGlqMmdmSFVwc0E2YUMxdjBlWnN5NE1FSE5TZ0dRaWZsbzQ5V1g?oc=5",
@@ -2415,30 +2450,6 @@
    "time": "2026-12-02T22:25:00Z",
    "impact": "turun",
    "assets": "Saham AS, Saham AI"
-  },
-  {
-   "t": "Iran mengancam terminal minyak Teluk agar Selat Hormuz tak lagi menentukan",
-   "src": "https://houseofsaud.com/",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9DaExna1Q0QU1jNkhpanpqSHF0ZVVUTEVuSWRLaHptZjVCQk1HcmhYM2FXZm5FNXJLVU4yQk1iWjNmQzc1M05adGVtRE8zaVpLYkhLeGpPZFBnV3UzelRUMlNQd3RlYWRyYTJzczAzT2E1aFkzWjZuNzJmYWJtZw?oc=5",
-   "time": "2026-12-02T22:03:38Z",
-   "impact": "naik",
-   "assets": "Minyak, Emas, Rupiah"
-  },
-  {
-   "t": "Trump menolak kesepakatan dengan Iran; AS membantah tuduhan serangan tanker di Selat Hormuz",
-   "src": "Beinsure",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWUdkd21DcTdvdEgxOVFyNkNsc1gxa1IxRXlGNmx4ZUFzd1YzX1BSVHdVYWRMUjZ2WFJmd2NZMEgxNk5VRV9mZmROQlhxSS1rTTE5U2xFbm1EU1lZSkEzNF84bkZRZFpiZlBqU01za0RsbVlmNEg1a0RteXN4V2hIbklBRk52eDhhZlhxOWtONXg5RmNvbjI2SjFXUkFKcG9rckFpVkVB?oc=5",
-   "time": "2026-12-02T20:02:32Z",
-   "impact": "naik",
-   "assets": "Minyak, Emas, Rupiah"
-  },
-  {
-   "t": "Pejabat Fed Waller: kenaikan bunga setengah poin mungkin diperlukan pada rapat Desember",
-   "src": "Chase Bank",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeHBOQ2lWZlFzc1MyMnZsUmpMbzFyd2tHVUVnZFhvcm02bnhWcnBYRVdWQUc3VXE2MG9xV0dhS0JKX19UdlE5S1pDNVBrNEN5WEtzc2V4a0J3V0dsUXhFM05FR0VLOHhQSHhXUjhkVGE2WWs4d0UzM2FfVDE4dWpDTkpGYzhrWF9PUHZ5V0l3YmtBSG5tLTZkM1pkdEFjNVJZbXRxQmRtSG5NczdITUlxQjFWYmtwOWhad1BJTDBhRTZRZGRaa3hYN3loLTk1d0lfdGpXcw?oc=5",
-   "time": "2026-12-02T17:40:10Z",
-   "impact": "turun",
-   "assets": "Saham, Obligasi, Rupiah"
   }
  ],
  "readings": [
@@ -2463,24 +2474,24 @@
   },
   {
    "c": "neg",
-   "d": "-3,81% hari ini",
+   "d": "-4,30% hari ini",
    "h": "brent",
    "k": "Minyak Brent",
-   "v": "$91,70"
+   "v": "$91,23"
   },
   {
    "c": "neu",
-   "d": "+0,20% hari ini",
+   "d": "+2,73% hari ini",
    "h": "gold",
    "k": "Emas / oz",
-   "v": "$3.687"
+   "v": "$3.780"
   },
   {
    "c": "neg",
-   "d": "-7,97% hari ini",
+   "d": "-13,32% hari ini",
    "h": "btc",
    "k": "Bitcoin",
-   "v": "$54.175"
+   "v": "$51.028"
   },
   {
    "c": "neu",
@@ -2510,11 +2521,11 @@
    "v": "6,00%"
   }
  ],
- "regimeText": "Imbal hasil AS di atas 5% dan peluang kenaikan Fed (bahkan 50 bps) menekan rupiah dan aset berisiko; Bitcoin anjlok ~8%. Hormuz dan Ukraina tetap rapuh, sementara reli saham AI tersendat.",
+ "regimeText": "Imbal hasil AS di atas 5% dan peluang kenaikan Fed menekan rupiah dan aset berisiko; Bitcoin jatuh ke level terendah sejak 2024 karena kekhawatiran kriptografi. Hormuz dan Ukraina tetap rapuh.",
  "regimeTitle": "Hormuz memanas lagi, bunga AS dan rupiah menekan",
- "risk": 76,
- "riskNote": "Risiko tinggi: bunga AS naik, rupiah lemah, Hormuz rapuh, dan Bitcoin anjlok ~8% dalam sehari.",
- "updatedAt": "2026-12-03T10:00:00Z",
+ "risk": 78,
+ "riskNote": "Risiko tinggi: bunga AS di atas 5%, rupiah lemah, Hormuz memanas, dan Bitcoin anjlok ~13% dalam sehari.",
+ "updatedAt": "2026-12-03T13:05:00Z",
  "cycles": [
   {
    "id": "ekonomi",
@@ -2804,8 +2815,8 @@
  "riskParts": [
   {
    "k": "Geopolitik",
-   "v": 81,
-   "note": "Hormuz rapuh; Kyiv diserang drone"
+   "v": 82,
+   "note": "Hormuz makin intens; Kyiv diserang"
   },
   {
    "k": "Inflasi & suku bunga",
@@ -2814,8 +2825,8 @@
   },
   {
    "k": "Valuasi saham",
-   "v": 73,
-   "note": "Reli AI tersendat; kripto anjlok"
+   "v": 76,
+   "note": "Reli AI tersendat; BTC anjlok ~13%"
   },
   {
    "k": "Likuiditas & dolar",
@@ -2824,19 +2835,19 @@
   },
   {
    "k": "Indonesia",
-   "v": 76,
-   "note": "Rupiah ~18.410; kerusuhan Papua"
+   "v": 77,
+   "note": "Rupiah ~18.410; inflasi El Nino; Papua"
   }
  ],
  "alerts": [],
  "brief": {
   "date": "2026-12-03",
   "points": [
-   "Bitcoin anjlok sekitar 8% ke bawah $55.000 — tekanan dari isu kenaikan bunga Fed 50 bps dan kekhawatiran keamanan kuantum; aset berisiko ikut rapuh.",
-   "Rupiah melemah ke sekitar Rp18.410 per dolar AS; IHSG ditutup turun 0,39% ke 5.413 setelah asing net jual.",
-   "Brent turun ke sekitar $92 setelah dua hari naik, tetapi laporan bentrokan Hormuz yang makin intens masih menjaga risiko energi; ekspor minyak Teluk dilaporkan turun tajam.",
-   "UST 10 tahun 5,08% dan emas sekitar $3.687; S&P 500 nyaris datar di 7.401 sementara saham cip menunggu kejelasan isu Nvidia.",
-   "Pantau: data tenaga kerja AS 4/12, rapat Fed 8–9 Des, CPI AS 10/12, RDG BI 15–16 Des; kerusuhan Papua masih berlangsung."
+   "Bitcoin anjlok sekitar 13% ke ~$51.028, terendah sejak Agustus 2024, setelah peringatan NSA soal kriptografi di era AI/kuantum; belum ada bukti enkripsi Bitcoin dibobol.",
+   "Emas melonjak sekitar 2,7% ke ~$3.780 meski Citi memangkas target jangka pendek ke $3.700; Brent turun ke ~$91 namun bentrokan AS-Iran di Hormuz dilaporkan makin intens.",
+   "Rupiah melemah ke ~Rp18.410 per dolar AS; IHSG ditutup turun 0,39% ke 5.413. UST 10 tahun 5,08%.",
+   "El Nino dan harga pangan dikhawatirkan mendorong inflasi Indonesia hingga semester I 2027; kerusuhan Papua masih berlangsung.",
+   "Pantau: data tenaga kerja AS 4/12, rapat Fed 8–9 Des, CPI AS 10/12, RDG BI 15–16 Des."
   ]
  },
  "calendar": [
@@ -2912,6 +2923,30 @@
   }
  ],
  "events": [
+  {
+   "t": "Bitcoin anjlok ~13% ke ~$51.000, terendah sejak Agustus 2024",
+   "what": "Peringatan NSA bahwa temuan AI memengaruhi sebagian kriptografi memicu kekhawatiran keamanan kuantum; agensi menyebut tidak ada ancaman langsung yang meluas dan belum ada bukti enkripsi Bitcoin dibobol.",
+   "impact": "Tekanan pada aset berisiko dan kripto; dampak langsung ke rupiah kecil, tetapi selera risiko global bisa melemah.",
+   "assets": "Bitcoin, kripto, saham teknologi",
+   "sev": "sedang",
+   "status": "berlangsung",
+   "cat": "siber",
+   "time": "2026-12-03T09:00:00Z",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
+  },
+  {
+   "t": "Gangguan Delta dan penghentian penerbangan FAA di AS",
+   "what": "Gangguan sistem Delta membuat penerbangan tertahan; Menteri Transportasi AS dilaporkan memberi keterangan di Kongres soal penghentian penerbangan FAA.",
+   "impact": "Dampak pasar kecil; saham maskapai AS bisa tertekan sesaat.",
+   "assets": "Saham maskapai AS",
+   "sev": "rendah",
+   "status": "berlangsung",
+   "cat": "transportasi",
+   "time": "2026-12-03T07:57:00Z",
+   "src": "Berita utama",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdW9Zd3ZWdy1fTkRzamNsV3RQaDgtaTQ2M3B1b3ZtRG96aWM5anFBV3ZCZzlVaDVPaHF0dlNuNjY3V2xrTXU0d3NYZU40TGpmN0wwTTN0Z1JBREJzM0MtRWxLam0yVC1MNWtOc3dFa0dYNDNIdk5aZmJ4Z2JFTkVTUUlGU2l5RUdWdFVMcVM1ODFOVm90U283Y2oxb29feHVVZDBV?oc=5"
+  },
   {
    "t": "Kerusuhan di Papua meluas; sekitar 10 korban jiwa dilaporkan",
    "what": "Demo mahasiswa Papua berujung kerusuhan di beberapa kota (Jayapura, Sorong); media melaporkan sekitar 10 orang tewas, bangunan dan kendaraan dibakar, dan pasukan Brimob tambahan dikerahkan.",
@@ -3031,30 +3066,6 @@
    "time": "2026-11-29T15:56:56Z",
    "src": "Al Jazeera / The Independent",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uM3NWRExzc01XM3FrOGw3aTlOX0MzbVRmR2ktYjZRYnNpQ3ZPanhpRzdVUngzdDJkZllhOGFEZFQ4UGlpb3UtNjE5cGtYNmIyYTBiX1VDd0Q1bWc?oc=5"
-  },
-  {
-   "t": "172 orang diamankan dalam kerusuhan di depan Mapolresta Malang Kota",
-   "what": "Kerusuhan di depan Mapolresta Malang Kota dilaporkan dipicu kematian seorang siswi SMA; aparat mengamankan 172 orang.",
-   "impact": "Dampak pasar kecil, tetapi menambah sentimen kehati-hatian terhadap stabilitas politik domestik.",
-   "assets": "IHSG, rupiah",
-   "sev": "rendah",
-   "status": "berlangsung",
-   "cat": "indonesia",
-   "time": "2026-11-28T13:27:00Z",
-   "src": "Media nasional",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZVZBdncwQUhxU1lVdDdXTzNuWGx6VS04TnRkdUJHMW5FOFZuTFhRYlIxalpVUzlsMmkyMnhtWGdCMzBNelg5a0pTeXMwUFlOWndzbEo5NV91RHpMUHB5dFNOaGJvZGNlMFc1VlZoUDRuczdIWUlwT0tSbDVqMDlkS2xsVm8zUdIBhgFBVV95cUxQZVZBdncwQUhxU1lVdDdXTzNuWGx6VS04TnRkdUJHMW5FOFZuTFhRYlIxalpVUzlsMmkyMnhtWGdCMzBNelg5a0pTeXMwUFlOWndzbEo5NV91RHpMUHB5dFNOaGJvZGNlMFc1VlZoUDRuczdIWUlwT0tSbDVqMDlkS2xsVm8zUQ?oc=5"
-  },
-  {
-   "t": "Polda DIY tetapkan 8 tersangka dalam demo ricuh di Yogyakarta",
-   "what": "Polisi menetapkan delapan tersangka, termasuk mahasiswa, dalam unjuk rasa yang berujung ricuh di Yogyakarta, menyusul gelombang demo di sejumlah kota.",
-   "impact": "Dampak langsung ke pasar kecil; kerusuhan yang meluas dapat menambah kehati-hatian investor terhadap rupiah dan saham Indonesia.",
-   "assets": "Rupiah, IHSG",
-   "sev": "rendah",
-   "status": "berlangsung",
-   "cat": "indonesia",
-   "time": "2026-11-28T07:24:13Z",
-   "src": "tvOneNews",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYmI0b0VPSm5wcHEzdWVQV3M3X25IdGZRV3p4WHRCNWtSaVQzYTdVZENULUFQMTBvYjF0M01TSDU4TkRoN09FYUdKNzlOYWNvMnI3WjlXRkFVOGwzQVo0MXQwaGpsbXdqa3U2eWNDand5bVA3WFU5bTZUVnlxQlV4ajVGSUtPRFF4TTdtMVhVc19HQ3gxdkxMUnJaWm9RNFRDOFlEbGFWbmhJUm45cUZwSXMxcU1Kc1B5X0F1RXktdXpsQdIBxwFBVV95cUxQM0hhaGVhV0RzNFl3bHVjRVg0dmJmYUExMzMzdUp5RnFjWlpYWk1HUXpKUWVKMm1NMUJ2UXRidk5pNS1OWTFEVUZUUU1uZ3JrMFZGdTdtNlE5ak5QMWNkTWI1WUljdVBiZjB4aGFuckMzdjI5OWdvNEZVNV82YXdUelZEN1lKY0VSQXEzNXl5b2o2M1Z2MjhkWlRXdTA1RDV4RW4xVzhCT3N2U0FuY1N6blV3OVQxRVpIV2ZxOVNDM3YyTVU3Qkd3?oc=5"
   }
  ]
 }
