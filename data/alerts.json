@@ -1,7 +1,17 @@
 {
- "updatedAt": "2026-12-03T13:23:50Z",
+ "updatedAt": "2026-12-03T15:06:35Z",
  "channel": "Prakiraan Dunia",
  "items": [
+  {
+   "id": "px-brent-20261203-down",
+   "time": "2026-12-03T15:06:35Z",
+   "level": "penting",
+   "kind": "harga",
+   "key": "brent",
+   "title": "Minyak Brent anjlok 5,3% dalam sehari",
+   "body": "Harga terakhir 90,31. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
+   "url": "https://gabfx09.github.io/prakiraan-dunia/#brent"
+  },
   {
    "id": "px-gold-20261203-up",
    "time": "2026-12-03T13:23:50Z",
@@ -588,16 +598,6 @@
    "title": "🌍 Siber/gangguan sistem: Jaringan komunikasi rahasia AS kembali aktif setelah sistem padam",
    "body": "Diberitakan 7 media (New York Post). Biasanya berdampak ke: Saham teknologi & perusahaan terdampak. Judul asli: Classified US communication network back up after outage hit system. Berita lain: How to Tell If It’s a Cyberattack or Just an Outage (WIRED); NSA Down: Spokesperson Addresses Outage as Cyberattack Ruled Out (Newsweek)",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNY2pLM2tRU2VEaElMS1hhbXNvLUNjR1RDdks2NnlhT2FVWU9ObTlfZ3JsbDc0bE5fN3hYVHNEQUx6UmN6Z0psZVJCakZldUtvemFwX0l1QURxVzJtRHZPRWRQT284eDdoZkNOTllTYVlWaHhMblN2MG1SNlZUSHFLZVFMYmV1eHhyWWJ1VDNqR1BLbkNKblN0WnZVOThHNkRjazQzSW9TRm5aMjc1Sk1QdDJJeTdCWkNTX09qNWlKRFFHUVJuSTloV1Nn?oc=5"
-  },
-  {
-   "id": "ev-siber-202611171550-26ba",
-   "time": "2026-11-17T21:47:41Z",
-   "orig": "NSA attributes US network outage to routine ‘maintenance’ activities",
-   "level": "penting",
-   "kind": "peristiwa",
-   "title": "🌍 Siber/gangguan sistem: NSA attributes US network outage to routine ‘maintenance’ activities",
-   "body": "Diberitakan 8 media (Al Jazeera). Biasanya berdampak ke: Saham teknologi & perusahaan terdampak. Berita lain: Jaringan komunikasi rahasia AS kembali aktif setelah sistem padam (New York Post); How to Tell If It’s a Cyberattack or Just an Outage (WIRED)",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQzlLcDdqRnN3R1BCUzdfblFWaTZKdEc5ckZldXJ0MGVTdmlLNmdCdWZuWTZqVFdyOUJMN29oSE9VcF9lY2x6cDlWN21lSk1FSnEtZjFGcHRjXy10N0ZWVU9yWC16SkNaZkFXc210em5ockpfZDlKQ0xKQXotaGRZOThOT1lsYk5wY2swMnBQSERBTE5OcElWN1pTdnBJUFF0RWZMSEpIRTd1bUxhcjUtQWxia9IBuAFBVV95cUxNUkI4OHV1OUZJWW1TSFVBc251dG5CTWg4QXNWQmNKNmlqd3gxd2RHVDJrQ1RramtrLUFpZDh3UHFTVmZvWHU4UkxUR2dfeXNVSVFDOUs0YXBkN1BOZFpKRWVobjFGNnlfbzQ1VHNad284QXZiYWYxSmV4ZktLVXNRUjVDbEFSSUZucDg0SFdCVVBRd2ZSaXdqSV9nTkIxTE0yVVEwaG16RlJ3Q2tFYzdObWlvQjNNNkh6?oc=5"
   }
  ],
  "sent": [
@@ -620,7 +620,6 @@
   "ev-perang-202611290359-51cf",
   "ev-perang-202612010512-ceae",
   "ev-politik-202611231527-08cd",
-  "ev-siber-202611171550-26ba",
   "ev-siber-202611171550-7a26",
   "ev-siber-202611191056-564c",
   "ev-siber-202611221953-b54c",
@@ -637,6 +636,7 @@
   "px-brent-20261129-down",
   "px-brent-20261130-down",
   "px-brent-20261201-down",
+  "px-brent-20261203-down",
   "px-btc-20261121-down",
   "px-btc-20261203-down",
   "px-gold-20261118-down",
