@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T13:37:43Z",
+ "updatedAt": "2026-12-03T13:52:23Z",
  "source": "Google News RSS",
  "items": [
   {
@@ -41,11 +41,11 @@
   {
    "topic": "saham-as",
    "lang": "en",
-   "t": "The S&P 500 faces a bumpy road to 8,300 next year — and cyclicals are ready to take the lead, says Citigroup",
+   "t": "The S&P 500 faces a bumpy road to 8,300 next year — and cyclical stocks are ready to take the lead, says Citigroup",
    "src": "MarketWatch",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNU21Fa3Y5ZGY0TmdSTmNocHRxQThoSnFVLWdWTjJjdkxJVU53RVJFdmZidVp1UmFlRGVOYTF6UDV1bC1sdUVFMlhNYVNPaFFIX0toOUxRQUJrNjhpSE1OME93Y0VMTEFob0NlT0laLWxSVUlfcmV4V1plSTRnOWpsMEwxX2t3eEpLTWRGYWlwZExYTzBZN3NsRnktTmVua2ZGZWo1WUhuUWtWN3dsTkZyaDZKRE1aRlZJQVJPWmJCSjM4N1dwb3l5em80MlJ4bXB0SFpsT2NBYUJRM25lTTFpeE9n?oc=5",
    "time": "2026-12-03T12:11:00Z",
-   "t_id": "S&P 500 menghadapi jalan yang sulit menuju level 8.300 pada tahun depan — dan perusahaan siklus siap untuk memimpin, kata Citigroup"
+   "t_id": "S&P 500 menghadapi jalan yang sulit menuju level 8.300 pada tahun depan — dan saham-saham siklikal siap untuk memimpin, kata Citigroup"
   },
   {
    "topic": "china",
@@ -81,12 +81,30 @@
    "time": "2026-12-03T11:50:33Z"
   },
   {
+   "topic": "kripto",
+   "lang": "en",
+   "t": "Bitcoin (BTC) price hits two-year low as NSA, Cloudflare warnings stoke crypto security fears",
+   "src": "CoinDesk",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTWZfM2s2a1FjcXBzaUhZSk05azZvMUN3Y0xCVjBvOHU4cGJMN2lFTDZvUDNjRFFsY1BFUVA4TjZCM3E5d3ljSXNlaTloYUg5YVRnTDJ5LUE3dng0amRXNGNlNEtSa2pXem1sbVZGSHNSZk9MOS1zQkk0MnRzc0NxTU1pUXYtUjc3NVlsM0pEQ3FqVHYxYWFvdm5rQ29GQXFDTVUzeEpVRTZVc3ZWWTV1eVlwXy0tdU9GTjl1clROak9faG9ZcGRRdDl6U3dtUzA?oc=5",
+   "time": "2026-12-03T11:48:26Z",
+   "t_id": "Harga Bitcoin (BTC) mencapai level terendah dalam dua tahun karena NSA, peringatan Cloudflare memicu kekhawatiran keamanan kripto"
+  },
+  {
+   "topic": "emas",
+   "lang": "en",
+   "t": "Gold Rate Today in India, 03 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
+   "src": "Kotak Neo",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
+   "time": "2026-12-03T11:47:40Z",
+   "t_id": "Harga Emas Hari Ini di India, 03 Des 2026 - Harga Emas 18K, 22K & 24K Langsung"
+  },
+  {
    "topic": "emas",
    "lang": "en",
    "t": "Gold Price Today: Gold Rises 2.60% on December 03, 2026",
    "src": "USA Today",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSEFOX093c1pNR3N5V1ZGei1FVEpzY0VVejd6WUdtNW5wWUNCZnRrZkQ2SDJhQzVfekp6c1VteGVKZnpaUTlqRllhaDJLRDVrZmtMVlEwN0MwRW9DVWVwdU1DcE8xUE1VU1NJWUppWVJPVDNMTmZpOVcwTjUzX2pYZmg0UGszc0RZRkNxZ0ppSnVxQXBBRVFKTmJBY0QxOXV1YW9Z?oc=5",
-   "time": "2026-12-03T11:11:06Z",
+   "time": "2026-12-03T11:12:37Z",
    "t_id": "Harga Emas Hari Ini: Emas Naik 2,60% pada 03 Desember 2026"
   },
   {
@@ -105,15 +123,6 @@
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZnp4S0ozUmJNaWgxajZacHdUbEpYX0pHY0FzT3dzTjU5MG12ZW56UTg2YUFIS05QSEV5T2NaTWQyYTNEb2pTeUl1cS03ZFluS1JZVDd1UkJzdlMzeUJsemJTV3hFeE1DOGNTenpWc0VudEhEc0JvbjBGcloyZ09HNTY1a2QwbEhsaU9nRXFEeWVTbU43WFFDUG9NUWpIR1E4S2JFRnRMWXZxcFNldjB0am1LUmkxTmdKbDA3RHJNSUdIYmV6WnI2NUZ4OEJKUnVOeTdr?oc=5",
    "time": "2026-12-03T10:34:27Z",
    "t_id": "Minyak mentah melemah namun tetap mendapat dukungan karena pertempuran AS-Iran di Selat Hormuz semakin intensif"
-  },
-  {
-   "topic": "kripto",
-   "lang": "en",
-   "t": "Bitcoin (BTC) price crashes after U.S. government faster adoption of quantum-resistant encryption",
-   "src": "CoinDesk",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQVJCSHVWWnQ5M3k2TWszeUUzNjJDWFNUcWswSkpnR19ERnNkNU9HdlMxRHBEcWN6RE04TW9pRWFGWU1uY01iclVkOUJwQ1VjaURsU3FROGo1c3dpSW5CdnlOWjZUWFYyX3IwR3VBUGhEZ1pnX2pQSE9yTkhKQ0JMQ1o5SmRBeDlUY3dvQTkzLW9iUDV3d1hQRnY5eVA5bUdWcjktNDZoWEtZdkxVM0hEVEZDUm1ndmlqYlhnRkd0YXJabGtJMURmcm12ei04ZW92ck9z?oc=5",
-   "time": "2026-12-03T10:32:32Z",
-   "t_id": "Harga Bitcoin (BTC) anjlok setelah pemerintah AS lebih cepat mengadopsi enkripsi tahan kuantum"
   },
   {
    "topic": "kripto",
@@ -210,6 +219,15 @@
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3R2FLSVU0bHg1bjdMc0VJUERHZHNlX2JNUllQYjdfMEtyYXRuYTVhUG95b2x2TkNZQzdoU19LMW93MXpxNlVLcHNCOTdwS3JvRzRQZE1XYUdOX3Z3ZVRyOWxsS0ZZT0x4Vi15ZEdlZGZacHpi0gF0QVVfeXFMUHdHYUtJVTRseDVuN0xzRUlQREdkc2VfYk1SWVBiN18wS3JhdG5hNWFQb3lvbHZOQ1lDN2hTX0sxb3cxenE2VUtwc0I5N3BLcm9HNFBkTVdhR05fdndlVHI5bGxLRllPTHhWLXlkR2VkZlpwemI?oc=5",
    "time": "2026-12-03T09:48:19Z",
    "t_id": "Imbal hasil Treasury menurun karena para pedagang menantikan data pekerjaan dan keputusan suku bunga Fed"
+  },
+  {
+   "topic": "geopolitik",
+   "lang": "en",
+   "t": "US-Iran fighting around Hormuz said to reach highest intensity since summer",
+   "src": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYTFuV1drR01KY3FCX2tHam9tRFU3OVE1cWZPc054b1hNbnZuYWlvRHZHMVZwbTJIZGZWSW1mY2FWdWcxVmgtdlF0UUVLaE56bVZXZFJaSXoycHBxREotT0kyX0JmVVhqTFBFY3E2VTJUQzVSVl9zdUFjTWEycVRndTQtUXZPeDlIaHJ4OEtXYWhiREVuNVJxZWRxYW1QenVPVGQ0Yy0yc3FuUdIBrwFBVV95cUxOR2l1bDNNYzVjUS1UT0Q0NktiLUxVLUdOTjN3VmY0QkZyUl9nUGdlZmtlZTExUnJGdmRWdXphMW9yNHJlZDd2Y0N6X21xZVVYWWhWNVpaek9QdUFGMHZ0Q3NTNF9razlidVpNeFRBMjRBd0ZVblZSMUROR09kTjlRM3FDVjNoSDhWMjItX19lbHlWSFJiazJ1TjZyNzNmSElYakQ1dXBhTGVZLXloS0c0?oc=5",
+   "time": "2026-12-03T09:41:09Z",
+   "t_id": "Pertempuran AS-Iran di sekitar Hormuz dikatakan mencapai intensitas tertinggi sejak musim panas"
   },
   {
    "topic": "emas",
@@ -315,15 +333,6 @@
   {
    "topic": "emas",
    "lang": "en",
-   "t": "EXCLUSIVE: Indian lenders seek RBI relief as gold price slump strains borrowers, sources say",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbHdVQ19PREV2WUUyNlR2TTBfM3hWbXhMTTNoSXRyMUJZNkJJMUdqd0Q5OHpiV1dGQ2xSWFVpVWpMaExpajFxZ3c3eGV4aHU4ZlBNYVdwMGJzNG1reE1oSnhoXy1OX0hvRmU2NTRCcTVxUW9pb3l3UDczeEZQUjhlVTY0dFhjUmZVVlVMVFVOVHBVLXg1ZW9pdWNCcXpfMHdxYkpnN3RKTmI2ZGRqRFNRbEtUSDcxN1BFVVdsS2FtUFpTWjQ?oc=5",
-   "time": "2026-12-03T06:34:00Z",
-   "t_id": "EKSKLUSIF: Pemberi pinjaman di India meminta bantuan RBI karena anjloknya harga emas membebani peminjam, kata sumber"
-  },
-  {
-   "topic": "emas",
-   "lang": "en",
    "t": "Gold (XAUUSD) & Silver Price Forecast: Funds Barely Cut Longs, Can Gold Hold $3,635?",
    "src": "FXEmpire",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZzVUVlRWUlctazVQZ0VZMVk1Rjc0TXJQb1BXLXFkeWpMRWxiZ1o1MkJQenQzMGFoTGl6Xy1qVmxuRHFwOHZkbUh0S0pGZFpIQnVSZXI2NGhPUjFvc2cweGdRc29OU1pvalpobVZNcU4xQnU4ckdaRWlSUG51QWlEV0xmd3BnMi1HRFo4ejRvckU5LU1sX1QzZEpHMWVuczhEaXNhX2lsbGIzcjRiaVREYWt5UkRaUHBpWjRHN0dB?oc=5",
@@ -400,8 +409,8 @@
    "lang": "en",
    "t": "Can The S&P 500 Cross 8,000 In 2027? Citigroup Joins Wall Street Bulls With A 12% Upside Forecast",
    "src": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQbG9CVDlKRWQ0Y3JPYUloeFpNN01pMmN3Y0t5MEpUNTZwSVRnc01rSnE1THlIcHBoUVVNc3pUcE5EblY1Y2FmXzh3OFF6LWZzUEs2Sk1KQkdUcDd3QjhoVHNHUnE2VFFUZ3FualBEd2k1ZDhPUmhhZ0pnS1lRT1RrMi1BNEdWd3pCVDRnMW9NRDkxUHJIM1loa1hQbDRFOGJqdF9jM25QcXZQRGRzZy1QYzZxWmxMS2VyMFc3Rlk3YlVWMjdSN2JkQlBJUV9OYnJ1S3JaQ2RoQ2k1amZ0ZjhpVG45dWwyMlVMYkVFTlctOUptbEFzWktKNXRvQkRPVW16S0lkdF9B?oc=5",
-   "time": "2026-12-03T03:37:00Z",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNLVZ0NnEwd05UVC13c0ZJVkRjYUFqZGNRSGUxejdfbm9oeUhyV2JBY3BCTEpxbUtNMzVyUFNTejVJWU1QUkFjX3N5VkpEM0VxWlhRX1h0X2x4WU1aaWpRSGtNUWpoNGxGeXdMTW05dzB4VG5zVklUMkg0QXJYWW85a2paWElyWWViZlp1UFRRVGRaTWtKUnQ4djEyUTFwN2NmdkQ5NVdUV3ptR191R2lOVktfNmg4aTJ6TnBJZ2ZaUWNkMzdtUXVjdU5vX05fUkY3eVNTV2Z0ZWpmN0VPS2w3YTZ5RlFuVEE4N2pvcmxkc3Z1d3BMaGhjNHJ6ZXA3Ylk3TWRUOQ?oc=5",
+   "time": "2026-12-03T03:37:58Z",
    "t_id": "Bisakah S&P 500 Melewati 8.000 Pada Tahun 2027? Citigroup Bergabung dengan Wall Street Bulls Dengan Perkiraan Kenaikan 12%."
   },
   {
@@ -456,15 +465,6 @@
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSGhGYXU5R3A3QURLVnFJel9QbEczUC1nS1ZVcGZjenRMaTROTWl1aHhJeG5ZdFFmYnhOZnFrMzBOV08tQWlFM0J2RGQtTDBqZEs2THhJQkFzUnJyT1B6VXJMeEZFVTVyanZxZm1KbGppSjJ1YWk3RHVrdVNPZFVKcjRpcTNGWmt0bGVtRkVCZ09jbzQ?oc=5",
    "time": "2026-12-02T23:28:38Z",
    "t_id": "Tentara Iran Mengatakan Tanker Minyak Terbakar di Selat Hormuz"
-  },
-  {
-   "topic": "china",
-   "lang": "en",
-   "t": "THE WORLD BRACES as Trump’s Canada Tariff Stand-Off Escalates: McGeever",
-   "src": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRWpzaEpnek5fcFpta0gwTlVaUVVqVW9NQmdKMHhIYXp4dkc3NUt6NEw0bUxaUXhQSjBvWFhiMVR5QTRzWEREYzc5ek4xR2FMZEYzeUpDTlkxQkZJVVVlTTlDa0J3bWtxYktqZ2xjT05ZNEU4dU9mUmFHWFdEakZqcHV6R1dBUDhZdFluSUFVTEd6MGRpTkxjQnU0a3AzUFpXU0E?oc=5",
-   "time": "2026-12-02T23:25:25Z",
-   "t_id": "DUNIA BERKUAT ketika Perselisihan Tarif Trump di Kanada Meningkat: McGeever"
   },
   {
    "topic": "indonesia",
