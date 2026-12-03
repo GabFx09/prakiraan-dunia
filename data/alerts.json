@@ -1,7 +1,17 @@
 {
- "updatedAt": "2026-12-03T05:27:41Z",
+ "updatedAt": "2026-12-03T08:01:31Z",
  "channel": "Prakiraan Dunia",
  "items": [
+  {
+   "id": "ev-indonesia-202612021536-2a4c",
+   "time": "2026-12-03T08:01:31Z",
+   "orig": "Update Kerusuhan di Papua, 10 Orang Dilaporkan Tewas",
+   "level": "kritis",
+   "kind": "peristiwa",
+   "title": "🌍 Indonesia: Update Kerusuhan di Papua, 10 Orang Dilaporkan Tewas",
+   "body": "Diberitakan 12 media (CNBC Indonesia). Biasanya berdampak ke: IHSG, rupiah, SBN. Berita lain: Hasbi Syamsu Ali Minta Kerusuhan Wamena Diusut Tuntas, KKLR Sulsel Soroti Perlindungan Warga (KBA News); Polisi Amankan 88 Orang Usai Kerusuhan di Papua Barat Daya (Demokratis.co.id)",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcGY1X2hnSFpyU21HSEdYQWJ4SmVLQ3hQSzc4SXB5My1RVUhENUlMRnFkTUFBWGlPVThKQVRkTklfTlQzOWFQSXNoWUFlZXd0WGoxRjBBRm5tOFpTS3dQZGpCWmRPeXhDQ3FYeWh1ZFBISEJJOHExZ2trbklCem1CeVZwZTVpWi1MQldZdE82dzloYUNhaVhhdW0yWWRlWFU1aGVyUG5LVUFZWGhYdWFNaG5HM3rSAbQBQVVfeXFMT3BmNV9oZ0haclNtR0hHWEFieEplS0N4UEs3OElweTMtUVVIRDVJTEZxZE1BQVhpT1U4SkFUZE5JX05UMzlhUElzaFlBZWV3dFhqMUYwQUZubThaU0t3UGRqQlpkT3l4Q0NxWHlodWRQSEhCSThxMWdra25JQnptQnlWcGU1aVotTEJXWXRPNnc5aGFDYWlYYXVtMllkZVhVNWhlclBuS1VBWVhoWHVhTWhuRzN6?oc=5"
+  },
   {
    "id": "ev-indonesia-202612020402-9459",
    "time": "2026-12-03T05:27:41Z",
@@ -588,16 +598,6 @@
    "title": "🌍 Siber/gangguan sistem: Major U.S. banks report widespread service outages",
    "body": "Diberitakan 7 media (CBS News). Biasanya berdampak ke: Saham teknologi & perusahaan terdampak. Berita lain: Chase says a software bug, not a cyberattack, caused the outage that spread to customers of other big US banks (MLQ.ai); Chase, Bank of America, and other major banks suffer online outages (Yahoo Finance UK)",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX1d2eVdIR1IwREpOWHRfSlJsSURCZjN1Y2hjQVQtYWN3ejJwWUVaZkg3SXVVRm5FNXFPOTJaZng5UjdvZTh2RElDWnp6cktHTUZTOTg5YWdsY2NnU0tzcGJweVJ3TXdZNERkbUZhOFhIRDZEYWRKYWtmd19xREtBVWJRNXZ0Y1ExYnBKUFFCbkZfT3ZFZnJhZTlHQWlJSXVjSVdN?oc=5"
-  },
-  {
-   "id": "ev-transportasi-202611151313-a343",
-   "time": "2026-11-16T07:02:50Z",
-   "orig": "US Flight Cancellations Top 17,000 in Worst Tech-Related Outage",
-   "level": "penting",
-   "kind": "peristiwa",
-   "title": "🌍 Penerbangan/transportasi: Pembatalan Penerbangan di AS menduduki peringkat 17.000 teratas dalam Gangguan Terburuk Terkait Teknologi",
-   "body": "Diberitakan 6 media (Bloomberg.com). Biasanya berdampak ke: Saham maskapai & pariwisata, minyak. Judul asli: US Flight Cancellations Top 17,000 in Worst Tech-Related Outage. Berita lain: US sees worst tech-related outage in 35 years as flight cancellations top 17,000 (The Business Times); Over 17,000 flights cancelled as US air traffic hit by worst outage in 35 years | World News (Hindustan Times)",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZGVSb2RteVJqbWpLUU5sZnJXQXZQakNoT1dtYnRNbzNZOU9IWnBKWC1lb0lnQ2NfMnpmTl9HMDB1aWZld1pOTVBFdDBXeWpOVVRaN2Z1TUVmaWNSVFYtLThvOUVidERZZmRoRnJhZ2pnUzBrRjNLTGhmUk51TkdYMU1KQVRIMjl4V3VfS19LVEZ5V2k1bkx6SkhGUFRJWnVmeFFac3RxT3hvNkl5Q0w2bUdxVnE?oc=5"
   }
  ],
  "sent": [
@@ -610,6 +610,7 @@
   "ev-indonesia-202612020402-9459",
   "ev-indonesia-202612020432-2c3a",
   "ev-indonesia-202612020432-8ced",
+  "ev-indonesia-202612021536-2a4c",
   "ev-kerusuhan-202611271222-6e69",
   "ev-perang-202611162220-bb6b",
   "ev-perang-202611170849-3a79",
@@ -626,7 +627,6 @@
   "ev-siber-202611191056-564c",
   "ev-siber-202611221953-b54c",
   "ev-siber-202611222123-81e9",
-  "ev-transportasi-202611151313-a343",
   "ev-transportasi-202611221057-4a3a",
   "ev-transportasi-202612011027-8301",
   "news-2026111807-bi-rate-naik-6",
