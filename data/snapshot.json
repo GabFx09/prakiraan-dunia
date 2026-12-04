@@ -1921,6 +1921,17 @@
    "ihsg": 5410.689,
    "usdidr": 18400.0,
    "ust10": 5.076
+  },
+  {
+   "t": "2026-12-04T12:58:00Z",
+   "risk": 78,
+   "btc": 51850.47,
+   "gold": 3671.6,
+   "brent": 90.64,
+   "spx": 7405.98,
+   "ihsg": 5410.689,
+   "usdidr": 18400.0,
+   "ust10": 5.076
   }
  ],
  "horizons": [
@@ -2367,6 +2378,14 @@
  },
  "news": [
   {
+   "t": "Survei ekonom: Fed diperkirakan menaikkan bunga dua kali lagi dalam beberapa bulan ke depan",
+   "src": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVDVSdDFnMEJUbHpMbFhKVzBWdnlyNmZyU0hNM3ZnTXNYWmVMR2NhblkyU3I3MF9zMjVzTHRta2drbHpWSDhBRmtIa1hFaVMyeHhZOXhoN1VTSXhBWVZLQUNhcTJEQ0xiRHNGOUJQTEhEbGx0c3JnUHAta0lJanYzczhpdEpZekJOZ2NIVDgycmtvbnJxTEFTMDF2b0xweFB5Z2pDamFJemRrbjl6LW5KYUJKSQ?oc=5",
+   "time": "2026-12-04T11:00:00Z",
+   "impact": "turun",
+   "assets": "Saham, obligasi, rupiah"
+  },
+  {
    "t": "Garda Revolusi Iran: tiga tanker minyak terkena ranjau laut di Selat Hormuz",
    "src": "The Times of Israel",
    "time": "2026-12-04T09:30:48Z",
@@ -2478,31 +2497,31 @@
   },
   {
    "c": "neu",
-   "d": "+0,00% hari ini",
+   "d": "+-0,00% hari ini",
    "h": "ust10",
    "k": "Obligasi AS 10 thn",
    "v": "5,08%"
   },
   {
    "c": "pos",
-   "d": "-2,23% hari ini",
+   "d": "-2,47% hari ini",
    "h": "brent",
    "k": "Minyak Brent",
-   "v": "$90,87"
+   "v": "$90,64"
   },
   {
    "c": "neu",
-   "d": "-2,88% hari ini",
+   "d": "-2,63% hari ini",
    "h": "gold",
    "k": "Emas / oz",
-   "v": "$3.662"
+   "v": "$3.672"
   },
   {
    "c": "neg",
-   "d": "-3,93% hari ini",
+   "d": "-1,73% hari ini",
    "h": "btc",
    "k": "Bitcoin",
-   "v": "$50.688"
+   "v": "$51.850"
   },
   {
    "c": "neu",
@@ -2536,7 +2555,7 @@
  "regimeTitle": "Hormuz memanas lagi, bunga AS dan rupiah menekan",
  "risk": 78,
  "riskNote": "Risiko tinggi: Fed hampir pasti naik bunga, UST10 di atas 5%, Hormuz memanas, rupiah ~18.400 dan Bitcoin terendah sejak 2024.",
- "updatedAt": "2026-12-04T10:05:00Z",
+ "updatedAt": "2026-12-04T12:58:00Z",
  "cycles": [
   {
    "id": "ekonomi",
@@ -2854,10 +2873,10 @@
  "brief": {
   "date": "2026-12-04",
   "points": [
-   "Kapal tanker ketiga dilaporkan terkena ranjau laut di Selat Hormuz (klaim Garda Revolusi Iran); AS juga menyita tanker kedua terkait Iran. Brent turun ke ~$91 karena pasokan AS naik.",
-   "The Fed hampir pasti menaikkan bunga 25 bps pada 9 Des (peluang ~95%); UST 10 tahun bertahan ~5,08% dan menekan aset berisiko.",
-   "Bitcoin ~$50.700 (terendah sejak 2024), emas turun ~2,9% ke ~$3.662 menjelang data tenaga kerja AS malam ini.",
-   "Rupiah ~Rp18.400 per dolar; BI membantah kabar rupiah tembus Rp18.800. IHSG ditutup 5.411. Kerusuhan Papua: polisi sebut 62 korban jiwa.",
+   "Iran menyebut tiga tanker terkena ranjau laut di Selat Hormuz; Brent justru turun ke ~$90,6 karena stok minyak AS naik.",
+   "The Fed hampir pasti menaikkan bunga 25 bps pada 9 Des; survei ekonom melihat dua kenaikan lagi. UST 10 tahun bertahan ~5,08%.",
+   "Bitcoin ~$51.850 (dekat terendah sejak 2024); emas turun ~2,6% ke ~$3.672 menjelang data tenaga kerja AS malam ini.",
+   "Rupiah ~Rp18.400 per dolar; BI membantah kabar Rp18.800. IHSG ditutup 5.410 dengan net buy asing. Kerusuhan Papua masih berlangsung.",
    "Pantau: data tenaga kerja AS 4/12 pukul 20:30 WIB, FOMC 9/12, CPI AS 10/12, RDG BI 15–16 Des."
   ]
  },
