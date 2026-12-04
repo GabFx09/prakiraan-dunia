@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-27T00:11:10Z",
+ "updatedAt": "2026-12-04T00:09:21Z",
  "note": "Setiap prakiraan adalah rentang skenario dasar. Dicek otomatis saat jatuh tempo memakai harga penutupan dari data/market.json.",
  "items": [
   {
@@ -340,6 +340,116 @@
    "key": "usdidr",
    "low": 17400,
    "high": 19450,
+   "status": "open",
+   "actual": null
+  },
+  {
+   "id": "2026-12-04-1b-btc",
+   "made": "2026-12-04",
+   "due": "2027-01-03",
+   "h": "1b",
+   "key": "btc",
+   "low": 43000,
+   "high": 60000,
+   "status": "open",
+   "actual": null
+  },
+  {
+   "id": "2026-12-04-1b-gold",
+   "made": "2026-12-04",
+   "due": "2027-01-03",
+   "h": "1b",
+   "key": "gold",
+   "low": 3450,
+   "high": 3950,
+   "status": "open",
+   "actual": null
+  },
+  {
+   "id": "2026-12-04-1b-ihsg",
+   "made": "2026-12-04",
+   "due": "2027-01-03",
+   "h": "1b",
+   "key": "ihsg",
+   "low": 5000,
+   "high": 5750,
+   "status": "open",
+   "actual": null
+  },
+  {
+   "id": "2026-12-04-1b-spx",
+   "made": "2026-12-04",
+   "due": "2027-01-03",
+   "h": "1b",
+   "key": "spx",
+   "low": 6900,
+   "high": 7700,
+   "status": "open",
+   "actual": null
+  },
+  {
+   "id": "2026-12-04-1b-usdidr",
+   "made": "2026-12-04",
+   "due": "2027-01-03",
+   "h": "1b",
+   "key": "usdidr",
+   "low": 18000,
+   "high": 19000,
+   "status": "open",
+   "actual": null
+  },
+  {
+   "id": "2026-12-04-3b-brent",
+   "made": "2026-12-04",
+   "due": "2027-03-06",
+   "h": "3b",
+   "key": "brent",
+   "low": 72,
+   "high": 108,
+   "status": "open",
+   "actual": null
+  },
+  {
+   "id": "2026-12-04-3b-gold",
+   "made": "2026-12-04",
+   "due": "2027-03-06",
+   "h": "3b",
+   "key": "gold",
+   "low": 3250,
+   "high": 4100,
+   "status": "open",
+   "actual": null
+  },
+  {
+   "id": "2026-12-04-3b-ihsg",
+   "made": "2026-12-04",
+   "due": "2027-03-06",
+   "h": "3b",
+   "key": "ihsg",
+   "low": 4800,
+   "high": 6050,
+   "status": "open",
+   "actual": null
+  },
+  {
+   "id": "2026-12-04-3b-spx",
+   "made": "2026-12-04",
+   "due": "2027-03-06",
+   "h": "3b",
+   "key": "spx",
+   "low": 6600,
+   "high": 8050,
+   "status": "open",
+   "actual": null
+  },
+  {
+   "id": "2026-12-04-3b-usdidr",
+   "made": "2026-12-04",
+   "due": "2027-03-06",
+   "h": "3b",
+   "key": "usdidr",
+   "low": 17400,
+   "high": 19350,
    "status": "open",
    "actual": null
   }
