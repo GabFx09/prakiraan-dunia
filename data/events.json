@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T12:42:28Z",
+ "updatedAt": "2026-12-04T12:57:09Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -46,14 +46,14 @@
    "label": "Peristiwa besar Indonesia",
    "lang": "id",
    "title": "Zuly Qodir Peringatkan Demo Besar Jika Kasus Makar Mandek",
-   "src": "SuaraGarut.ID",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oanZvM2hrWWxnSFMyZGREZ3dzTWRiVHJURzNBRi1TRlNQdWVWZUp2Qi02Yzg5TmxIM1BFeG1UVE5mZEJtbGpZNjZndzZ3bmZENEs0TGh2R3UwdkhQOEV3Y0RrNWZkdw?oc=5",
-   "sources": 10,
+   "src": "شبكة تواصل الإخبارية",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rTWVhZ21JRVZTSXhTM1NaemoxWTN2bEVXd19Nd3M3OTNZekN2N1JvN0lId0dzbWlMSllIZ0Q5UVBWTmpYNThKbml0ZWJLWUpvRWdz?oc=5",
+   "sources": 9,
    "recent6h": 12,
-   "score": 16.0,
+   "score": 15.0,
    "level": "besar",
    "first": "2026-12-03T10:23:04Z",
-   "last": "2026-12-04T08:30:59Z",
+   "last": "2026-12-04T08:33:04Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
     {
@@ -77,6 +77,49 @@
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTeEh5ZFQxVWt3UHdOWk5YZUxMc1NOU2hpeDVQT3FXMElhSU5jZmNMc19wa0JUZ2YtM3BkSVJXTEVpTjJtN1N5MGJ1Q0xZTHY3VWtFQ0lGbER1NlFPYmswSVdwRGg?oc=5"
     }
    ]
+  },
+  {
+   "id": "perang-202612030631-0ef1",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
+   "lang": "en",
+   "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
+   "src": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORy1nUXVuY3FRenVkclFPampWUFdqY096dXNkTUtORGthR2EtV1lOZl90WWNRQnVKSS1ZYUNFVkhtTjRyYVdnbVl2LW9HVnI5cnZlVzJzZUM2MEN0WDlldTQ0SVhxZjVpXzNKRXg1clFTQWRDbEVGVlp6WXowQVBzV3lLYXoxZ1FpbjJYZVBLeFFMZnE0bDdreENFVjNodkdJNWZuc3A3M3E4TEx6MzJIV0x0Yk7SAboBQVVfeXFMTjNQTWlLY21iNkFjaVpLZk8zSnRYS2p2cXAyUUJ3QzVNaVhXejhmMzl6VllUWlhjNWxWVEEtUFdNSENqWXlVOFNqMnFmQ3lmQ2lRY2J3TDMwM0FlelBBdDhNU2x3Z1Y3X2dURzRKOXZacjNlVEd1SmJpQWtkcEpydWxNMGxtcHVwazJ6MVE5SzQ1bGU1WDRQcFhrQTNmb1N3TTdKTHVQalM5S25IcFBHamxldXdLSlFCLTdR?oc=5",
+   "sources": 6,
+   "recent6h": 2,
+   "score": 7.0,
+   "level": "besar",
+   "first": "2026-12-03T06:31:22Z",
+   "last": "2026-12-04T10:48:38Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "more": [
+    {
+     "t": "Middle East latest: Four injured after debris from intercepted Houthi missile hits Riyadh tower",
+     "src": "The National",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWXpOX0dBaUVGaElzekxyMTcxZUVpd0ItUTMtVmZzbFhoMm1rRXZGN0YtVkpQczBWNDVUNTg4aE1FNWNpN3lybzJBZW0yRVBaR0lDV1IxT3JBczJCTFFlUGc4RDY0aU5UXy1JRGNfdGQ4ckVfczRxNlZ0TDRtTEQ2bERWc0IyTmpvRDEyaUl6WVM?oc=5",
+     "t_id": "Terbaru Timur Tengah: Empat orang terluka setelah puing-puing dari rudal Houthi yang dicegat menghantam menara Riyadh"
+    },
+    {
+     "t": "Saudi-led coalition intercepts Houthi cruise missile over Riyadh, vows firm response",
+     "src": "The Express Tribune",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNc2F0R3FfbERqOVpXMjNXd2JzZU5tTUthbVFrVkFHSDdVTFN4RkdJVjR5bmt6U0t5ZWdKbDFYaXVRU2UxdGJXaTZJMDZibm1sMkczOHlBay0xRTdQQXRwb2taNm5hYXJPSnZwX2ZFWE1PWVczQkw3ajZOLXR0MTRWX1g0T2FJRWtLQTZCdkltREJrZmhrWFVxYWJQY1cwbDNseFBLUHRWd3pFVk1yUktaa1hVelZKRzB6Mlpadw?oc=5",
+     "t_id": "Koalisi pimpinan Saudi mencegat rudal jelajah Houthi di Riyadh dan berjanji akan memberikan tanggapan tegas"
+    },
+    {
+     "t": "Pakistan condemns Houthi cruise missile attack on Riyadh",
+     "src": "Business Recorder",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOFJpeUszUGUxNkMxUk1QVDdFZXNSNjhxNFd1cXJaWUpuaXZHWTkta2dVM3B6RndJczN0ZzAxenF1QTVwSmI0SVg1VUNSM2x4MnRFYWt3c3gyemhpRXpUWE1rZjNMY1pSQ2F5a19IYlRRUlNLZFhLRmlfZ2RONHM0ckh2UURYMXR6Y1V3NzJ5RDBkT2NoTkdqdDRSN3nSAVZBVV95cUxPbXk5NEZYSGhOaHNWcGVhVExoNDJyUlZKcHpQREFyZFR3M3NZdFkwclB0aE1fWi10YU9WMHlyd2IxTU5ONE9Rclc2RFlPRUZGcHZpZWt4dw?oc=5",
+     "t_id": "Pakistan mengutuk serangan rudal jelajah Houthi di Riyadh"
+    },
+    {
+     "t": "Pakistan condemns Houthi missile attack on Riyadh, backs Saudi Arabia's right to defend itself",
+     "src": "Pakistan Today",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQc1d1Nl83aFNxNkR1cmRhb09qQkxsVkhKYzhiMjE0Y3M3bGZqX3h4a1hlckllV25vNzA2b1VqMzV3SUxxVHhpMFVNamxjN21ZSUtUMUpoYllyMUdkTkxiTUp6T3IxZk8tSEtUNTlQTTVxdlFKTHdLVzlhOXdHdWQxaG5qeU5SVUpwU2VDR1lveUwteFg2U3Bqd3JLalVYSFNqLWZXTlBRN2JBZy00R0t3VnBkUHhma3lsRWpuWElwRTJZYXRpbEhlczRuSHVnbzJZQ2c?oc=5",
+     "t_id": "Pakistan mengutuk serangan rudal Houthi di Riyadh, dan mendukung hak Arab Saudi untuk mempertahankan diri"
+    }
+   ],
+   "title_id": "Empat orang terluka di Arab Saudi ketika puing-puing rudal Houthi menghantam menara Riyadh"
   },
   {
    "id": "indonesia-202612031645-c2c4",
@@ -117,47 +160,41 @@
    ]
   },
   {
-   "id": "perang-202612030631-0ef1",
+   "id": "perang-202612031306-23b1",
    "cat": "perang",
    "label": "Perang & serangan militer",
    "lang": "en",
-   "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
-   "src": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORy1nUXVuY3FRenVkclFPampWUFdqY096dXNkTUtORGthR2EtV1lOZl90WWNRQnVKSS1ZYUNFVkhtTjRyYVdnbVl2LW9HVnI5cnZlVzJzZUM2MEN0WDlldTQ0SVhxZjVpXzNKRXg1clFTQWRDbEVGVlp6WXowQVBzV3lLYXoxZ1FpbjJYZVBLeFFMZnE0bDdreENFVjNodkdJNWZuc3A3M3E4TEx6MzJIV0x0Yk7SAboBQVVfeXFMTjNQTWlLY21iNkFjaVpLZk8zSnRYS2p2cXAyUUJ3QzVNaVhXejhmMzl6VllUWlhjNWxWVEEtUFdNSENqWXlVOFNqMnFmQ3lmQ2lRY2J3TDMwM0FlelBBdDhNU2x3Z1Y3X2dURzRKOXZacjNlVEd1SmJpQWtkcEpydWxNMGxtcHVwazJ6MVE5SzQ1bGU1WDRQcFhrQTNmb1N3TTdKTHVQalM5S25IcFBHamxldXdLSlFCLTdR?oc=5",
-   "sources": 5,
-   "recent6h": 1,
-   "score": 5.5,
+   "title": "Explosions Hit Russian Plant Supplying Iskander, Kinzhal and Zircon Missiles and Major Bomb Arsenal",
+   "src": "UNITED24 Media",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOR1pZdHNUMjJEQ05reDE1a05yVER4WnpXVUxud3dzVmFLRE9KYkptQnh6RGkwem9DR2FuMHU0NDAwZDBXWnN3YldVSjliX2JmMkdBTGhRR3E2MnNEQ3E4NHhCZExSelV6Zm9uTXdJdEVTaG90aW5Gd2pkM2JhZ1Z3eHd3ZFBEX0twMTVjNGRnMnRYdmxaMHBoSTN0SXhJSHpmbV9TalFPX25vcjF1RGt5ZHRZc2pRZkVib3hUYWJmX2FQdkJiZXdrS04ySWJYZ1RrYkMyc1B5Q0RCQVYxWlE?oc=5",
+   "sources": 4,
+   "recent6h": 2,
+   "score": 5.0,
    "level": "sedang",
-   "first": "2026-12-03T06:31:22Z",
-   "last": "2026-12-04T10:48:38Z",
+   "first": "2026-12-03T13:06:15Z",
+   "last": "2026-12-04T10:33:34Z",
    "assets": "Minyak, emas, dolar AS, saham pertahanan",
    "more": [
     {
-     "t": "Middle East latest: Four injured after debris from intercepted Houthi missile hits Riyadh tower",
-     "src": "The National",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWXpOX0dBaUVGaElzekxyMTcxZUVpd0ItUTMtVmZzbFhoMm1rRXZGN0YtVkpQczBWNDVUNTg4aE1FNWNpN3lybzJBZW0yRVBaR0lDV1IxT3JBczJCTFFlUGc4RDY0aU5UXy1JRGNfdGQ4ckVfczRxNlZ0TDRtTEQ2bERWc0IyTmpvRDEyaUl6WVM?oc=5",
-     "t_id": "Terbaru Timur Tengah: Empat orang terluka setelah puing-puing dari rudal Houthi yang dicegat menghantam menara Riyadh"
+     "t": "Drones slam major Russian missile plant and weapons arsenal in overnight attack",
+     "src": "The New Voice of Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaTVCYVFtb1Y2WjNYaXhmamdCbHBRNWhFMnVhQnd4dTM0NW9fMy1LVUVFQXlLNWRhU0JqVDJnaWpHNXdMT1lDUkRxWk5oNngyNDJpb1VZbUdmOTJyQ1ZKQ3hoS2tDbGQtN25GVFV5NW83a0xtYUYyNC15MlItcmV5SXh0OWVQN3Y0RWVYQ2tmb1JjRVdmSE5qSWhxTUxCZVlEMnVFNFRUSHpqU2dPNDN5UDRIdkNEQ1A2R2xSV9IBsgFBVV95cUxPclZPNmdLLWVMTjNjUzRVSVJkODdza1hPSEdNcm1Jc3ZWMl9meXFTWGxUaUFPbDBQU1cxRmZwMDZPelFSeVltdDd3ZWdobkdzMENtQXpWZmgyUEREaG9objBpWEFlLWtPTng5RzY3aUllRlFLMnc4c1V2cFBnVlZKdTgtRExuWVBKN1dWd0lHcEVrTDYxbmkzbGZIUzlqV0FSbV94d2ZycUctRnlOT1ZJMXRB?oc=5",
+     "t_id": "Drone menghantam pabrik rudal dan gudang senjata utama Rusia dalam serangan semalam"
     },
     {
-     "t": "Pakistan condemns Houthi cruise missile attack on Riyadh",
-     "src": "Business Recorder",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9teTk0RlhIaE5oc1ZwZWFUTGg0MnJSVkpwelBEQXJkVHczc1l0WTByUHRoTV9aLXRhT1YweXJ3YjFNTk40T1FyVzZEWU9FRkZwdmlla3h30gFWQVVfeXFMT215OTRGWEhoTmhzVnBlYVRMaDQyclJWSnB6UERBcmRUdzNzWXRZMHJQdGhNX1otdGFPVjB5cndiMU1OTjRPUXJXNkRZT0VGRnB2aWVreHc?oc=5",
-     "t_id": "Pakistan mengutuk serangan rudal jelajah Houthi di Riyadh"
+     "t": "Berlin summons Russian envoy and announces new missile supply to Kyiv",
+     "src": "France 24",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa2hIWl9hcXdCMllDRWVFSGVsWjhLMkVDSUxFNE02NVZ3RlB2MGJqSjRrX2dhNXhIUV9RNWJpYW05ektaOXRlTm5WS0dXQ0gxUnNPRE56YklOY2dpSG1TMldNT0RycUtsa0lHZlBIbzlkMi1XTEdCa3FocG1DQjNiOV9ua1ZCU0lrQThsUDZ1ZmpHQ0NQMVJxbkxzMXQ4SzdzRWFjOWVNWkUza012M1E?oc=5",
+     "t_id": "Berlin memanggil utusan Rusia dan mengumumkan pasokan rudal baru ke Kyiv"
     },
     {
-     "t": "Pakistan condemns Houthi missile attack on Riyadh, backs Saudi Arabia's right to defend itself",
-     "src": "Pakistan Today",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQc1d1Nl83aFNxNkR1cmRhb09qQkxsVkhKYzhiMjE0Y3M3bGZqX3h4a1hlckllV25vNzA2b1VqMzV3SUxxVHhpMFVNamxjN21ZSUtUMUpoYllyMUdkTkxiTUp6T3IxZk8tSEtUNTlQTTVxdlFKTHdLVzlhOXdHdWQxaG5qeU5SVUpwU2VDR1lveUwteFg2U3Bqd3JLalVYSFNqLWZXTlBRN2JBZy00R0t3VnBkUHhma3lsRWpuWElwRTJZYXRpbEhlczRuSHVnbzJZQ2c?oc=5",
-     "t_id": "Pakistan mengutuk serangan rudal Houthi di Riyadh, dan mendukung hak Arab Saudi untuk mempertahankan diri"
-    },
-    {
-     "t": "Pakistan Strongly Condemns Houthi Missile Attack On Riyadh",
-     "src": "Times of Islamabad",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQzRJUXJrWXROcHJfaG9ZM0RWMUhuYkpJeEszbGFTaUpCbjZ1SWF5N0hoTkFfS2s4OWRrQm9vZWZrX3FrdjRPUGNsMFdvYzRZbnJjLWFjM0QxM0tyTnJWU0dWZTNpYUUtUTdWUm1CVWZrcUYxRVE5T1Y2UzQ5ci1adW9qeVU5cjI2aDRTNHEyWjE2VGJoT01Wd2ZQVHdTcnZW?oc=5",
-     "t_id": "Pakistan Kecam Keras Serangan Rudal Houthi ke Riyadh"
+     "t": "Missile War Monitor: Russian jet drones kill 10 in a daylight attack on Kyiv",
+     "src": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYnJqbVlHMEloMGUzY215SGdMaUV5NVZVdU11N21ubFplbFJGRDFnVWs3bzZjNEN2bE90NTM0eGY1T1dpOEVqNWZsUks3VG1aeTdXVkRjWTdBamg4UlAwVGJjZE9tcTctM21uUzNKM1JvYkNRQkhxYWZsMmtBNDdiZ0ROcFlGd2o3UGJLWVcxYTJpQQ?oc=5",
+     "t_id": "Monitor Perang Rudal: Drone jet Rusia membunuh 10 orang dalam serangan siang hari di Kyiv"
     }
    ],
-   "title_id": "Empat orang terluka di Arab Saudi ketika puing-puing rudal Houthi menghantam menara Riyadh"
+   "title_id": "Ledakan Menghantam Pabrik Rusia yang Memasok Rudal Iskander, Kinzhal dan Zirkon serta Persenjataan Bom Besar"
   },
   {
    "id": "indonesia-202612031409-94fd",
@@ -201,8 +238,8 @@
    "src": "Yorkshire Live",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQkF2TGVIZWRlVzR3SW1hWERraU8zYldSc1hqdGVNVmNmRUV2M3lvMVNRMjMyZFF3OEs5a3hlaFh2MndXaW00OXFnMjl0Q3o5cDdIR1poQkI5em80Yl9DakFFNGNMOHUtcUwzOGRIRTdLWkliVkxrSzh0YTc0QTdSX09FTkJvZG5IODJlQ1dLY0J3Z9IBlwFBVV95cUxQUTFyRnQ4QUtQYXdrRWh2b3Y1UDRWM19VbXBiNndtYmlGMDQ3X1l6THpJMjdKZ1B2TE5OS1ROamlVRThtcWV1S0RqUmlLcGdyNlE3eDZjRFhCVlBiYzdoZXIyWHlNektVQ0RtZm40UTNHNFFoSWhkSW45allicVJfNVlIM1AwR0N3VEp4ZkpUS1hEeEJCcHJN?oc=5",
    "sources": 3,
-   "recent6h": 2,
-   "score": 4.0,
+   "recent6h": 1,
+   "score": 3.5,
    "level": "sedang",
    "first": "2026-12-04T04:04:00Z",
    "last": "2026-12-04T09:07:00Z",
@@ -222,6 +259,59 @@
     }
    ],
    "title_id": "Ancaman 'Penyakit X' sebagaimana diperingatkan oleh para ahli 'kita belum siap' menghadapi pandemi berikutnya"
+  },
+  {
+   "id": "indonesia-202612031233-5110",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Kementan Salurkan 15 Ton Bantuan Pangan untuk Warga Terdampak Kerusuhan Wamena – Kalimantan Kita",
+   "src": "Kaki News",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTURZdkpDWTllWTh0Z2oxSjQ2TmVoMEc1LVM3TFc0bE5MeWZNa3RkTWk2eTBRU242QnI3c3p6dUlCN2taaTJJdnJ5X2Jiby0tMllXTnRCZXdHZnNxNmNQSFhkaG4zeVp3YjZoZVQ0R1VYaV93WjNRNDB2dks1LWZUM3lNaU9MU0FfWk05UmZDUm5fWjlGZU9ZWXY2OGhpMFNf?oc=5",
+   "sources": 3,
+   "recent6h": 0,
+   "score": 3.0,
+   "level": "sedang",
+   "first": "2026-12-03T12:33:37Z",
+   "last": "2026-12-04T06:50:12Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Respons Darurat Kerusuhan Wamena, Mentan Amran Salurkan Beras, Minyak, dan Telur",
+     "src": "Info Ekonomi",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcm9hY1FmX2owTkJHUHJOOW5VbTlwWi1uT014MmxTaWNjVlZvYllMOVk3T0hoSUNySEI2OWYyQ3JfY0dDejdLUEFMS3hZV2h6QzNackVaOTllckQxbHVvRVphYTNPU2lPcnhwbnhERlhCQ3lKV0RUVERwMkJIUEhXWXhmeWx1TWVWLWgwSFkzbzEycE9RUVdWeGZ5cjVSSVZjWURoQ3QySHpCZEo4VkE?oc=5"
+    },
+    {
+     "t": "Mentan Andi Amran Gerakkan Bantuan Pangan Darurat Untuk Masyarakat Terdampak Kerusuhan Wamena",
+     "src": "Papuanewsonline.com",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQlJ1M2JwTTNFcTRvUkw5QlN0ekdyZkNBRVpfVTRRNGNqZDNlaW5uRUJVMmtmZ2d2TzVWQWl0Y3A2aHo0ZlB4TGw3ZFdoYnlGU1Ewd2s2by1STVJUcHdxb1FUOFNXV2VfM1JXbGcteXZ1d2RtNlhGMzI1YzRrZVVTQnJCakJlRF95dTBfVjVUZEhPeTFSOUhVU0FrYW9ETTdzRFhhcWFmc2EtRUxzQzI4UXU3NlhYcHFDSnBsanln?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "kesehatan-202612032333-8a0c",
+   "cat": "kesehatan",
+   "label": "Wabah & darurat kesehatan",
+   "lang": "en",
+   "title": "Congo’s Ebola Outbreak Surpasses 12,000 Cases As Health Officials Struggle To Contain Spread",
+   "src": "Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdzhadGZQcFZsTlB2WkE3Q2pGaTIzMFh3T3R2bmhaYS16aURKYlVCWEtlbGFNU0l4dWNxNnBBMjRLTFdweWtnc2d2enIxY0JwcTFZTzByTWJuMVZ2aGVwbzdzTzRnZGZ3M2RDSC1VaUt3OVRSUkxMSE9ucXZPM1lwa1JYYldkR1d0dkdIcXUtekI3U2FF?oc=5",
+   "sources": 2,
+   "recent6h": 1,
+   "score": 2.5,
+   "level": "kecil",
+   "first": "2026-12-03T23:33:39Z",
+   "last": "2026-12-04T12:30:00Z",
+   "assets": "Saham farmasi, maskapai, pasar luas",
+   "more": [
+    {
+     "t": "Ebola outbreak update as of December 1",
+     "src": "Outbreak News Today",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbjZXanpUTkpDZjY0Qy01c3Z5cEFMWHRjcVVnY1Z6YUdIay0xZlRxaVhWVmVfTmd0clAwNXhkV1pkTF9DMHBFX0pEbHFQT29FM3ZIaXZWUzhlV09TOWs2LU12blNxOEE2NG0wT21OZUZjVmExRHJJOFNxRnBFM2RKWWlUOA?oc=5",
+     "t_id": "Pembaruan wabah Ebola per 1 Desember"
+    }
+   ],
+   "title_id": "Wabah Ebola di Kongo Melampaui 12.000 Kasus Saat Pejabat Kesehatan Berjuang Membendung Penyebarannya"
   },
   {
    "id": "siber-202612031900-ca41",
@@ -249,83 +339,29 @@
    "title_id": "Akhir Tahun 2026: Gangguan Teknologi Besar-besaran yang Mengganggu Dunia Digital"
   },
   {
-   "id": "perang-202612031306-23b1",
+   "id": "perang-202612032157-d2ca",
    "cat": "perang",
    "label": "Perang & serangan militer",
    "lang": "en",
-   "title": "Drones slam major Russian missile plant and weapons arsenal in overnight attack",
-   "src": "The New Voice of Ukraine",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaTVCYVFtb1Y2WjNYaXhmamdCbHBRNWhFMnVhQnd4dTM0NW9fMy1LVUVFQXlLNWRhU0JqVDJnaWpHNXdMT1lDUkRxWk5oNngyNDJpb1VZbUdmOTJyQ1ZKQ3hoS2tDbGQtN25GVFV5NW83a0xtYUYyNC15MlItcmV5SXh0OWVQN3Y0RWVYQ2tmb1JjRVdmSE5qSWhxTUxCZVlEMnVFNFRUSHpqU2dPNDN5UDRIdkNEQ1A2R2xSV9IBsgFBVV95cUxPclZPNmdLLWVMTjNjUzRVSVJkODdza1hPSEdNcm1Jc3ZWMl9meXFTWGxUaUFPbDBQU1cxRmZwMDZPelFSeVltdDd3ZWdobkdzMENtQXpWZmgyUEREaG9objBpWEFlLWtPTng5RzY3aUllRlFLMnc4c1V2cFBnVlZKdTgtRExuWVBKN1dWd0lHcEVrTDYxbmkzbGZIUzlqV0FSbV94d2ZycUctRnlOT1ZJMXRB?oc=5",
+   "title": "Iran war live: Oil prices fall 2% as rising US inventories offset Gulf supply concerns",
+   "src": "Arabian Business",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5",
    "sources": 2,
-   "recent6h": 1,
-   "score": 2.5,
+   "recent6h": 0,
+   "score": 2.0,
    "level": "kecil",
-   "first": "2026-12-03T13:06:15Z",
-   "last": "2026-12-04T07:00:00Z",
+   "first": "2026-12-03T21:57:49Z",
+   "last": "2026-12-04T00:08:27Z",
    "assets": "Minyak, emas, dolar AS, saham pertahanan",
    "more": [
     {
-     "t": "Berlin summons Russian envoy and announces new missile supply to Kyiv",
-     "src": "Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbmswLUJpRUlQWTBSOXBGbGdwX0dFazR3em5sT3preHFzcGM3VF81Wm9meXB6X3hRNWNkaWdJMzExTnQ4QzhuYU9STk9wY0tWOEZCNjZzTFQ3UEZjOWxYZjhuZVNTOUJjWjkxMlMzYUVzc3A2T1pZSkJBQVBHMWRmTlVmMFBjOUJ4V2stVUNoQzljZzFDUGYw?oc=5",
-     "t_id": "Berlin memanggil utusan Rusia dan mengumumkan pasokan rudal baru ke Kyiv"
-    },
-    {
-     "t": "Missile War Monitor: Russian jet drones kill 10 in a daylight attack on Kyiv",
-     "src": "Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYnJqbVlHMEloMGUzY215SGdMaUV5NVZVdU11N21ubFplbFJGRDFnVWs3bzZjNEN2bE90NTM0eGY1T1dpOEVqNWZsUks3VG1aeTdXVkRjWTdBamg4UlAwVGJjZE9tcTctM21uUzNKM1JvYkNRQkhxYWZsMmtBNDdiZ0ROcFlGd2o3UGJLWVcxYTJpQQ?oc=5",
-     "t_id": "Monitor Perang Rudal: Drone jet Rusia membunuh 10 orang dalam serangan siang hari di Kyiv"
+     "t": "Here’s a List of Gulf Energy Infrastructure Damaged in Iran War",
+     "src": "EnergyNow.com",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONmpSQUpsbFBZdHJBVzE5RksxTlV3a01Mb0c1bHktX0RSeXhLR3c1bC1JZ3FBUUtWcEYzbkNWZEV1SXQ1QUl2LW1oR0VMa2lvQ0dycm1QMHRWQmpRUjNDOTlqZ2xoU2xkOWZab25sb1R6UW56QWJqb0h0NjRaX3RiOFpCQTc5UzQtRjlMWFBFWG9QazFHQnpHTg?oc=5",
+     "t_id": "Berikut Daftar Infrastruktur Energi Teluk yang Rusak akibat Perang Iran"
     }
    ],
-   "title_id": "Drone menghantam pabrik rudal dan gudang senjata utama Rusia dalam serangan semalam"
-  },
-  {
-   "id": "indonesia-202612040112-cf76",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
-   "title": "Respons Darurat Kerusuhan Wamena, Mentan Amran Salurkan Beras, Minyak, dan Telur",
-   "src": "Info Ekonomi",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcm9hY1FmX2owTkJHUHJOOW5VbTlwWi1uT014MmxTaWNjVlZvYllMOVk3T0hoSUNySEI2OWYyQ3JfY0dDejdLUEFMS3hZV2h6QzNackVaOTllckQxbHVvRVphYTNPU2lPcnhwbnhERlhCQ3lKV0RUVERwMkJIUEhXWXhmeWx1TWVWLWgwSFkzbzEycE9RUVdWeGZ5cjVSSVZjWURoQ3QySHpCZEo4VkE?oc=5",
-   "sources": 2,
-   "recent6h": 0,
-   "score": 2.0,
-   "level": "kecil",
-   "first": "2026-12-04T01:12:00Z",
-   "last": "2026-12-04T06:21:25Z",
-   "assets": "IHSG, rupiah, SBN",
-   "more": [
-    {
-     "t": "Mentan Andi Amran Gerakkan Bantuan Pangan Darurat Untuk Masyarakat Terdampak Kerusuhan Wamena",
-     "src": "Papuanewsonline.com",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQlJ1M2JwTTNFcTRvUkw5QlN0ekdyZkNBRVpfVTRRNGNqZDNlaW5uRUJVMmtmZ2d2TzVWQWl0Y3A2aHo0ZlB4TGw3ZFdoYnlGU1Ewd2s2by1STVJUcHdxb1FUOFNXV2VfM1JXbGcteXZ1d2RtNlhGMzI1YzRrZVVTQnJCakJlRF95dTBfVjVUZEhPeTFSOUhVU0FrYW9ETTdzRFhhcWFmc2EtRUxzQzI4UXU3NlhYcHFDSnBsanln?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "politik-202612031620-371e",
-   "cat": "politik",
-   "label": "Guncangan politik",
-   "lang": "en",
-   "title": "Sanchez embarrassed by his own decision to call a snap election as socialists destroyed",
-   "src": "The Weekly Times",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPT0tCQ0pzdUltdFBoeVhjeGpERE9uOV84ZmdWLWVhNjdnTUNPZDdtRFNTSzZ5Nnc4VWZReTctY1JtdDNCVlUwZjNLR1h4M1Vvc0w1eXA2V2s5SlRFTm5KOVo5SE9YYmVxQktWRXZSZlNOUTY2VVNySXVINlVDaWRUUzhCeFpZVmJzdzh3bEYwUjZZQnR4SXJIUFhuUnBuVmFWbGFWbVpoYVdrRk9icWx1d1c4WnNKc01LRU16Z3ZyVkJ4MjlKYkpkR1pJYVlGUF83dGtoWWV2azQ4M3RtYzFBUWhRSHctbE41MWk5QnJZaDdvd3BKOTVBc1d1N1ctLTBv?oc=5",
-   "sources": 2,
-   "recent6h": 0,
-   "score": 2.0,
-   "level": "kecil",
-   "first": "2026-12-03T16:20:33Z",
-   "last": "2026-12-03T21:32:42Z",
-   "assets": "Mata uang & obligasi negara terkait",
-   "more": [
-    {
-     "t": "ABS-CBN News. . Spain’s Socialist Party is trailing the conservative People's Party in most opinion polls, raising questions about Prime Minister Pedro Sánchez’s political future and his chances of surviving a snap election. #Editorschoice",
-     "src": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOEJVTU1tT1FsR2dyTkN3SXhQYTFJWFF4amd4OUJ0ajUyZHV1RUdvbHk0MzZ3clp2WWtlLWs5VzhEay1mV1ludmh0dzhTdEhwYkpIQ1ozSjlSTkd1am5XbEFCR3dpQ3FrOFlaamtnWm02SmM4NzZwRkxtZG1Oc2NrSThIMlZ2RHc3bTI5cklTSnpQU2U0a1E3VFVkREJGcTBwMHNhdmNiS0NmRFB6ZjlMa3ZxN0JUQjNreWh4clJNaUd6XzVmOTRNQ2hqTlBrRktURmRnQXRkWWY?oc=5",
-     "t_id": "Berita ABS-CBN. . Partai Sosialis Spanyol berada di belakang Partai Rakyat yang konservatif dalam sebagian besar jajak pendapat, sehingga menimbulkan pertanyaan tentang masa depan politik Perdana Menteri Pedro Sánchez dan peluangnya untuk bertahan dalam pemilu sela. #Pilihan Editor"
-    }
-   ],
-   "title_id": "Sanchez malu dengan keputusannya sendiri untuk mengadakan pemilihan cepat ketika kaum sosialis hancur"
+   "title_id": "Perang Iran langsung: Harga minyak turun 2% karena peningkatan persediaan AS mengimbangi kekhawatiran pasokan Teluk"
   }
  ],
  "errors": []
