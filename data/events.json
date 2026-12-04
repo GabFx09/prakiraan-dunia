@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T18:09:23Z",
+ "updatedAt": "2026-12-04T18:24:07Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -46,14 +46,14 @@
    "label": "Peristiwa besar Indonesia",
    "lang": "id",
    "title": "Zuly Qodir Peringatkan Demo Besar Jika Kasus Makar Mandek",
-   "src": "SuaraGarut.ID",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oanZvM2hrWWxnSFMyZGREZ3dzTWRiVHJURzNBRi1TRlNQdWVWZUp2Qi02Yzg5TmxIM1BFeG1UVE5mZEJtbGpZNjZndzZ3bmZENEs0TGh2R3UwdkhQOEV3Y0RrNWZkdw?oc=5",
-   "sources": 11,
+   "src": "شبكة تواصل الإخبارية",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rTWVhZ21JRVZTSXhTM1NaemoxWTN2bEVXd19Nd3M3OTNZekN2N1JvN0lId0dzbWlMSllIZ0Q5UVBWTmpYNThKbml0ZWJLWUpvRWdz?oc=5",
+   "sources": 10,
    "recent6h": 0,
-   "score": 11.0,
+   "score": 10.0,
    "level": "besar",
    "first": "2026-12-03T10:23:04Z",
-   "last": "2026-12-04T08:30:59Z",
+   "last": "2026-12-04T08:33:04Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
     {
@@ -79,7 +79,7 @@
    ]
   },
   {
-   "id": "indonesia-202612040145-fb4b",
+   "id": "indonesia-202612032312-d7a9",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
    "lang": "id",
@@ -90,7 +90,7 @@
    "recent6h": 0,
    "score": 9.0,
    "level": "besar",
-   "first": "2026-12-04T01:45:18Z",
+   "first": "2026-12-03T23:12:00Z",
    "last": "2026-12-04T08:05:00Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
@@ -155,6 +155,68 @@
    ]
   },
   {
+   "id": "kesehatan-202612041237-bc56",
+   "cat": "kesehatan",
+   "label": "Wabah & darurat kesehatan",
+   "lang": "en",
+   "title": "Spain Orders Poultry Indoors in Bird Flu High-Risk Areas as Outbreaks Spread Across Europe",
+   "src": "Nature World News",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUGhXTVNTZU1WZlMxYUdNRVZQcldJaTBLVWlEQm00TTUzTEVRc1FQTWtBVjE2dTI0Nk40WkthV2tnUEVNdksyX1Jma3NLakdrbGNGUUJHMENuN3VuTnNpMEhCSlJHNl9zY191SXlaVFdZSV9WV0ZaMTJ6dlROdTRnNXRCbG00d0hiemJIM094bF82QzVRRldnaU1PS0kwU2dHaXh6NjlrRVJkLTlEZXo1UzhCbTRjQ0xIQWstdWJ3RUxwT3FxMS0tZkpTQUUzVk9ZT1RlVXM4Qk5oVExa?oc=5",
+   "sources": 2,
+   "recent6h": 3,
+   "score": 3.5,
+   "level": "kecil",
+   "first": "2026-12-04T12:37:08Z",
+   "last": "2026-12-04T16:43:50Z",
+   "assets": "Saham farmasi, maskapai, pasar luas",
+   "more": [
+    {
+     "t": "Portugal Announces Three More Bird Flu Outbreaks on Tomar Poultry Farms, With About 300,000 Birds Infected",
+     "src": "Nature World News",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNelhsMGk0M3JneEd6aWZsb0VkSjV5b0NtSUtKeklNd1pQNFpINW5XODJKSnJuUkdsUVljOTlGTk1QNW95bUhuaTNZUDNxaW8tOHdua2h5S05MYng3MkxkQlRKcU1HenQwSU0yZk9GcG5ncnNfa2tzWG9jb0ZaZTNpSDZ6VHNsTXFsVl9FMnNieWREMnFJWjZyZUJXNW8zTUVzaTVhOVF5WkxpSk43RDZ4eWRCakdOaGhmNjZfcFJkZ1U0cTFhNWVhdFc0Nm5oSGhadXdTOXZrX2h3Y0pFZmxhQV9JWHVzWERPZ2tYVQ?oc=5",
+     "t_id": "Portugal Mengumumkan Tiga Wabah Flu Burung Lagi di Peternakan Unggas Tomar, Dengan Sekitar 300.000 Burung Terinfeksi"
+    },
+    {
+     "t": "Michigan farmers facing new rules to prevent disease outbreaks like bird flu",
+     "src": "WWMT",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOeWt1SXd4Wk9qdkJHeE9oWFdZX01mNGZ5YkJFOE1IcVNOOThmcGc5LVNUQVNEdFlnRTNyVnpocEYtdnM4YVZMaGRFaTVSNm5mcEpISmtyZklFTUZPWmFSdHpHemxtTXZZOWVBY0JvSERvemVBeHV5Z2pXYmdBWkRMcjBQeUNHc205T1FiX2F1S1hXbDhRUVBwWnphRFFkYjYzV0szMVNFbmNyN2VZQkJMNHY1TXA1N1RLSnppd2hhMno1UVRETHFDRUVpRkh4XzQzQVZhakJocVgtd0N5bVZmUWhQX1NhWjhCR0VIaGxXb000bE5f?oc=5",
+     "t_id": "Petani Michigan menghadapi peraturan baru untuk mencegah wabah penyakit seperti flu burung"
+    }
+   ],
+   "title_id": "Spanyol Memesan Unggas di Dalam Ruangan di Daerah Berisiko Tinggi Flu Burung saat Wabah Menyebar ke Seluruh Eropa"
+  },
+  {
+   "id": "kesehatan-202612032333-fe56",
+   "cat": "kesehatan",
+   "label": "Wabah & darurat kesehatan",
+   "lang": "en",
+   "title": "Congo's Ebola Outbreak Surpasses 12,000 Cases As Health Officials Struggle To Contain Spread",
+   "src": "Blavity News",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4ybkh2LWV4V0FlX2xLcWxFYmNNS3FFNzE2UWRmVHF4ZlZzWmVWZ1QyNHMzSUx2SktRMktCTjZ4Ry0yMXBDaEhmdG1kT09Kd253VDdXOVprV0lXdV9WclpVb1F4d3ItdnpGRTNlR05CZERoekc3?oc=5",
+   "sources": 3,
+   "recent6h": 1,
+   "score": 3.5,
+   "level": "sedang",
+   "first": "2026-12-03T23:33:39Z",
+   "last": "2026-12-04T13:34:18Z",
+   "assets": "Saham farmasi, maskapai, pasar luas",
+   "more": [
+    {
+     "t": "Congo Ebola outbreak still out of control after six months, MSF says",
+     "src": "DD News",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZWE2RURCclBMZnlIR0hna21lSHJSQ0ZydjdzYjZIbU5vY01xZFRFOUVLYUktQUdYMnMyNWR5X3NubGc1ZnhaeDNLS1RLVlZscGxGeFRPNkF6a1lCYXMwQXZZNFJMbTFtdTdtY1NnYTd1bGFwMk1zUmt3eEVUR0hQZzc3RUJlQmhUd2E3N1BWcDdXMmNpcXhHdg?oc=5",
+     "t_id": "Wabah Ebola di Kongo masih tidak terkendali setelah enam bulan, kata MSF"
+    },
+    {
+     "t": "Ebola outbreak update as of December 1",
+     "src": "Outbreak News Today",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbjZXanpUTkpDZjY0Qy01c3Z5cEFMWHRjcVVnY1Z6YUdIay0xZlRxaVhWVmVfTmd0clAwNXhkV1pkTF9DMHBFX0pEbHFQT29FM3ZIaXZWUzhlV09TOWs2LU12blNxOEE2NG0wT21OZUZjVmExRHJJOFNxRnBFM2RKWWlUOA?oc=5",
+     "t_id": "Pembaruan wabah Ebola per 1 Desember"
+    }
+   ],
+   "title_id": "Wabah Ebola di Kongo Melampaui 12.000 Kasus Saat Pejabat Kesehatan Berjuang Untuk Membendung Penyebarannya"
+  },
+  {
    "id": "perang-202612030631-0ef1",
    "cat": "perang",
    "label": "Perang & serangan militer",
@@ -184,31 +246,6 @@
     }
    ],
    "title_id": "Empat orang terluka di Arab Saudi ketika puing-puing rudal Houthi menghantam menara Riyadh"
-  },
-  {
-   "id": "kesehatan-202612041237-bc56",
-   "cat": "kesehatan",
-   "label": "Wabah & darurat kesehatan",
-   "lang": "en",
-   "title": "Portugal Announces Three More Bird Flu Outbreaks on Tomar Poultry Farms, With About 300,000 Birds Infected",
-   "src": "Nature World News",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNelhsMGk0M3JneEd6aWZsb0VkSjV5b0NtSUtKeklNd1pQNFpINW5XODJKSnJuUkdsUVljOTlGTk1QNW95bUhuaTNZUDNxaW8tOHdua2h5S05MYng3MkxkQlRKcU1HenQwSU0yZk9GcG5ncnNfa2tzWG9jb0ZaZTNpSDZ6VHNsTXFsVl9FMnNieWREMnFJWjZyZUJXNW8zTUVzaTVhOVF5WkxpSk43RDZ4eWRCakdOaGhmNjZfcFJkZ1U0cTFhNWVhdFc0Nm5oSGhadXdTOXZrX2h3Y0pFZmxhQV9JWHVzWERPZ2tYVQ?oc=5",
-   "sources": 2,
-   "recent6h": 2,
-   "score": 3.0,
-   "level": "kecil",
-   "first": "2026-12-04T12:37:08Z",
-   "last": "2026-12-04T16:39:04Z",
-   "assets": "Saham farmasi, maskapai, pasar luas",
-   "more": [
-    {
-     "t": "Michigan farmers facing new rules to prevent disease outbreaks like bird flu",
-     "src": "WWMT",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOeWt1SXd4Wk9qdkJHeE9oWFdZX01mNGZ5YkJFOE1IcVNOOThmcGc5LVNUQVNEdFlnRTNyVnpocEYtdnM4YVZMaGRFaTVSNm5mcEpISmtyZklFTUZPWmFSdHpHemxtTXZZOWVBY0JvSERvemVBeHV5Z2pXYmdBWkRMcjBQeUNHc205T1FiX2F1S1hXbDhRUVBwWnphRFFkYjYzV0szMVNFbmNyN2VZQkJMNHY1TXA1N1RLSnppd2hhMno1UVRETHFDRUVpRkh4XzQzQVZhakJocVgtd0N5bVZmUWhQX1NhWjhCR0VIaGxXb000bE5f?oc=5",
-     "t_id": "Petani Michigan menghadapi peraturan baru untuk mencegah wabah penyakit seperti flu burung"
-    }
-   ],
-   "title_id": "Portugal Mengumumkan Tiga Wabah Flu Burung Lagi di Peternakan Unggas Tomar, Dengan Sekitar 300.000 Burung Terinfeksi"
   },
   {
    "id": "kesehatan-202612040404-7a57",
@@ -265,31 +302,6 @@
     }
    ],
    "title_id": "Kelompok Sayap Kanan Mendapat Keuntungan Besar dalam Pemilu Cepat di Spanyol"
-  },
-  {
-   "id": "kesehatan-202612032333-fe56",
-   "cat": "kesehatan",
-   "label": "Wabah & darurat kesehatan",
-   "lang": "en",
-   "title": "Congo's Ebola Outbreak Surpasses 12,000 Cases As Health Officials Struggle To Contain Spread",
-   "src": "Blavity News",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4ybkh2LWV4V0FlX2xLcWxFYmNNS3FFNzE2UWRmVHF4ZlZzWmVWZ1QyNHMzSUx2SktRMktCTjZ4Ry0yMXBDaEhmdG1kT09Kd253VDdXOVprV0lXdV9WclpVb1F4d3ItdnpGRTNlR05CZERoekc3?oc=5",
-   "sources": 2,
-   "recent6h": 1,
-   "score": 2.5,
-   "level": "kecil",
-   "first": "2026-12-03T23:33:39Z",
-   "last": "2026-12-04T13:34:18Z",
-   "assets": "Saham farmasi, maskapai, pasar luas",
-   "more": [
-    {
-     "t": "Ebola outbreak update as of December 1",
-     "src": "Outbreak News Today",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbjZXanpUTkpDZjY0Qy01c3Z5cEFMWHRjcVVnY1Z6YUdIay0xZlRxaVhWVmVfTmd0clAwNXhkV1pkTF9DMHBFX0pEbHFQT29FM3ZIaXZWUzhlV09TOWs2LU12blNxOEE2NG0wT21OZUZjVmExRHJJOFNxRnBFM2RKWWlUOA?oc=5",
-     "t_id": "Pembaruan wabah Ebola per 1 Desember"
-    }
-   ],
-   "title_id": "Wabah Ebola di Kongo Melampaui 12.000 Kasus Saat Pejabat Kesehatan Berjuang Untuk Membendung Penyebarannya"
   },
   {
    "id": "transportasi-202612032247-5b55",
