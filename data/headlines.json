@@ -1,7 +1,16 @@
 {
- "updatedAt": "2026-12-04T07:19:48Z",
+ "updatedAt": "2026-12-04T07:34:25Z",
  "source": "Google News RSS",
  "items": [
+  {
+   "topic": "ai-teknologi",
+   "lang": "en",
+   "t": "NVDA Stock Tumbles Overnight: Morningstar Says Nvidia’s November Selloff Sent Shockwaves Through ETFs",
+   "src": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOWpwcmNlaGs4TW4xN1R3OVhXN0VBcU0tQURqbTdvc3Q2SlhnT255ZEotVDFTbjZ5U3dxaFNKSjJkVE1NUlBRZTBORS1YdUlWdUZqWjB1RXNiTW9LX0hRdHF4bGxNdmFSQlQyQVlJLXNRU2NUVmdtc0U1VWE2dG1rdkZrSTh4Y21qUWh3MVRYVEVHZENFMUtlZmktSXMxVGRPV3Rnc3RvRXo?oc=5",
+   "time": "2026-12-04T07:20:00Z",
+   "t_id": "Saham NVDA Jatuh Semalam: Morningstar Mengatakan Aksi Jual Nvidia di Bulan November Mengirim Gelombang Kejut Melalui ETF"
+  },
   {
    "topic": "china",
    "lang": "en",
@@ -46,6 +55,15 @@
    "time": "2026-12-04T06:06:51Z"
   },
   {
+   "topic": "bank-sentral",
+   "lang": "en",
+   "t": "Traders Eye Jobs Data as Test for Rate Volatility And Fed Path",
+   "src": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdi1mZ1VNZmpwVWJwc1dvbjJEZmJfX0U5bHJReFByNUZDMVdQb2VhMUZpcEtoVVJJRnNVWW0wVk1LVS16eU1BVERpUHppNlFIM0xFMHNVYnNMeDh4VjJ6WGE0dlEtM3R2NXh2OUJqNlA2V0RBQkxoVnZZb3p2UFlpUkN1Tm96aHhlYzNhX01LTHlrLXVkWkxjX2pZcFpObEtXU1dtdHBtNDVLTmhweXdvWW1kcw?oc=5",
+   "time": "2026-12-04T06:05:00Z",
+   "t_id": "Pedagang Mengincar Data Pekerjaan sebagai Uji Volatilitas Suku Bunga dan Jalur Fed"
+  },
+  {
    "topic": "kripto",
    "lang": "en",
    "t": "Bitcoin Price Crashes Below $51,000, With $40 Billion Still in Futures",
@@ -69,6 +87,15 @@
    "src": "Pasardana",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQVpJWFdmTHk1WnY2U19icDJHSnI3ODlUS0VVcE1maDV5VVJUZkd6WHRWTnhfWWJLVWFlQkNLMWVYWENvYVNhbFk0MV9uQ2J5YlRQMmxJSDJiWmoxV3hrNTR2bTNMUnRnRDNoRVZMLVc1VzltUFZFZjVZZVFYd29YaFFQQVJLLVN4UkJvOGJrU0pfNnc5NWFmRUVyTlhVTFMzOUl0ZWRIaEd0MUtZUlZxWmxObHRic3VfZ3NncUJWNA?oc=5",
    "time": "2026-12-04T05:58:00Z"
+  },
+  {
+   "topic": "geopolitik",
+   "lang": "en",
+   "t": "US seizes second Iran-linked oil tanker as Strait of Hormuz tensions escalate",
+   "src": "WBMA",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeUZmcGYwbW0xcXhpdk05UGZEZWhDX2FlR2xUMG9WcEdrS2pVWW4ySDg5bTdWR2pfTGVnZi1Jemw5T0xUXzFEWjFhQldDd1lMQVI4c0EzSGxXZDRpenVIYklNcVV5WW1qOEQ2djJVNkpHb2dDbzRoZGZoR24xaHRFTEQyeUxlTGE4cWFVVFFvbW5CcmxQNkdvcXZ6QUMxTFFvYTFhbGJTMjE2eGVTT1hDbWRJNUtyZGNHU2xfdmxsWWxrdTNSVTVYNnczMA?oc=5",
+   "time": "2026-12-04T05:33:17Z",
+   "t_id": "AS menyita kapal tanker minyak kedua yang terkait dengan Iran ketika ketegangan di Selat Hormuz meningkat"
   },
   {
    "topic": "geopolitik",
@@ -137,15 +164,6 @@
    "time": "2026-12-04T04:10:29Z"
   },
   {
-   "topic": "geopolitik",
-   "lang": "en",
-   "t": "Iran says oil tanker caught fire after hitting mine in Strait of Hormuz",
-   "src": "National Herald",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUUJMRi1GTkJVTFk3NlZCWWxNVW9mSGdNbklaNk9hQXBDRXJVdEFRdnNFNUM0NFhEN3l4V05hb0RJMjJzUndhSXNfbTFXaXgtcUNpTFZiRXZxVVFjSXNTdDZKeDQ1OGgzeE9JV3RJRUdlbHZYSUluVy1hSWZHTU5Iam9UOFBJUXBxd1MxZXMybXFKMWhjMzQ1UjBRNEthRC1tamtnOUJQVFhLcUNSSTJjX0UxUVBuTDJQOHRoTExR0gHLAUFVX3lxTE1XQlRVRHYzV3c1MWFLSXRXZGtmWmpILVBsd2tIZnJyUDVNVFRBNlF4LW1FZEFnRXluUVQzQUx1UHVPbGdYNVB4Y3VFQk05TEhHbVBqOVRpR0w0dk5WWGRiakNGM3VTUmJuNjB1eGZ4RVZhbEMyS250RldxQkxyQkJRYVZwV1ZLMjJqcFlJbE8xXzh2eVFrYUJZdEN5blJHMTRxcUFuMzFTTjF0MjhTRHhvWS1FdjdhLUhoZ3YwVWc3ZlNPUGFjNHNMamNN?oc=5",
-   "time": "2026-12-04T04:00:22Z",
-   "t_id": "Iran mengatakan kapal tanker minyak terbakar setelah menabrak tambang di Selat Hormuz"
-  },
-  {
    "topic": "indonesia",
    "lang": "id",
    "t": "Kurs Dolar AS-Rupiah di 4 Bank Besar pada Jumat (4/12), Tembu Rp 18.400-an/Dolar AS",
@@ -170,6 +188,15 @@
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWZjMjY2Zk4xaTdhQzFkQUUxYVJ6bnplNG1qbENYRS1OMlVLamRnQzE0Mmp1S08wT2l3NFRSUWNSakIzdGdhcUZEYm1GYW52ZjVtNEstOEluZWk4Z04xaEhNRlpieGFzeUdJMTRFTDFfSWNRaW1xR1BJdW5laHhGM09vQUVvcG5Pc0NDcG80STFGd1ZzS1Rz?oc=5",
    "time": "2026-12-04T03:39:05Z",
    "t_id": "Analisis Harga Emas Hari Ini | Analisis Emas Forex | Analisis XAU/USD - 4 Desember 2026"
+  },
+  {
+   "topic": "saham-as",
+   "lang": "en",
+   "t": "US Stock Market Holidays: S&P 500 Up 0.06% Thursday",
+   "src": "JournalArta",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcjl4M3llMEJ0RU1jRGxpcXY3TFpzcVI2anNlYkNhSHZocVNNS242dngxMUZkM1U5aV9PbDFIWk1OSFA4dDVIdHVFbE9RX1hoOXZqbXZxUkFxUWJNcUIzNlVsRGtzb2UzYTlDS0ZXNFpDbm9WRWl5bDVYZ1BELXNhdXFlamZwWTZMcHUtMHA2bU91OVhuYU1FYkpJQlFuYmN4SC16WGVIZGJIUQ?oc=5",
+   "time": "2026-12-04T03:31:00Z",
+   "t_id": "Hari Libur Pasar Saham AS: S&P 500 Naik 0,06% pada hari Kamis"
   },
   {
    "topic": "emas",
@@ -237,6 +264,15 @@
    "src": "Teropong Publik",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeDhVdkNaV20tZDREeHFmd1ZfRXU3TmFMRm1YTWU5b251SVZKQWZPTms5ZmZ0VnR5bDRuRWZlZndrRmtVazEwZ3RLTURDVVZma29FV2xDbnNVYWpHdjFTdDVZSmRGS1EyREp2MXJ0ZFZkS0c1eHh6MjZsSy1NcTVMTlBZY0VUZ244bU5EdlV3NUV6VG9NQlJ6R29UTG1nSFVrMEdBVk85eXFKZFNQckpPbkIzZDRQNmtpcEJfcDBqOA?oc=5",
    "time": "2026-12-04T01:52:52Z"
+  },
+  {
+   "topic": "saham-as",
+   "lang": "en",
+   "t": "Wall Street Futures Mixed as Fed Hike Bets and Nvidia Hearings Weigh on Stocks",
+   "src": "Around Prague",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNczZKUEFxRmFISnFsZUlwaHdtMGZQZnV6ZE1vZ3FFT1BzZFZTbWFlMERDVmw1WW0xb2ZFMGVkWGxENzRRejNSNE84ajhHUWlLdkdQdWdKVHdyaUdtemdiME4wV1cxczVTVlZ5TFpzcGxwNFV5Vnp2RXA0eEhmbjZTbnJEbXRFbDlfYThMb0VuOTJVN1l4VWx3MS13aEkzVFBQcGZJZkNCaGdtMlZSU2lQYV9rSQ?oc=5",
+   "time": "2026-12-04T01:11:18Z",
+   "t_id": "Wall Street Berjangka Bervariasi karena Taruhan Kenaikan Suku Bunga Fed dan Dengar Pendapat Nvidia Membebani Saham"
   },
   {
    "topic": "indonesia",
@@ -307,15 +343,6 @@
    "t_id": "Laporan pekerjaan yang solid dapat memastikan kenaikan suku bunga The Fed"
   },
   {
-   "topic": "bank-sentral",
-   "lang": "en",
-   "t": "Trump says he spoke with Fed Chair Warsh about strong US economy",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUG81UFU1VnpRd1hnYnR3eWVWTVROYlBBYXFoZmJ1alJqbU9aQ2l4SzA2THZEZnhrNHlJc1BOSnBaRXlYVjdEekVNYl9TdWpPd2xRNnN2b0JWbktUSjZfRnBIQzQ4Z1JROFhncFdzX1ZFT3Z3TXkxSDh2X3NVSUxpZzhRamlVa0N4am9qMm0zNnNRWGdNN0NjTC1aVFFYS0t4dUZhN0hGeEZsYU1SdFVZ?oc=5",
-   "time": "2026-12-03T22:22:36Z",
-   "t_id": "Trump mengatakan dia berbicara dengan Ketua Fed Warsh tentang kuatnya perekonomian AS"
-  },
-  {
    "topic": "kripto",
    "lang": "en",
    "t": "Concern Over AI and Quantum Computers Cratered Bitcoin's Price by 12%. Is It Time to Sell BTC?",
@@ -359,15 +386,6 @@
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5",
    "time": "2026-12-03T20:06:41Z",
    "t_id": "Nilai pasar Crypto anjlok di bawah $2 triliun setelah peringatan enkripsi teknologi besar"
-  },
-  {
-   "topic": "bank-sentral",
-   "lang": "en",
-   "t": "Federal Reserve interest rate decision expected soon",
-   "src": "WZZM13.com",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVFNFcUYzVDRhT2gtOXVJR2t4YVJEOVdhNDJtaVREalRDRzJSeV9TTUxJYjljZkRxNU95dVI0bWpya29sYU1UMkVaa3VEUmRTRG5Xa1lCakdOLXpDWXRZVmFMNXFvQ0QwMVhaOFotd3JnZVpMUVQ5N09EcFhfTHJuaTBiWnN5aGw5XzR2RFhGMjY3MmQ5Nk5qaEdxQS1KS3RaZ2hmVmVqbkpWMlNfbHVldVY0WUY2QWduYlhUMDFNdzdOTnZiQVE?oc=5",
-   "time": "2026-12-03T19:49:00Z",
-   "t_id": "Keputusan suku bunga Federal Reserve diharapkan segera"
   },
   {
    "topic": "saham-as",
@@ -424,15 +442,6 @@
    "t_id": "Kenaikan Suku Bunga Fed pada 9 Desember Tampaknya Hampir Pasti. Inilah Yang Masih Bisa Mengejutkan Investor Saham."
   },
   {
-   "topic": "saham-as",
-   "lang": "en",
-   "t": "US stock market today: Dow Jones, S&P 500, Nasdaq fall – Wall Street forecasts",
-   "src": "Beinsure",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUtRdGxpbkVEc250THVCMnk1QTlKXzVuQ04yd3U1ZTc0MmExd2NXR0ZlNDNoenlxdTk3dHdOeWx2YTJJc1RvWll0Wm8tVmp0V3NvU09PRmVZWXNDRjExbDdMN0VRWW9KWnoxY2ZiUDhHcEh2R3RBdF9nYi1tWWcxaEd1Zmk0MllSVVlxaTFzOEw3SDJaeVVn?oc=5",
-   "time": "2026-12-03T17:50:10Z",
-   "t_id": "Pasar saham AS hari ini: Dow Jones, S&P 500, Nasdaq turun – perkiraan Wall Street"
-  },
-  {
    "topic": "geopolitik",
    "lang": "en",
    "t": "150 ships targeted, 26 killed in attacks in, around Strait of Hormuz",
@@ -458,6 +467,15 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByQzdtZHFVMURLY3l5TDI2SklXbUR3VmJiMDUtOEh3TnNlNHVZUEE1Y1liYmRzUE9PVTdDUGNwQ2hPSnZsWjVLaEZ6VW1vT1VrSWtLcmxwS2lRdw?oc=5",
    "time": "2026-12-03T16:10:07Z",
    "t_id": "Tiongkok pada tahun 2027"
+  },
+  {
+   "topic": "bank-sentral",
+   "lang": "en",
+   "t": "Why the Federal Reserve Should Prepare for an AI Bust",
+   "src": "The National Interest",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON0JRQkRPQ2lvazQ4SUpIZFR5TVZEai1rV2RQNFUxc2ZlMTI0bmpXN0ZzRTJUTnRYRnIyZzNCdkw5NmEzMlpydVhfa1Ffb0cxdXBzZ2dEcjVWMC12WndtSEszWUk3Sm9vYkZTWFQ0VWRRY3h2MkFadDBwZC1NVkdvamJ5dVZ1b0kxTjYw?oc=5",
+   "time": "2026-12-03T16:02:21Z",
+   "t_id": "Mengapa Federal Reserve Harus Mempersiapkan Penghancuran AI"
   },
   {
    "topic": "china",
@@ -503,24 +521,6 @@
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU1o3S2FtTnAxblcxMXE5bFFmUHJrbVZuUHRBTFNHcXpCbUtuZ0JLeHlvc3l4di1GNnZhMUw0cE5NX0F2dXhFQ3lDeWhuRHRXd19TWWVTTEVoMlVYSTg0dUl5d01OdkJUZEMtdGlZZDV3U0pmLUlrZnk0WU94bmR6bXotNzRXQkZaZmExX2V5QjBJM25mb0tNdmNNcDlGMXpqRmFyS3hnaUN2N2F4cjUzRnZReWU?oc=5",
    "time": "2026-12-03T15:01:00Z",
    "t_id": "S&P 500 Hari Ini: Yang Perlu Diketahui Investor Setelah Pasar Saham Dibuka"
-  },
-  {
-   "topic": "kripto",
-   "lang": "en",
-   "t": "Current price of Bitcoin for December 3, 2026",
-   "src": "Fortune",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWWGNKbW5rR1dLUklLV3l3VVZRVTMxeXNQM0owWk13d2dCSXdCVUlKSWh4QnREWnNmTVdlUF9ZNWdXOFJvdFVoMVJlNE94ZG1rWWpFeHVndDMzdVg2VkhtNXhrMWtqSU0?oc=5",
-   "time": "2026-12-03T14:35:58Z",
-   "t_id": "Harga Bitcoin saat ini untuk 3 Desember 2026"
-  },
-  {
-   "topic": "kripto",
-   "lang": "en",
-   "t": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption",
-   "src": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTm12dWRSV3JVQjVmeF9hZEdueXozYV95MXI3X2pscW1ZdkJEQUVwSjdHR3F0MmZmSlBiWW1HendtZFowS0wxUmFPR2Q3Q1JGYjJNVldSOHRUaFVtSWpBRV95MXFTZDlRU19QVVJKT0NPQ25ZYlNWYzNGTmJjMXlWNXZKTEFSRzVpOEE?oc=5",
-   "time": "2026-12-03T14:16:14Z",
-   "t_id": "Bitcoin Jatuh karena Ketakutan terhadap A.I. Serangan terhadap Fondasi Enkripsi"
   }
  ],
  "errors": []
