@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T21:34:51Z",
+ "updatedAt": "2026-12-04T21:49:33Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -10,9 +10,9 @@
    "title": "11.111 Warga Mengungsi akibat Kerusuhan Papua, Terbanyak di Wamena",
    "src": "CNBC Indonesia",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVTRuVXFqTU13RS0wbUZ5dDczbW1uSzU5ci0xUWtncjFWOUoyOGRlZG1XQ0plNzY4SUNjZ1ZSV243NXVjelJ0X3ZxVTdPbTFocmxHZVVpODhsZ1FoMnBuOFdSLU5GZUNSWXpvOG1tSUpZd3BJZHdBM0FtYjB4eVo1UmN4ZkVBakdWcEVkSFBZclNjc1BBdHZEX0xRcHV6ZWZSUE1MU2dIYzJLNFJTeHVITURvYkNQbjZVbTRDZ0l1RjU?oc=5",
-   "sources": 13,
+   "sources": 12,
    "recent6h": 0,
-   "score": 13.0,
+   "score": 12.0,
    "level": "besar",
    "first": "2026-12-03T23:12:00Z",
    "last": "2026-12-04T14:58:39Z",
@@ -41,19 +41,57 @@
    ]
   },
   {
+   "id": "indonesia-202612032312-d7a9",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Kerusuhan di Papua, 62 Tewas dan 11 Ribu Orang Mengungsi",
+   "src": "Tempo.co",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVXFwX2xTTzFVMlJGbEN3RUlaUzZoMndSN1BfSmJkTFltR3RUM2ZUMzVUWlN3cnJMdTBXQThnanByYnoyenhob1BNMGdhLVA3X1RTdl9JbGh0dmFycWNBZmxuNGxyazVVVF9zV0Zfa2FwakVFVzBjUDFwTkZCYVJyakxkcUZpT1k5enAtM2lnTkQwRERBMVpN?oc=5",
+   "sources": 10,
+   "recent6h": 0,
+   "score": 10.0,
+   "level": "besar",
+   "first": "2026-12-03T23:12:00Z",
+   "last": "2026-12-04T14:30:00Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Update Korban Kerusuhan Papua: 62 Orang Meninggal, 69 Luka-luka dan 11 Ribu Mengungsi - Portal Tebo",
+     "src": "Portal Tebo",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdzdrNExVTFlOaUdvdnhmZUxEMGNWYW5BS3NHdHhsWndLejFuZ0E0TXdUSGNiWmdHRG9YbTBqdXJmZ3d0SmhfczFwLVJEVDhjaFNhUG1qclEzMFlqVGtqbUhOOWF1RzFLWEc0aGpEOUIwTVR1QVF4LWM2X19MdDFrbGt6Z0ZpSWtIYkQ4dFlvZmJfcUhaZ2JVN0tINkZ0N3JMYkFUMnZaZ3puRUJ2QnQ4WGQ2ZWJ0bDc3RUUySzNqVkVjYXlx0gHKAUFVX3lxTFBueEc1SzdxRzNSWXJCOGlURDB5WGV0d3VsTlNlUkgzYldla05pZktOWWtJNlY1UGlreFAyaGJjdktXdHJ0X2xkX0JtVHQxN3huNlBtMy1LSXdZdGtvTDBQM3Y1SFlxY3djWE9aYU91REZNeWZuZXRQY0hMb0VRWW1XcUtuVFJEdjNXYWM2NXRDTG5KWHduT0ZvUU9sbXF6T0pTaWgydmFxRWxLRE80U3BPWnI3OW5xUl9IOXdnMHBnX0h5RTNCMDR5Rnc?oc=5"
+    },
+    {
+     "t": "Dua Akun Satu Hoaks Mematikan: Bareskrim Ringkus Provokator Digital Pemicu Kerusuhan Papua",
+     "src": "HARIAN MISTAR",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRzFjelJlY210VzBsbkx4VmxCZHhPaFRlR05KVjUxYk9mNEo5MGJmLVlJdW96SG1LeVNfY1YzMi1WYnE5VW1US0pfQTVJeldVOU1UNk9taDhIWlRDNGZ2SmRBZ3N6UzREaTBpUV9aMGNhUVRvVndyVEp2cXRKQU9xLURFMGRfdXJwREE5UldGbko1Tlc3aE5VTl8zT1VPajRNcGVFR3NqSkR5cDBLSGlEWWx5WUlscWExYXRmUWFR?oc=5"
+    },
+    {
+     "t": "11.111 Warga Mengungsi Akibat Kerusuhan Papua, Wamena Jadi Lokasi Pengungsian Terbesar",
+     "src": "Kaltim Post",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYmJrNXRSUU9oYXFoY1RGS1B1MU9iRm92eTI4OEl6T2VPRG41aTZpdUZwZUpQYXFIbVZzUHpOajF5cTVSNjVXdHZKemZDaEdxSllCbUY5ME5kcDNwYW1XTXJES0EtbW16V1FDdXQ1NTZOSy1NZnFpOE5NUllONW5XSGJUa2g2bndIOTVoMmNIN3hvMGh2ajkwemREYVl0QWVkdi0zRDJxMjhWc09nMWJscU9xa1pCM3N3X3Z6cjJxX1BURW9zWklzV1NibC3SAdIBQVVfeXFMUEQ5U2ZMeXVrcXlUdUl4amZYbDQ1ZmRJbFJUSGpxWkN4YXNENlRBdFYzc2w3YkR3bEVKdTFDQzltdkx6YXVJVkFuenU4RzIxdWY3YnJBMTNTdkJKMUg2RzlfRjlWZTN0N2hjY0lWSERQQjlpTXNiMEtSSHppcFBUUHU1Y2RPal9LX2Vyb3Vkd3BjaFI2TU1jcHJ5VFpoRGF4RjVsbjc5SVVRZ3RRc0hrTGVEQk0xWFVrMEx6c28zOUh0UkszR0ZUc2E3X3lUYkVhUHFB?oc=5"
+    },
+    {
+     "t": "Hoaks Penyerangan Mahasiswa Papua di Kendari Picu Kerusuhan, 62 Warga Tewas dan 11.111 Mengungsi",
+     "src": "Papua Terkini",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZlJEQ1VHNzNaYXphQXRRWEw2ZXJTUHlSNC1DRVprcGFxQzhoc1ltT1FxMGxSOXM3b0IyM0xESXBJVW1ZZ0R6V3g0TkZhMTl2WUoyclI1TXpvQVg3WFZkVHlwbldDb1B0TmY5ajViVnIzX1l1UUFrYjFXTGw3UUpyM1Uyd1h4aEtUM093MmV2NDF2Yk9aUmk3bzFpcnZWZ1VuU2hERkl3akR1aFJWbzZuWW9PR0ZmZG42aXZHempTQ0YtdzhJNndoeWFwMzA?oc=5"
+    }
+   ]
+  },
+  {
    "id": "indonesia-202612031023-f281",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
    "lang": "id",
    "title": "Zuly Qodir Peringatkan Demo Besar Jika Kasus Makar Mandek",
-   "src": "SuaraGarut.ID",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oanZvM2hrWWxnSFMyZGREZ3dzTWRiVHJURzNBRi1TRlNQdWVWZUp2Qi02Yzg5TmxIM1BFeG1UVE5mZEJtbGpZNjZndzZ3bmZENEs0TGh2R3UwdkhQOEV3Y0RrNWZkdw?oc=5",
-   "sources": 11,
+   "src": "شبكة تواصل الإخبارية",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rTWVhZ21JRVZTSXhTM1NaemoxWTN2bEVXd19Nd3M3OTNZekN2N1JvN0lId0dzbWlMSllIZ0Q5UVBWTmpYNThKbml0ZWJLWUpvRWdz?oc=5",
+   "sources": 10,
    "recent6h": 0,
-   "score": 11.0,
+   "score": 10.0,
    "level": "besar",
    "first": "2026-12-03T10:23:04Z",
-   "last": "2026-12-04T08:30:59Z",
+   "last": "2026-12-04T08:33:04Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
     {
@@ -79,44 +117,6 @@
    ]
   },
   {
-   "id": "indonesia-202612032312-d7a9",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
-   "title": "Kerusuhan di Papua, 62 Tewas dan 11 Ribu Orang Mengungsi",
-   "src": "Tempo.co",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVXFwX2xTTzFVMlJGbEN3RUlaUzZoMndSN1BfSmJkTFltR3RUM2ZUMzVUWlN3cnJMdTBXQThnanByYnoyenhob1BNMGdhLVA3X1RTdl9JbGh0dmFycWNBZmxuNGxyazVVVF9zV0Zfa2FwakVFVzBjUDFwTkZCYVJyakxkcUZpT1k5enAtM2lnTkQwRERBMVpN?oc=5",
-   "sources": 9,
-   "recent6h": 0,
-   "score": 9.0,
-   "level": "besar",
-   "first": "2026-12-03T23:12:00Z",
-   "last": "2026-12-04T08:05:00Z",
-   "assets": "IHSG, rupiah, SBN",
-   "more": [
-    {
-     "t": "Dua Akun Satu Hoaks Mematikan: Bareskrim Ringkus Provokator Digital Pemicu Kerusuhan Papua",
-     "src": "HARIAN MISTAR",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRzFjelJlY210VzBsbkx4VmxCZHhPaFRlR05KVjUxYk9mNEo5MGJmLVlJdW96SG1LeVNfY1YzMi1WYnE5VW1US0pfQTVJeldVOU1UNk9taDhIWlRDNGZ2SmRBZ3N6UzREaTBpUV9aMGNhUVRvVndyVEp2cXRKQU9xLURFMGRfdXJwREE5UldGbko1Tlc3aE5VTl8zT1VPajRNcGVFR3NqSkR5cDBLSGlEWWx5WUlscWExYXRmUWFR?oc=5"
-    },
-    {
-     "t": "11.111 Warga Mengungsi Akibat Kerusuhan Papua, Wamena Jadi Lokasi Pengungsian Terbesar",
-     "src": "Kaltim Post",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYmJrNXRSUU9oYXFoY1RGS1B1MU9iRm92eTI4OEl6T2VPRG41aTZpdUZwZUpQYXFIbVZzUHpOajF5cTVSNjVXdHZKemZDaEdxSllCbUY5ME5kcDNwYW1XTXJES0EtbW16V1FDdXQ1NTZOSy1NZnFpOE5NUllONW5XSGJUa2g2bndIOTVoMmNIN3hvMGh2ajkwemREYVl0QWVkdi0zRDJxMjhWc09nMWJscU9xa1pCM3N3X3Z6cjJxX1BURW9zWklzV1NibC3SAdIBQVVfeXFMUEQ5U2ZMeXVrcXlUdUl4amZYbDQ1ZmRJbFJUSGpxWkN4YXNENlRBdFYzc2w3YkR3bEVKdTFDQzltdkx6YXVJVkFuenU4RzIxdWY3YnJBMTNTdkJKMUg2RzlfRjlWZTN0N2hjY0lWSERQQjlpTXNiMEtSSHppcFBUUHU1Y2RPal9LX2Vyb3Vkd3BjaFI2TU1jcHJ5VFpoRGF4RjVsbjc5SVVRZ3RRc0hrTGVEQk0xWFVrMEx6c28zOUh0UkszR0ZUc2E3X3lUYkVhUHFB?oc=5"
-    },
-    {
-     "t": "Hoaks Penyerangan Mahasiswa Papua di Kendari Picu Kerusuhan, 62 Warga Tewas dan 11.111 Mengungsi",
-     "src": "Papua Terkini",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZlJEQ1VHNzNaYXphQXRRWEw2ZXJTUHlSNC1DRVprcGFxQzhoc1ltT1FxMGxSOXM3b0IyM0xESXBJVW1ZZ0R6V3g0TkZhMTl2WUoyclI1TXpvQVg3WFZkVHlwbldDb1B0TmY5ajViVnIzX1l1UUFrYjFXTGw3UUpyM1Uyd1h4aEtUM093MmV2NDF2Yk9aUmk3bzFpcnZWZ1VuU2hERkl3akR1aFJWbzZuWW9PR0ZmZG42aXZHempTQ0YtdzhJNndoeWFwMzA?oc=5"
-    },
-    {
-     "t": "Polisi Tangkap Dua Penyebar Hoaks Pemicu Kerusuhan di Papua",
-     "src": "Tribratanews",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcFoyZG53T3M5eUNtdDVEMUd2eG9PbUNDVktRbGN0WWpGMmItdTJwOHg5RC1lTmVZZWVlNzVvaXpFdWdwckNraHNOU243czlHQ1BiVFkxcjFJLUxfclJEdDJSbHlvaGZQbGV0RWVBd01lZ3FpUnA5QmNVQTQtZ21pQ1hGZmh0RXFNaUw2bmwtY2RNZUt4UVN5TFV5QU00dWg5dlE?oc=5"
-    }
-   ]
-  },
-  {
    "id": "perang-202612040343-ad3b",
    "cat": "perang",
    "label": "Perang & serangan militer",
@@ -125,13 +125,19 @@
    "src": "Il Sole 24 ORE",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdHR0STU0V3VCQzlhcnN0WlRROUR5S1lpZEd2TGIwLU9VdzJveU9pV1pnQTVLYXYzN3Y0TXE0M0o2M1FENUs3Q0dTU0l4MHNNdjZzQ1Z5a1lRdVZfYlFabTFxdGtNOTZZMUY2UnBTS2lvRUc3WUlQSWxWN21YdHRBcU0ya3B2RGRPTEVleUctZmVhX0VXZU9Va1k2UjdZd1lhRGdxVHhUU0g4SDNnUFJWbmNsa0d5UQ?oc=5",
    "sources": 6,
-   "recent6h": 3,
-   "score": 7.5,
+   "recent6h": 5,
+   "score": 8.5,
    "level": "besar",
    "first": "2026-12-04T01:05:29Z",
-   "last": "2026-12-04T21:28:25Z",
+   "last": "2026-12-04T21:42:33Z",
    "assets": "Minyak, emas, dolar AS, saham pertahanan",
    "more": [
+    {
+     "t": "Russia launches drone attacks on Kyiv and other Ukrainian cities",
+     "src": "News On AIR",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMXFoWkg2Sy1xVUhwZEhCM3IyblU4aEZnMXJjNl9vV1ZNTXo0RU9UaW1DLWEzYWlJWl9uNWR2OXpLeHF4d3Y5VVd2Q2pRSEdrQ0FqcVowSjAyeF9oMGRWeXVFN0JXUUVjQ1BJdENrdGJreFhKaF9xZTVOTHo3MDRnc29tNEZTQlRTVTZ2Nnp1dGw0bE4x?oc=5",
+     "t_id": "Rusia melancarkan serangan drone ke Kyiv dan kota-kota Ukraina lainnya"
+    },
     {
      "t": "Russian Missile and Drone Attack on Kyiv Kills One, Injures 10, Including Teenagers",
      "src": "UNITED24 Media",
@@ -145,16 +151,10 @@
      "t_id": "Serangan baru Rusia terhadap ibu kota dengan rudal balistik, kata Wali Kota Kyiv"
     },
     {
-     "t": "Yemen’s Houthis claim large-scale missile, drone attack on Saudi airport, oil facilities",
-     "src": "DD News",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNakU3dVVNbk8yZkJUTW9tMnVfUHgwZmRIMnBpendqVlVBaDhtWkFCN0EzS0lyWlpBTk9IeVNsMW9RZUEwbTNmLXJwVGpfRkIyeTNsbXdzS1JrTW5kdkZOOG1OWkpGcjJwd1FDTXdTZEw4aU9SRWRqZEg0YXdVSHp5VVhKWUQ3dl9yZzJlMUZDQlNRc0Zpa0tXVWh2UXpPSUlLcmlqS2hfZXhjYUVuM015Zw?oc=5",
-     "t_id": "Houthi Yaman mengklaim serangan rudal skala besar, pesawat tak berawak di bandara Saudi, fasilitas minyak"
-    },
-    {
-     "t": "Fire near Dubai airport under control after drone attack, flights suspended",
-     "src": "DD News",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWWJ4TGJfYjZncVdFcVJuaU1DRVRQLVNxN2pEaVJ1UkQ3RDIxMjc5ZlZ3Rk1waUV2alhfTERvSnlhcGNDQ0FpbmlLdWdWOHdJdzllSFl4b2pMNTlDbmF6SW96VDR0eVg5akthUXNRX2JOa0xZM3k3NFlLd2lrQ0Fid2tIeXNOUjNSOXZEckFDMHRVM3pFOXJPbk1kd3llTC1fWlE?oc=5",
-     "t_id": "Kebakaran di dekat bandara Dubai terkendali setelah serangan pesawat tak berawak, penerbangan ditangguhkan"
+     "t": "Explosions heard in Kyiv: Russia launches ballistic missile attack, damage reported in Dniprovskyi district",
+     "src": "Українська правда",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lVHV4OC02VEhkYmZIN3JSREFrVDFYRU1wT3lUZFdONjJzLXJ2cTR2d2l5V1pfbWpQNnNZUVJ5c09SVWVLTFVXLVdvWkh2emZmWlU5akxhQUU1ZGY1enB2WTd0eWzSAXBBVV95cUxNUFpHSWtlZnJ5LVNsU2JkWVQxUmZJXzdac1I1ejRESjlUSDZCZjVUV2NnQmlndHJ4YXFacTVMelFRdFZxMkhHYThTbVZtTXlEb1VnRmxSRlQ4bnktaG1YelRfRWRfUWhnOFJYalE1a2VQ?oc=5",
+     "t_id": "Ledakan terdengar di Kyiv: Rusia meluncurkan serangan rudal balistik, kerusakan dilaporkan di distrik Dniprovskyi"
     }
    ],
    "title_id": "Ukraina, berita terkini: Rudal Rusia menyerang Kyiv; kantor pusat televisi publik rusak"
@@ -297,31 +297,6 @@
    "title_id": "Ancaman 'Penyakit X' sebagaimana diperingatkan oleh para ahli 'kita belum siap' menghadapi pandemi berikutnya"
   },
   {
-   "id": "perang-202612040343-3df0",
-   "cat": "perang",
-   "label": "Perang & serangan militer",
-   "lang": "en",
-   "title": "Explosions heard in Kyiv: Russia launches ballistic missile attack, damage reported in Dniprovskyi district",
-   "src": "Українська правда",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lVHV4OC02VEhkYmZIN3JSREFrVDFYRU1wT3lUZFdONjJzLXJ2cTR2d2l5V1pfbWpQNnNZUVJ5c09SVWVLTFVXLVdvWkh2emZmWlU5akxhQUU1ZGY1enB2WTd0eWzSAXBBVV95cUxNUFpHSWtlZnJ5LVNsU2JkWVQxUmZJXzdac1I1ejRESjlUSDZCZjVUV2NnQmlndHJ4YXFacTVMelFRdFZxMkhHYThTbVZtTXlEb1VnRmxSRlQ4bnktaG1YelRfRWRfUWhnOFJYalE1a2VQ?oc=5",
-   "sources": 2,
-   "recent6h": 1,
-   "score": 2.5,
-   "level": "kecil",
-   "first": "2026-12-04T03:43:00Z",
-   "last": "2026-12-04T19:27:00Z",
-   "assets": "Minyak, emas, dolar AS, saham pertahanan",
-   "more": [
-    {
-     "t": "Ukraine’s New Sapsan Tactical Ballistic Missile Completing Testing with Strikes Into Russia",
-     "src": "Military Watch Magazine",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNckRLR2taQ01iRTVsaU1TOUtNM2xmemxob3BzMUpYdjZIRU5VcFBtbGRsbWZtWkhmUldRQzRIR2VZZkw0Q0FremVaNFViTzROYVJUZkNyYmZuTnFuQncxZmFmVE92Q2E3dGY3cEZlY1BPXzR3VzFqbDcwRGx0Y2Q1UWMxUUpKYlhCcTdJblNlck1TSzI0UmwzWk4wOW55MV96Yk5Rb0cyd0QwQQ?oc=5",
-     "t_id": "Rudal Balistik Taktis Sapsan Baru Ukraina Menyelesaikan Uji Coba dengan Serangan ke Rusia"
-    }
-   ],
-   "title_id": "Ledakan terdengar di Kyiv: Rusia meluncurkan serangan rudal balistik, kerusakan dilaporkan di distrik Dniprovskyi"
-  },
-  {
    "id": "kesehatan-202612041237-bc56",
    "cat": "kesehatan",
    "label": "Wabah & darurat kesehatan",
@@ -359,7 +334,7 @@
    "score": 2.0,
    "level": "kecil",
    "first": "2026-12-03T16:20:33Z",
-   "last": "2026-12-04T15:33:45Z",
+   "last": "2026-12-04T15:35:35Z",
    "assets": "Mata uang & obligasi negara terkait",
    "more": [
     {
@@ -445,6 +420,37 @@
     }
    ],
    "title_id": "Ledakan Menghantam Pabrik Rusia yang Memasok Rudal Iskander, Kinzhal dan Zirkon serta Persenjataan Bom Besar"
+  },
+  {
+   "id": "perang-202612040628-8d47",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
+   "lang": "en",
+   "title": "Yemen’s Houthis claim large-scale missile, drone attack on Saudi airport, oil facilities",
+   "src": "DD News",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNakU3dVVNbk8yZkJUTW9tMnVfUHgwZmRIMnBpendqVlVBaDhtWkFCN0EzS0lyWlpBTk9IeVNsMW9RZUEwbTNmLXJwVGpfRkIyeTNsbXdzS1JrTW5kdkZOOG1OWkpGcjJwd1FDTXdTZEw4aU9SRWRqZEg0YXdVSHp5VVhKWUQ3dl9yZzJlMUZDQlNRc0Zpa0tXVWh2UXpPSUlLcmlqS2hfZXhjYUVuM015Zw?oc=5",
+   "sources": 2,
+   "recent6h": 0,
+   "score": 2.0,
+   "level": "kecil",
+   "first": "2026-12-04T06:28:23Z",
+   "last": "2026-12-04T08:38:02Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "more": [
+    {
+     "t": "Fire near Dubai airport under control after drone attack, flights suspended",
+     "src": "DD News",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWWJ4TGJfYjZncVdFcVJuaU1DRVRQLVNxN2pEaVJ1UkQ3RDIxMjc5ZlZ3Rk1waUV2alhfTERvSnlhcGNDQ0FpbmlLdWdWOHdJdzllSFl4b2pMNTlDbmF6SW96VDR0eVg5akthUXNRX2JOa0xZM3k3NFlLd2lrQ0Fid2tIeXNOUjNSOXZEckFDMHRVM3pFOXJPbk1kd3llTC1fWlE?oc=5",
+     "t_id": "Kebakaran di dekat bandara Dubai terkendali setelah serangan pesawat tak berawak, penerbangan ditangguhkan"
+    },
+    {
+     "t": "A Russian drone attack near the German embassy in Kyiv damaged its facade and shattered windows. But this was not the first time Russian strikes inflicted damage on a foreign embassy. Here’s a look back at previous incidents. #dwnews",
+     "src": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPa3Z3djBvRHlyUHpCRDRLaXJBZWRxdEgtZVowcjVrb2lsbnlvbWpHNUJaTEtLdV9EdkpGUGxtYVlxV3VhZkx0NjBKZ3ZRS3Vnb0xkREt5VFhtTVV2ZzBocDczSVR3UXNIcWF0ZHBUU19pcTZTQ3M3bzlPcGNWdXRVX3dnVkxjQ2IzZmxXQUFXXzAzT0hKWUtYajRsMmNXX2FFS2FiRHRXeTlVeWcxMVNxX0FET0xsX3BoSFlzZGJoNTBNVGV2RTRPUnlIYW5QVUNkM2ZPV05lVUtxeW5IbG5Taw?oc=5",
+     "t_id": "Serangan pesawat tak berawak Rusia di dekat kedutaan Jerman di Kyiv merusak fasadnya dan memecahkan jendela. Namun ini bukan pertama kalinya serangan Rusia menimbulkan kerusakan pada kedutaan asing. Berikut ini adalah kilas balik kejadian-kejadian sebelumnya. #dwnews"
+    }
+   ],
+   "title_id": "Houthi Yaman mengklaim serangan rudal skala besar, pesawat tak berawak di bandara Saudi, fasilitas minyak"
   },
   {
    "id": "indonesia-202612031645-f1c2",
