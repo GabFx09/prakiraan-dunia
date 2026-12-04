@@ -1,7 +1,17 @@
 {
- "updatedAt": "2026-12-04T00:09:43Z",
+ "updatedAt": "2026-12-04T08:04:22Z",
  "channel": "Prakiraan Dunia",
  "items": [
+  {
+   "id": "px-gold-20261204-down",
+   "time": "2026-12-04T08:04:22Z",
+   "level": "penting",
+   "kind": "harga",
+   "key": "gold",
+   "title": "Emas anjlok 3,0% dalam sehari",
+   "body": "Harga terakhir 3.656. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
+   "url": "https://gabfx09.github.io/prakiraan-dunia/#gold"
+  },
   {
    "id": "px-btc-20261204-down",
    "time": "2026-12-04T00:09:43Z",
@@ -589,16 +599,6 @@
    "title": "Minyak Brent anjlok 5,2% dalam sehari",
    "body": "Harga terakhir 88,32. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
    "url": "https://gabfx09.github.io/prakiraan-dunia/#brent"
-  },
-  {
-   "id": "px-gold-20261118-down",
-   "time": "2026-11-18T13:09:30Z",
-   "level": "penting",
-   "kind": "harga",
-   "key": "gold",
-   "title": "Emas anjlok 3,0% dalam sehari",
-   "body": "Harga terakhir 3.748. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
-   "url": "https://gabfx09.github.io/prakiraan-dunia/#gold"
   }
  ],
  "sent": [
@@ -640,7 +640,6 @@
   "px-btc-20261121-down",
   "px-btc-20261203-down",
   "px-btc-20261204-down",
-  "px-gold-20261118-down",
   "px-gold-20261119-down",
   "px-gold-20261120-down",
   "px-gold-20261121-down",
@@ -652,6 +651,7 @@
   "px-gold-20261128-up",
   "px-gold-20261129-up",
   "px-gold-20261203-up",
+  "px-gold-20261204-down",
   "px-ihsg-20261124-up",
   "px-spx-20261120-down",
   "px-spx-20261121-down",
