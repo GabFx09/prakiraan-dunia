@@ -1,9 +1,17 @@
 {
- "updatedAt": "2026-12-04T15:38:09Z",
+ "updatedAt": "2026-12-04T15:52:50Z",
  "source": "Google News RSS",
  "items": [
   {
    "topic": "ai-teknologi",
+   "lang": "en",
+   "t": "OpenAI Revenue Concerns Trigger AI Stock Selloff",
+   "src": "cwibc.co.id",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE42MkZsLWMyTWdlbHJJRGJvZWt4VzZGNElSQ2Y5dnZmaUlMeTFyeVhkUnp4NFl5eUJFck5jeGxCeGNwWEw3eGNjcl9Nd1p6ejMtdmdUUWxudGNYdkpWaGQzeGhpLVlVb3d6Y2htOE5EZl9RM2RDek1EN3hMNA?oc=5",
+   "time": "2026-12-04T15:45:11Z"
+  },
+  {
+   "topic": "saham-as",
    "lang": "en",
    "t": "Stock Market Today: S&P 500, Nasdaq Fall as Nvidia, AMD & Oracle Lead AI Selloff",
    "src": "Coinpaper",
@@ -33,6 +41,15 @@
    "src": "Boston Herald",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9BbzNjbmo4dW5MSDZwcERoWlFPU3owRDlNV01seDdMbkY5WlMzSGNiNFR1OFRTWVpRTWdGc3FkdFNLTzhTbDBDZkZkbUN5eVdjQnVwUXppUDVoeGZjN3ZsTEdfTnNiWGRLd2F3QVNmbHJtekhwMktGLQ?oc=5",
    "time": "2026-12-04T14:46:31Z"
+  },
+  {
+   "topic": "emas",
+   "lang": "en",
+   "t": "Price volatility boosts Perth Mint gold, silver sales in November",
+   "src": "Mining.com",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS2RwcHh3OTczYUZkRmpWNUxqbkZaQVRhTWZvUkVfcVlhVHpmUDRPT1hMWVhXU3FZdUZ3aU1MNUZaRFJLQkFFSVk5Zl8wWUoxRFVjTVhpN1Z1VHVDNVZyT1BiNE9YejVVSnhWVkxSQ0RlMDJwaUhfbmM5bW9fTWlRVkhkdl9xWU9sSkZ5ekVsWVhRcWtDZ1NV?oc=5",
+   "time": "2026-12-04T14:42:48Z",
+   "t_id": "Volatilitas harga meningkatkan penjualan emas dan perak Perth Mint di bulan November"
   },
   {
    "topic": "china",
@@ -135,12 +152,30 @@
    "time": "2026-12-04T13:13:00Z"
   },
   {
+   "topic": "china",
+   "lang": "en",
+   "t": "Top U.S. Trade Official Says Harvard Should ‘Sit Down and Negotiate’ With Striking Grad Students",
+   "src": "The Harvard Crimson",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lZndadG5xRU4wSXpiRjB4bXJYRl83THJXMVJmU0xVdmtGckxNZlpYRzVyLUI1TUJ4SzdLSkNOVFhlcFJGcWxqNWpNSlFlMWhFVlhnaWp6aUVuX2Q1bEhLQVJsa3dJQU0yRERHUmxmRDBNd0FC?oc=5",
+   "time": "2026-12-04T13:00:46Z",
+   "t_id": "Pejabat Tinggi Perdagangan AS Mengatakan Harvard Harus 'Duduk dan Bernegosiasi' dengan Mahasiswa Pascasarjana yang melakukan pemogokan"
+  },
+  {
    "topic": "indonesia",
    "lang": "id",
    "t": "Turun Tipis, IHSG Ditutup 5.410 Disertai Net Buy Asing pada Jumat (4/12)",
    "src": "Pusat Data Kontan",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUG56MDg2QTFiRnJuWUxTZDlJUFcxOVJNWmpVdEhYT3FwZHl4LWVlVUp6YWQ4Szg5STZxZF94Y3ByNHdXVThFUnA4SWtzM005bWs1SDBHUzNtZGE5ejM4bDZpbGRjTzVhelVRUjRGTjR4LUxSa1NyR2d0cmV0UkZiY1ZralpZZWxBVHZiWVBIZTMzNXNzU2dmSnJ0aTRzNS0xb1VWX2Zn?oc=5",
    "time": "2026-12-04T12:28:47Z"
+  },
+  {
+   "topic": "geopolitik",
+   "lang": "en",
+   "t": "How an Omani smugglers' cove became front line in Iran's war on shipping",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcUw1cHVNQVRLTlRtUGtuelFvYXd1ZnNsT0FkeExXWTFCVllDUmdSa0VwY3RhRkZOejNvZUtQeUZqLXd0dkVrYi1ISVlHSF8zQ1E4RXNkM3NyLVgwZXBmWXJ0MTFJcV9zSWR0WS1IQ3c3bkJIQlQwTnVkQUV2VDU1WVhZQmp1UFhacFZ5REFmRFR6ekdiaHFkOUVZeEhfNXZHU1k3TGxRNXZtTkxCMGZpOVNjSlRFc185d3c?oc=5",
+   "time": "2026-12-04T12:22:02Z",
+   "t_id": "Bagaimana teluk penyelundup Oman menjadi garis depan perang Iran terhadap pelayaran"
   },
   {
    "topic": "bank-sentral",
@@ -161,6 +196,15 @@
    "t_id": "Harga emas hari ini, Jumat 4 Desember 2026: Emas dibuka menguat lagi menjelang laporan ketenagakerjaan November"
   },
   {
+   "topic": "geopolitik",
+   "lang": "en",
+   "t": "Why are attacks intensifying in the Strait of Hormuz and what’s next?",
+   "src": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeXVwZmM4aF9UR1dPZjVPVkNBTS1GaGtJQlZ6dHlaS0lnSjJtR3ZENmh0T0ZQaTYwbHhUZjFmWW5Ha0dUUU54MF9pdVBib050T3RON1NDbEkxQnpDZGJaUHcxbTN1Y290cTJTYVhra1M3WWROZWMyTzFGcE9Nbkk2S3V6WHVmdEZsUVhnQUEtOWs0OG9MMkFQVTVuV05WQjNmSENtUG9pZDlzR2s10gGyAUFVX3lxTE9Xd0d1ZWdqejVpNkgxNkU0dE1WX0p0VU9QOVRGWW90eXFCZGI2T0xVR19manVjM1NTT3d2MjJQU1hWUElwM3Y2dm1hemp0T19CNjVuNTBNcUZZYmFOVHVYazYtenBFRnNGTENuOEQ3ZUZjVmZrWlFScE94N254MDJqZ0UxUGcyYk5IMlBRQTFfaU5nbWctTWFiN3FodVpEeWJhTGc4cjhUbkZtaTZrOWQ5c0E?oc=5",
+   "time": "2026-12-04T12:05:38Z",
+   "t_id": "Mengapa serangan meningkat di Selat Hormuz dan apa yang terjadi selanjutnya?"
+  },
+  {
    "topic": "kripto",
    "lang": "en",
    "t": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
@@ -168,6 +212,15 @@
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMTTZweUVEMGVlUGdJd0JyRmxBbE01cF83VU55OGlwV0lxWkFwYWcxVFVuN0pCNFRXbVZrR3dGV1dROTQycmtoNHg3Nk4tUXpvOWN2VTRaTXJHY2ZPVHFiUHNMLWl2MFZEbTg5cUhLUmliSFZaSkVuNjVn0gF_QVVfeXFMTmtrSXhlMjAyODZQdzFvbHJuNXM4WjVaRU1Qb2ZfcUotN0ZoU1dWcWRLMzU3XzdQT2Ewc2YzS0drUnBlb3dQQ1VJMlJvb1NGczN3R0Z3OGNNU01TcXNRamFPWkZKLVNvVnowa3NOc05EM2dkZGJwVnBaUDZXczdGbw?oc=5",
    "time": "2026-12-04T12:04:29Z",
    "t_id": "Bitcoin menggoda untuk menembus angka $50.000 setelah 'kapitulasi terbesar' yang pernah ada"
+  },
+  {
+   "topic": "china",
+   "lang": "en",
+   "t": "Stuck in the Middle — How Is the EU Rebuilding Its Trade Safety Net?",
+   "src": "Hungarian Conservative",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaGJYX2psLUk2eWR1YzNxa000UzlTTDlSRFNVb0ZmUTVucWliZHZkSDV2SUhCRzN2WkxfVmFERXZwWTBnbEFOX1pHbk1od1paZG9vaXBDa2RTYU12UzZ5al9nLUYxTE1tU3YtcUN4ZlFwUGpVVXBmNmZGN2N5Sml2dnR0bG5aM1BlemdQM3JlbjVhMUoyVHJtX3d1cC0?oc=5",
+   "time": "2026-12-04T12:00:00Z",
+   "t_id": "Terjebak di Tengah-tengah – Bagaimana UE Membangun Kembali Jaring Pengaman Perdagangannya?"
   },
   {
    "topic": "kripto",
@@ -188,6 +241,15 @@
    "t_id": "Harga Emas Hari Ini di India, 04 Des 2026 - Harga Emas 18K, 22K & 24K Langsung"
   },
   {
+   "topic": "geopolitik",
+   "lang": "en",
+   "t": "Why unrest in the Strait of Hormuz is leading to rising oil and gasoline prices",
+   "src": "ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYV9hZVVCdEgxZVc0S1QzNGtXQmYxN25zTGp2eWFPQU5JNHFMZ3dDTENuYkQwRE1EUm9VRnVPTi1QN2hyU240YnZyeHd6allSczV2WUpIdlAzTHBTNkg3aDJmejc0Z2wycGZYRkZ2aEIxYnY1VlYtdTFxTExRNTBrTWtRWEtMWUo4VkxDRjVJUVBVWVNhektsaHpqcnZvTjJkSndLR1lR0gGrAUFVX3lxTE9aZDdiY0E0V1NsYjdYQlZaY3ZQdjR0QVA5QVoxa0tNTTlvMEE2QTJFRTU3X2lwVklxSXdJUGxEVl9iaU9VLW1PdW4xa0FoeHEwbXFVelVJcTBiU0lRd3N3NG82Y01PRFNmb1MtbDk3REdQOFhUSnFCZ1RqRDc0cEtpX0kzbmtiWTFUeDRjaTNDRzd5TWdQWGJIUXJLZnByTlJHYUg4YlRuUnUzUQ?oc=5",
+   "time": "2026-12-04T11:52:35Z",
+   "t_id": "Mengapa kerusuhan di Selat Hormuz menyebabkan kenaikan harga minyak dan bensin"
+  },
+  {
    "topic": "china",
    "lang": "en",
    "t": "China is defying the laws of economics to manufacture ever more",
@@ -203,6 +265,24 @@
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUjhEZTZPajhXQTU2VlRHV0FnbjdESWNVai0wTFVkTllKZU5jeFR0Qjg2Ukx4bC1iOFRLNG5taEVzbnduekplajZuNm1OODdkM2FfdzdUYS1xUzBQX3ZKLTdjaGZOekFwclF2MEE2Tzd5TmVybERGMnBhSUZ5LVluLUFrd3JOUzZPYVFTWFRHRVg1NldkWnc?oc=5",
    "time": "2026-12-04T11:36:32Z",
    "t_id": "Laporan Kekurangan Pendapatan OpenAI Memicu Penjualan Saham AI Baru"
+  },
+  {
+   "topic": "geopolitik",
+   "lang": "en",
+   "t": "US targets mine-laying vessels in the Strait of Hormuz amid blockade disrupting global oil markets",
+   "src": "ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMzRPSjlIQTd4QndKdm9CUHk1ZWxIaktfOERjc1A3VHpYMHV0Z1Zkd3dGNURqMFJFR3l4LXo3OU5scG96QXhMd0F5TGthdlVzbmg0QVVHbnktU096TkFWUnc5QU9UV0xvTk1jbDY3eGFJaWZXN19UOEJvbTF6eFdFcW13cWxwdWRDVzU1OEl6c2ctT3ltYVJZN0d1a3hvQdIBowFBVV95cUxPUktnalZhVFFxNkhBTHFVS0tOSVBzVE5rZWFhcHhQUVk5dnlocFVZQWdNeHlNQ2pwY0ctTHp6dkQ1WFh1djJsUkQxZ3RZR3NkbVVJOWNCNTFqdFl5eUpMc044SVlwQVMyeldla2VYZ2FxVG5ud1RvTVlKNVc1d0FMNjZSemNubmdydW5BRE1peGVjdmJNSFF5QVZ2OGtNMTVHY09B?oc=5",
+   "time": "2026-12-04T11:34:59Z",
+   "t_id": "AS menargetkan kapal-kapal yang meletakkan ranjau di Selat Hormuz di tengah blokade yang mengganggu pasar minyak global"
+  },
+  {
+   "topic": "china",
+   "lang": "en",
+   "t": "China Pushes Back Against Trade Surplus Criticism, Citing Industrial Strength and Yuan Gains",
+   "src": "The China-Global South Project",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdWJUWmx5VUV1ZjNXMmw5S25yY2luVWlMc2tvdUdGWTNsN3VYbGVFbnlXSy1pQWctRVN5akQ0Z3p5aFI2Y3lVc21UX3VCWWhSTkJBSExUXzVKYXpSek5GcWNNOXBOQVpJeHZyRVZBQWhIa29LVWtDazBtS1V6d3habTJhWnF5eDBOcm5ENmFSYzVHUjhyakE?oc=5",
+   "time": "2026-12-04T11:25:05Z",
+   "t_id": "Tiongkok Menolak Kritik terhadap Surplus Perdagangan, Mengutip Kekuatan Industri dan Keuntungan Yuan"
   },
   {
    "topic": "indonesia",
@@ -249,15 +329,6 @@
    "t_id": "Perhitungan tarif akhir"
   },
   {
-   "topic": "emas",
-   "lang": "en",
-   "t": "Gold rose during four of the last five Fed hiking cycles. Here’s what investors are missing",
-   "src": "Fortune",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbW1rekZseUozVGR6cVNJWW5kbXYxaDROVmNNY3BqVEhnTTRHTWRIdHg4YjZEUHhBU3NKQ2ZuMG5UUWMwOWNaU1Q3NHpXb2RjMGUwWVpUZm5PMjU3Z3A2MnItMlZySWcxRjlxZWtKVnpZWnF5MGl3T0RrU0VGZHpHVQ?oc=5",
-   "time": "2026-12-04T10:45:00Z",
-   "t_id": "Emas naik selama empat dari lima siklus kenaikan suku bunga The Fed terakhir. Inilah yang dirindukan investor"
-  },
-  {
    "topic": "indonesia",
    "lang": "id",
    "t": "BI Buka Suara soal Rupiah yang Terus Melemah",
@@ -282,6 +353,15 @@
    "time": "2026-12-04T10:10:24Z"
   },
   {
+   "topic": "geopolitik",
+   "lang": "en",
+   "t": "Iran's IRGC says three oil tankers struck naval mines in Hormuz Strait",
+   "src": "The New Region",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfVnJnRnk0UVd0b1dieC1pUS0zNndKSHA4aEVwbHNWUXlnaGpad3F4aDZuRkhYb21ZTXFGemxwOUl2NXBKaGd6THVBTQ?oc=5",
+   "time": "2026-12-04T10:04:22Z",
+   "t_id": "IRGC Iran mengatakan tiga kapal tanker minyak menyerang ranjau laut di Selat Hormuz"
+  },
+  {
    "topic": "bank-sentral",
    "lang": "en",
    "t": "Fed interest rate outlook set to test US stock market's rebound",
@@ -289,6 +369,15 @@
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdXkwTzhNWFJHTk0yYzdfbGxndHFoUVlrQkFhZVlzRXQzcTFINVp4c19DM1VtRVNzOFFOYUktbmN6Rk1Ea0trM3N1eWZqNTRsN2kxcmNkdko1R2E4V1RKRVFfTzJZbTEtc1VNdktfMkx6amUxUGRTTm4yQmZsTEtMWjlwcWJPakoydG1yWklubUNCamoyemFLeGlB?oc=5",
    "time": "2026-12-04T10:01:49Z",
    "t_id": "Prospek suku bunga Fed akan menguji rebound pasar saham AS"
+  },
+  {
+   "topic": "china",
+   "lang": "en",
+   "t": "China central bank official says trade imbalance debate too focused on surpluses",
+   "src": "The Mighty 790 KFGO",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTktoX1M4UDFMcEw2THc3UjhHNHZFT0pabDRMdzg4WnJ6REVkRTliRy1nMFBUaGU3ZVVMdTVqWEZMQVBkdmhOemlldnJvMC1XdUtNVVBRUV96cVJwVkpPV3d3dXRCRkhqMThhQlJmQ0hHUGxTVlY3cG9TdmozSEtkU2FLSGFWb0REa0RLRGtDRUZ0U1VXTFZCTU5rcmNVbnFFVEZ2RlVab3Z1RDNNV1E?oc=5",
+   "time": "2026-12-04T09:58:45Z",
+   "t_id": "Pejabat bank sentral Tiongkok mengatakan perdebatan tentang ketidakseimbangan perdagangan terlalu terfokus pada surplus"
   },
   {
    "topic": "indonesia",
@@ -299,6 +388,15 @@
    "time": "2026-12-04T09:50:00Z"
   },
   {
+   "topic": "geopolitik",
+   "lang": "en",
+   "t": "Iran says 3 oil tankers exploded in Strait of Hormuz after striking naval mines",
+   "src": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ1B1Mzl4T2syZGF1b0dRT25QNE5HOWJrUVpvYkxpRnVOa3IwX1FzcVJnQzBVX3hPQlpCbTRlVlJSWjJHY3VPelBmRlRoT2tlWFk0X0hSc0tOR3lRdzgyVGRQVEkteTd4VTlPa2lNbVZFZndzMXJ3YzFuRzQ5N1J0RWZLSzRBeGZiZU1qcFRzYkNuM1ItaG1iSVFzcExZYVRGOFVLMEhISnR4cmduNTBGZE9SRlV4UG01cTNLS2hoeTZXdw?oc=5",
+   "time": "2026-12-04T09:47:17Z",
+   "t_id": "Iran mengatakan 3 kapal tanker minyak meledak di Selat Hormuz setelah menyerang ranjau laut"
+  },
+  {
    "topic": "indonesia",
    "lang": "id",
    "t": "BI Jaga Rupiah di Tengah Tekanan Dolar AS",
@@ -307,12 +405,12 @@
    "time": "2026-12-04T09:43:04Z"
   },
   {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "BI Ungkap Penyebab Rupiah Tertekan terhadap Dolar AS",
-   "src": "Liputan6.com",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNUo2UWpKbHl5cWc1a3dBZ003cW1Id2tCWVJNTHp0Uk85cGEtU08xWTRZQkp2UW1tR3BOVjFiWTA4eGRfXzJ6NFVwQjl4YUtOcEZ4UFNVTHZEUGx3MFc0a3BkY1JSY25uS1hsTjF0bzNJdTVUWjBzTlFuUXdMT0pBT2Q2VjhtS081R2Nxa1NZYjcwRlhfWTRnQUFKV29jQdIBkwFBVV95cUxPTXR0Rmd3cGZFbWo5ek5OTDdSOUNDQWw3RE9vWFBZUms2blR3Y3RQNXNrQ0M2NlFjbk5maXJnQk52Q2FtYUpxU0RlRGgzY0pLaEFwRFdjS2VNMGFNd3pnemN0U2NFNnh4NGtzZEZVcmxwdjZXVmlNWG5aWFh1SlF5Skh2dFVSaHU1U2s5MnU0NFhqQVU?oc=5",
-   "time": "2026-12-04T09:40:20Z"
+   "topic": "saham-as",
+   "lang": "en",
+   "t": "US Stock Futures Fall as OpenAI Revenue Concerns and Bitcoin Sell-Off Weigh on Markets Ahead of Jobs Report: Dow Jones, S&P, Nasdaq, Wall Street",
+   "src": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZkdCb2lwVW1OV0xZbzg4aEJpWVpURXNKTFE1bk0zcE5PMEMyUzlNbE1USm5YOXZ1aHUyYzBHckN6QVk5YnlXd3VkV194ZHF2LXd1akp4Zkk4aWR1ejYwVXNaemdkUllWRDhvdk5acjlqaVVQdTFUUDRkMDNVNUN1bUU4X3pjSElFUkFzUlhXdVcxOEtRdm81TA?oc=5",
+   "time": "2026-12-04T09:42:35Z"
   },
   {
    "topic": "kripto",
@@ -331,6 +429,15 @@
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLWlpTGNTbjAtMjNrdFI1Q1JaY1FYdTc3QmRZVzdGekh0ckZQY0lFdFJ2cU13N0tydWh3M2xSTEUwNWlvMjROYTJCc0I4RWNYXzhqdURuZ1ZwOV80RHN5eHFLdmRlMTNxaFhCZTBJTzRPWWp3N3Q4YWl3QkpIRXhtcnpGcFNoSnhvLWRTcTE2QzBDczcwNE9zWFBMMWJsX08zM1Vob01Fc3duaHNYZlFaWkdFLVJ0V19WaWpPbWV4bGp4U1k?oc=5",
    "time": "2026-12-04T09:27:02Z",
    "t_id": "Federal Reserve Tampaknya Pasti Menaikkan Suku Bunga Minggu Depan, dan Inilah Dampaknya bagi Pasar Saham (Petunjuk: Ini Bukan Kabar Baik)"
+  },
+  {
+   "topic": "geopolitik",
+   "lang": "en",
+   "t": "IRGC says three oil tankers hit naval mines while transiting Strait of Hormuz - report",
+   "src": "The Jerusalem Post",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oTzJmUl80ZXhmczdXX25uc2lEdnhBb2lrUXFaS3NTQlNDOXpwLU1FUmVUWUhHY3BDTnZCWTdOaElIekJPRlZwZGtVWFY0bDR0SWo4Ti1CZVF4OUd1Z1llYW9QcS1JUDB0Ync?oc=5",
+   "time": "2026-12-04T09:20:29Z",
+   "t_id": "IRGC mengatakan tiga kapal tanker minyak menabrak ranjau laut saat transit di Selat Hormuz - laporkan"
   },
   {
    "topic": "bank-sentral",
@@ -368,13 +475,13 @@
    "time": "2026-12-04T08:29:00Z"
   },
   {
-   "topic": "kripto",
+   "topic": "geopolitik",
    "lang": "en",
-   "t": "Crypto market value plunges below $2 trillion after big tech encryption warning",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5",
-   "time": "2026-12-04T08:13:30Z",
-   "t_id": "Nilai pasar Crypto anjlok di bawah $2 triliun setelah peringatan enkripsi teknologi besar"
+   "t": "Strait of Hormuz Watch: Diplomacy Stalls, Vessel Attacks Continue",
+   "src": "IndustryWeek",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMzdGVkRCRkxtektNWVpJYUlyU2dMRFBSeVNxOVNsaHlDblpiblVTQ2d1SWotMmhUSk52YlNoalZKaGJkV1N4LUdjbXFFLVN4dk9JX1dYYnhZbHU1anY4QjBMNFF4N1JpVHNHNGUxcjk0YzRfSHFjWExic3NLTFFiVUhRVVhZaW1iZEt4eldXVFBfMnlaSmw0T1BMMnhfOGM2WmpROTF0OTZuc2t1Z1llRklEaVRwQ3FPT0tPdGo4Z052c3ZvQTMyVnRrVk9xM1JKRGJsUjhVMA?oc=5",
+   "time": "2026-12-04T08:09:41Z",
+   "t_id": "Pengawasan Selat Hormuz: Diplomasi Terhenti, Serangan Kapal Berlanjut"
   },
   {
    "topic": "indonesia",
@@ -409,110 +516,7 @@
    "src": "IDNFinancials",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNG9sY1ZhOE9EcndLSjZCdHh6bXpybDlWMGlZaFMtcGZtazFweFk1R2VTTS1fTnNZTDYxSWFyejE1Q19zS0l3MXhuWloxaldCdzFCVy1admRjb3lQY2hFZFVabEw0RG1jVUdtUURiXzdHcjFTVV9fVHVPUU1WNTZjSEhacVM2X2x0V2d5TkFPdTdwNFZLWmx0ZDlLeGhFRXF1dlE?oc=5",
    "time": "2026-12-04T06:40:00Z"
-  },
-  {
-   "topic": "saham-as",
-   "lang": "en",
-   "t": "ES: S&P 500 Futures in Focus as OpenAI Miss, AI Security Fears Collide With Jobs Day",
-   "src": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMU9RRERFcGwxNnZPenVVTzdkclFwanhwQVkzaUU3cEwwRWZPVUVheHVMd3laMzFrNUQzU2dqWXZ5UVRUUWk1QkYyMWhrYjN6cy1Nejk3bmxJYmFfUUFaTWNsUnRla1BwVm5YOHIxYmwwMW8zM2lGWjRJZGJ6M1JPVUk5cERpc09za2p5VS1BcGRINzRJUzYzUnIwV2o0ZnppX25qeVpQcTRnUXNxZnJSUzdKeWlWRkF6QnZ5eUtfcUR0dDFPc0dOMzZOVEJOdzd1d0ZTcnFXdUFrM0I5?oc=5",
-   "time": "2026-12-04T06:37:00Z",
-   "t_id": "ES: Kontrak Berjangka S&P 500 Menjadi Fokus Saat OpenAI Meleset, Kekhawatiran Keamanan AI Bertabrakan Dengan Hari Kerja"
-  },
-  {
-   "topic": "saham-as",
-   "lang": "en",
-   "t": "Tech Selloff Drags S&P 500 Futures Lower as Wall Street Awaits November Jobs Report, Weighs Huang Fallout",
-   "src": "BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aaWp6MkdLRkNCdHNhc08ySG9NN1lXeGRteWJuNTdpSTlpZU53dEQzVW5oUkZoaWZiSklmS2RBUU5VVkZGQXNSTWkyQUFNN3NpY3cxM1VnRE1YNXhfSWlzempDSTlCVjJKbFJYVkNaTjFaM1AweUE?oc=5",
-   "time": "2026-12-04T06:26:00Z",
-   "t_id": "Aksi Jual Saham Teknologi Menyeret Kontrak Berjangka S&P 500 Lebih Rendah karena Wall Street Menanti Laporan Ketenagakerjaan November, Membebani Kejatuhan Huang"
-  },
-  {
-   "topic": "emas",
-   "lang": "en",
-   "t": "Gold and Silver Price Forecast: Crypto Selloff Fuels Rally Before NFP",
-   "src": "FXEmpire",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUHBPTVJPMEVNZmd1WHVxRVFlTU5ZdlgzbjdnQ3VhN0JMMUxhbGlnZmxIY0JTRGU3Rmh0dThZN0szWkFMY0ctcXNaTlEyUUJqSGItblBkTFJldVJYMENoWFVEUXBJa2dhZ1FNQTg4Mk44Q0FHVm9pdklkNmI0TDVJXzFJaVA1TVVxTWVFdlZNdzBHa256NU9yaXlfRUdsMDVSQmZFRl9jTFBJRGhNTDVGc21nMkpWTURQSjFr?oc=5",
-   "time": "2026-12-04T06:13:32Z",
-   "t_id": "Perkiraan Harga Emas dan Perak: Selloff Crypto Memicu Reli Sebelum NFP"
-  },
-  {
-   "topic": "saham-as",
-   "lang": "en",
-   "t": "Stock Market: Will S&P 500 Open Up or Down Today? - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
-   "src": "Benzinga",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdnRYTUVYSjJRVnE3NXRvdG5xbENCQWFCRC1UYnNuZG5YZl9yenJSdFZaVS1Gd0tBclJXN3ktX0cydXFfNHF4X3BBdG0zSUhUbHVzTGZNeS1tYjhYYk9jSHB6UjJUZzFTbFluYlRucFBkUDhrNjFCM3JBUUNycXBBLXdQX3BFUzJjTlNYM3pXbkpLcF9fM3JoWGl0dWtuNFdQOUZGNndaMW9Fb1B5dld0ZFdCVnFjYUU?oc=5",
-   "time": "2026-12-04T05:58:39Z",
-   "t_id": "Pasar Saham: Akankah S&P 500 Dibuka Naik atau Turun Hari Ini? - Kepercayaan ETF State Street SPDR S&P 500 (ARCA:SPY)"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "Dolar AS Terus Menguat, BI Pastikan Tetap Jaga Nilai Tukar Rupiah Sesuai Fundamentalnya",
-   "src": "Pasardana",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQVpJWFdmTHk1WnY2U19icDJHSnI3ODlUS0VVcE1maDV5VVJUZkd6WHRWTnhfWWJLVWFlQkNLMWVYWENvYVNhbFk0MV9uQ2J5YlRQMmxJSDJiWmoxV3hrNTR2bTNMUnRnRDNoRVZMLVc1VzltUFZFZjVZZVFYd29YaFFQQVJLLVN4UkJvOGJrU0pfNnc5NWFmRUVyTlhVTFMzOUl0ZWRIaEd0MUtZUlZxWmxObHRic3VfZ3NncUJWNA?oc=5",
-   "time": "2026-12-04T05:58:00Z"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "Bank Indonesia Lakukan Langkah Stabilisasi untuk Menjaga Nilai Tukar Rupiah",
-   "src": "Kompasiana.com",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdVJfZUs1VTI5aGl0TzQyNjl4TkZYdDFzQUZwbTJOSE4yNV8tZDZqSUlEYmtiN29mTmJkUEI5YllLakVYTWxqbWlKSUZPUHgwdkRSemlSclh6UjQtVGdoZnpiSGdXZWlwTElIWkhGczNYeU5rRTNaTDkwTWNOY1FaU1hnekdrTHRKb3lOb2tjTFZqNFNHVzBwTTBOYVJYUEYwSzNtdlJwVno4T0VDcTdjZ3hPM0FxMlVDZnM5RHdhUkNISHNBSlRQWGJRbmNpLXM5dWV4dTZzanpyWkZaamRDS01Ndw?oc=5",
-   "time": "2026-12-04T04:54:31Z"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "IHSG Sesi I Melemah -0,32 Persen di Level 5.395",
-   "src": "Pasardana",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUERDb2NvRW5YS2JEOHdPWVhoSTVGTnFQSHp0Z05qUjdfaVVTQkU4R3RrSGxSYWJlT29BS3lJV1NxNERYVFo4OTFoZldna0xaMEh1UjZ3NFpydDdlVlVxMm5DdXpUbjJQRGpxZ3paM1hMQ2laWEM3V3RDTUV2VHhxY1JXQVdVQmVCN3c?oc=5",
-   "time": "2026-12-04T04:51:00Z"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "Akhir 2026: Palu Sukses Tekan Inflasi, Dipuji Bank Indonesia",
-   "src": "kailipost",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaW9JR1pYaUVFX2ZpUlBYeGRVTzNNdWlmY2VnUE1Pd3pLNlBwcjJxOGJ0RndWdU5tRGxpX2JjdHluWnFBTHFQVDFLNkt6TTNkTktrSzNjWEN1Tm42SmxSOHFudTNHVlU4eXF1cG5qVlpOTTBVMnpTaEZMVm5rbUVMOG80M3J2c05LWUVZSVZycEJ5R0JtOUp4Uw?oc=5",
-   "time": "2026-12-04T04:13:56Z"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "IHSG Jumat dibuka menguat 11,60 poin",
-   "src": "ANTARA News Sultra",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQTliQnpJenZXNy1heU4yV0Q1WXpBY1MwRThUSmZldjkwb2FYdlFWQkEtV18tWlNwakhUeDdWQkUxbHA2ZFlkdjZfdExqSGlMQkI0SUo0bGtmS2NPc2doeThnVTVYVnZEei15eE4xWGViYmJNQnlFMFdNWGJMWHdOZUYxeUo0UQ?oc=5",
-   "time": "2026-12-04T04:10:29Z"
-  },
-  {
-   "topic": "china",
-   "lang": "en",
-   "t": "Tariff Guillotine is Sharpened Again",
-   "src": "China-US Focus",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcEVhZFUtSGRocmItemFnOVVWNExCM1RiVmJETEdsSVdhRGVxdnJISE1pR0J5LUtYNHNvNG1CTTEwWUx5SVgtaDVBV0lTaEcyQ3hzV2taZFphSGFYcXN1WjBpOHl2Umt2Sk40QkRBRmJuM0x1Mkl0OGxOa3J5Q25HTjlhc2pXSnB3?oc=5",
-   "time": "2026-12-04T02:18:32Z"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "Bareksa Insight: Emas Melonjak 2%, IHSG Melemah Jelang Data AS",
-   "src": "Bareksa.com",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLW9EcXR4LUcyQk1UaUpqYTFXajVfaDNIOUo1bzBmR2ExX3lhMF84OTNTY2x4UFBXREdmcjVFdXlDdjh2VmZRVUhjNnpnVkg5VmhfVWY2WUlrYkszNUVXbWM2UGhvNk15Z3VjSU9TaFc4Ylg2T3pob0JKNHQ3ekFYLUV3LXJCemIwZ0lYcks4RmstYmRPRFRLM0JQbUdBdjg4TEZMbkVjMFlsZURLSkZLS2V2cEhEa0xt?oc=5",
-   "time": "2026-12-04T02:10:42Z"
-  },
-  {
-   "topic": "saham-as",
-   "lang": "en",
-   "t": "Wall Street Futures Mixed as Fed Hike Bets and Nvidia Hearings Weigh on Stocks",
-   "src": "Around Prague",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNczZKUEFxRmFISnFsZUlwaHdtMGZQZnV6ZE1vZ3FFT1BzZFZTbWFlMERDVmw1WW0xb2ZFMGVkWGxENzRRejNSNE84ajhHUWlLdkdQdWdKVHdyaUdtemdiME4wV1cxczVTVlZ5TFpzcGxwNFV5Vnp2RXA0eEhmbjZTbnJEbXRFbDlfYThMb0VuOTJVN1l4VWx3MS13aEkzVFBQcGZJZkNCaGdtMlZSU2lQYV9rSQ?oc=5",
-   "time": "2026-12-04T01:11:18Z",
-   "t_id": "Wall Street Berjangka Bervariasi karena Taruhan Kenaikan Suku Bunga Fed dan Dengar Pendapat Nvidia Membebani Saham"
   }
  ],
- "errors": [
-  "Strait of Hormuz OR Iran oil: HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }
