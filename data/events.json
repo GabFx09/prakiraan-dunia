@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T23:33:11Z",
+ "updatedAt": "2026-12-04T23:47:54Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -10,9 +10,9 @@
    "title": "11.111 Warga Mengungsi akibat Kerusuhan Papua, Terbanyak di Wamena",
    "src": "CNBC Indonesia",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVTRuVXFqTU13RS0wbUZ5dDczbW1uSzU5ci0xUWtncjFWOUoyOGRlZG1XQ0plNzY4SUNjZ1ZSV243NXVjelJ0X3ZxVTdPbTFocmxHZVVpODhsZ1FoMnBuOFdSLU5GZUNSWXpvOG1tSUpZd3BJZHdBM0FtYjB4eVo1UmN4ZkVBakdWcEVkSFBZclNjc1BBdHZEX0xRcHV6ZWZSUE1MU2dIYzJLNFJTeHVITURvYkNQbjZVbTRDZ0l1RjU?oc=5",
-   "sources": 17,
+   "sources": 19,
    "recent6h": 0,
-   "score": 17.0,
+   "score": 19.0,
    "level": "besar",
    "first": "2026-12-03T23:12:00Z",
    "last": "2026-12-04T15:15:00Z",
@@ -46,14 +46,14 @@
    "label": "Peristiwa besar Indonesia",
    "lang": "id",
    "title": "Zuly Qodir Peringatkan Demo Besar Jika Kasus Makar Mandek",
-   "src": "SuaraGarut.ID",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oanZvM2hrWWxnSFMyZGREZ3dzTWRiVHJURzNBRi1TRlNQdWVWZUp2Qi02Yzg5TmxIM1BFeG1UVE5mZEJtbGpZNjZndzZ3bmZENEs0TGh2R3UwdkhQOEV3Y0RrNWZkdw?oc=5",
-   "sources": 11,
+   "src": "شبكة تواصل الإخبارية",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rTWVhZ21JRVZTSXhTM1NaemoxWTN2bEVXd19Nd3M3OTNZekN2N1JvN0lId0dzbWlMSllIZ0Q5UVBWTmpYNThKbml0ZWJLWUpvRWdz?oc=5",
+   "sources": 10,
    "recent6h": 0,
-   "score": 11.0,
+   "score": 10.0,
    "level": "besar",
    "first": "2026-12-03T10:23:04Z",
-   "last": "2026-12-04T08:30:59Z",
+   "last": "2026-12-04T08:33:04Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
     {
@@ -79,21 +79,27 @@
    ]
   },
   {
-   "id": "perang-202612040628-2fb1",
+   "id": "perang-202612040628-ed3f",
    "cat": "perang",
    "label": "Perang & serangan militer",
    "lang": "en",
-   "title": "Russia Attacks Kyiv With Ballistic Missiles, Drones; Public Broadcaster Headquarters Damaged",
-   "src": "Times Now",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOaXRRcDhVeUlQWVREZXZadVAwU1E2SVNiazdvQlRjckQ2N01vRWcyWENtaGd2dE9ZQktKVmJQU0dsMFhGNGtVX1VWTGhGUWlBemJXWE8zRmpVZWxTbjdqVkxGbmRVS21pVTNjSE5OaGxJMGRrVXZWeXdsbTl4Nmo5QXBiLVBpRjF2MEpIaVBRZ0tlUF9WNVdabHVSazhkejRHSHJjY09aMFNHY25tT0VCUTJmSWlfaXp3aE5EcW13dFBFRDQ3Vk40N0U5RU9vWGM0RnIwUHZTYm5LdUFvN2pJRzlQazA4MDJBcXfSAe8BQVVfeXFMT2IwNmRNQVNJbEVlTDJmaXViejhVcG1OQldRbkZuTGNuM0ZYZnRfWWpsa2w0U1ZDRF9fNURpYjJLTE9icnVwMG5Xai1jZHBDa3VmWXpGWkUxSGZuSnJzRFpYYnNBS3cyaFI2TG5JbHh0RnUwLWU2NE5YLXpFM1J3XzFZck1kLWpqWVhHeHc4MTVqMFdvUXg4SE5tUVNHZVpnMHpFZndyVjd1WmEtUGpySDMxenNXYkJEbl9zZk5Ici1yREVwaTF3Zjg0QTBfY1B0aEwwNWF2X1Q0djlXSFNhQVBMVF9WN3dXcTg0OFd1Vnc?oc=5",
-   "sources": 4,
+   "title": "Russian missile attack kills two, injures at least 11 in Kyiv, officials say",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcEZ3QzkzZ1oyYUd3RExjUnJFYkk3RFR1WkR5M1IyclJRbUR2OHZRdFBTYUEyUFg0b3hTZkZfYndjTVFPbDhxZ2xvTGhDeTJud1Rmb0VnVlF1TTNZa2NESEJJQXBvODg1OHR4ZWVBeklhcnNkRUU1T0tibDNiR1hqME9wYWhIYWk4MEh0QU9IenQyR1dJT2lsMmJidzFkb3dZVi11U1ZfeE40TTlwSTAxXzhxNA?oc=5",
+   "sources": 6,
    "recent6h": 4,
-   "score": 6.0,
-   "level": "sedang",
+   "score": 8.0,
+   "level": "besar",
    "first": "2026-12-04T06:28:23Z",
-   "last": "2026-12-04T21:44:21Z",
+   "last": "2026-12-04T21:45:17Z",
    "assets": "Minyak, emas, dolar AS, saham pertahanan",
    "more": [
+    {
+     "t": "Russia Attacks Kyiv With Ballistic Missiles, Drones; Public Broadcaster Headquarters Damaged",
+     "src": "Times Now",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOaXRRcDhVeUlQWVREZXZadVAwU1E2SVNiazdvQlRjckQ2N01vRWcyWENtaGd2dE9ZQktKVmJQU0dsMFhGNGtVX1VWTGhGUWlBemJXWE8zRmpVZWxTbjdqVkxGbmRVS21pVTNjSE5OaGxJMGRrVXZWeXdsbTl4Nmo5QXBiLVBpRjF2MEpIaVBRZ0tlUF9WNVdabHVSazhkejRHSHJjY09aMFNHY25tT0VCUTJmSWlfaXp3aE5EcW13dFBFRDQ3Vk40N0U5RU9vWGM0RnIwUHZTYm5LdUFvN2pJRzlQazA4MDJBcXfSAe8BQVVfeXFMT2IwNmRNQVNJbEVlTDJmaXViejhVcG1OQldRbkZuTGNuM0ZYZnRfWWpsa2w0U1ZDRF9fNURpYjJLTE9icnVwMG5Xai1jZHBDa3VmWXpGWkUxSGZuSnJzRFpYYnNBS3cyaFI2TG5JbHh0RnUwLWU2NE5YLXpFM1J3XzFZck1kLWpqWVhHeHc4MTVqMFdvUXg4SE5tUVNHZVpnMHpFZndyVjd1WmEtUGpySDMxenNXYkJEbl9zZk5Ici1yREVwaTF3Zjg0QTBfY1B0aEwwNWF2X1Q0djlXSFNhQVBMVF9WN3dXcTg0OFd1Vnc?oc=5",
+     "t_id": "Rusia Menyerang Kyiv dengan Rudal Balistik dan Drone; Markas Penyiaran Publik Rusak"
+    },
     {
      "t": "Ukraine, latest news: Russian missiles strike Kyiv; public television headquarters damaged",
      "src": "Il Sole 24 ORE",
@@ -101,62 +107,19 @@
      "t_id": "Ukraina, berita terkini: Rudal Rusia menyerang Kyiv; kantor pusat televisi publik rusak"
     },
     {
-     "t": "New Russian attack on capital by ballistic missiles, Kyiv mayor says",
-     "src": "The Straits Times",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQM3R0VFVvS0VfdnA5ZDhwbXAwMnhEZVloRVhVZ2k0WHphRnluM1ZON1lVclp6TFBwSVZaV1U2R2wyS2FHb2ctaV9hdDlGekU4LVRKQmlrWTZrbEwxZ1A5S1hKdjlISWZtTzdnclE0ckh3UE5fRkFKQUhjZXB1dVdwOGpIZlpxVGRRek9aNHJycDRnSlVZSTViSmdsVUhyWHdaZldWTmROSjZ3OE9aVEE1eDNZUkh2MFFINVRKVUhxLTJTMW10R2YxUF93?oc=5",
-     "t_id": "Serangan baru Rusia terhadap ibu kota dengan rudal balistik, kata Wali Kota Kyiv"
-    },
-    {
-     "t": "'Children may be trapped beneath the rubble' — Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 12",
-     "src": "The Kyiv Independent",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX1BGakIzX0RmYjhHZHNwTGNwMzZOR0k0SG05MWJCRmpVM0QydXlvSUxvblFTcXNOSF9kd19XNUhSb0hUbXBtbWtoNTNlaE4yYzdRUEVVUk4zMVpPcDVSMXNDMkhVS3lWUUNJTm00R0Y2OWdfM3hQWWlURkpDdlhEOC1RcTZERDFxd2JUUzdn?oc=5",
-     "t_id": "'Anak-anak mungkin terjebak di bawah reruntuhan' – rudal balistik Rusia menghantam rumah-rumah di Kyiv, menewaskan sedikitnya 2 orang, melukai 12 orang"
-    }
-   ],
-   "title_id": "Rusia Menyerang Kyiv dengan Rudal Balistik dan Drone; Markas Penyiaran Publik Rusak"
-  },
-  {
-   "id": "perang-202612040628-ed3f",
-   "cat": "perang",
-   "label": "Perang & serangan militer",
-   "lang": "en",
-   "title": "Russian Missile and Drone Attack on Kyiv Kills One, Injures 12, Including Teenagers",
-   "src": "UNITED24 Media",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWkIwamtla2JxVmFJZ1hOZEVFZjNXcUlabm9TZ1IxeWFreFViLU1veEM4bUhnaWlOOUwya2NwRUp0YVBwNWRrR2pCMFVKVjVMak00Wk1IMFpGTi1uMnVaUHg3ODZvbElDOUNMWUdKSE5VWkcxWks2SktFY2ZQY3BLRFgzOTJVZmtwd2pfcHZHMHB2MFJYMFVCZWI2ZVBYSERfbGdlWUpQLWxwbHZleGxQUWlUdklzQzFtdGZMQUhURXhPMlp0SjdV?oc=5",
-   "sources": 4,
-   "recent6h": 2,
-   "score": 5.0,
-   "level": "sedang",
-   "first": "2026-12-04T06:28:23Z",
-   "last": "2026-12-04T20:50:43Z",
-   "assets": "Minyak, emas, dolar AS, saham pertahanan",
-   "more": [
-    {
-     "t": "Russian missile attack kills two, injures at least 11 in Kyiv, officials say",
-     "src": "The Straits Times",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMnZtR2s4M0k5WnQ0aEZtUEpXTndlWTN4LU1tOWVqaHdhc0NoTTh4VE5fb1U5TUpoclRJMVRQRFphOHpDT01ueERiN1VuREozQTlZU0daWjduVnYybVAydmRVcWFyZ1VpdjQzTGExUDU0TEFCcnM2QkJKdEJrdGdHb2JmZVhrYUt2ajM4SXIwRkxXeTloUE5Dc291MHFLSHB5RXRYRjNnX2Z6VGZhd3c?oc=5",
-     "t_id": "Serangan rudal Rusia menewaskan dua orang dan melukai sedikitnya 11 orang di Kyiv, kata para pejabat"
+     "t": "Russian Missile and Drone Attack on Kyiv Kills One, Injures 12, Including Teenagers",
+     "src": "UNITED24 Media",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWkIwamtla2JxVmFJZ1hOZEVFZjNXcUlabm9TZ1IxeWFreFViLU1veEM4bUhnaWlOOUwya2NwRUp0YVBwNWRrR2pCMFVKVjVMak00Wk1IMFpGTi1uMnVaUHg3ODZvbElDOUNMWUdKSE5VWkcxWks2SktFY2ZQY3BLRFgzOTJVZmtwd2pfcHZHMHB2MFJYMFVCZWI2ZVBYSERfbGdlWUpQLWxwbHZleGxQUWlUdklzQzFtdGZMQUhURXhPMlp0SjdV?oc=5",
+     "t_id": "Serangan Rudal dan Drone Rusia di Kyiv Menewaskan Satu Orang, Melukai 12 Orang, Termasuk Remaja"
     },
     {
      "t": "Yemen’s Houthis claim large-scale missile, drone attack on Saudi airport, oil facilities",
      "src": "DD News",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNakU3dVVNbk8yZkJUTW9tMnVfUHgwZmRIMnBpendqVlVBaDhtWkFCN0EzS0lyWlpBTk9IeVNsMW9RZUEwbTNmLXJwVGpfRkIyeTNsbXdzS1JrTW5kdkZOOG1OWkpGcjJwd1FDTXdTZEw4aU9SRWRqZEg0YXdVSHp5VVhKWUQ3dl9yZzJlMUZDQlNRc0Zpa0tXVWh2UXpPSUlLcmlqS2hfZXhjYUVuM015Zw?oc=5",
      "t_id": "Houthi Yaman mengklaim serangan rudal skala besar, pesawat tak berawak di bandara Saudi, fasilitas minyak"
-    },
-    {
-     "t": "Fire near Dubai airport under control after drone attack, flights suspended",
-     "src": "DD News",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWWJ4TGJfYjZncVdFcVJuaU1DRVRQLVNxN2pEaVJ1UkQ3RDIxMjc5ZlZ3Rk1waUV2alhfTERvSnlhcGNDQ0FpbmlLdWdWOHdJdzllSFl4b2pMNTlDbmF6SW96VDR0eVg5akthUXNRX2JOa0xZM3k3NFlLd2lrQ0Fid2tIeXNOUjNSOXZEckFDMHRVM3pFOXJPbk1kd3llTC1fWlE?oc=5",
-     "t_id": "Kebakaran di dekat bandara Dubai terkendali setelah serangan pesawat tak berawak, penerbangan ditangguhkan"
-    },
-    {
-     "t": "A Russian drone attack near the German embassy in Kyiv damaged its facade and shattered windows. But this was not the first time Russian strikes inflicted damage on a foreign embassy. Here’s a look back at previous incidents. #dwnews",
-     "src": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPa3Z3djBvRHlyUHpCRDRLaXJBZWRxdEgtZVowcjVrb2lsbnlvbWpHNUJaTEtLdV9EdkpGUGxtYVlxV3VhZkx0NjBKZ3ZRS3Vnb0xkREt5VFhtTVV2ZzBocDczSVR3UXNIcWF0ZHBUU19pcTZTQ3M3bzlPcGNWdXRVX3dnVkxjQ2IzZmxXQUFXXzAzT0hKWUtYajRsMmNXX2FFS2FiRHRXeTlVeWcxMVNxX0FET0xsX3BoSFlzZGJoNTBNVGV2RTRPUnlIYW5QVUNkM2ZPV05lVUtxeW5IbG5Taw?oc=5",
-     "t_id": "Serangan pesawat tak berawak Rusia di dekat kedutaan Jerman di Kyiv merusak fasadnya dan memecahkan jendela. Namun ini bukan pertama kalinya serangan Rusia menimbulkan kerusakan pada kedutaan asing. Berikut ini adalah kilas balik kejadian-kejadian sebelumnya. #dwnews"
     }
    ],
-   "title_id": "Serangan Rudal dan Drone Rusia di Kyiv Menewaskan Satu Orang, Melukai 12 Orang, Termasuk Remaja"
+   "title_id": "Serangan rudal Rusia menewaskan dua orang dan melukai sedikitnya 11 orang di Kyiv, kata para pejabat"
   },
   {
    "id": "indonesia-202612031645-f1c2",
@@ -209,7 +172,7 @@
    "score": 4.5,
    "level": "sedang",
    "first": "2026-12-04T04:04:00Z",
-   "last": "2026-12-04T22:00:00Z",
+   "last": "2026-12-04T23:27:24Z",
    "assets": "Saham farmasi, maskapai, pasar luas",
    "more": [
     {
@@ -265,35 +228,54 @@
    "title_id": "New York Melaporkan Kematian Campak Kedua dalam Wabah Saat Ini"
   },
   {
-   "id": "kesehatan-202612032333-fe56",
-   "cat": "kesehatan",
-   "label": "Wabah & darurat kesehatan",
+   "id": "perang-202612040628-2fb1",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
    "lang": "en",
-   "title": "Congo's Ebola Outbreak Surpasses 12,000 Cases As Health Officials Struggle To Contain Spread",
-   "src": "Blavity News",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4ybkh2LWV4V0FlX2xLcWxFYmNNS3FFNzE2UWRmVHF4ZlZzWmVWZ1QyNHMzSUx2SktRMktCTjZ4Ry0yMXBDaEhmdG1kT09Kd253VDdXOVprV0lXdV9WclpVb1F4d3ItdnpGRTNlR05CZERoekc3?oc=5",
-   "sources": 3,
-   "recent6h": 0,
+   "title": "Explosions heard in Kyiv: Russia launches ballistic missile attack, damage reported in Dniprovskyi district",
+   "src": "Українська правда",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lVHV4OC02VEhkYmZIN3JSREFrVDFYRU1wT3lUZFdONjJzLXJ2cTR2d2l5V1pfbWpQNnNZUVJ5c09SVWVLTFVXLVdvWkh2emZmWlU5akxhQUU1ZGY1enB2WTd0eWzSAXBBVV95cUxNUFpHSWtlZnJ5LVNsU2JkWVQxUmZJXzdac1I1ejRESjlUSDZCZjVUV2NnQmlndHJ4YXFacTVMelFRdFZxMkhHYThTbVZtTXlEb1VnRmxSRlQ4bnktaG1YelRfRWRfUWhnOFJYalE1a2VQ?oc=5",
+   "sources": 2,
+   "recent6h": 2,
    "score": 3.0,
-   "level": "sedang",
-   "first": "2026-12-03T23:33:39Z",
-   "last": "2026-12-04T13:34:18Z",
-   "assets": "Saham farmasi, maskapai, pasar luas",
+   "level": "kecil",
+   "first": "2026-12-04T06:28:23Z",
+   "last": "2026-12-04T21:35:00Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
    "more": [
     {
-     "t": "Ebola disease outbreak 2026: How MSF is responding",
-     "src": "Doctors Without Borders",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaHh3TFlDZ05hYUNDR2swZzQxbWtjYnNBQ0tDTEcxT3NpRmtSR19zeTRsVFpuUVBJU2VpTXZFMjRIZlZTMzM5d25EZUFoR21EeVhGUXdYRVhIc3luMHVfd0NBOWJfWUZJbTlTMXZVUHdkTlZtTi1OdlV6Zlhhcy1OUWYyRjllUENBZVdXSEZkT3V1TG1mQ3c?oc=5",
-     "t_id": "Wabah penyakit Ebola 2026: Bagaimana MSF meresponsnya"
-    },
-    {
-     "t": "Ebola outbreak update as of December 1",
-     "src": "Outbreak News Today",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbjZXanpUTkpDZjY0Qy01c3Z5cEFMWHRjcVVnY1Z6YUdIay0xZlRxaVhWVmVfTmd0clAwNXhkV1pkTF9DMHBFX0pEbHFQT29FM3ZIaXZWUzhlV09TOWs2LU12blNxOEE2NG0wT21OZUZjVmExRHJJOFNxRnBFM2RKWWlUOA?oc=5",
-     "t_id": "Pembaruan wabah Ebola per 1 Desember"
+     "t": "Russia launches drone attacks on Kyiv and other Ukrainian cities",
+     "src": "News On AIR",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMXFoWkg2Sy1xVUhwZEhCM3IyblU4aEZnMXJjNl9vV1ZNTXo0RU9UaW1DLWEzYWlJWl9uNWR2OXpLeHF4d3Y5VVd2Q2pRSEdrQ0FqcVowSjAyeF9oMGRWeXVFN0JXUUVjQ1BJdENrdGJreFhKaF9xZTVOTHo3MDRnc29tNEZTQlRTVTZ2Nnp1dGw0bE4x?oc=5",
+     "t_id": "Rusia melancarkan serangan drone ke Kyiv dan kota-kota Ukraina lainnya"
     }
    ],
-   "title_id": "Wabah Ebola di Kongo Melampaui 12.000 Kasus Saat Pejabat Kesehatan Berjuang Untuk Membendung Penyebarannya"
+   "title_id": "Ledakan terdengar di Kyiv: Rusia meluncurkan serangan rudal balistik, kerusakan dilaporkan di distrik Dniprovskyi"
+  },
+  {
+   "id": "perang-202612040628-ed3f",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
+   "lang": "en",
+   "title": "Ballistic Missile Strike Hits Kyiv, Damaging Homes and Injuring Civilians Including Children",
+   "src": "Inkorr",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOay0xd3JIZGJpQ2sxTXZ1dHlLWWo5QzVsS3NlcE5wRnlhV1VSWmNrSE84OVczMUdaUGhQYWJrMmtjaE5pY2ZtZjBYQnFXN2FNekl0RE82RExqSlpqcWtNMFJhSThfVjdrY2ZzQ0tWb0c5eXNOcEwtVS1acnBqcDJ1NlljQkdLS0c2QkxHX3hhUG50STNrekp2YjhMSXk5S0llYW9FVmE0WTZGTV9uNGxTWTRBOUNqaTV4UGg2bTJwdmV4Z9IBwgFBVV95cUxOay0xd3JIZGJpQ2sxTXZ1dHlLWWo5QzVsS3NlcE5wRnlhV1VSWmNrSE84OVczMUdaUGhQYWJrMmtjaE5pY2ZtZjBYQnFXN2FNekl0RE82RExqSlpqcWtNMFJhSThfVjdrY2ZzQ0tWb0c5eXNOcEwtVS1acnBqcDJ1NlljQkdLS0c2QkxHX3hhUG50STNrekp2YjhMSXk5S0llYW9FVmE0WTZGTV9uNGxTWTRBOUNqaTV4UGg2bTJwdmV4Zw?oc=5",
+   "sources": 2,
+   "recent6h": 2,
+   "score": 3.0,
+   "level": "kecil",
+   "first": "2026-12-04T06:28:23Z",
+   "last": "2026-12-04T20:25:04Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "more": [
+    {
+     "t": "'Children may be trapped beneath the rubble' — Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 12",
+     "src": "The Kyiv Independent",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX1BGakIzX0RmYjhHZHNwTGNwMzZOR0k0SG05MWJCRmpVM0QydXlvSUxvblFTcXNOSF9kd19XNUhSb0hUbXBtbWtoNTNlaE4yYzdRUEVVUk4zMVpPcDVSMXNDMkhVS3lWUUNJTm00R0Y2OWdfM3hQWWlURkpDdlhEOC1RcTZERDFxd2JUUzdn?oc=5",
+     "t_id": "'Anak-anak mungkin terjebak di bawah reruntuhan' – rudal balistik Rusia menghantam rumah-rumah di Kyiv, menewaskan sedikitnya 2 orang, melukai 12 orang"
+    }
+   ],
+   "title_id": "Serangan Rudal Balistik Menghantam Kyiv, Merusak Rumah dan Melukai Warga Sipil Termasuk Anak-anak"
   },
   {
    "id": "kesehatan-202612041237-bc56",
@@ -369,6 +351,31 @@
     }
    ],
    "title_id": "Menembak jatuh drone dan rudal Rusia: Polandia mengancam intervensi di wilayah udara Ukraina"
+  },
+  {
+   "id": "kesehatan-202612032333-fe56",
+   "cat": "kesehatan",
+   "label": "Wabah & darurat kesehatan",
+   "lang": "en",
+   "title": "Congo's Ebola Outbreak Surpasses 12,000 Cases As Health Officials Struggle To Contain Spread",
+   "src": "Blavity News",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4ybkh2LWV4V0FlX2xLcWxFYmNNS3FFNzE2UWRmVHF4ZlZzWmVWZ1QyNHMzSUx2SktRMktCTjZ4Ry0yMXBDaEhmdG1kT09Kd253VDdXOVprV0lXdV9WclpVb1F4d3ItdnpGRTNlR05CZERoekc3?oc=5",
+   "sources": 2,
+   "recent6h": 0,
+   "score": 2.0,
+   "level": "kecil",
+   "first": "2026-12-03T23:33:39Z",
+   "last": "2026-12-04T13:34:18Z",
+   "assets": "Saham farmasi, maskapai, pasar luas",
+   "more": [
+    {
+     "t": "Ebola likely circulating in Congo for two months, outbreak to grow, WHO says",
+     "src": "DD News",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQTdWYWVfdHBiT3Axdk91OWk4cUpWazdSUVFtcXpQSVN1cUZFOU54UHRnQm1sTEVCU0NPYkdBWURuc2p0OUh6V016V2lWbVBCd28zUUp1aTdxUXl1QVNmVmNKbkc4TGdMRGtEVE5obVlLUFNvODAwVHBnczNxWThvNGVDV3RxWlY0bHg0bXJ4Q3VNQUZUdDB6Q1FFTlJPcHFfaUE?oc=5",
+     "t_id": "Ebola kemungkinan besar telah beredar di Kongo selama dua bulan, dan wabahnya akan terus meningkat, kata WHO"
+    }
+   ],
+   "title_id": "Wabah Ebola di Kongo Melampaui 12.000 Kasus Saat Pejabat Kesehatan Berjuang Untuk Membendung Penyebarannya"
   },
   {
    "id": "perang-202612040700-345a",
