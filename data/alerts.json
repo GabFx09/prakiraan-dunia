@@ -1,7 +1,27 @@
 {
- "updatedAt": "2026-12-03T19:16:00Z",
+ "updatedAt": "2026-12-04T00:09:43Z",
  "channel": "Prakiraan Dunia",
  "items": [
+  {
+   "id": "px-btc-20261204-down",
+   "time": "2026-12-04T00:09:43Z",
+   "level": "penting",
+   "kind": "harga",
+   "key": "btc",
+   "title": "Bitcoin anjlok 10,3% dalam sehari",
+   "body": "Harga terakhir 52.806. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
+   "url": "https://gabfx09.github.io/prakiraan-dunia/#btc"
+  },
+  {
+   "id": "px-brent-20261204-down",
+   "time": "2026-12-04T00:09:43Z",
+   "level": "penting",
+   "kind": "harga",
+   "key": "brent",
+   "title": "Minyak Brent anjlok 5,4% dalam sehari",
+   "body": "Harga terakhir 90,22. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
+   "url": "https://gabfx09.github.io/prakiraan-dunia/#brent"
+  },
   {
    "id": "ev-indonesia-202612021826-c768",
    "time": "2026-12-03T19:16:00Z",
@@ -579,25 +599,6 @@
    "title": "Emas anjlok 3,0% dalam sehari",
    "body": "Harga terakhir 3.748. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
    "url": "https://gabfx09.github.io/prakiraan-dunia/#gold"
-  },
-  {
-   "id": "ev-perang-202611170849-3a79",
-   "time": "2026-11-18T08:01:48Z",
-   "orig": "Iran says army targets U.S. drone and missile sites in Kuwait as Gulf attacks mount",
-   "level": "kritis",
-   "kind": "peristiwa",
-   "title": "🌍 Perang/militer: Iran mengatakan tentara menargetkan situs drone dan rudal AS di Kuwait ketika serangan Teluk meningkat",
-   "body": "Diberitakan 28 media (CNBC). Biasanya berdampak ke: Minyak, emas, dolar AS, saham pertahanan. Judul asli: Iran says army targets U.S. drone and missile sites in Kuwait as Gulf attacks mount. Berita lain: Kuwait dan Bahrain mengumumkan bahwa mereka telah melawan serangan pesawat tak berawak Iran (صوت الإمارات); Bahrain dan Kuwait menangkis serangan pesawat tak berawak setelah AS menyerang pulau Iran (South China Morning Post)",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zaVp2b1pwY2FLSDN0b0VfZGRjQk1LSjJuSVE5QjduTXU4c2REYS1YeGJDM05lYkNtTGM3LVkwRDVSaFNLWEVNR2VwUnFUUTh5eUJFYnI4T2QzMzZYRjlZV1kxdWJBUW5FODk0R0ZsaG_SAXZBVV95cUxQN3lsMm1BeEpJNlRTYWloUEYwT1hiWFp5T0x4SXRUc2lkeER0VzFLUDFBS2YzN3IzMEFabHVJaTNmWHBSWTdqOXdDZXFzLWptSHA3bVlsTV9fU2xtNXB6a0lHd0xNa2JTVnJVNDV6eTh2c1kyUWJ3?oc=5"
-  },
-  {
-   "id": "news-2026111807-bi-rate-naik-6",
-   "time": "2026-11-18T07:00:00Z",
-   "level": "penting",
-   "kind": "berita",
-   "title": "BI kejutkan pasar: BI-Rate naik 25 bps ke 6,00%",
-   "body": "Bank Indonesia menaikkan BI-Rate dari 5,75% ke 6,00%, di atas ekspektasi, demi menjaga rupiah. IHSG ditutup -1,07%; rupiah, SBN, deposito dan saham perbankan terdampak.",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcklSTERhZ09JZnJaRnJzZUpNVk5fSTB3Vld2Z1NOU2RwUWFaM1JYbHNBckZjcHNrQmhlMndFd3NFcVNFT1lPTDUzYk5ncVEzaFJTZnAtQXdGazJVbHRpSFc2YmhaTmVRXzFIZHlQdGtzaDlYcE41M21ZeUh6R2h5V0JGd1NvQ2gtbGFta2J5UjdHR01idVJNRHUyTFJPbzlNU2c?oc=5"
   }
  ],
  "sent": [
@@ -613,7 +614,6 @@
   "ev-indonesia-202612021536-2a4c",
   "ev-indonesia-202612021826-c768",
   "ev-kerusuhan-202611271222-6e69",
-  "ev-perang-202611170849-3a79",
   "ev-perang-202611191305-88d5",
   "ev-perang-202611200100-280b",
   "ev-perang-202611201236-71a4",
@@ -626,7 +626,6 @@
   "ev-siber-202611222123-81e9",
   "ev-transportasi-202611221057-4a3a",
   "ev-transportasi-202612011027-8301",
-  "news-2026111807-bi-rate-naik-6",
   "news-2026112021-wallstreet-koreksi-nvidia",
   "news-2026112311-nvidia-huang-kembali",
   "px-brent-20261118-down",
@@ -637,8 +636,10 @@
   "px-brent-20261130-down",
   "px-brent-20261201-down",
   "px-brent-20261203-down",
+  "px-brent-20261204-down",
   "px-btc-20261121-down",
   "px-btc-20261203-down",
+  "px-btc-20261204-down",
   "px-gold-20261118-down",
   "px-gold-20261119-down",
   "px-gold-20261120-down",
