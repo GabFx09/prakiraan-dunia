@@ -1,28 +1,72 @@
 {
- "updatedAt": "2026-12-04T01:53:10Z",
+ "updatedAt": "2026-12-04T02:07:56Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
-   "id": "perang-202612030252-662d",
+   "id": "indonesia-202612030326-c768",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Kerusuhan Papua Meluas, Ratusan Warga Mengungsi",
+   "src": "Tempo.co",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOUp3Wk5uYnU3TnA5eUZpSGRPVjR4WVhKbE1CU0htQjB5TXFFU19tVTQzYUY1eFZGQzhscUlSdklGV3daX2Jkb1h0TlkyeXZWbWd1ZzdTSktPVWJ1ZEVfa0k3MlRaUjVpRHdscTJtRFlZcnp5c3J0ajgwSVRrdE9PdERTUVF4OElWRTV4OWY0cUpVS1Ut?oc=5",
+   "sources": 23,
+   "recent6h": 3,
+   "score": 24.5,
+   "level": "besar",
+   "first": "2026-12-03T03:26:12Z",
+   "last": "2026-12-04T01:50:39Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Pasutri Berprofesi Sebagai Guru Jadi Korban Tewas Kerusuhan Manokwari",
+     "src": "Atjeh Watch",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWFRnMkp6Mm9PTDJ2Z3gzeEtHT191bTRTdWFOd1BWeGo2c0NVbEhqMm9HV09veU1ydWpQdmNfVVh4aDI1aUFfQ0ZWdkQxNWp2NzJTbWt3ekdHTllkcFppUmRLWXAxM2YySnpRclpDUVlEYm9mSTZRUHN0cHZmUDRnWWtLVE40VlBVUU1QTFJvd3d0M09CY1BYREpHeEwwcTR3N3ow?oc=5"
+    },
+    {
+     "t": "Kronologi Awal Mula Kerusuhan di Papua dan Potensi Konflik Lebih Besar antar Suku",
+     "src": "Koran Jakarta",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaFVaSG5OVjhTSEkyVnB4ZjdTYy1FcDlDYWJkR1MwTzBhVVJZdWNodjRmRUYwYmFFdS1nZWswWnNraFJqNTRpdXZ4Q0FfVEV1eEVzUzVXcTJzN2pwNURfWnJ4RHZRUHRFOUQ0eDZLYjZlempaWHoyN3FOWFFlUmI5ZjBtSEY5VDg5SlpVbmE4YlN0SWJnYXYyNEdYSmVxdlBkNUkwLVh1T0gyOVpHZ3hQclBmVUlYRVV0Y3fSAb8BQVVfeXFMUHl0MXlyTzR5WTZKSnBKcURRTHQtOW11S0NSeHBKSkpfdnVZYjJSZXQxamo5dmdQeXhTU0VPWVNBN3lUbEZXdlpLYkZoa00wdnB1S0x4dC1heDNRNk9pMWQ1Z2lyMUVMUGF4UzhxaFRkTkpiRFFLaUFQY0c1LUlVYXBINGZPNEpXU2xfeVl2aWEtWllkWDQteFlIRW44a1FWQlUtNHJCOWNtc1NrZnByY2JiekM5SXkxaEdHMGVyZ28?oc=5"
+    },
+    {
+     "t": "Pilu Kerusuhan Wamena, Satu Keluarga Minang Tewas Termasuk Bayi 6 Bulan",
+     "src": "Ingatlah.com",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUGhoRk12aDBGMUZIYm0yenowTGp0UE96YXVMMFpjeklnZ1FmeERGT1MzRU03TERwVnBqQVlsWTdnUE85UE9yRktLeTF5R0xCYjlfQkNpbGU1QkpZcUJ3S1pnOWFBVGVqbHVtLVE2Rk1aVjhpZ210dC1LaS1vaGRJdWlXUVNXaFBCd3hDTmg4eURpMFV3d1VRcm90bEtYdlZDd21xUUZTd1ozN3M?oc=5"
+    },
+    {
+     "t": "Kerusuhan Meluas, Prabowo Menyebut Papua Masih Keluarga Besar Indonesia",
+     "src": "timur media",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWXZEQ3RhbG5tZjBjWHl2WkVIc1pONWcwbXh0Ym5ySE9RQUFIMkViaFZFMmdlOTA2RXhGSzJ4bS1BOE9Ib29BUzhSLTNjMzNJekJxaWRGdDdZUHoxcmpxZ3R3ZjVsRW02MkJkY2t6NmQ2VUlRYjZwRlJob2Ewa05Ud3VnbzZYQnVra3A1dmZoMVNiUUZ1eXNUQkl3?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "perang-202612030252-8661",
    "cat": "perang",
    "label": "Perang & serangan militer",
    "lang": "en",
-   "title": "4 killed, 23 injured in Russian drone attacks on Kyiv, including shopping center",
-   "src": "ABC News - Breaking News, Latest News and Videos",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYWJxSHc3WmRWbE52LTdCWUZQZWlwVDBSOEhYM3NLWGxUQTlUTkI0UzZnNlFSa3pTM1BFYTZKQUkyNHQ2bDNjajZJLWJPYzdmN2IxVkNZM3RucDQtcExFRkYxNy1nX2ctcWFFcDdFWUN6Qy1pbXcyNFQtckp0a2JjeWI2ZVhJYjk2Y0xJQVN3RkdObGhUZmtHN1dNUERwb0tJ0gGmAUFVX3lxTFBiYWExVVZwRTRKNjh4NF9qQWY5dVpIVHBvZFJ5YXdkbDZTcmZpdWV5ZmNqNUFZMjRyTW9LUk5FVlpFNFlfZkhNUlYwN0NQcmk5MU9xUzY5MFFVbmJBX0JaaklHQjBPZXRjZU5uaUF6ZGRpWmRsclhhaVZZbWRSYVRxNTlGaVVfZHdyZjdEdzBNRXZQLTdmX294SGVWLXAxbzhDaktkX3c?oc=5",
-   "sources": 8,
+   "title": "Berlin summons Russian envoy and announces new missile supply to Kyiv",
+   "src": "Yahoo News Singapore",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYkFZdUVNUnBhRksyLW02UjBxeHFMckg5SHh4UXJwX3hLLWp1aU1ra2JtODZmem1hVUV0TUpoak5HODk1TnhOandEaFRNNFB0OHM4YTNNdWFDWU1LWTdzUEU1RGJ4RW84WUc1VHdEMkZrRHEzd2FndFdZc3lGalpMeGRB?oc=5",
+   "sources": 9,
    "recent6h": 0,
-   "score": 8.0,
+   "score": 9.0,
    "level": "besar",
    "first": "2026-12-03T02:52:34Z",
-   "last": "2026-12-03T10:36:48Z",
+   "last": "2026-12-03T19:06:39Z",
    "assets": "Minyak, emas, dolar AS, saham pertahanan",
    "more": [
     {
-     "t": "Russian drone attacks damage UK ambassador’s home in Kyiv",
-     "src": "Big News Network.com",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaGFrSU5qMzhweUFqRkViNmN5cENIb2VhTVVwSmVRS0V1ZFhOVFZodlM3UkN0TmFEYWwtS25vME1rc3FYNjE2d01QT1paeEJfTGgzc1A5R3dCaEt5cDJ6VG50dS1qOFpFWkJDVkxRT29xYkQzWTlqVHhRQS1mRkd6TS1EM0U1bDFWLV9kd2tSRjE4cmdDZEtlMnFZVUNGRWpDZGR5eFhR?oc=5",
-     "t_id": "Serangan pesawat tak berawak Rusia merusak rumah duta besar Inggris di Kyiv"
+     "t": "Missile War Monitor: Russian jet drones kill 10 in a daylight attack on Kyiv",
+     "src": "IntelliNews",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONGF5Si15QXl5YkdUVGVvb0QwUV9UUVJlbXI0bVhUZ25SQ2xvbWFBM1p6MkNFYjVOYTZYTzFLR1RxbG1KUW5Ebkc0VDdFbENVV2Vxa3A2elBVZWxtMG85ZnRoUlVFajljR19BUkNCaGZ2dHNnQUFJeE1FN01RbEZUUmlTbUhnazVQZ2hOVksxSGxwTld5VmN2ZEFRdXNPSG1ZSlNEYmlaejNieVpja21NTg?oc=5",
+     "t_id": "Monitor Perang Rudal: Drone jet Rusia membunuh 10 orang dalam serangan siang hari di Kyiv"
+    },
+    {
+     "t": "4 killed, 23 injured in Russian drone attacks on Kyiv, including shopping center",
+     "src": "ABC News - Breaking News, Latest News and Videos",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYWJxSHc3WmRWbE52LTdCWUZQZWlwVDBSOEhYM3NLWGxUQTlUTkI0UzZnNlFSa3pTM1BFYTZKQUkyNHQ2bDNjajZJLWJPYzdmN2IxVkNZM3RucDQtcExFRkYxNy1nX2ctcWFFcDdFWUN6Qy1pbXcyNFQtckp0a2JjeWI2ZVhJYjk2Y0xJQVN3RkdObGhUZmtHN1dNUERwb0tJ0gGmAUFVX3lxTFBiYWExVVZwRTRKNjh4NF9qQWY5dVpIVHBvZFJ5YXdkbDZTcmZpdWV5ZmNqNUFZMjRyTW9LUk5FVlpFNFlfZkhNUlYwN0NQcmk5MU9xUzY5MFFVbmJBX0JaaklHQjBPZXRjZU5uaUF6ZGRpWmRsclhhaVZZbWRSYVRxNTlGaVVfZHdyZjdEdzBNRXZQLTdmX294SGVWLXAxbzhDaktkX3c?oc=5",
+     "t_id": "4 tewas, 23 terluka dalam serangan drone Rusia di Kyiv, termasuk pusat perbelanjaan"
     },
     {
      "t": "Russian strike kills 10 in Kyiv as Ukraine launches massive drone attack",
@@ -35,15 +79,9 @@
      "src": "DD News",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWWJ4TGJfYjZncVdFcVJuaU1DRVRQLVNxN2pEaVJ1UkQ3RDIxMjc5ZlZ3Rk1waUV2alhfTERvSnlhcGNDQ0FpbmlLdWdWOHdJdzllSFl4b2pMNTlDbmF6SW96VDR0eVg5akthUXNRX2JOa0xZM3k3NFlLd2lrQ0Fid2tIeXNOUjNSOXZEckFDMHRVM3pFOXJPbk1kd3llTC1fWlE?oc=5",
      "t_id": "Kebakaran di dekat bandara Dubai terkendali setelah serangan pesawat tak berawak, penerbangan ditangguhkan"
-    },
-    {
-     "t": "Russian Missile and Drone Attacks Kill 17 in Ukraine; Kyiv and Kharkiv Among Cities Hit",
-     "src": "Dainik Jagran MP CG",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNUpLbTRHYV80eFZ0N1h5c2RORV9NbGpaVWotRzRjX1lKSWN0T19VTHRyVVBUd2RzUEgwR204YTM0cnRUV3B6MWh4OGJzb1QxTXZHWG5IMUhTQWVwUUNaLV9jRnVjMXp6X3VWZ2ZYQm9VYUZlR28yRnVtUjIxTkJoQVJIeUF4M3NUM1NXd2hqYTU0THM2WUJXWEJ2R0pvNGl4eFNoaWg3QWh0eExRZk5iTWpQSjQyX0lROW5EeWl3?oc=5",
-     "t_id": "Serangan Rudal dan Drone Rusia Tewaskan 17 Orang di Ukraina; Kyiv dan Kharkiv Di Antara Kota yang Terkena Dampak"
     }
    ],
-   "title_id": "4 tewas, 23 terluka dalam serangan drone Rusia di Kyiv, termasuk pusat perbelanjaan"
+   "title_id": "Berlin memanggil utusan Rusia dan mengumumkan pasokan rudal baru ke Kyiv"
   },
   {
    "id": "perang-202612030139-0ef1",
@@ -53,9 +91,9 @@
    "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
    "src": "Al Jazeera",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORy1nUXVuY3FRenVkclFPampWUFdqY096dXNkTUtORGthR2EtV1lOZl90WWNRQnVKSS1ZYUNFVkhtTjRyYVdnbVl2LW9HVnI5cnZlVzJzZUM2MEN0WDlldTQ0SVhxZjVpXzNKRXg1clFTQWRDbEVGVlp6WXowQVBzV3lLYXoxZ1FpbjJYZVBLeFFMZnE0bDdreENFVjNodkdJNWZuc3A3M3E4TEx6MzJIV0x0Yk7SAboBQVVfeXFMTjNQTWlLY21iNkFjaVpLZk8zSnRYS2p2cXAyUUJ3QzVNaVhXejhmMzl6VllUWlhjNWxWVEEtUFdNSENqWXlVOFNqMnFmQ3lmQ2lRY2J3TDMwM0FlelBBdDhNU2x3Z1Y3X2dURzRKOXZacjNlVEd1SmJpQWtkcEpydWxNMGxtcHVwazJ6MVE5SzQ1bGU1WDRQcFhrQTNmb1N3TTdKTHVQalM5S25IcFBHamxldXdLSlFCLTdR?oc=5",
-   "sources": 7,
-   "recent6h": 1,
-   "score": 7.5,
+   "sources": 8,
+   "recent6h": 0,
+   "score": 8.0,
    "level": "besar",
    "first": "2026-12-03T01:39:45Z",
    "last": "2026-12-03T20:05:22Z",
@@ -87,44 +125,6 @@
     }
    ],
    "title_id": "Empat orang terluka di Arab Saudi ketika puing-puing rudal Houthi menghantam menara Riyadh"
-  },
-  {
-   "id": "indonesia-202612030650-b6de",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
-   "title": "Mentan Andi Amran Gerakkan Bantuan Pangan Darurat Untuk Masyarakat Terdampak Kerusuhan Wamena",
-   "src": "Papuanewsonline.com",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQlJ1M2JwTTNFcTRvUkw5QlN0ekdyZkNBRVpfVTRRNGNqZDNlaW5uRUJVMmtmZ2d2TzVWQWl0Y3A2aHo0ZlB4TGw3ZFdoYnlGU1Ewd2s2by1STVJUcHdxb1FUOFNXV2VfM1JXbGcteXZ1d2RtNlhGMzI1YzRrZVVTQnJCakJlRF95dTBfVjVUZEhPeTFSOUhVU0FrYW9ETTdzRFhhcWFmc2EtRUxzQzI4UXU3NlhYcHFDSnBsanln?oc=5",
-   "sources": 6,
-   "recent6h": 1,
-   "score": 6.5,
-   "level": "besar",
-   "first": "2026-12-03T06:50:13Z",
-   "last": "2026-12-04T01:12:00Z",
-   "assets": "IHSG, rupiah, SBN",
-   "more": [
-    {
-     "t": "Kapolri dan Panglima TNI Tinjau Korban Kerusuhan di Wamena Papua",
-     "src": "Ujaran",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcXpiZ1ZHWXMwUW5WTGkxME9Lb0FWTURCeXZaR1FMWkFaUm90RC14dFZjM3N2bHZQUl8xb2ZNUDJvOTNIZjJ0YTJza0hrd2tpZktBbmhESmczcTB4dXB3UzhvZlVkWk12cDY5Vl9NU25oWVVwbW9jcWQ5eFRJaHI0S21B?oc=5"
-    },
-    {
-     "t": "Kerusuhan Wamena, Sjafrie Tinjau Pengungsian 8.058 Warga",
-     "src": "Warta Bela Negara",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOekYxUUN2LVItZXZQcjB1Um1paFVuWkNXMDJrS0FoU21FVF9HSW5hU2lMRXpqZWhCRVBocjlmUWczWmFMenpGTFlOWHpxX3FDdHlxTmlqbjI1T3N2MGZ6UlcxZ2R3S3VlSnpPU1hucl9mcXh5anFfSmFsQXBpSzRqdFVRR0pHb1ZrSkF0Ng?oc=5"
-    },
-    {
-     "t": "Mentan Amran Kirim 15 Ton Bantuan Pangan untuk Korban Kerusuhan Wamena - Harian Terbit",
-     "src": "Harian Terbit",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT2NHclZ6bWRERkNiRDB4YW9VWjBQbWtHal9zWU9DX3Vyb3NkckRXNk9LUmJOTmxaaGxQQTFPRkdzWmtYeFVzRlh6NmhTUmxIT3RaY2VYWWFpbGd2a1MxR2xGTDBabDlaRFhzQTZxSVdUOTdrc2JOa0hMVGF4MHV5TW9KWWxSd0o0b0s3cUJsckVETk5BNEdnRXM2NHRLVjFDZzJpYnpGakl4a3FudXlrb1NReGdacmlDeFBV0gHAAUFVX3lxTE5ra1V0dFJ2TmJkdllGUjhCQnNHV01teWYxRFpIR2N6Q3hqMVprRm81WF9nSWNPQVVFQzhBaWpGMjluQktuMjVyVC1hUEJ3dUhhYm5LTkQyVDY5Q3hFOXVOdDZqTWxKRlk1U2RSN0ZHanhDMjZaTU9wOUJROWt4bVJ2SUd3SzA2QUkzbTdLUUM0ak1qd3R6dWFKb0lEZmVXRGtUSVNKcjlNWUZhUjE1YnZXV2ZrUVJ2N2h6dGRqb09mYg?oc=5"
-    },
-    {
-     "t": "Korban Kerusuhan Papua Tembus Puluhan Orang, Wamena 36 Tewas dan 8.058 Warga Mengungsi",
-     "src": "Aktual.com",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS2dXWjh4RmtDc0xCZ25WekhTc0hnanZyYTFlUFZUYkowR2VfaldPVFNSX3dqSlRQNVpINmNOOHdfbkVrb3lXaF81TEdoYTZSRm5IOFpYei00bjQ0eWx1WGNNYlJDc2dqY3NjR0Q3VHE2QmFZQmZaTm5ha0VGdkFoa0xlcEZkY1IzU0xrWXNsaEIwUC1VcElSXzRucExlTFkyR2Y2WjRqeno?oc=5"
-    }
-   ]
   },
   {
    "id": "siber-202612030955-ff8c",
@@ -168,6 +168,72 @@
     }
    ],
    "title_id": "Pemadaman kedua yang dilakukan Delta Air Lines membuat para pelancong bersiap menghadapi situasi yang lebih buruk"
+  },
+  {
+   "id": "indonesia-202612030650-b6de",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Mentan Andi Amran Gerakkan Bantuan Pangan Darurat Untuk Masyarakat Terdampak Kerusuhan Wamena",
+   "src": "Papuanewsonline.com",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQlJ1M2JwTTNFcTRvUkw5QlN0ekdyZkNBRVpfVTRRNGNqZDNlaW5uRUJVMmtmZ2d2TzVWQWl0Y3A2aHo0ZlB4TGw3ZFdoYnlGU1Ewd2s2by1STVJUcHdxb1FUOFNXV2VfM1JXbGcteXZ1d2RtNlhGMzI1YzRrZVVTQnJCakJlRF95dTBfVjVUZEhPeTFSOUhVU0FrYW9ETTdzRFhhcWFmc2EtRUxzQzI4UXU3NlhYcHFDSnBsanln?oc=5",
+   "sources": 4,
+   "recent6h": 1,
+   "score": 4.5,
+   "level": "sedang",
+   "first": "2026-12-03T06:50:13Z",
+   "last": "2026-12-04T01:12:00Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Mentan Amran Kirim 15 Ton Bantuan Pangan untuk Korban Kerusuhan Wamena - Harian Terbit",
+     "src": "Harian Terbit",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT2NHclZ6bWRERkNiRDB4YW9VWjBQbWtHal9zWU9DX3Vyb3NkckRXNk9LUmJOTmxaaGxQQTFPRkdzWmtYeFVzRlh6NmhTUmxIT3RaY2VYWWFpbGd2a1MxR2xGTDBabDlaRFhzQTZxSVdUOTdrc2JOa0hMVGF4MHV5TW9KWWxSd0o0b0s3cUJsckVETk5BNEdnRXM2NHRLVjFDZzJpYnpGakl4a3FudXlrb1NReGdacmlDeFBV0gHAAUFVX3lxTE5ra1V0dFJ2TmJkdllGUjhCQnNHV01teWYxRFpIR2N6Q3hqMVprRm81WF9nSWNPQVVFQzhBaWpGMjluQktuMjVyVC1hUEJ3dUhhYm5LTkQyVDY5Q3hFOXVOdDZqTWxKRlk1U2RSN0ZHanhDMjZaTU9wOUJROWt4bVJ2SUd3SzA2QUkzbTdLUUM0ak1qd3R6dWFKb0lEZmVXRGtUSVNKcjlNWUZhUjE1YnZXV2ZrUVJ2N2h6dGRqb09mYg?oc=5"
+    },
+    {
+     "t": "Kerusuhan Wamena, Mentan Amran Kirim 15 Ton Pangan, Minta Administrasi Menyusul",
+     "src": "kabarika",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObzNzOUVoUkIwbm54RDZScXFhUEFXMXAzMGRZU21tcE9CVFF4TktzRjhPQmdwVG9QRnk5ZElKV2p3aFVCWHVRblotaWhnZzRhSVdLM0dkT2otNS1JZUpWeWRFclFLS1RqTW0zWmNfZHhGNkM4LTcyRmhuSE1vZTRmSXRSdGZWc053YXQyTnpRWjNYNERYd3pSWkExaV9xT2Z6OTZMWm9jamxCS1RVbGxJMU03MUtlbFnSAb8BQVVfeXFMUDhWV1ExWE0yN3o1eEJwX25tVUFfT2RUQzUxOFpGVDBmb3N1TGpQQ2R3eElPaHpCX3g3UDEwT0FrckQ0aE1xRmF3VXVOcldSRkZrUVZyc3FfZzNxSHg3dWFGcUllcXNyOHdQc1BiQXRpSUFQSlZoQXBWRXhBY2xBSXFJYzZIVEtDMEdFVEtuQVgtbUt4enV2dDVPUl95WHhKMTIyQVpUT2dBcTUwZU5MV1F6anhhakZCMUhfdGVPWGM?oc=5"
+    },
+    {
+     "t": "Hasbi Syamsu Ali Minta Kerusuhan Wamena Diusut Tuntas, KKLR Sulsel Soroti Perlindungan Warga",
+     "src": "KBA News",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS1J6QjU1eXN0OWVhMFNVcE1adUVneHF5a3F1TUxXWmgyTmtNN3REX0pRQmpPN1JLSFJlMVZGWlg1MF9DZ21nRmRIZ055VXJSVlpHWUxTUHEtQ29Dc0Y2QWYwOWg2QlZtWjlWMTM4bGhIWkRWMFhmY2dhZ3FKNzdXSVFVMmNuRkROMlV1VlVETThEZk8xZXA2SGpaV0NLQnd1SHVrUlViY09MZ0k1TmhYUi0yUGhCYWt1VFoxWkNWOV8yQV9Z?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "indonesia-202612030557-efea",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Wagub Jateng Taj Yasin Salatkan Tiga Jenazah Asal Pati yang Jadi Korban Kerusuhan Jayapura - Arah Publik",
+   "src": "ArahPublik",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOemZScUxzWjNUNkdQNXpZZ01MalJsMnl5TDhFWk9PWTVLSnQtbFJSMkVZMkgzenc5bjA3YjZ5RFJ3VXladGxOOHpaQnYtMDNnZzNSbFd3dXNHTWc4RlJWTEZEZ3F6RzJkRmRSZk52QnVURHluaUl1bjFFbklNbnljWjktUWNMU0JjREZKUGF4emYyS08tN2c1SXRRdEw1NUpzajNBSXdBQWVaa3JYVVVEV2llRXVrOWI2ZG1sak1FWkwzRkpWNVpJSkxpNHZLbENIRzdjeUJFajZuZ9IB3wFBVV95cUxNN3N0cUVsMWVuX1RaQUx6dENudGgyQ2s3dWRwSEVieUVxOWcybUNiaTFqSkJEYzF2YVZ3R0RLeHZmTFB5T1RxaVN3dXdMTndHNmFVSUtyYnhDa3dFNTNSNmxTRWNNMG1aeDN4Tlh6MTh5UXBiVkM1NnA1RU5UcGE0TERMY1RHRXU3Wl9UcWh1M3NKNk1sTFQtMC1GLVUyQlJRdDZhMDE3eUN4eEdCanR5S0ZVVFNaMEt5SHBicWoxa0NOOE9Nb2JEUmlxWGRKS2FJU0FFRHI3elVLZjA5cnZ3?oc=5",
+   "sources": 4,
+   "recent6h": 0,
+   "score": 4.0,
+   "level": "sedang",
+   "first": "2026-12-03T05:57:14Z",
+   "last": "2026-12-03T15:58:08Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "3 Warga Jateng Korban Kerusuhan Jayapura Dimakamkan di Pati",
+     "src": "JPNN.com",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZzZHVDlKZEZtNV9XYmlYNGZULW5WbjNjM3ZnYlZRUWRLUmJSVS1YV3VCWXNVenY5aDF0NVg1Vm9zVWMxaFl3d1RxWDlHYU9UQUZOamNEUlBDVjUwYXBIZDdfaFFnd0hZS25pekJ6NDZVTG96amVSQXdTdFplQVNRNVpTaUZtcDk2T3BFY3dKU1FXNFBEUVVzaUtoTmQ1QkRta1FKT1doWQ?oc=5"
+    },
+    {
+     "t": "Kronologi Satu Keluarga Penjual Mi Ayam Tewas saat Kerusuhan Jayapura, Terjebak Kebakaran di Dalam Kios",
+     "src": "tvOneNews",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU0JsdGpvZ2tmX2hmZDNqckNPeTZNdktnM01NeGZibE1US2lmRkZWSDBYRDhvbHkwTERjc0ExUFNpekRXUk9NdU9STlNYQ1pzNFNocHp1WXNNTl9YeFZZVnBuVXpoVzBmOHNNYkh4bHF6N0JzVWJLVjVZY1FhVndPTXJrRW5qVTRxU2VDRWpQVFhzM3RHamcwd0JaUnA5WlU2cW1mQzlHY0xzWXYxaXfSAbMBQVVfeXFMUG02bFduRHNFWERNdUt5ZFRLMUQtYXBLcDVQeXJqWnEybUsxSW9PUXRIRkRjS2ZDTTRCOVgxY3ZXTU1mRFE3LVlrcFlKcUR2aGQ3Y2IzbGpndDRyWXFldm9CeUhOalpxbGE4U3ViaDh4UzM2U1B1d0hTVlBra0JPbk5QQUhib3pZZlVxYnVRUWZaemJDd3F2Y0pfSUZxUmN2OWY1em5XdXVEZG5qSlpad2tLOEE?oc=5"
+    },
+    {
+     "t": "Kerusuhan Jayapura Tewaskan Satu Keluarga Asal Pati",
+     "src": "MediaKompeten",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE13SWFyV0oydlRMY1k0RFUzSWlKY3FHNFZhRWZLNFdKa0E3ZG9vOFRYWWY3OHpvR0ZPNVJCNmJjek51T25qU1I5Vzl1RDY0cDJkd0tpaWotVXlLblRIUkNHSDFnYjdHZk9ZY0FRWmJKTFEwQQ?oc=5"
+    }
+   ]
   },
   {
    "id": "kerusuhan-202612030616-016f",
@@ -226,29 +292,6 @@
    "title_id": "Pemadaman TI di Komisi UE menyebabkan ribuan orang tidak dapat bekerja"
   },
   {
-   "id": "indonesia-202612031645-c68e",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
-   "title": "Kronologi Awal Mula Kerusuhan di Papua dan Potensi Konflik Lebih Besar antar Suku",
-   "src": "Koran Jakarta",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaFVaSG5OVjhTSEkyVnB4ZjdTYy1FcDlDYWJkR1MwTzBhVVJZdWNodjRmRUYwYmFFdS1nZWswWnNraFJqNTRpdXZ4Q0FfVEV1eEVzUzVXcTJzN2pwNURfWnJ4RHZRUHRFOUQ0eDZLYjZlempaWHoyN3FOWFFlUmI5ZjBtSEY5VDg5SlpVbmE4YlN0SWJnYXYyNEdYSmVxdlBkNUkwLVh1T0gyOVpHZ3hQclBmVUlYRVV0Y3fSAb8BQVVfeXFMUHl0MXlyTzR5WTZKSnBKcURRTHQtOW11S0NSeHBKSkpfdnVZYjJSZXQxamo5dmdQeXhTU0VPWVNBN3lUbEZXdlpLYkZoa00wdnB1S0x4dC1heDNRNk9pMWQ1Z2lyMUVMUGF4UzhxaFRkTkpiRFFLaUFQY0c1LUlVYXBINGZPNEpXU2xfeVl2aWEtWllkWDQteFlIRW44a1FWQlUtNHJCOWNtc1NrZnByY2JiekM5SXkxaEdHMGVyZ28?oc=5",
-   "sources": 2,
-   "recent6h": 1,
-   "score": 2.5,
-   "level": "kecil",
-   "first": "2026-12-03T16:45:59Z",
-   "last": "2026-12-03T23:12:00Z",
-   "assets": "IHSG, rupiah, SBN",
-   "more": [
-    {
-     "t": "Kerusuhan Meluas, Prabowo Menyebut Papua Masih Keluarga Besar Indonesia",
-     "src": "timur media",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWXZEQ3RhbG5tZjBjWHl2WkVIc1pONWcwbXh0Ym5ySE9RQUFIMkViaFZFMmdlOTA2RXhGSzJ4bS1BOE9Ib29BUzhSLTNjMzNJekJxaWRGdDdZUHoxcmpxZ3R3ZjVsRW02MkJkY2t6NmQ2VUlRYjZwRlJob2Ewa05Ud3VnbzZYQnVra3A1dmZoMVNiUUZ1eXNUQkl3?oc=5"
-    }
-   ]
-  },
-  {
    "id": "indonesia-202612030554-5827",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
@@ -297,6 +340,29 @@
    "title_id": "Duffy Meledakkan Kontraktor FAA Saat Ground Stop"
   },
   {
+   "id": "indonesia-202612030423-4af1",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Warga Sorong Ungkap Detik-detik Kerusuhan: Toko Dibakar, Warga Lari Ketakutan, Kita Mulai Kelaparan",
+   "src": "Tribun Video",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMVhjM3RacF9aVFhlc1JFNUJWMGFMUWZHYnBUVjZkUG1DTVpJZFNuMG16MFVZa2otRlRWWDE0QW94RVRxakprZ3o1d3ZOSW9KTlN3OTBZbEcxRnJjc0UwLVBrSWNidnhlcXhDQkRScU9OempReU15RldEcnNtS01iUzFIblhhUEhaY3RTOC1tcXhxTG1acFlVOVhtTGtGTDZkRGY3V2FVdFBwZlVkbFh1dXVkd0dxWXhRQ1dGTnp3d0ZQLUVlYi14TEpFYmxDRWdoNWpn?oc=5",
+   "sources": 2,
+   "recent6h": 0,
+   "score": 2.0,
+   "level": "kecil",
+   "first": "2026-12-03T04:23:39Z",
+   "last": "2026-12-03T11:17:04Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Kerusuhan Kembali Pecah di Sorong, Sejumlah Mobil dan Bangunan Dibakar, Polisi Terluka",
+     "src": "BeritaTKP.Com",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeV9KY1dnWUYyeFVZTVpfVmJpOHZrZVMtVFhGdjljdzg0VTN4NVhla19xT1BoU3Nnakp2bEdidXJGNFhRcVRFMGIxYXFjNlNfb09xcnh3emcwMXQtcl9QQmJEWUdBQmZ3Ml9NaFZJNFBpTU5fSTJ0bGM5UGlidlRRbEpsWTJwTFVCcVJ5MEcyV01BOGxvR1FkZU9wcjRSRXN3dTJ2T25tQkxSTUk?oc=5"
+    }
+   ]
+  },
+  {
    "id": "indonesia-202612031023-f281",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
@@ -320,5 +386,7 @@
    ]
   }
  ],
- "errors": []
+ "errors": [
+  "kesehatan: HTTP Error 429: Too Many Requests"
+ ]
 }
