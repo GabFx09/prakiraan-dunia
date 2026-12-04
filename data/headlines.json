@@ -1,7 +1,16 @@
 {
- "updatedAt": "2026-12-04T14:24:51Z",
+ "updatedAt": "2026-12-04T14:39:32Z",
  "source": "Google News RSS",
  "items": [
+  {
+   "topic": "china",
+   "lang": "en",
+   "t": "Free Trade Was Supposed to Transform China. How It Changed Us Instead.",
+   "src": "Barron's",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1amVWN3NIdm5BTy1PRjlmMURhNnZ2am5xZnBoSFhfelJha3ZzZ1JFX3ROYmhjcTJuVlU1RjZTU3FXNnhkUUJwbUJSS2FZY1I0a21WN2w1TklaLS0ySEFneFFIb2FxY1lGVDR6VTdDSVFybXU3bkJVUg?oc=5",
+   "time": "2026-12-04T14:37:00Z",
+   "t_id": "Perdagangan Bebas Seharusnya Mengubah Tiongkok. Bagaimana Hal Itu Mengubah Kita."
+  },
   {
    "topic": "saham-as",
    "lang": "en",
@@ -12,30 +21,21 @@
    "t_id": "S&P 500 Hari Ini: NVIDIA Terkena OpenAI Miss, Washington Scrutiny"
   },
   {
+   "topic": "emas",
+   "lang": "en",
+   "t": "Gold pares losses sharply after weak US jobs data eases higher-rate worries",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn?oc=5",
+   "time": "2026-12-04T14:04:51Z",
+   "t_id": "Emas memangkas penurunan tajam setelah data ketenagakerjaan AS yang lemah meredakan kekhawatiran mengenai suku bunga yang lebih tinggi"
+  },
+  {
    "topic": "indonesia",
    "lang": "id",
    "t": "IHSG Turun Tipis 0,05%, Asing Berujung Net Buy Rp56,61 Miliar",
    "src": "SWA.co.id",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdkUtWklJWXJnZll1MmthVVJhZzY0SzFWb2Y2TjVJV25IWFhiVmNqeG4zalF1emkxTzRuSC1wUTdtSUw2ZVd1RDNLbkVFTmlOWk1WTGFYbmVXTUJhaW5Ec3FLbkQzXzlZb0RaX1dSaEpwdXFteWVVMkxZaURXbWxFUFM3b3VjZ2VkbUJ5UVhuRng?oc=5",
    "time": "2026-12-04T13:58:00Z"
-  },
-  {
-   "topic": "geopolitik",
-   "lang": "en",
-   "t": "Oil extends decline as rising US inventories offset Middle East disruptions",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu?oc=5",
-   "time": "2026-12-04T13:44:25Z",
-   "t_id": "Minyak melanjutkan penurunannya karena peningkatan persediaan AS mengimbangi gangguan di Timur Tengah"
-  },
-  {
-   "topic": "bank-sentral",
-   "lang": "en",
-   "t": "Fed Expected to Keep its Focus on Inflation",
-   "src": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXBTcWpGX1R6Z2poQndvc3plUS1NangtNkNJWVdyTDRydHhOV2Vlb0ZubjVaT1JKZ1p3YkZSVXAtRldYQnFtX0V0Q2xKcXVEYUNzSVprdTZOYnJCTEEwaGNUYzlrN0pFWFNMTHZ4dzFJc25uQ0pXVEEyN3E4RW9TZGoyR0dsMlVnTHJBaUpZN0VaUGE0LVdQY1hNZXF6cDhDTHBhNVVtNlk2WkU3eGlyMFNER1pndnJDOGFN?oc=5",
-   "time": "2026-12-04T13:42:51Z",
-   "t_id": "Fed Diharapkan Tetap Fokus pada Inflasi"
   },
   {
    "topic": "emas",
@@ -47,14 +47,6 @@
    "t_id": "Harga emas melambung dari posisi terendah sesi setelah ekonomi AS kehilangan 6 ribu pekerjaan pada bulan November"
   },
   {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "Benarkah Dolar Tembus Rp18.800? BI Bantah, Ini Kurs Rupiah Sebenarnya Hari Ini",
-   "src": "AFU.id",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSnl6OUlnWDQxRnQwTE5BUG1kYVZaQVlhbVdTY0JOUDhYSDJSallSTllEdlpmVE55RjFuWndPdGZ5Y3JmVmE3R1RvZzZ6MWhLUUZ1OVdCUnZBQy1lbFFSQVgwNjRUSjRTVERTa0poU3RzdnVTVVBNU2x6RU90RllSd1FjWFdMMnZ6eUhkLXpVdk5ROHRRbndHQ2lkZkp3VEU?oc=5",
-   "time": "2026-12-04T13:30:16Z"
-  },
-  {
    "topic": "kripto",
    "lang": "en",
    "t": "Bitcoin Price Holds Near $52,000 After Overnight Test of $50,000",
@@ -62,14 +54,6 @@
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oYkhpT0dGV3Zfcmp2NXR3dnR2MUgxLXU5M2FKVkhPQ1Rob3B3SzlId0hJaXBZbUhVSDdJNm9qUTZFckt2MjRIUG5jU2FKbUhzSEdoeEo3MEFYV25Sa203LVNjZjFheWltRTRXTEx6bGU3WGtMSWxWWk1uNmg?oc=5",
    "time": "2026-12-04T13:26:57Z",
    "t_id": "Harga Bitcoin Bertahan Mendekati $52,000 Setelah Pengujian Semalam sebesar $50,000"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "Foto : Inflasi Daerah Tak Merata, Harga Pangan di Indonesia Timur Jauh Lebih Mahal Halaman 2",
-   "src": "Kompas.com",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMWEwakxTRS1zbjJIRGxIRmVxd0VoT19ReVVxdXA5ekZhcmVKR2NXR21VN21Ga0Y5aTBNVFZ4NDR2aDFhbENJRHFDdHpVVlJSeXZUS1hpMERwODUtRkhKd24xTmRtME4wX2k4WlpXTWpGVFE4Y2pXeEM4RENVX25Wekl5NkJiZzVIbF82dDlacGNDNnF5ZEhNdVNmYkJ3NXdTWW56alN5cllfMkhuSGtqSUJxcDItTFBzMURwNl84aDNDU3YyM2RKQXMzcHhEUQ?oc=5",
-   "time": "2026-12-04T13:24:16Z"
   },
   {
    "topic": "indonesia",
@@ -86,15 +70,6 @@
    "src": "kontan.co.id",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWE9iMzBrOENXaVg0bG5yYnRvTFRxNUg5c3RJbWdJX0NnWjQ2cnEtTjlTcWFLRDA5T0VFT0dxQWx4TlhJSnRvY3Q3Q2NfTktQVlVuMXVnWF9lbkhkREFDb2o5ZU5GNFhxUkRxaWxreTRVYUlVdUFlRTNuVTRheVlHSU1VS2V6dHQ1aVRJRmF2dUkyb2tLWGNnNU1ELUN4YjJ3ekxFd1kzYWZCcGZIeWd2aFc5aDJqMU3SAbABQVVfeXFMUG1ZTWdSZEs5WTRxZGROQjA4QVh2bFpESGs3ZHJYRW4tQ25EZWpZd0FPWW5PeVFscVBnX3lRSkhudllfakx5a1NQSnBUem40QzNPS2hLOEJxRU1LcC1ZbnQ5Tzc5aDFSM3RJek1BdWl5elQ2UlJRR3FtNG54YWljb1RuaGNWTlRzaXVJbEpnYTJGRVBSWkRvNGw5Rm5Cd2FrZjFESG5uYllXZXBNa251OVc?oc=5",
    "time": "2026-12-04T13:19:30Z"
-  },
-  {
-   "topic": "emas",
-   "lang": "en",
-   "t": "Gold slips as sturdy dollar reinforces pressure ahead of US jobs data",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn?oc=5",
-   "time": "2026-12-04T13:19:01Z",
-   "t_id": "Emas tergelincir karena kuatnya dolar memperkuat tekanan menjelang data pekerjaan AS"
   },
   {
    "topic": "indonesia",
@@ -115,10 +90,27 @@
   {
    "topic": "indonesia",
    "lang": "id",
+   "t": "Inflasi Daerah Tak Merata, Harga Pangan di Indonesia Timur Jauh Lebih Mahal",
+   "src": "Kompas.com",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTVpNWm10OUM5eGNYTUJHX3kxd2NCWGl4Yk5tX3hFdmpxRF9RYXVLV0JEMDBKakJ4V29pUnVZZG9lY0tjNUg0dUUtWDg1cVFWcVFfNTQxT0RVVG1yQ2U1dV9KTHRGVVY4NGZ0UjN6d1ZZeHNBNmM2cGRta0FBenZ6WElxZEl0dUlsT0dHVXpwZEtUTnc2U1VRSkU2ZDcxTUp0WE1jR1dUenZPVFFkWDhRcHZudktWLUpySDhxNFJkZlpONlk?oc=5",
+   "time": "2026-12-04T13:13:00Z"
+  },
+  {
+   "topic": "indonesia",
+   "lang": "id",
    "t": "Turun Tipis, IHSG Ditutup 5.410 Disertai Net Buy Asing pada Jumat (4/12)",
    "src": "Pusat Data Kontan",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUG56MDg2QTFiRnJuWUxTZDlJUFcxOVJNWmpVdEhYT3FwZHl4LWVlVUp6YWQ4Szg5STZxZF94Y3ByNHdXVThFUnA4SWtzM005bWs1SDBHUzNtZGE5ejM4bDZpbGRjTzVhelVRUjRGTjR4LUxSa1NyR2d0cmV0UkZiY1ZralpZZWxBVHZiWVBIZTMzNXNzU2dmSnJ0aTRzNS0xb1VWX2Zn?oc=5",
    "time": "2026-12-04T12:28:47Z"
+  },
+  {
+   "topic": "geopolitik",
+   "lang": "en",
+   "t": "How an Omani smugglers' cove became front line in Iran's war on shipping",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcUw1cHVNQVRLTlRtUGtuelFvYXd1ZnNsT0FkeExXWTFCVllDUmdSa0VwY3RhRkZOejNvZUtQeUZqLXd0dkVrYi1ISVlHSF8zQ1E4RXNkM3NyLVgwZXBmWXJ0MTFJcV9zSWR0WS1IQ3c3bkJIQlQwTnVkQUV2VDU1WVhZQmp1UFhacFZ5REFmRFR6ekdiaHFkOUVZeEhfNXZHU1k3TGxRNXZtTkxCMGZpOVNjSlRFc185d3c?oc=5",
+   "time": "2026-12-04T12:22:02Z",
+   "t_id": "Bagaimana teluk penyelundup Oman menjadi garis depan perang Iran terhadap pelayaran"
   },
   {
    "topic": "bank-sentral",
@@ -182,15 +174,6 @@
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYV9hZVVCdEgxZVc0S1QzNGtXQmYxN25zTGp2eWFPQU5JNHFMZ3dDTENuYkQwRE1EUm9VRnVPTi1QN2hyU240YnZyeHd6allSczV2WUpIdlAzTHBTNkg3aDJmejc0Z2wycGZYRkZ2aEIxYnY1VlYtdTFxTExRNTBrTWtRWEtMWUo4VkxDRjVJUVBVWVNhektsaHpqcnZvTjJkSndLR1lR0gGrAUFVX3lxTE9aZDdiY0E0V1NsYjdYQlZaY3ZQdjR0QVA5QVoxa0tNTTlvMEE2QTJFRTU3X2lwVklxSXdJUGxEVl9iaU9VLW1PdW4xa0FoeHEwbXFVelVJcTBiU0lRd3N3NG82Y01PRFNmb1MtbDk3REdQOFhUSnFCZ1RqRDc0cEtpX0kzbmtiWTFUeDRjaTNDRzd5TWdQWGJIUXJLZnByTlJHYUg4YlRuUnUzUQ?oc=5",
    "time": "2026-12-04T11:52:35Z",
    "t_id": "Mengapa kerusuhan di Selat Hormuz menyebabkan kenaikan harga minyak dan bensin"
-  },
-  {
-   "topic": "emas",
-   "lang": "en",
-   "t": "Gold price in India: Rates on December 4",
-   "src": "FXStreet",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTEpfcW9nQ3V2VC1TVkNrU2h3TFlBVldzbHMzczlHRU8xazVwQ1FZSUhtMlhVc0E0SDlQcVA0RjhXRTl3UU9PU1dmckpOS0V4T0JFc2FwajI4Y0lWLWFoUDBoNTlmc3cwOEFCQkZkQTZTTEZrSEE1WmN3ako2ZGwtNHAxSmlGUzhocDNIb2U0d0lRd0JFbnpLd2s4UWpiT2xKTzllcjZB?oc=5",
-   "time": "2026-12-04T11:49:18Z",
-   "t_id": "Harga emas di India: Nilai pada 4 Desember"
   },
   {
    "topic": "ai-teknologi",
@@ -271,6 +254,15 @@
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbW1rekZseUozVGR6cVNJWW5kbXYxaDROVmNNY3BqVEhnTTRHTWRIdHg4YjZEUHhBU3NKQ2ZuMG5UUWMwOWNaU1Q3NHpXb2RjMGUwWVpUZm5PMjU3Z3A2MnItMlZySWcxRjlxZWtKVnpZWnF5MGl3T0RrU0VGZHpHVQ?oc=5",
    "time": "2026-12-04T10:45:00Z",
    "t_id": "Emas naik selama empat dari lima siklus kenaikan suku bunga The Fed terakhir. Inilah yang dirindukan investor"
+  },
+  {
+   "topic": "bank-sentral",
+   "lang": "en",
+   "t": "Fed Expected to Keep its Focus on Inflation",
+   "src": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXBTcWpGX1R6Z2poQndvc3plUS1NangtNkNJWVdyTDRydHhOV2Vlb0ZubjVaT1JKZ1p3YkZSVXAtRldYQnFtX0V0Q2xKcXVEYUNzSVprdTZOYnJCTEEwaGNUYzlrN0pFWFNMTHZ4dzFJc25uQ0pXVEEyN3E4RW9TZGoyR0dsMlVnTHJBaUpZN0VaUGE0LVdQY1hNZXF6cDhDTHBhNVVtNlk2WkU3eGlyMFNER1pndnJDOGFN?oc=5",
+   "time": "2026-12-04T10:43:29Z",
+   "t_id": "Fed Diharapkan Tetap Fokus pada Inflasi"
   },
   {
    "topic": "indonesia",
@@ -436,15 +428,6 @@
    "t_id": "Saham NVDA Jatuh Semalam: Morningstar Mengatakan Aksi Jual Nvidia di Bulan November Mengirim Gelombang Kejut Melalui ETF"
   },
   {
-   "topic": "ai-teknologi",
-   "lang": "en",
-   "t": "Passport Portfolio: Wall Street Weathers Nvidia Fallout This Week As Korean Stocks Lead Asian Peers Amid AI Frenzy",
-   "src": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNM0VaR3lncFJnd193b0o1MDNRYUc3ZnhBbmxLTzdYMEdLQWF4SGFnYWM2eTRPMmZuR2JncG1makVrcUw5ZFFJMXc1V0V3WWNYeFlwc0dBZEt6ME9xX1o5U3JoTzZhUjM2Unp1Umt2QWYtdnUxcUpLRmFaQ1JxenJhZDVFNmNkdVNuUzVub25peW93UU1DNXFfZDVkd01qMko1SDl6cVRrNTh0SXFJVVBxdw?oc=5",
-   "time": "2026-12-04T06:54:00Z",
-   "t_id": "Portofolio Paspor: Wall Street Menghadapi Kejatuhan Nvidia Minggu Ini Karena Saham Korea Memimpin Saham-saham Asia Di Tengah Kegilaan AI"
-  },
-  {
    "topic": "indonesia",
    "lang": "id",
    "t": "Bank Indonesia bantah rupiah ambles mendekati Rp19.000/US$",
@@ -519,6 +502,24 @@
    "src": "ANTARA News Sultra",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQTliQnpJenZXNy1heU4yV0Q1WXpBY1MwRThUSmZldjkwb2FYdlFWQkEtV18tWlNwakhUeDdWQkUxbHA2ZFlkdjZfdExqSGlMQkI0SUo0bGtmS2NPc2doeThnVTVYVnZEei15eE4xWGViYmJNQnlFMFdNWGJMWHdOZUYxeUo0UQ?oc=5",
    "time": "2026-12-04T04:10:29Z"
+  },
+  {
+   "topic": "emas",
+   "lang": "en",
+   "t": "Gold Price Forecast: Can Nonfarm Payrolls confirm bullish reversal?",
+   "src": "FXStreet",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV0FUcWUtdGk2Nm95YnNfZ24xUkVBMG1DaVFRVzkwZ01zUl8tcG92LUo4X3BkVGZsUENZMnZ3RkJNWUJ1Snd1Y0VaTmVEc0hCR3BTeGRlUW9UM1RYbzdXQnVmelo5NWJOZEF2VExIeUNad1JPT2ZxRk51SlpWM09ia2xVZS1xMU5uM1lGV25idC1nWldvdnBJRnJ1bHh5YzBJWXF0MnE2d0piTGt6UXVWX1ln?oc=5",
+   "time": "2026-12-04T03:26:29Z",
+   "t_id": "Perkiraan Harga Emas: Bisakah Nonfarm Payrolls Konfirmasi Pembalikan Bullish?"
+  },
+  {
+   "topic": "ai-teknologi",
+   "lang": "en",
+   "t": "Most Asian stocks build on gains, bitcoin extends losses after rout",
+   "src": "Yahoo Finance Singapore",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZm8zU0xPVUY5djNEUzU0Z1ZGcnZsSDlwUHpORnJoTUJfRmJsNjlhRk8tb2xiX21YMEtWTEpsTFFWNGZYZldtUjlSUjFYSmZGaUhLekhrbWxWWlFyOS1RZDRZV0x2N040N2RDTGQ0MWVFSE5ZRnNnci1Dc1hGS2FKNWFxZ20?oc=5",
+   "time": "2026-12-04T02:48:00Z",
+   "t_id": "Sebagian besar saham Asia membangun keuntungan, bitcoin terus mengalami kerugian setelah mengalami penurunan"
   }
  ],
  "errors": []
