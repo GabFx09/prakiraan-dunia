@@ -185,17 +185,6 @@
   ],
   "history": [
     {
-      "brent": 95.8,
-      "btc": 69500,
-      "gold": 3900,
-      "ihsg": 5115,
-      "risk": 74,
-      "spx": 7600,
-      "t": "2026-11-13T06:57:49Z",
-      "usdidr": 18177,
-      "ust10": 5.05
-    },
-    {
       "t": "2026-11-13T08:25:35Z",
       "risk": 74,
       "btc": 68521.6,
@@ -2031,6 +2020,17 @@
       "ihsg": 5410.689,
       "usdidr": 18400.0,
       "ust10": 5.022
+    },
+    {
+      "t": "2026-12-05T21:58:00Z",
+      "risk": 83,
+      "btc": 43677.23,
+      "gold": 3783.3,
+      "brent": 91.63,
+      "spx": 7297.07,
+      "ihsg": 5410.689,
+      "usdidr": 18400.0,
+      "ust10": 5.022
     }
   ],
   "horizons": [
@@ -2609,10 +2609,10 @@
     },
     {
       "c": "neg",
-      "d": "-26,02% hari ini",
+      "d": "-25,80% hari ini",
       "h": "btc",
       "k": "Bitcoin",
-      "v": "$43.551"
+      "v": "$43.677"
     },
     {
       "c": "neu",
@@ -2646,7 +2646,7 @@
   "regimeTitle": "Bunga AS tinggi, saham AI dan kripto tertekan, Hormuz rapuh",
   "risk": 83,
   "riskNote": "Risiko tinggi: Bitcoin jatuh lebih dalam, saham AI tertekan, Fed diperkirakan naik 9 Des, Hormuz rapuh.",
-  "updatedAt": "2026-12-05T18:57:50Z",
+  "updatedAt": "2026-12-05T21:58:00Z",
   "cycles": [
     {
       "id": "ekonomi",
@@ -2937,7 +2937,7 @@
     {
       "k": "Geopolitik",
       "v": 80,
-      "note": "Klaim ranjau Hormuz; belum terverifikasi"
+      "note": "Klaim 5 tanker Hormuz; belum terverifikasi"
     },
     {
       "k": "Inflasi & suku bunga",
@@ -2962,13 +2962,13 @@
   ],
   "alerts": [],
   "brief": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "points": [
-      "Bitcoin ~$43.550, masih jauh di bawah $50 ribu setelah anjlok tajam; sentimen kripto sangat takut.",
-      "S&P 500 ditutup turun 1,5% ke 7.297 karena saham AI (Nvidia) tertekan; selera risiko global lemah.",
-      "Fed diperkirakan menaikkan bunga 25 bps pada 9 Des (Reuters); UST 10 tahun ~5,02%.",
-      "Rupiah ~Rp18.400 per dolar AS; IHSG 5.411, naik sekitar 1,3% sepekan.",
-      "Pantau: Hormuz, FOMC 9/12, CPI AS 10/12, RDG BI 15–16 Des."
+      "Bitcoin ~$43.700 setelah anjlok >25% dalam beberapa hari; sentimen kripto sangat takut, sempat pantul ke ~$44.600.",
+      "Iran mengklaim lima tanker meledak di Selat Hormuz; belum terverifikasi independen. Brent ~$91,6, risiko pasokan tetap tinggi.",
+      "Fed diperkirakan menaikkan bunga 25 bps pada 9 Des; UST 10 tahun ~5,02%. S&P 500 ditutup 7.297 (-1,5%).",
+      "Rupiah ~Rp18.400 per dolar AS; BI membantah kabar Rp18.800. IHSG 5.411, naik ~1,35% sepekan.",
+      "Pantau: FOMC 9/12, CPI AS 10/12, RDG BI 15-16 Des, kabar Hormuz dan kerusuhan Papua."
     ]
   },
   "calendar": [
@@ -3037,15 +3037,15 @@
   ],
   "events": [
     {
-      "t": "Tiga tanker minyak dilaporkan terkena ranjau laut di Selat Hormuz",
-      "what": "Garda Revolusi Iran menyebut tiga tanker terkena ranjau di Hormuz; klaim ini belum terverifikasi dan tidak ada peringatan UKMTO yang cocok. Aliran minyak Hormuz disebut pulih ~80% dari level sebelum perang. Media melaporkan klaim baru Garda Revolusi soal tanker meledak di timur Hormuz; belum terverifikasi independen.",
+      "t": "Iran klaim lima tanker minyak meledak di Selat Hormuz",
+      "what": "Garda Revolusi Iran menyebut lima tanker meledak dan terbakar di timur Hormuz saat melintas; klaim ini belum terverifikasi independen dan belum ada konfirmasi UKMTO yang cocok.",
       "impact": "Risiko pasokan minyak naik dan bisa menekan rupiah lewat harga energi, meski Brent turun karena stok AS naik.",
       "assets": "Minyak, rupiah, emas",
       "sev": "tinggi",
       "status": "berlangsung",
       "cat": "perang",
-      "time": "2026-12-04T09:20:29Z",
-      "src": "The Times of Israel",
+      "time": "2026-12-05T18:59:49Z",
+      "src": "Anadolu Ajansı",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVGVHTkFsZDEzcGI4S2xNUG5IYzR3dW11blZPZGNkRHNUUWl3Mk42X010RHZXVTgyQmxsWFo1eFB5TVoyT1N4Ty10SWhLYktjR3IzVzJkc0prbUd1ODgyc1h2TGVWQVl2N0Q5SDdmNEFQR1NZNVhZLVdGSGZZeEZyOGo0WnlLaTF1YWFZZUtvUDh6TGtSN1N5VlNUdk5SeTlvelVCQzdlMkYtcDE4bW5GZl9ZMVNWbnRpay1ET0VZNjNfOWMxSXNST3d3?oc=5"
     },
     {
