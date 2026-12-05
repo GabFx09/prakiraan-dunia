@@ -1,7 +1,16 @@
 {
- "updatedAt": "2026-12-05T12:33:29Z",
+ "updatedAt": "2026-12-05T12:48:07Z",
  "source": "Google News RSS",
  "items": [
+  {
+   "topic": "bank-sentral",
+   "lang": "en",
+   "t": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+   "src": "MarketWatch",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcnRlTUNNYmpULXFCYjJuLUpkVFJra1RtSDc3NlpoamVGZE5kcDg1ZkQyNF9jM0ZSUnVsOWQ2QjAyS1ZmYTNjaFl3bS1fT3VEcDA3MWpJanRJSC1kWVpLaVVTaXRGRTdqaHlmNVpQVUx6SkNRZDBFTTFWMnJmcHMwZGhkXzBmc2wwZi0zdFFlU3MxaXlCbVBnYTZISlpLVXJPX2xLdHcxZEFRaXFXMC1wSGV6SXdwekg2R0E?oc=5",
+   "time": "2026-12-05T12:30:00Z",
+   "t_id": "Fed kemungkinan akan terus menaikkan suku bunga meskipun ada peringatan dari Wall Street"
+  },
   {
    "topic": "indonesia",
    "lang": "id",
@@ -45,6 +54,24 @@
    "t_id": "Penurunan harga emas menarik sebagian pembeli India untuk kembali, sementara yang lainnya menunggu penurunan yang lebih dalam"
   },
   {
+   "topic": "emas",
+   "lang": "en",
+   "t": "Gold Rate Today in India, 05 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
+   "src": "Kotak Neo",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
+   "time": "2026-12-05T11:35:50Z",
+   "t_id": "Harga Emas Hari Ini di India, 05 Des 2026 - Harga Emas 18K, 22K & 24K Langsung"
+  },
+  {
+   "topic": "kripto",
+   "lang": "en",
+   "t": "Bitcoin Price At $44.5K Breaks 16-Year Floor; Fear Index Hits Record 2",
+   "src": "Bitcoin News",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRkFQME9HeWFGWE5hMlRiQlhDQjJVRXVKV2lyZXYwRXFNT2k4SExOSkNLdFh0YTM5NzRMRHZBOENER1NCQnVnZDhuT3BsMWptUHoxQ0lCdTE1NVhXUWF6S3BaUXdJdlRBYlBxamJMeGZ3eVMwVGp0b25kVGg1WWNEYkt5LWhJaDVmY084OGZkaw?oc=5",
+   "time": "2026-12-05T11:35:04Z",
+   "t_id": "Harga Bitcoin Pada $44.5K Menembus Batas 16 Tahun; Indeks Ketakutan Mencapai Rekor 2"
+  },
+  {
    "topic": "bank-sentral",
    "lang": "en",
    "t": "The Fed is expected to raise interest rates Dec. 9. Here’s what you can do now.",
@@ -71,15 +98,6 @@
    "time": "2026-12-05T09:15:06Z"
   },
   {
-   "topic": "china",
-   "lang": "en",
-   "t": "US Trade Rep Greer says tariff policy 'hasn't changed' despite SCOTUS ruling",
-   "src": "ABC News - Breaking News, Latest News and Videos",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdS1kSUdLMVlCZjZOT2YxYjVPMVlrVlZjb2pLRk42ZzVXdEsxZlAtcTIxM2FXS2NkMl9FOUVNYU1UaXdRblhCVEJCZzk5SEhuMWJvNThLem50empkS3pyVGNVUy1hLXF2MmhRNFg4ZGpLcFhWLUtKSGI1VzBwNFV4STFFcERCNXh6OTBhakxNXzJqTmdOVEdLU2hR0gGfAUFVX3lxTE9BLWdtYzR4aWs0NHhrazhZUW9ZcUY1SndkYkJxV1JKeHVySm9NWjItUzdMdVh1VzlMWXV3bnFVRDZCVUdMcmwwU2NBMFU0SFJfMEdFT3RyOW4yQzBLTG43Rk1XeWpxODRkVnh1NDJ0b0FBcHdMbU5ERHdXZmlGZENTVVhZVEhoWTc0LUZ4a3ViWVVOM3poektYLWRXRTgyWQ?oc=5",
-   "time": "2026-12-05T09:06:10Z",
-   "t_id": "Perwakilan Dagang AS Greer mengatakan kebijakan tarif 'tidak berubah' meskipun SCOTUS mengambil keputusan"
-  },
-  {
    "topic": "geopolitik",
    "lang": "en",
    "t": "Iran evades US blockade, transporting oil over land and sea to UAE, Asia, Russia - report",
@@ -87,15 +105,6 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwSEtLV2FISGpQSVktMHRjb0NzMzQ0a3ZSM0Y5cWUzMnpqQlJYSUtBT091dnNwbEV6NFBRbWxEN1VCUGVrM2MwZWFxeDYzc3oxYVZZaENxMHBBNzF2dWhra3E0LTZVRzQzcFE?oc=5",
    "time": "2026-12-05T09:00:06Z",
    "t_id": "Iran menghindari blokade AS, mengangkut minyak melalui darat dan laut ke UEA, Asia, Rusia - laporkan"
-  },
-  {
-   "topic": "emas",
-   "lang": "en",
-   "t": "Gold Rate Today in India, 05 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
-   "src": "Kotak Neo",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
-   "time": "2026-12-05T08:57:17Z",
-   "t_id": "Harga Emas Hari Ini di India, 05 Des 2026 - Harga Emas 18K, 22K & 24K Langsung"
   },
   {
    "topic": "indonesia",
@@ -139,15 +148,6 @@
    "time": "2026-12-05T07:50:13Z"
   },
   {
-   "topic": "geopolitik",
-   "lang": "en",
-   "t": "US F-16 pilot in good condition after fighter downed near Iran, US military says",
-   "src": "The Express Tribune",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORDVwNW9HYjVVZGZlZWoyRURQMzMxbWdGMUpPSGEwOEtZTzNLdzN3UUdJbmQ5UnFkRVlzMW1XaVJCVHFwUkU3T3NJektadTBUZVk1U0t1b3dJNVZPMFhKOUpKSnZhZ0RqWXZHQ0w2aC1HSy1VMGgxOHNodDB5RzhTSkNoZnhaSThWbXYwZmxiREN0T2xpNnF6SDh5QW9NMGY1YmRMMXZpMGtFWUtwVzFBUWFB0gG6AUFVX3lxTE9abUxOUE9MSGhhWjd1NWIxNWE2dVZod2RoUTBoN210M0tFV1hwT214OHBENGNKUklLcERTc3VvMERtX0tNR2g5bUtIRTlDaFp6NzkzVTFPT2tsNEhGaTZNcGFqWTRhRlZfUkhkQ19lQXJTQ05MZE9aTVVHS2tob2I4S0dTc2hGTnFTeHQ4dUdTV0QxRTl6R0xVdHpNMHJOaFRRdWFwblFTS1MwTnpmSWItZFJYX0JicHFaZw?oc=5",
-   "time": "2026-12-05T07:05:51Z",
-   "t_id": "Pilot F-16 AS dalam kondisi baik setelah pesawat tempurnya jatuh di dekat Iran, kata militer AS"
-  },
-  {
    "topic": "indonesia",
    "lang": "id",
    "t": "Deretan Saham Jumbo Kerek Laju IHSG",
@@ -167,9 +167,9 @@
    "topic": "indonesia",
    "lang": "id",
    "t": "BI Bantah Rupiah Tembus Rp 18.800 per Dollar AS",
-   "src": "SuaraGarut.ID",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90VFR3NFBpZzFYSlF0eG5XZV9Eb3BhRk9YRmFwaGxWUThPczhTc0N4TFBPdjFpMGpjX2NUS2VSZ2oxRmMzUEVpejg2N3VFT3lNb29TSUZ5SzVKLV80R0k4bA?oc=5",
-   "time": "2026-12-05T05:44:34Z"
+   "src": "Limapagi",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KT3htTFo2NHdiNngybExxbWVLS18tekVPbWJPRzZkdU5uTDFwdVY2Rkc2SzhJOU5CcnRDUExIS3kyM21fLXA2SmZDWXBwd3cyM3JIQjJobU44R3BjM2g4TGxtaw?oc=5",
+   "time": "2026-12-05T05:43:45Z"
   },
   {
    "topic": "china",
@@ -187,14 +187,6 @@
    "src": "Kompas.com",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNEU5aGJaTTJVN2xvUWJRdXpnY2V3ejlaYU1RNlBiYUVFbFA5azM0d1RBNlU4dXM2THJET3UyZ3dVZ0IxSEFKTXgwOXotUDlBN3JDVW9DUEdDSkhNZWZqb25DVUlsYWpvaGRveFk2TVlvdHhXN0hXd1MzMUpJTS05TThqTjRJRTFJaHpraUI4d3NydkRzMzh5ZzNJZ0Z4bGQyTm9hZDFXQWZlMFRs?oc=5",
    "time": "2026-12-05T05:39:00Z"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "BI Bantah Dolar AS Tembus Rp 18.800 dan Tegaskan Level Rp 18.400",
-   "src": "Peradaban.id",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fYjVKUFdNM2JGdHhZUjE4cVNQUThuWUNKa0VTU2M4TkdMWmRwYWdqdjBKaTBIMl9yVF92dUhqRlp5a2ozeXRkMmR2VVVhY3l1TThONnVDWjUtTmNna0E?oc=5",
-   "time": "2026-12-05T05:04:01Z"
   },
   {
    "topic": "indonesia",
@@ -220,6 +212,15 @@
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Pb3RET1B6eEFWcHdENFh2YU1RVHRYWVdtT2RiYmNNbnZXcnpEaTNmVVkwb1h2WmpnRFVPNkd0d3JZTHV5MlFBYmtGUW1uUXA1TE9FTEluakJYeGJGMUR0ZGxmNWZMcVR5a0Flb2VwLU5sNmVKWW9paDRGSkhNQQ?oc=5",
    "time": "2026-12-05T04:04:17Z",
    "t_id": "Pertumbuhan lapangan kerja yang lebih lambat tidak akan menggagalkan rencana suku bunga The Fed"
+  },
+  {
+   "topic": "geopolitik",
+   "lang": "en",
+   "t": "Iran, US trade accusations over mine threats in Strait of Hormuz",
+   "src": "CGTN",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZk0yUnM0Sl9JNWNqc3BUeC1HcmI0eEpVOU8yX21GQWtSdXhQMWV1WkdDU0h5Tk5lakNlR1VDZEo2bzFWNlpEbEpMQWw2OHF3T3ZCTnFPLXpmSjA1dDZZTGdMQTRpVk1RRXhUNGFQQU4teW1MQ29Bc25KMml3OHB2TDEtYWZfb0N2ck95TWVxdVYxUUhDZTljdGpIMElMS3c2QUE5b3BNSkNwMEtCenlybUVvXzU4ZGhBcFRmUg?oc=5",
+   "time": "2026-12-05T03:58:40Z",
+   "t_id": "Iran, tuduhan perdagangan AS atas ancaman ranjau di Selat Hormuz"
   },
   {
    "topic": "indonesia",
@@ -360,15 +361,6 @@
    "t_id": "Keraguan belanja AI menghantam Wall Street karena Nvidia memimpin aksi jual teknologi"
   },
   {
-   "topic": "saham-as",
-   "lang": "en",
-   "t": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
-   "src": "yoursun.com",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPb2ZhclU1bVpxRUJtNnhnV0pFUDg2VVNQeGRFZC1yNk92QTVaZVYtc1oyX0YyNU15c0piUTZhM0FiU3JBckFkTE5HTV8ydGltSXlOOGNualVmbktKM1E0MXhpR0lpb0lWRUdEMFR6U1FJdnotMHYyYjM4TGx0SnZCWEo0NVVzMUt4UTVqUjRILXl4bEpjd1lraHU0NVJHUmVseTZCMEFpUklhSERjWFdibmRSMWQyeWZRREdzWGhXa1hjMlRCV1pneG5qaGhPUjVtb2JaS0VSZ09CbGRISW9rQlFMbUdWQmg5Z3BfdGF1bW1raVROUmc?oc=5",
-   "time": "2026-12-04T21:53:00Z",
-   "t_id": "Penurunan tajam pada Nvidia dan saham AI lainnya menghapus kenaikan Wall Street minggu ini"
-  },
-  {
    "topic": "ai-teknologi",
    "lang": "en",
    "t": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh",
@@ -414,6 +406,15 @@
    "t_id": "Bagaimana kinerja indeks saham utama AS pada Jumat 4/12/2026"
   },
   {
+   "topic": "saham-as",
+   "lang": "en",
+   "t": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
+   "src": "The Herald Journal",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOb0k1dmhmYUVubVJINmFGM29sTEJlWjU3NU9LaHpVQ0xhdVhRYlhJY3FzdlVlVVNxWkdVT0ZjUWJOYjR2Z2JUWDRaTEVxVEt4X1NMQnZMWFpkUE45QkZjd1hucTg2Y0JjOGhGd2YtcUJteEhKUkRKVThPY0RLZFl4ZUdQRXptaDc5RTlBQ0lzTWY0TFU2aW82Y1BKd1NxSW9ZS3Uxcjhld3M4UzAtZlM3SERndE1SSDNPaThMOGVEdTE3c0VIX29hblIzMXk3eW5VWGRqLXpkWFN0eVFxMkR6c1ZfX19nQWNDWW1KNnRvLXVRNTQ5OW9hS2plUQ?oc=5",
+   "time": "2026-12-04T21:15:36Z",
+   "t_id": "Penurunan tajam pada Nvidia dan saham AI lainnya menghapus kenaikan Wall Street minggu ini"
+  },
+  {
    "topic": "emas",
    "lang": "en",
    "t": "Gold Price Today on December 04, 2026",
@@ -430,15 +431,6 @@
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQlpEZHdVXzVuR1VEeUg1aGtwa0cxeUx2ejU0V21hekNXNlBPbnJZeTJndEUtekp2VGhQZ00zalpQZS1SY1FxOUkyQ2xXT1pnWE1hSTRDbFdCWVRiQ1A3d2ozQ2RiUXQzN3NmYnFteFd6U1lJVHF5VGhJbjZNR1dSOTJjWFdESlcxWDFXQjVKN2hGOS0yLXNKeTJRUzc4ZHAyWGd4bXE0RGpYcmNmWEh0OGs3aEpJQm1JQWdfbmZCMWN0akM3bGw0?oc=5",
    "time": "2026-12-04T20:52:03Z",
    "t_id": "Garda Revolusi Iran mengatakan kapal tanker minyak meledak di sebelah timur Selat Hormuz"
-  },
-  {
-   "topic": "kripto",
-   "lang": "en",
-   "t": "Mark Cuban speaks out amid cryptocurrency, Bitcoin price crash: ‘I was wrong’",
-   "src": "Fast Company",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSGp5d0o3QUczQmVrUUE1bUVSYkFOa0JLZWRPeFZyRmxrTTd5WW41THdQeGtlcElLWGZscS1KdFROUEh2Q0M1ejYwY21zLUNJcVdGTkJUZXRndVRMdVZHaHV4NEJPbTBaU0xJZEVOZWVmNldkUEl3VUNTMDU3TzlWQVIzZ25lT2k3X3d4RVN4d3djcklSUW4yZUVaTDZSbUNXY0VqREh6TTc5R3lGQjA0VHdLbE9zaGZzUHhNRnln?oc=5",
-   "time": "2026-12-04T20:03:24Z",
-   "t_id": "Mark Cuban berbicara di tengah cryptocurrency, jatuhnya harga Bitcoin: 'Saya salah'"
   },
   {
    "topic": "kripto",
@@ -480,9 +472,9 @@
    "topic": "bank-sentral",
    "lang": "en",
    "t": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week",
-   "src": "The Seattle Times",
-   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNUS01VG4tM1o1Nmc5aXZGODNnRjdnWVI2ekN2MTlZeW9nRlRqdTZfVVNSNUVfNjUxdjlOSGJOZ3JON3NVS2hMOTdoTFZlXzVJeXFpMjVJV1Ytc2FnVUZETFZ5RGxYeHEyY0QyeGs5UXF1RzNUYjF5VHRYRzdndU1DTHVuMEF2eDZ6bEU1NlViUlJodk1YcnNzNDgtbGtyZV9MZjU3UlcwUFlrU0pZNndfUS1YN2RvSk9lTmYwN3hPVE1ZSWhLUURVUXdIb2R3c2hHUzVzSjBLVEV2ZGZydVR4cERuUE83aFN1X0dNRHlBamQ5Q3R4dlBvU1JmemtJOU10V1pua0dhSGpacU8yNFFycHJoeDJWMW9TZ29wN0RNLWw?oc=5",
-   "time": "2026-12-04T16:29:04Z",
+   "src": "Bozeman Daily Chronicle",
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOajlacklLLTR4NndmRVptcHZTTHp0Qy1NcVpCeVM3RV9GcnZpb1BaenB6X05sX1ZYMTZsS2JmRTJmVkdIMWJTZ0xNWGFHNmFWaVZ0dU5XVE00SzJGeXBfLVZBMW9IM0NBOWxMUjdVQzNrNjdrendJVU5RaHg4UkppbkI5RUxBbVYxOTZZLWJ3ajJfdEFqWE9QWVRQc1k2Nmx0UWpQUUFwbnZaLWRzd3dSWHpJMldPRXdMMVZBekpwcjRhVWROdTVINFN0MkZoU0xXMDFsSmtYTlltLVppRWZEa0UwbHRsR3Y5eEh0cEttQzNCeXlaUkNxbVFSczdDaktWeXZMRGY5R0VJMzBEeTZqeEx2dE91SUpWOUFUdl9tWkM5dTA?oc=5",
+   "time": "2026-12-04T16:28:00Z",
    "t_id": "Federal Reserve memperbarui kebijakan suku bunganya di tengah laporan inflasi dan penjualan rumah minggu ini"
   },
   {
@@ -520,6 +512,15 @@
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNktYcXc4eU1BczROdjVWRzdza25tY1dmUFBVcW1xQkdIR1luTW02bXV3cTFVUlVfTTN6MUxTRXFMdHBfNUtyb3RkZG1YZE4zRW1ZMktrTkUzMHhYclRxTEFkYmtXVVAtNzg3d1c3b19rc1NXd3NKUk9haHFfMmhHUGd3M2plSVlwanpGelNJRlRjZzdiUkhPa281bXB5b0Y0cWNSdVItRF9WS3gyZlozX0MyQnlxSFNnaWc?oc=5",
    "time": "2026-12-04T15:00:50Z",
    "t_id": "Harga emas diperdagangkan mendekati $3,720/oz setelah Sentimen Konsumen awal naik ke 55,7, ekspektasi inflasi turun"
+  },
+  {
+   "topic": "saham-as",
+   "lang": "en",
+   "t": "Nvidia and other AI stocks drag down Wall Street, even as most US stocks rise",
+   "src": "Republican Herald",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5VaGN0cjdpdG9ISmlJWEVPX3U1b1NVQTdmenZUaktPRzJTOHB5LWxuYWxFQlV6UEJpUE5PdEFLVVhROGtFZFBTYmxqSzVkME1xbjlXQjU3eHdpeVA1RElYYmQ1SC1UYkxvMnFBaXJWTk9CNkU5UDJkVEl3Y0VNUQ?oc=5",
+   "time": "2026-12-04T14:47:47Z",
+   "t_id": "Nvidia dan saham AI lainnya melemah di Wall Street, bahkan ketika sebagian besar saham AS menguat"
   }
  ],
  "errors": []
