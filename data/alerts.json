@@ -1,7 +1,17 @@
 {
- "updatedAt": "2026-12-05T22:50:01Z",
+ "updatedAt": "2026-12-05T23:34:12Z",
  "channel": "Prakiraan Dunia",
  "items": [
+  {
+   "id": "ev-indonesia-202612041519-a215",
+   "time": "2026-12-05T23:34:12Z",
+   "orig": "Hercules AU Evakuasi 103 Warga-Antar Jenazah Korban Kerusuhan Wamena",
+   "level": "kritis",
+   "kind": "peristiwa",
+   "title": "🌍 Indonesia: Hercules AU Evakuasi 103 Warga-Antar Jenazah Korban Kerusuhan Wamena",
+   "body": "Diberitakan 12 media (CNN Indonesia). Biasanya berdampak ke: IHSG, rupiah, SBN. Berita lain: Kapolda Papua Instruksikan, Tangkap Pelaku Kerusuhan di Kabupaten Dogiyai (Tribratanews); Anggia Dorong Pemerintah Prioritaskan Pemulihan Ekonomi Korban Kerusuhan Papua (Liputan Jatim)",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPU0hDOXU2ekN1MnhHTmtPamZzYTRWTnRfS0VUT1A3YlBKYjJNNFlfOFE4SVg5UFdacGtNNHJiWDU5b0tERFRTNUw0QktRTWV1NDRfbGNqNWU1U2JBdmtyZUM4TjZQaEtjcDFZeVhXLTBaUlJNQi1WNWI5OFlITlhKM0pSU3E5WVFlNWVfenNEVzFhSzluSTJFSWpYYjNITFNwYnhoQmhlYkktTUU3WDc2Ykxjcm1MRGc2VllodDFUeFdfNlNNMWdUa29hLVjSAdIBQVVfeXFMT1hGX2pyNDBWVWplMUNMWTdwQ29zUnVFcHlIUEUzSkxubHJ3S1BtZUVaX00tcUNBeENxdnJUSDVPbDBDM2x5SFVqc1lCVnJZdENMakRlSXJlSWlWdnk3clNkUVNlWFY3eUJ4akNOaVF3anhoT3FtQWx3amQwZmJuck1BbUtaV2VycGtuTmVuUlRGQlJwcDFINnNGZWV6Yzc3eVViWkROQmoyWlZEYjNNdnRuVm1lMV9zX0tsNXd4LUYwdXFMSHZzUjBORmhVTjJYVEJ3?oc=5"
+  },
   {
    "id": "ev-kesehatan-202612041820-a9fa",
    "time": "2026-12-05T22:50:01Z",
@@ -589,16 +599,6 @@
    "title": "Emas anjlok 3,6% dalam sehari",
    "body": "Harga terakhir 3.606. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
    "url": "https://gabfx09.github.io/prakiraan-dunia/#gold"
-  },
-  {
-   "id": "px-usdidr-20261120-up",
-   "time": "2026-11-20T00:09:45Z",
-   "level": "kritis",
-   "kind": "harga",
-   "key": "usdidr",
-   "title": "Rupiah melemah tajam: USD/IDR 18.235 (+3,26%)",
-   "body": "Harga terakhir 18.235. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
-   "url": "https://gabfx09.github.io/prakiraan-dunia/#usdidr"
   }
  ],
  "sent": [
@@ -614,6 +614,7 @@
   "ev-indonesia-202612021536-2a4c",
   "ev-indonesia-202612021826-c768",
   "ev-indonesia-202612041021-dcbe",
+  "ev-indonesia-202612041519-a215",
   "ev-kerusuhan-202611271222-6e69",
   "ev-kesehatan-202612041820-a9fa",
   "ev-perang-202611191305-88d5",
@@ -660,7 +661,6 @@
   "px-spx-20261123-down",
   "px-spx-20261123-up",
   "px-spx-20261124-up",
-  "px-usdidr-20261120-up",
   "px-usdidr-20261121-up"
  ]
 }
