@@ -1,7 +1,17 @@
 {
- "updatedAt": "2026-12-04T08:04:22Z",
+ "updatedAt": "2026-12-05T00:02:54Z",
  "channel": "Prakiraan Dunia",
  "items": [
+  {
+   "id": "px-btc-20261205-down",
+   "time": "2026-12-05T00:02:54Z",
+   "level": "kritis",
+   "kind": "harga",
+   "key": "btc",
+   "title": "Bitcoin anjlok 22,9% dalam sehari",
+   "body": "Harga terakhir 45.370. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
+   "url": "https://gabfx09.github.io/prakiraan-dunia/#btc"
+  },
   {
    "id": "px-gold-20261204-down",
    "time": "2026-12-04T08:04:22Z",
@@ -589,16 +599,6 @@
    "title": "Rupiah melemah tajam: USD/IDR 18.158 (+3,20%)",
    "body": "Harga terakhir 18.158. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
    "url": "https://gabfx09.github.io/prakiraan-dunia/#usdidr"
-  },
-  {
-   "id": "px-brent-20261118-down",
-   "time": "2026-11-18T17:04:40Z",
-   "level": "penting",
-   "kind": "harga",
-   "key": "brent",
-   "title": "Minyak Brent anjlok 5,2% dalam sehari",
-   "body": "Harga terakhir 88,32. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
-   "url": "https://gabfx09.github.io/prakiraan-dunia/#brent"
   }
  ],
  "sent": [
@@ -628,7 +628,6 @@
   "ev-transportasi-202612011027-8301",
   "news-2026112021-wallstreet-koreksi-nvidia",
   "news-2026112311-nvidia-huang-kembali",
-  "px-brent-20261118-down",
   "px-brent-20261123-down",
   "px-brent-20261124-down",
   "px-brent-20261126-down",
@@ -640,6 +639,7 @@
   "px-btc-20261121-down",
   "px-btc-20261203-down",
   "px-btc-20261204-down",
+  "px-btc-20261205-down",
   "px-gold-20261119-down",
   "px-gold-20261120-down",
   "px-gold-20261121-down",
