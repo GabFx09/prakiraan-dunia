@@ -1,7 +1,15 @@
 {
- "updatedAt": "2026-12-05T07:28:25Z",
+ "updatedAt": "2026-12-05T07:43:04Z",
  "source": "Google News RSS",
  "items": [
+  {
+   "topic": "indonesia",
+   "lang": "id",
+   "t": "IHSG Menguat 1,35 Persen ke Level 5.410 pada Pekan Ini",
+   "src": "cwibc.co.id",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE92T1oxcnhVa05BSXktR1ctNUlGUnpxcUVzWDBKRFJfM2hKQzg2eWlxREZtMXZTVURDWUNSa283QXFRcFU0VHFvTUduQW5maWFPZDQ1TDNSNDI5YUNrNjUya0Y1OA?oc=5",
+   "time": "2026-12-05T07:23:54Z"
+  },
   {
    "topic": "geopolitik",
    "lang": "en",
@@ -69,6 +77,15 @@
    "time": "2026-12-05T04:57:22Z"
   },
   {
+   "topic": "kripto",
+   "lang": "en",
+   "t": "Bitcoin Price Sinks to $41,666 as $3.62B in Liquidations Shake Markets",
+   "src": "Bitcoin News",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYi1yRFNlaUNkdlZScFAxM3JmVm5GUTNpQmVIaGpQRzhBYS1pbmFkNWYtZUI0VXNpVzBVMERpYWxObjFmTVRmOEJpampMWWhxY0c5TWoxLWJyOGc1dkZ0OE5udmx2OGxDTk83MkRDSUlaVlFYeHpwWC1RRWljSW9hUlZIVVpIaWQ2eG05S3QwblBreEU3TUl1bmpYWlJWYjEtU093c1RIeFZBZm9I?oc=5",
+   "time": "2026-12-05T04:54:34Z",
+   "t_id": "Harga Bitcoin Turun menjadi $41,666 karena $3,62 miliar di Pasar Goyang Likuidasi"
+  },
+  {
    "topic": "indonesia",
    "lang": "id",
    "t": "IHSG Naik 1,35%, Kapitalisasi Pasar Tembus Rp 9.092 Triliun",
@@ -83,14 +100,6 @@
    "src": "Berita Seputar Borneo",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONnEwYnFnNk9XS3g3dHJTZEUzRXl5akFFcmRXMjZhZ1BIbkMyUzJQRjBaZlRDN2JIRUlhbHFxS2VUQXVmNkw0LWRYQm1qNFB6emM5NXFMZDk4MVI4YWdGZWxERmJ2ZnNZOGlfN0JjTVpFWHVyU2dyZXAyVzBQTEhucms1TnRPZ3F2RmlzMDJLSkpVUjRoSTVjZ0xTZjZnR3lSRm1j?oc=5",
    "time": "2026-12-05T04:49:00Z"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "IHSG Melesat 1,35 Persen ke Level 5.410 dalam Sepekan, Kapitalisasi Pasar Tembus Rp 9 T",
-   "src": "kumparan",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQLXd1ZXJ5djh0TklsM2dSWGV4UmJjZ1RxSG4xRjlfN0NFdFNjT0ItOXIzcHJEMDF5UzM3eU1WYWlKYnEwaG9qR1FZVDBMZTR0TFgtc2RrZGU3VmJoenF2czZTZURidjRQT3lEb2kyN0sxVGllbHdmdi1BNFZVcXozLXltc2hDM3J0d1dSUVBpM3BNSnRPeTl0UmdDX0JIZW9FdzIxZjFoUG9KcXc5MjZaRmY3d281WmZTUFFrSXBRbUo2YnpVM01YemNSU1lwZ0U?oc=5",
-   "time": "2026-12-05T04:28:00Z"
   },
   {
    "topic": "indonesia",
@@ -234,6 +243,15 @@
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5",
    "time": "2026-12-04T23:33:41Z",
    "t_id": "Wall St Week Ahead Prospek suku bunga Fed akan menguji rebound rapuh saham-saham AS"
+  },
+  {
+   "topic": "saham-as",
+   "lang": "en",
+   "t": "US Stock Market down: Factors that pulled down S&P 500, Nasdaq, Dow Jones, Russell 2000 at Wall Street",
+   "src": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNTU9hSGMxUkc4U1hfWWhpd2lXM2xTWklHTXdMVFRzZGRJMlpocGFveWxDVWFhc2hjSGxNZkZUZmgyM29jMDlXRWVxOFBWVXEtT2RjTzgtT2Q1ZzVJb2FURjVqdDJLTGdTWHFoVlRPaVhNNUVlVWNIZEs2ZWdRSU9RSFFxZ1QxM2w4b21TVXAtd0VzdEwzU2RSWmR0OHhXSXZwUjhSeGlMSG5yTkRfNjN1bHhsbDI0S3JKUG5qUDlIYTliTGk1OXN4eXNvRjl1X1R2b1NEZXpKUV9wMjFjRVZEZjhOSUgzYnpxX3FoUjBQVHB5SjVHbnBGUVFB0gH_AUFVX3lxTE1FSU5BQm4yS1JHTWU2dmNfejdQWENPWjY0RUhpRHMzNHNISTFlODA1d01HdVAzWUdSdUZsVmdraHFueGs5RXNfZGtJSXJZNjVMb2diX1ZybGppTjZYQlFLZm81NHNaWFRyZzhZTVJtSUlEeXRMOUdJUkNkTjhDb2pFekY0R2tsWTRXRS1IU3pjbm5wb0doZld5SVZsenBReHFVSWxBTU1naHg3SWZPSGNVX212ck9PWkJCb0FCSHNGV3dBYUZPM2E3VmFDRC0wOWRJeDFHc2FmZUtlWGFmNGI1eVVSQ0M1d2dHU3ljSy1VQXFFNDFYcGFienVESTJLTQ?oc=5",
+   "time": "2026-12-04T23:23:36Z",
+   "t_id": "Pasar Saham AS turun: Faktor-faktor yang menjatuhkan S&P 500, Nasdaq, Dow Jones, Russell 2000 di Wall Street"
   },
   {
    "topic": "bank-sentral",
@@ -380,15 +398,6 @@
   {
    "topic": "kripto",
    "lang": "en",
-   "t": "Mark Cuban speaks out amid cryptocurrency, Bitcoin price crash: ‘I was wrong’",
-   "src": "Fast Company",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSGp5d0o3QUczQmVrUUE1bUVSYkFOa0JLZWRPeFZyRmxrTTd5WW41THdQeGtlcElLWGZscS1KdFROUEh2Q0M1ejYwY21zLUNJcVdGTkJUZXRndVRMdVZHaHV4NEJPbTBaU0xJZEVOZWVmNldkUEl3VUNTMDU3TzlWQVIzZ25lT2k3X3d4RVN4d3djcklSUW4yZUVaTDZSbUNXY0VqREh6TTc5R3lGQjA0VHdLbE9zaGZzUHhNRnln?oc=5",
-   "time": "2026-12-04T20:03:24Z",
-   "t_id": "Mark Cuban berbicara di tengah cryptocurrency, jatuhnya harga Bitcoin: 'Saya salah'"
-  },
-  {
-   "topic": "kripto",
-   "lang": "en",
    "t": "As bitcoin price falls, investors can get a tax break — but there are key things to know",
    "src": "CNBC",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QRkVHLXpTQ1NBN05BbE44WXhDTi1hd2hxaXdCSnZlc1BORHNpeGN1MzQ5cXY5S255Uk5hMXBsdFhnWEtnM3VIT2Vnamh6OWR2b3FycnlKZDItckM4ODYxNXJEYzJCWVdMN1h2WkZGVlNKU2VQN2VFbG1jWUJKd9IBgwFBVV95cUxPV0g0eXBlT3RiTGE3OUJJMzFsQmRocnhZWi1RNEltRmF3Vk55c3V3Y0hYMWlCNFFuTU91aVVzcGVyT2IxRy12SWo2OENZNlVHOXE3ekVvcXNFcWtMS2RqMHprbnVvLVEtYnUyWElVWnlZcUhoeWc3NnhTdTNaeXd3bXNKaw?oc=5",
@@ -511,15 +520,6 @@
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5VaGN0cjdpdG9ISmlJWEVPX3U1b1NVQTdmenZUaktPRzJTOHB5LWxuYWxFQlV6UEJpUE5PdEFLVVhROGtFZFBTYmxqSzVkME1xbjlXQjU3eHdpeVA1RElYYmQ1SC1UYkxvMnFBaXJWTk9CNkU5UDJkVEl3Y0VNUQ?oc=5",
    "time": "2026-12-04T14:47:47Z",
    "t_id": "Nvidia dan saham AI lainnya melemah di Wall Street, bahkan ketika sebagian besar saham AS menguat"
-  },
-  {
-   "topic": "china",
-   "lang": "en",
-   "t": "Free Trade Was Supposed to Transform China. How It Changed Us Instead.",
-   "src": "Barron's",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1amVWN3NIdm5BTy1PRjlmMURhNnZ2am5xZnBoSFhfelJha3ZzZ1JFX3ROYmhjcTJuVlU1RjZTU3FXNnhkUUJwbUJSS2FZY1I0a21WN2w1TklaLS0ySEFneFFIb2FxY1lGVDR6VTdDSVFybXU3bkJVUg?oc=5",
-   "time": "2026-12-04T14:37:00Z",
-   "t_id": "Perdagangan Bebas Seharusnya Mengubah Tiongkok. Bagaimana Hal Itu Mengubah Kita."
   }
  ],
  "errors": []
