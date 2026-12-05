@@ -1976,6 +1976,17 @@
    "ihsg": 5410.689,
    "usdidr": 18415.0,
    "ust10": 5.022
+  },
+  {
+   "t": "2026-12-05T03:57:58Z",
+   "risk": 82,
+   "btc": 44213.01,
+   "gold": 3820.1,
+   "brent": 91.44,
+   "spx": 7297.07,
+   "ihsg": 5410.689,
+   "usdidr": 18400.0,
+   "ust10": 5.022
   }
  ],
  "horizons": [
@@ -2422,6 +2433,22 @@
  },
  "news": [
   {
+   "t": "IHSG menguat 1,35% sepekan dengan nilai transaksi BEI naik 23%",
+   "src": "BeritaSatu.com",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX2MtdjlZaHAtVkJTM1BXdU5vTFViS1RrUENHU0xUeENpZ252dndXSFVtdTBFeEEyaDVXbHFJWFB2dThGQlBMN18xX3R0NmZXV1lrSVVwRk1GV3VERDN4NWR5R1p1UW9SNUVtc1VIY09ES1hyUHVwS3d5Q1dVOTd5UnZtQVlybk5fSDJnR1hDQjBWaDBLYlFGYmpvOE1iSE9SVVhyVk9n?oc=5",
+   "time": "2026-12-05T03:30:41Z",
+   "impact": "netral",
+   "assets": "IHSG"
+  },
+  {
+   "t": "Reuters: Fed diperkirakan menaikkan bunga pekan depan dan dua kali lagi pada 2027",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5",
+   "time": "2026-12-04T22:55:51Z",
+   "impact": "turun",
+   "assets": "Rupiah, SBN, saham"
+  },
+  {
    "t": "Standard Chartered memangkas separuh target harga Bitcoin hingga 2030 karena risiko AI dan kuantum",
    "src": "The Block",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUnNvT18wQVJzTTVEbkVKOVd2TmZiSGZpMFNGTm1yZF9OZDlhYnFjSlpNYkRXOHlOSUJNV2ZFTi1JalM5dUFmN2NJQmotXzAxTHR4ZDBzMzVDZndGUnBDZ1UzNzFxdzJFNzE4NEF2UFdNTmFrMDBWNXUwcC1zcmRZeTBkUXlZbDZ4VGRjZWFWT0NNMHRGbENTNWNsTmdRY2gzbVJWWXAwU2d2NXBtdEtBRXhLZE5NZlpvNnoxSQ?oc=5",
@@ -2500,22 +2527,6 @@
    "impact": "turun",
    "assets": "Minyak Brent",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu?oc=5"
-  },
-  {
-   "t": "Bank Indonesia bantah rupiah sempat tembus Rp18.800; masih di kisaran Rp18.400",
-   "src": "BeritaSatu.com",
-   "time": "2026-12-04T06:31:38Z",
-   "impact": "netral",
-   "assets": "Rupiah",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN3hnTzQyUFdmVXhvSVVRdGdjYjNqNGFyUlhtSE5NdXJmQXhuQ3NLQjZFSGpaWll0TlA4a1luMl9ZUWI1YmNzSFU2WDFWUnRHaHROY0VmQmhBTEVSNVJGODc1NHBTeTM2Yl90QVpKdmNaNDd1Z2xCd0xTVlViZUpJQ3ZVczJWMmRlWmc?oc=5"
-  },
-  {
-   "t": "El Nino mengancam harga pangan; inflasi Indonesia diprediksi naik hingga semester I 2027",
-   "src": "Kompas.com",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLUstNlZab2ZyZjd6UkFUZllpYnhwTnRmTjNBdG9vWW5FM2ZPaGlBR2EtUjdFOXdaRmh2YWlWLXhTc05EanpOZXNzVmpnYmhDckVQSVpJRzRyRV85bFFKYkJkRlBIeDNLNTdnekptdVZmQ2dqd2tHR21QOWZYaDBJSEVrc1dfdzM1OEotZlMyQ1JaSzI2NERGWkNUWlVxeHFKZy1ndkVnNXk4WENKajdwWER5U2lEY2xWR1VkZHhNc2t3dw?oc=5",
-   "time": "2026-12-03T12:00:00Z",
-   "impact": "naik",
-   "assets": "Rupiah, SBN, deposito"
   }
  ],
  "readings": [
@@ -2554,10 +2565,10 @@
   },
   {
    "c": "neg",
-   "d": "-24,21% hari ini",
+   "d": "-24,89% hari ini",
    "h": "btc",
    "k": "Bitcoin",
-   "v": "$44.617"
+   "v": "$44.213"
   },
   {
    "c": "neu",
@@ -2575,10 +2586,10 @@
   },
   {
    "c": "neu",
-   "d": "+0,10% hari ini",
+   "d": "+0,83% hari ini",
    "h": "usdidr",
    "k": "USD/IDR",
-   "v": "18.415"
+   "v": "18.400"
   },
   {
    "c": "neu",
@@ -2590,8 +2601,8 @@
  "regimeText": "Fed hampir pasti menaikkan bunga meski pasar kerja AS melemah, sementara aksi jual saham AI dan kripto yang tajam memperburuk selera risiko global. Hormuz dan rupiah tetap menjadi sumber risiko utama.",
  "regimeTitle": "Bunga AS tinggi, saham AI dan kripto tertekan, Hormuz rapuh",
  "risk": 82,
- "riskNote": "Risiko naik: Bitcoin anjlok ~24% sehari dan saham AI tertekan, sementara Fed tetap diperkirakan menaikkan bunga.",
- "updatedAt": "2026-12-05T00:58:00Z",
+ "riskNote": "Risiko tetap tinggi: kripto dan saham AI tertekan, Fed diperkirakan menaikkan bunga, Hormuz rapuh.",
+ "updatedAt": "2026-12-05T03:57:58Z",
  "cycles": [
   {
    "id": "ekonomi",
@@ -2909,10 +2920,10 @@
  "brief": {
   "date": "2026-12-05",
   "points": [
-   "Bitcoin anjlok ~24% dalam sehari ke sekitar $44.600 (sempat di bawah $43.000), terendah sejak 2024; likuidasi futures sekitar $2,3 miliar dalam satu jam.",
-   "Saham AI tertekan: Nvidia turun hampir 8% dan S&P 500 -1,5% ke 7.297 di tengah keraguan belanja AI.",
-   "Fed diperkirakan menaikkan bunga 25 bps pada 9 Des meski lapangan kerja AS turun 6 ribu; UST 10 tahun ~5,0%, rupiah ~Rp18.415, IHSG 5.411.",
-   "Iran mengklaim tanker terkena ranjau di sekitar Hormuz (belum terverifikasi); Brent ~$91,4.",
+   "Bitcoin masih tertekan di sekitar $44.200 (sempat di bawah $43.000) di tengah kekhawatiran komputasi kuantum; aksi jual kripto belum mereda.",
+   "Saham AI melemah: Nvidia anjlok ~8% dan S&P 500 turun 1,5% ke 7.297 setelah kabar penundaan dokumen laporan Nvidia (belum dikonfirmasi penuh).",
+   "Reuters: Fed diperkirakan menaikkan bunga pekan depan dan dua kali lagi pada 2027; UST 10 tahun ~5,02%. Rupiah ~Rp18.400, IHSG 5.411 (naik 1,35% sepekan).",
+   "Ketegangan Hormuz berlanjut (klaim ranjau, jet F-16 AS jatuh dekat Hormuz, pilot selamat); Brent ~$91,4.",
    "Pantau: FOMC 9/12, CPI AS 10/12, RDG BI 15–16 Des."
   ]
  },
