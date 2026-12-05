@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T08:56:10Z",
+ "updatedAt": "2026-12-05T09:10:47Z",
  "source": "Yahoo Finance (data dapat tertunda hingga 15 menit)",
  "quotes": {
   "spx": {
@@ -3095,10 +3095,10 @@
    "ok": true
   },
   "btc": {
-   "price": 45152.18,
+   "price": 44964.94,
    "prev": 52760.8906,
-   "chg": -14.42,
-   "time": "2026-12-05T08:56:06Z",
+   "chg": -14.78,
+   "time": "2026-12-05T09:10:40Z",
    "series": [
     [
      "2026-07-28",
@@ -3618,7 +3618,7 @@
     ],
     [
      "2026-12-05",
-     45152.1797
+     44964.9414
     ]
    ],
    "currency": "USD",
@@ -8877,7 +8877,7 @@
    "name": "Emas Antam 1 gram (harga beli)",
    "src": "emasantam.id",
    "url": "https://emasantam.id/harga-emas-antam-harian/",
-   "fetchedAt": "2026-12-05T08:56:14Z"
+   "fetchedAt": "2026-12-05T09:10:51Z"
   }
  }
 }
