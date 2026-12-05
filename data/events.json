@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T05:46:12Z",
+ "updatedAt": "2026-12-05T06:01:03Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -79,41 +79,47 @@
    ]
   },
   {
-   "id": "kesehatan-202612041820-a9fa",
-   "cat": "kesehatan",
-   "label": "Wabah & darurat kesehatan",
+   "id": "perang-202612040700-6c4b",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
    "lang": "en",
-   "title": "New York Reports Second Measles Death in Current Outbreak",
-   "src": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRmJBeEU5Z0FybE52MEJFTHRQWGdVV1dBZUNSQ2lqUWdvNGhwMGd5MEpXVVNjYk1vS296UEVuYzhkZG9qdFRncDFnNE5PYldOZkZRRUxicXBlRTRyM1hTd2JBWFl4OXZzYkgzZ09qbXB6YjIzTkFDYTVRY2lRalFodjJLOWNzbGM1bm9xaGhkNHRxTDBtc0Fja095YUlhU2Npd1Itc21xTUNkdlRy?oc=5",
-   "sources": 4,
-   "recent6h": 1,
-   "score": 4.5,
+   "title": "Russian missile attack kills two, injures at least 11 in Kyiv, officials say",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcEZ3QzkzZ1oyYUd3RExjUnJFYkk3RFR1WkR5M1IyclJRbUR2OHZRdFBTYUEyUFg0b3hTZkZfYndjTVFPbDhxZ2xvTGhDeTJud1Rmb0VnVlF1TTNZa2NESEJJQXBvODg1OHR4ZWVBeklhcnNkRUU1T0tibDNiR1hqME9wYWhIYWk4MEh0QU9IenQyR1dJT2lsMmJidzFkb3dZVi11U1ZfeE40TTlwSTAxXzhxNA?oc=5",
+   "sources": 5,
+   "recent6h": 2,
+   "score": 6.0,
    "level": "sedang",
-   "first": "2026-12-04T18:20:53Z",
-   "last": "2026-12-05T00:09:48Z",
-   "assets": "Saham farmasi, maskapai, pasar luas",
+   "first": "2026-12-04T07:00:00Z",
+   "last": "2026-12-05T05:15:00Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
    "more": [
     {
-     "t": "Second unvaccinated child dies amid New York measles outbreak",
-     "src": "upi",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRjRsR3Y0TlNwZ1oxZXp1Mi1tdjI0N3FrQlJpcnktNTNENHNnOFVDLWkwUkpoYUpZQTRfUVk0azlFTi02S3J2VEYwLWZOOElQbVB1X095aGt4T3ZoeFZGdW1oX1M1VnZBNlQwX09JbGxGM0NJZi0yS3Z1eEQ1WVZmZ1g0Z3F1empfUlZF0gGQAUFVX3lxTE14dDJaZmVNUHRnMUpwUHR1T2JyZWItNFVFZm81RjRDSGhXUmtBdTZDd2hpRjAzeklLNUx5VDRDek0zWkZSenVpUG5yODVZUmdVd1lEcjJMenhaaTY2WE40NWM3bkNET0czd1RjYnhqSmR3TWxDSk01OTcwdTIySV8xRnFfQ2FlbXdFeXhwTGhoSA?oc=5",
-     "t_id": "Anak kedua yang tidak divaksinasi meninggal di tengah wabah campak di New York"
+     "t": "Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 17",
+     "src": "The Kyiv Independent",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX1BGakIzX0RmYjhHZHNwTGNwMzZOR0k0SG05MWJCRmpVM0QydXlvSUxvblFTcXNOSF9kd19XNUhSb0hUbXBtbWtoNTNlaE4yYzdRUEVVUk4zMVpPcDVSMXNDMkhVS3lWUUNJTm00R0Y2OWdfM3hQWWlURkpDdlhEOC1RcTZERDFxd2JUUzdn?oc=5",
+     "t_id": "Rudal balistik Rusia menghantam rumah-rumah di Kyiv, menewaskan sedikitnya 2 orang, melukai 17 orang"
     },
     {
-     "t": "Indiana reports 1st measles death this year, as New York sees 2nd fatality amid outbreak",
-     "src": "ABC News - Breaking News, Latest News and Videos",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRXBnSjg2aHZtTXg0dURZOXU4dDRvZFUtZUZjdjNQWWtEdEwzUXhMalo3S3d5T190ZVJ3UVJJdENyUFRFTGQydzNBOTRGV1lwX1FkNkJCSFhBQnVoWmhUb3dZLTlDZlV0eXo1ZWR6a2VvdmNaT1VOZUlfVHJBX2RBLTlCXzFudTFqamhlU2FWamFpSDBWTGdSUGRjdnM4MjlH0gGmAUFVX3lxTE12R2ZjUmgtcmtLcE5QYXZsVjEtNUhna0hnSzVCYTBBaDQ5U0p0c2dtMkVEek1xUHdmMjZTNl9uOTN2dVpoS3ZxZThXV0t6YmVSVWhlRUMtVHJld3ZPM25RcHJXZTk2Rmwxa0ZUNkNtWjJRZWxRemJNb2J3bTJFQkdMU19VMXF5c2V1b2VfclJvbFExTkg1dzBBTzNBWlFDM3ZmUXlQOVE?oc=5",
-     "t_id": "Indiana melaporkan kematian akibat campak pertama tahun ini, sedangkan New York mencatat kematian kedua akibat wabah ini"
+     "t": "Russian Ballistic Missiles Hit Kyiv: 2 Killed, 12 Wounded",
+     "src": "Kyiv Post",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHTDBQcUZncmUwaDVBem1oRi05Umpwbkd6S0EtOU5wY3R2em5CSHEzMFpURjZkaU1JZ2Vxbmd1V1lIY0hpbXUzYWVVaw?oc=5",
+     "t_id": "Rudal Balistik Rusia Menghantam Kyiv: 2 Tewas, 12 Terluka"
     },
     {
-     "t": "Unvaccinated Seneca County child dies of measles, second death in NY outbreak",
-     "src": "Times Herald-Record",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ2VtMUc2cDNxejVDS2FkZHduM01aZTFZdkNNbDA0T01aemR3Qm1IcHl1d09BUmxkRVg4aVUxSUFpTzBrSF9LbXNDeldzX1VhVERYcU1wVE1pSGZYNl9kQVM1NHowUHZobU5LQWg5OF9aSXc1NjU3TWZBZDFYcjEteU9NdFZCdno3dENVOXBIZnJKa0R0aVcxaXAzRWNTd0luLTU2ZU85ZmdyM0ZDTzJ0Z3U3bzJxOWVhWHR3YkpHWndXUXljUDNiZDlDT3BzS1NMRE92RzlB?oc=5",
-     "t_id": "Anak Kabupaten Seneca yang tidak divaksinasi meninggal karena campak, kematian kedua dalam wabah NY"
+     "t": "Russian Missile and Drone Attack on Kyiv Kills One, Injures 12, Including Teenagers",
+     "src": "UNITED24 Media",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWkIwamtla2JxVmFJZ1hOZEVFZjNXcUlabm9TZ1IxeWFreFViLU1veEM4bUhnaWlOOUwya2NwRUp0YVBwNWRrR2pCMFVKVjVMak00Wk1IMFpGTi1uMnVaUHg3ODZvbElDOUNMWUdKSE5VWkcxWks2SktFY2ZQY3BLRFgzOTJVZmtwd2pfcHZHMHB2MFJYMFVCZWI2ZVBYSERfbGdlWUpQLWxwbHZleGxQUWlUdklzQzFtdGZMQUhURXhPMlp0SjdV?oc=5",
+     "t_id": "Serangan Rudal dan Drone Rusia di Kyiv Menewaskan Satu Orang, Melukai 12 Orang, Termasuk Remaja"
+    },
+    {
+     "t": "Explosions Hit Russian Plant Supplying Iskander, Kinzhal and Zircon Missiles and Major Bomb Arsenal",
+     "src": "UNITED24 Media",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOR1pZdHNUMjJEQ05reDE1a05yVER4WnpXVUxud3dzVmFLRE9KYkptQnh6RGkwem9DR2FuMHU0NDAwZDBXWnN3YldVSjliX2JmMkdBTGhRR3E2MnNEQ3E4NHhCZExSelV6Zm9uTXdJdEVTaG90aW5Gd2pkM2JhZ1Z3eHd3ZFBEX0twMTVjNGRnMnRYdmxaMHBoSTN0SXhJSHpmbV9TalFPX25vcjF1RGt5ZHRZc2pRZkVib3hUYWJmX2FQdkJiZXdrS04ySWJYZ1RrYkMyc1B5Q0RCQVYxWlE?oc=5",
+     "t_id": "Ledakan Menghantam Pabrik Rusia yang Memasok Rudal Iskander, Kinzhal dan Zirkon serta Persenjataan Bom Besar"
     }
    ],
-   "title_id": "New York Melaporkan Kematian Campak Kedua dalam Wabah Saat Ini"
+   "title_id": "Serangan rudal Rusia menewaskan dua orang dan melukai sedikitnya 11 orang di Kyiv, kata para pejabat"
   },
   {
    "id": "indonesia-202612040234-cf75",
@@ -177,68 +183,6 @@
     }
    ],
    "title_id": "Rusia Mengintensifkan Serangan Rudal dan Drone Musim Dingin Untuk Menghabiskan Pertahanan Udara Ukraina – Analisis"
-  },
-  {
-   "id": "perang-202612040700-6c4b",
-   "cat": "perang",
-   "label": "Perang & serangan militer",
-   "lang": "en",
-   "title": "Russian missile attack kills two, injures at least 11 in Kyiv, officials say",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcEZ3QzkzZ1oyYUd3RExjUnJFYkk3RFR1WkR5M1IyclJRbUR2OHZRdFBTYUEyUFg0b3hTZkZfYndjTVFPbDhxZ2xvTGhDeTJud1Rmb0VnVlF1TTNZa2NESEJJQXBvODg1OHR4ZWVBeklhcnNkRUU1T0tibDNiR1hqME9wYWhIYWk4MEh0QU9IenQyR1dJT2lsMmJidzFkb3dZVi11U1ZfeE40TTlwSTAxXzhxNA?oc=5",
-   "sources": 3,
-   "recent6h": 0,
-   "score": 3.0,
-   "level": "sedang",
-   "first": "2026-12-04T07:00:00Z",
-   "last": "2026-12-04T21:45:17Z",
-   "assets": "Minyak, emas, dolar AS, saham pertahanan",
-   "more": [
-    {
-     "t": "Russian Missile and Drone Attack on Kyiv Kills One, Injures 12, Including Teenagers",
-     "src": "UNITED24 Media",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWkIwamtla2JxVmFJZ1hOZEVFZjNXcUlabm9TZ1IxeWFreFViLU1veEM4bUhnaWlOOUwya2NwRUp0YVBwNWRrR2pCMFVKVjVMak00Wk1IMFpGTi1uMnVaUHg3ODZvbElDOUNMWUdKSE5VWkcxWks2SktFY2ZQY3BLRFgzOTJVZmtwd2pfcHZHMHB2MFJYMFVCZWI2ZVBYSERfbGdlWUpQLWxwbHZleGxQUWlUdklzQzFtdGZMQUhURXhPMlp0SjdV?oc=5",
-     "t_id": "Serangan Rudal dan Drone Rusia di Kyiv Menewaskan Satu Orang, Melukai 12 Orang, Termasuk Remaja"
-    },
-    {
-     "t": "Explosions Hit Russian Plant Supplying Iskander, Kinzhal and Zircon Missiles and Major Bomb Arsenal",
-     "src": "UNITED24 Media",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOR1pZdHNUMjJEQ05reDE1a05yVER4WnpXVUxud3dzVmFLRE9KYkptQnh6RGkwem9DR2FuMHU0NDAwZDBXWnN3YldVSjliX2JmMkdBTGhRR3E2MnNEQ3E4NHhCZExSelV6Zm9uTXdJdEVTaG90aW5Gd2pkM2JhZ1Z3eHd3ZFBEX0twMTVjNGRnMnRYdmxaMHBoSTN0SXhJSHpmbV9TalFPX25vcjF1RGt5ZHRZc2pRZkVib3hUYWJmX2FQdkJiZXdrS04ySWJYZ1RrYkMyc1B5Q0RCQVYxWlE?oc=5",
-     "t_id": "Ledakan Menghantam Pabrik Rusia yang Memasok Rudal Iskander, Kinzhal dan Zirkon serta Persenjataan Bom Besar"
-    },
-    {
-     "t": "Drones slam major Russian missile plant and weapons arsenal in overnight attack",
-     "src": "The New Voice of Ukraine",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaTVCYVFtb1Y2WjNYaXhmamdCbHBRNWhFMnVhQnd4dTM0NW9fMy1LVUVFQXlLNWRhU0JqVDJnaWpHNXdMT1lDUkRxWk5oNngyNDJpb1VZbUdmOTJyQ1ZKQ3hoS2tDbGQtN25GVFV5NW83a0xtYUYyNC15MlItcmV5SXh0OWVQN3Y0RWVYQ2tmb1JjRVdmSE5qSWhxTUxCZVlEMnVFNFRUSHpqU2dPNDN5UDRIdkNEQ1A2R2xSV9IBsgFBVV95cUxPclZPNmdLLWVMTjNjUzRVSVJkODdza1hPSEdNcm1Jc3ZWMl9meXFTWGxUaUFPbDBQU1cxRmZwMDZPelFSeVltdDd3ZWdobkdzMENtQXpWZmgyUEREaG9objBpWEFlLWtPTng5RzY3aUllRlFLMnc4c1V2cFBnVlZKdTgtRExuWVBKN1dWd0lHcEVrTDYxbmkzbGZIUzlqV0FSbV94d2ZycUctRnlOT1ZJMXRB?oc=5",
-     "t_id": "Drone menghantam pabrik rudal dan gudang senjata utama Rusia dalam serangan semalam"
-    }
-   ],
-   "title_id": "Serangan rudal Rusia menewaskan dua orang dan melukai sedikitnya 11 orang di Kyiv, kata para pejabat"
-  },
-  {
-   "id": "perang-202612040700-6c4b",
-   "cat": "perang",
-   "label": "Perang & serangan militer",
-   "lang": "en",
-   "title": "Russian ballistic missiles slam homes in Kyiv, killing at least 2, injuring 17",
-   "src": "The Kyiv Independent",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX1BGakIzX0RmYjhHZHNwTGNwMzZOR0k0SG05MWJCRmpVM0QydXlvSUxvblFTcXNOSF9kd19XNUhSb0hUbXBtbWtoNTNlaE4yYzdRUEVVUk4zMVpPcDVSMXNDMkhVS3lWUUNJTm00R0Y2OWdfM3hQWWlURkpDdlhEOC1RcTZERDFxd2JUUzdn?oc=5",
-   "sources": 2,
-   "recent6h": 1,
-   "score": 2.5,
-   "level": "kecil",
-   "first": "2026-12-04T07:00:00Z",
-   "last": "2026-12-05T05:15:00Z",
-   "assets": "Minyak, emas, dolar AS, saham pertahanan",
-   "more": [
-    {
-     "t": "Ballistic Missile Strike Hits Kyiv, Damaging Homes and Injuring Civilians Including Children",
-     "src": "Inkorr",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOay0xd3JIZGJpQ2sxTXZ1dHlLWWo5QzVsS3NlcE5wRnlhV1VSWmNrSE84OVczMUdaUGhQYWJrMmtjaE5pY2ZtZjBYQnFXN2FNekl0RE82RExqSlpqcWtNMFJhSThfVjdrY2ZzQ0tWb0c5eXNOcEwtVS1acnBqcDJ1NlljQkdLS0c2QkxHX3hhUG50STNrekp2YjhMSXk5S0llYW9FVmE0WTZGTV9uNGxTWTRBOUNqaTV4UGg2bTJwdmV4Z9IBwgFBVV95cUxOay0xd3JIZGJpQ2sxTXZ1dHlLWWo5QzVsS3NlcE5wRnlhV1VSWmNrSE84OVczMUdaUGhQYWJrMmtjaE5pY2ZtZjBYQnFXN2FNekl0RE82RExqSlpqcWtNMFJhSThfVjdrY2ZzQ0tWb0c5eXNOcEwtVS1acnBqcDJ1NlljQkdLS0c2QkxHX3hhUG50STNrekp2YjhMSXk5S0llYW9FVmE0WTZGTV9uNGxTWTRBOUNqaTV4UGg2bTJwdmV4Zw?oc=5",
-     "t_id": "Serangan Rudal Balistik Menghantam Kyiv, Merusak Rumah dan Melukai Warga Sipil Termasuk Anak-anak"
-    }
-   ],
-   "title_id": "Rudal balistik Rusia menghantam rumah-rumah di Kyiv, menewaskan sedikitnya 2 orang, melukai 17 orang"
   },
   {
    "id": "indonesia-202612040905-fed6",
@@ -343,82 +287,12 @@
     }
    ],
    "title_id": "Rusia Menyerang Kyiv dengan Rudal Balistik dan Drone; Markas Penyiaran Publik Rusak"
-  },
-  {
-   "id": "kesehatan-202612041237-bc56",
-   "cat": "kesehatan",
-   "label": "Wabah & darurat kesehatan",
-   "lang": "en",
-   "title": "Portugal Announces Three More Bird Flu Outbreaks on Tomar Poultry Farms, With About 300,000 Birds Infected",
-   "src": "Nature World News",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNelhsMGk0M3JneEd6aWZsb0VkSjV5b0NtSUtKeklNd1pQNFpINW5XODJKSnJuUkdsUVljOTlGTk1QNW95bUhuaTNZUDNxaW8tOHdua2h5S05MYng3MkxkQlRKcU1HenQwSU0yZk9GcG5ncnNfa2tzWG9jb0ZaZTNpSDZ6VHNsTXFsVl9FMnNieWREMnFJWjZyZUJXNW8zTUVzaTVhOVF5WkxpSk43RDZ4eWRCakdOaGhmNjZfcFJkZ1U0cTFhNWVhdFc0Nm5oSGhadXdTOXZrX2h3Y0pFZmxhQV9JWHVzWERPZ2tYVQ?oc=5",
-   "sources": 2,
-   "recent6h": 0,
-   "score": 2.0,
-   "level": "kecil",
-   "first": "2026-12-04T12:37:08Z",
-   "last": "2026-12-04T16:39:04Z",
-   "assets": "Saham farmasi, maskapai, pasar luas",
-   "more": [
-    {
-     "t": "Michigan farmers facing new rules to prevent disease outbreaks like bird flu",
-     "src": "WWMT",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOeWt1SXd4Wk9qdkJHeE9oWFdZX01mNGZ5YkJFOE1IcVNOOThmcGc5LVNUQVNEdFlnRTNyVnpocEYtdnM4YVZMaGRFaTVSNm5mcEpISmtyZklFTUZPWmFSdHpHemxtTXZZOWVBY0JvSERvemVBeHV5Z2pXYmdBWkRMcjBQeUNHc205T1FiX2F1S1hXbDhRUVBwWnphRFFkYjYzV0szMVNFbmNyN2VZQkJMNHY1TXA1N1RLSnppd2hhMno1UVRETHFDRUVpRkh4XzQzQVZhakJocVgtd0N5bVZmUWhQX1NhWjhCR0VIaGxXb000bE5f?oc=5",
-     "t_id": "Petani Michigan menghadapi peraturan baru untuk mencegah wabah penyakit seperti flu burung"
-    }
-   ],
-   "title_id": "Portugal Mengumumkan Tiga Wabah Flu Burung Lagi di Peternakan Unggas Tomar, Dengan Sekitar 300.000 Burung Terinfeksi"
-  },
-  {
-   "id": "politik-202612041128-480f",
-   "cat": "politik",
-   "label": "Guncangan politik",
-   "lang": "en",
-   "title": "Far-Right Makes Major Gains in Spain’s Snap Election",
-   "src": "Irish Rover - Notre Dame",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcDc4dG1UUDE4ZjZYOExxS3o1Yk14dVNvYjdoVGtyc1I0QnFOTFlOQlo2ellQV2k2SHp4bDY3YmNRanBfdDJHLVpLYW5FMks0elpyZllCekpnN0xWVndnc083R2RGWUhXM1h3M3ZnZkl0azJlaG5uNEl6eWpXdjd4Rm5yZWp5NzQ2RmhB?oc=5",
-   "sources": 2,
-   "recent6h": 0,
-   "score": 2.0,
-   "level": "kecil",
-   "first": "2026-12-04T11:28:33Z",
-   "last": "2026-12-04T15:35:35Z",
-   "assets": "Mata uang & obligasi negara terkait",
-   "more": [
-    {
-     "t": "Right-Wing Bloc Wins 51% in Spain Snap Election, Vox Returns With 52 MPs: how 6 outlets framed it",
-     "src": "NewsCord",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOS3R3dGZ3UHRfSlVBdEk0akZZRl9RTUd1RWZ1emY0WkVxc21BdFhRUFQ2ZXdpUGFqMWFqNEdya3RObzNvWTI4R2JMMjhhTTBvZDBTWWFrVTVLMmRDdE1XemtVZFJ4MUU2UUhjTDNuTDhIc05rRlhteHZRMk1ZX3gxR1VVakJIQnZvUVZQZ2hXVFpyZmFjRVJUZ3pmNTZNMVNQc1lGNTE5UkpVRHFyYUtyTDR5d00tNnVGOVBQYm1lNTJtdXpTbzRaLXdPUExHamhBNEZXVHBFYUFCd0w3?oc=5",
-     "t_id": "Blok Sayap Kanan Memenangkan 51% di Spanyol Pemilu Secepatnya, Vox Kembali Dengan 52 Anggota Parlemen: Bagaimana 6 Media Membingkainya"
-    }
-   ],
-   "title_id": "Kelompok Sayap Kanan Mendapat Keuntungan Besar dalam Pemilu Cepat di Spanyol"
-  },
-  {
-   "id": "kesehatan-202612040404-7a57",
-   "cat": "kesehatan",
-   "label": "Wabah & darurat kesehatan",
-   "lang": "en",
-   "title": "'Disease X' threat as expert warns 'we are not ready' for next pandemic",
-   "src": "Yorkshire Live",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQkF2TGVIZWRlVzR3SW1hWERraU8zYldSc1hqdGVNVmNmRUV2M3lvMVNRMjMyZFF3OEs5a3hlaFh2MndXaW00OXFnMjl0Q3o5cDdIR1poQkI5em80Yl9DakFFNGNMOHUtcUwzOGRIRTdLWkliVkxrSzh0YTc0QTdSX09FTkJvZG5IODJlQ1dLY0J3Z9IBlwFBVV95cUxQUTFyRnQ4QUtQYXdrRWh2b3Y1UDRWM19VbXBiNndtYmlGMDQ3X1l6THpJMjdKZ1B2TE5OS1ROamlVRThtcWV1S0RqUmlLcGdyNlE3eDZjRFhCVlBiYzdoZXIyWHlNektVQ0RtZm40UTNHNFFoSWhkSW45allicVJfNVlIM1AwR0N3VEp4ZkpUS1hEeEJCcHJN?oc=5",
-   "sources": 2,
-   "recent6h": 0,
-   "score": 2.0,
-   "level": "kecil",
-   "first": "2026-12-04T04:04:00Z",
-   "last": "2026-12-04T09:07:00Z",
-   "assets": "Saham farmasi, maskapai, pasar luas",
-   "more": [
-    {
-     "t": "'Disease X' fears as expert warns 'we are not ready' for next pandemic",
-     "src": "Daily Star",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOd0ZCUXowSHpJM0FZRE53QUstUW5zeHpFUl9kQUxPOGZXZ3p6cmdtRUpiTC1CS3BZaDN5U2ZjYWlDb1BDMllhdWk3Q0hvN2VYRVdJa3pVMGl2UkpoaTFuSFlucF9QamNJWlpqRTZiRVRvdDZhb3pzTDlWYmtYaE1sWVRELS1TVFJwUnc?oc=5",
-     "t_id": "Ketakutan 'Penyakit X' karena para ahli memperingatkan 'kita belum siap' menghadapi pandemi berikutnya"
-    }
-   ],
-   "title_id": "Ancaman 'Penyakit X' sebagaimana diperingatkan oleh para ahli 'kita belum siap' menghadapi pandemi berikutnya"
   }
  ],
- "errors": []
+ "errors": [
+  "politik: HTTP Error 429: Too Many Requests",
+  "transportasi: HTTP Error 429: Too Many Requests",
+  "keuangan: HTTP Error 429: Too Many Requests",
+  "kesehatan: HTTP Error 429: Too Many Requests"
+ ]
 }
