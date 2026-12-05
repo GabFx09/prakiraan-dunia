@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T05:02:21Z",
+ "updatedAt": "2026-12-05T05:16:59Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -48,9 +48,9 @@
    "title": "11.111 Warga Mengungsi akibat Kerusuhan Papua, Terbanyak di Wamena",
    "src": "CNBC Indonesia",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVTRuVXFqTU13RS0wbUZ5dDczbW1uSzU5ci0xUWtncjFWOUoyOGRlZG1XQ0plNzY4SUNjZ1ZSV243NXVjelJ0X3ZxVTdPbTFocmxHZVVpODhsZ1FoMnBuOFdSLU5GZUNSWXpvOG1tSUpZd3BJZHdBM0FtYjB4eVo1UmN4ZkVBakdWcEVkSFBZclNjc1BBdHZEX0xRcHV6ZWZSUE1MU2dIYzJLNFJTeHVITURvYkNQbjZVbTRDZ0l1RjU?oc=5",
-   "sources": 10,
+   "sources": 12,
    "recent6h": 0,
-   "score": 10.0,
+   "score": 12.0,
    "level": "besar",
    "first": "2026-12-03T23:12:00Z",
    "last": "2026-12-04T16:50:13Z",
@@ -72,9 +72,9 @@
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVml5OUdlLTRSUEhZTjFEV0N2cVZNM2kzRDc5MG5BVlExS1dxYWt4NmtnMmlnWGFONUJ4ODNrbVJBOUlLMTVZYzJnZU0ySkpaV1JCOE9lWnBQXzNPNTdYcXpuZWFuaVRfN29BcEtBR3BDZ2hwUnhZZ0Vtd1hXVG5wdHd0ak1iOWRUU09lX25VSV9nYzlnblRwMlhQWEFoZkx6eUE?oc=5"
     },
     {
-     "t": "Kerusuhan Terlarang di Wamena 62 Korban Tewas - Poros Jakarta",
-     "src": "Poros Jakarta",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaUY5YnA2aGU3RnlzMjB4aGd0R1NmaXROcUNPX3dqTjF3U3dEbDZtS1VxeEJ3aGhjWFZubjNlM2lyaW1JVzd1R2VfLTRqZW95X08xQXZQaVhvSGhjc3JqUkJMRnlvdjM4V3RrUXliLUs1dnlFOXJYZlBUQ1dpdjdDNmVKQ3Rmd0lFTGFfMHZIMkVib2lpTWg0c3ZR0gGfAUFVX3lxTE5fRXpTOHVuQ0FBUkl0UncxaWlQbnVqeHl5UWZ3NmJ2X1FYWXpQcW9aSEt2Q194ekRtZDJDTDctbmhJbkNvSFhQNnluN2xyNVFLMVVJVlIzV0JOTDRSRVl1eGdQSmtFU3ViUEtidHNCQlUteFBSQ2pHbzRETWluSUpEczIwbjRFRGd5akNlREpPejR2a3AxS25HUXFBNWk2MA?oc=5"
+     "t": "Update Korban Kerusuhan Papua: 62 Orang Meninggal, 69 Luka-luka dan 11 Ribu Mengungsi - Portal Tebo",
+     "src": "Portal Tebo",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdzdrNExVTFlOaUdvdnhmZUxEMGNWYW5BS3NHdHhsWndLejFuZ0E0TXdUSGNiWmdHRG9YbTBqdXJmZ3d0SmhfczFwLVJEVDhjaFNhUG1qclEzMFlqVGtqbUhOOWF1RzFLWEc0aGpEOUIwTVR1QVF4LWM2X19MdDFrbGt6Z0ZpSWtIYkQ4dFlvZmJfcUhaZ2JVN0tINkZ0N3JMYkFUMnZaZ3puRUJ2QnQ4WGQ2ZWJ0bDc3RUUySzNqVkVjYXlx0gHKAUFVX3lxTFBueEc1SzdxRzNSWXJCOGlURDB5WGV0d3VsTlNlUkgzYldla05pZktOWWtJNlY1UGlreFAyaGJjdktXdHJ0X2xkX0JtVHQxN3huNlBtMy1LSXdZdGtvTDBQM3Y1SFlxY3djWE9aYU91REZNeWZuZXRQY0hMb0VRWW1XcUtuVFJEdjNXYWM2NXRDTG5KWHduT0ZvUU9sbXF6T0pTaWgydmFxRWxLRE80U3BPWnI3OW5xUl9IOXdnMHBnX0h5RTNCMDR5Rnc?oc=5"
     }
    ]
   },
@@ -445,7 +445,5 @@
    "title_id": "Ancaman 'Penyakit X' sebagaimana diperingatkan oleh para ahli 'kita belum siap' menghadapi pandemi berikutnya"
   }
  ],
- "errors": [
-  "korporat: HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }
