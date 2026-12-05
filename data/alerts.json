@@ -1,7 +1,17 @@
 {
- "updatedAt": "2026-12-05T08:56:56Z",
+ "updatedAt": "2026-12-05T22:50:01Z",
  "channel": "Prakiraan Dunia",
  "items": [
+  {
+   "id": "ev-kesehatan-202612041820-a9fa",
+   "time": "2026-12-05T22:50:01Z",
+   "orig": "Measles outbreak claims another child’s life in New York",
+   "level": "penting",
+   "kind": "peristiwa",
+   "title": "🌍 Kesehatan: Wabah campak merenggut nyawa seorang anak lagi di New York",
+   "body": "Diberitakan 7 media (Honolulu Star-Advertiser). Biasanya berdampak ke: Saham farmasi, maskapai, pasar luas. Judul asli: Measles outbreak claims another child’s life in New York. Berita lain: Kematian akibat campak kedua dilaporkan di New York di tengah wabah yang sedang berlangsung (The Journal News | lohud.com); Gubernur NY Hochul memperluas 'keadaan darurat' di tengah wabah campak yang sedang berlangsung (voz.us)",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbVBTWlpEdnI2Unc1b0Ezb2twM1Vka0tFbzNJRjFyYllXNDJXcTZOc3ROSXZNWWpGYTBsV1NVUnNxSTh1VTIwbGpPSk0yZ0d2N1Nic2tYNGdPbkdxSEc0VXRMUURQWjVfS3RKWmpCMXlDa0RIemRwM09FNXA4aTFKd1QtbUllLWxISG1YWVk1dlR6dXdDMEdtNjQ4cTJ5NUJZZVZCRTJ4UE1Ja2pqZTFPUnlR?oc=5"
+  },
   {
    "id": "ev-indonesia-202612041021-dcbe",
    "time": "2026-12-05T08:56:56Z",
@@ -589,16 +599,6 @@
    "title": "Rupiah melemah tajam: USD/IDR 18.235 (+3,26%)",
    "body": "Harga terakhir 18.235. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
    "url": "https://gabfx09.github.io/prakiraan-dunia/#usdidr"
-  },
-  {
-   "id": "px-gold-20261119-down",
-   "time": "2026-11-19T00:04:34Z",
-   "level": "penting",
-   "kind": "harga",
-   "key": "gold",
-   "title": "Emas anjlok 3,2% dalam sehari",
-   "body": "Harga terakhir 3.740. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
-   "url": "https://gabfx09.github.io/prakiraan-dunia/#gold"
   }
  ],
  "sent": [
@@ -615,6 +615,7 @@
   "ev-indonesia-202612021826-c768",
   "ev-indonesia-202612041021-dcbe",
   "ev-kerusuhan-202611271222-6e69",
+  "ev-kesehatan-202612041820-a9fa",
   "ev-perang-202611191305-88d5",
   "ev-perang-202611200100-280b",
   "ev-perang-202611201236-71a4",
@@ -641,7 +642,6 @@
   "px-btc-20261203-down",
   "px-btc-20261204-down",
   "px-btc-20261205-down",
-  "px-gold-20261119-down",
   "px-gold-20261120-down",
   "px-gold-20261121-down",
   "px-gold-20261122-down",
