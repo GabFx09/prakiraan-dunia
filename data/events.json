@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T19:10:58Z",
+ "updatedAt": "2026-12-05T19:25:34Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -54,8 +54,8 @@
    "src": "KlikJatim",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVFM2SW5MZ21BbHh3S0JQMUJmeDd0eGtPRlplaWhhZWNyQ2xPVGlCX19Sd2RCTFhVeE92Ui1TMnhQX29LeWlraG83Z3BzcFZ1d1Rodng2U2lTVkxDQUhSVzFzZ0I5NmdTWW5lM1VjUlBQWUFKWTlKU2Z0TC1qdDV0U1h1ckZBSW1mbVEzUUFFbzdhd0JMandOV3RMamhVdW82bWl5SC1acG9kUzNkZkhN0gG0AUFVX3lxTE5ka1RnRF9jQVgtaW1Ncllod0tmUXJBcXFIMGRobXI5elhQYWVFMFAzRzNFSHEzOE5kWEJZUlliS2QtajgtVEJpX0dSQVB4MWRGWm10ZnZKZzk3RUotWldBVE41VlB6bmNOZzZCWVFOM2h3OGRaeHhwekVnb1JxTXM5Tjk1RF81RkRUR3ZzSmZ2VkVWUDM4akZoTmpXMEIyMnVkSU1QeGt6N2ppY0NER2hSdlNORA?oc=5",
    "sources": 10,
-   "recent6h": 1,
-   "score": 10.5,
+   "recent6h": 0,
+   "score": 10.0,
    "level": "besar",
    "first": "2026-12-05T02:35:20Z",
    "last": "2026-12-05T13:15:00Z",
@@ -122,6 +122,49 @@
    ]
   },
   {
+   "id": "perang-202612040838-528f",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
+   "lang": "en",
+   "title": "Saudi-Led Coalition Reports Houthi Attack On Farasan Port; Intercepts Missile, Drones",
+   "src": "Ommcom News",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOHh2RElKeGIteWxhV2VNMXdVSEQ5akR1bzZlUnZzb3BLUFNEUnpkbEZ1QlNBZmQxMmZsbWhncWJmWEd1cTJWWExXVHpBUk5iS0pmX2tYa1JkMDlOc1diR3JxLWk3Y1RQd1BKeHBER0Q5MmpUTUQ4WjAtTW5lLUM5dDZxRjlRcVlRcFBOb0ZoSEdQWmRKdnRrYkhqR2Y2M2hxekZ1blBOR25uamw3UXlJYldralZNY3JDRUE?oc=5",
+   "sources": 7,
+   "recent6h": 1,
+   "score": 7.5,
+   "level": "besar",
+   "first": "2026-12-04T08:38:02Z",
+   "last": "2026-12-05T14:38:22Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "more": [
+    {
+     "t": "Coalition: Houthis attack Farasan port with ballistic missile",
+     "src": "Arab News",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQUYwdGthQzAtNHVGN1kxbGgydUZYZHN2cGh3cmpZM2xNUWFrZm1Xd0N3QVdBclVvY09EaU1jMzNrNDBXZ0lzc3ZFbVdOWUowRjN2UVlXYlIyaWx1NzRpQmczcDJzOWtSeF81SzhyRjVDSWtOR1gxTTZLSlU3YzRud2JhRjYteUtxT3c5MHRqNXZzRGxsd2xzWTFUOG85VElxRmtIeGszbDFrUQ?oc=5",
+     "t_id": "Koalisi: Houthi menyerang pelabuhan Farasan dengan rudal balistik"
+    },
+    {
+     "t": "Saudi-led coalition reports Houthi missile, drone attacks in Farasan, southern region",
+     "src": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOVlzM1JSZndDYUVtVjk2SThLT2Q4TGJDTVNzbUh3WUp3aWdISTZNbWw1MVFIeGM2S1c3LU1VU2FhU0ExdXk3ZVRodHZSc0NvaGxVY0lmS29odVZBOWlLSmMyb3V2N2xjQTFwamdGYjF4andzTTVES3phTEdSNDNROGNpN0hOY1JudmlmOXB0d082aWpsclBzVlpKeGQtNW90UXcyemxqSXVjaGJfOTYwQnVhRUZLUHhuM0E?oc=5",
+     "t_id": "Koalisi pimpinan Saudi melaporkan serangan rudal Houthi dan drone di Farasan, wilayah selatan"
+    },
+    {
+     "t": "Houthis attack Saudi Arabia’s Farasan Port with ballistic missile",
+     "src": "Samaa TV",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOS1SM2hLXzI1ZEMyZEp2Y242bjVhYXdReFBDT3JJU1l6bnpWY2FuQU04cGV4QmlUZExDUzBWQnBNYkxacy1aNGNDWUdpanVRSDhyclNGSEVUX3JqSU9vbEpvMjZPTUlERWpON1lLaVJiMzJ0ZENaVThrT3h0TXJpX0Ria21uOXQ5M3U4ODB4YVdUNFhMSkt3R1RSbWRCUQ?oc=5",
+     "t_id": "Houthi menyerang Pelabuhan Farasan Arab Saudi dengan rudal balistik"
+    },
+    {
+     "t": "Saudi-led coalition intercepts Houthi drone after ballistic missile strikes Farasan port",
+     "src": "HUM News English",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZGxmeWZjRkVVMDVtSG14bDFHS2psb1pXbDlqZFVTN3FxbF9ZRmgzUkgwOUU5ZWxNTFhBREs3SHFBLXZUczdDZ2JELUNrai1BcU1KYjEyVkVZZVo5eE9PNDJ6WVNHVWhQN1JMb2cxbTlDUGphRHdjVU9NTW5JaVVYV29ackl0dHVfeG5RQS1ZMFZnT0xaR1FxU01uMWhOWWFTamR0V3pOeUJ5U0Q1VHVhQ2lveVdvZFIwR0FJR09lQkpQTkhJMWlR?oc=5",
+     "t_id": "Koalisi pimpinan Saudi mencegat drone Houthi setelah rudal balistik menyerang pelabuhan Farasan"
+    }
+   ],
+   "title_id": "Koalisi Pimpinan Saudi Melaporkan Serangan Houthi di Pelabuhan Farasan; Mencegat Rudal, Drone"
+  },
+  {
    "id": "perang-202612042135-fb6b",
    "cat": "perang",
    "label": "Perang & serangan militer",
@@ -165,49 +208,6 @@
    "title_id": "Kyiv, ibu kotanya, terkena serangan rudal selama lima hari berturut-turut."
   },
   {
-   "id": "perang-202612040838-528f",
-   "cat": "perang",
-   "label": "Perang & serangan militer",
-   "lang": "en",
-   "title": "Saudi-Led Coalition Reports Houthi Attack On Farasan Port; Intercepts Missile, Drones",
-   "src": "Ommcom News",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOHh2RElKeGIteWxhV2VNMXdVSEQ5akR1bzZlUnZzb3BLUFNEUnpkbEZ1QlNBZmQxMmZsbWhncWJmWEd1cTJWWExXVHpBUk5iS0pmX2tYa1JkMDlOc1diR3JxLWk3Y1RQd1BKeHBER0Q5MmpUTUQ4WjAtTW5lLUM5dDZxRjlRcVlRcFBOb0ZoSEdQWmRKdnRrYkhqR2Y2M2hxekZ1blBOR25uamw3UXlJYldralZNY3JDRUE?oc=5",
-   "sources": 6,
-   "recent6h": 1,
-   "score": 6.5,
-   "level": "besar",
-   "first": "2026-12-04T08:38:02Z",
-   "last": "2026-12-05T14:38:22Z",
-   "assets": "Minyak, emas, dolar AS, saham pertahanan",
-   "more": [
-    {
-     "t": "Coalition: Houthis attack Farasan port with ballistic missile",
-     "src": "Arab News",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQUYwdGthQzAtNHVGN1kxbGgydUZYZHN2cGh3cmpZM2xNUWFrZm1Xd0N3QVdBclVvY09EaU1jMzNrNDBXZ0lzc3ZFbVdOWUowRjN2UVlXYlIyaWx1NzRpQmczcDJzOWtSeF81SzhyRjVDSWtOR1gxTTZLSlU3YzRud2JhRjYteUtxT3c5MHRqNXZzRGxsd2xzWTFUOG85VElxRmtIeGszbDFrUQ?oc=5",
-     "t_id": "Koalisi: Houthi menyerang pelabuhan Farasan dengan rudal balistik"
-    },
-    {
-     "t": "Saudi-led coalition reports Houthi missile, drone attacks in Farasan, southern region",
-     "src": "Anadolu Ajansı",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOVlzM1JSZndDYUVtVjk2SThLT2Q4TGJDTVNzbUh3WUp3aWdISTZNbWw1MVFIeGM2S1c3LU1VU2FhU0ExdXk3ZVRodHZSc0NvaGxVY0lmS29odVZBOWlLSmMyb3V2N2xjQTFwamdGYjF4andzTTVES3phTEdSNDNROGNpN0hOY1JudmlmOXB0d082aWpsclBzVlpKeGQtNW90UXcyemxqSXVjaGJfOTYwQnVhRUZLUHhuM0E?oc=5",
-     "t_id": "Koalisi pimpinan Saudi melaporkan serangan rudal Houthi dan drone di Farasan, wilayah selatan"
-    },
-    {
-     "t": "Saudi-led coalition intercepts Houthi drone after ballistic missile strikes Farasan port",
-     "src": "HUM News English",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZGxmeWZjRkVVMDVtSG14bDFHS2psb1pXbDlqZFVTN3FxbF9ZRmgzUkgwOUU5ZWxNTFhBREs3SHFBLXZUczdDZ2JELUNrai1BcU1KYjEyVkVZZVo5eE9PNDJ6WVNHVWhQN1JMb2cxbTlDUGphRHdjVU9NTW5JaVVYV29ackl0dHVfeG5RQS1ZMFZnT0xaR1FxU01uMWhOWWFTamR0V3pOeUJ5U0Q1VHVhQ2lveVdvZFIwR0FJR09lQkpQTkhJMWlR?oc=5",
-     "t_id": "Koalisi pimpinan Saudi mencegat drone Houthi setelah rudal balistik menyerang pelabuhan Farasan"
-    },
-    {
-     "t": "Houthi missile attack damages Saudi port as coalition foils attack on power plant",
-     "src": "Al Arabiya English",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUnNyLUozdXM3MFNjZkYtZzVJRFgtcVluLVlJbnRkbHhBZU9sV2I1ZWZELTNUWDdlVWhBdTNMdnh3QWFnUUtuNDhNMFU4T1phdXRCUGw2UFgteks0cVJ5Rl92R0pjbFBSVm1sbnMtN1A2aG13ZVBfUzhlcDQ5N1o0VkxBOFYzSmY2V2toY20wYVJzY0czc1J0X3BKYzBpb0ZGdkFjZ3ZMbTlTbEE0ZktybU56YWhQQlpNYVA2etIBwgFBVV95cUxNVVdjVGxnbF9kOWV0azZMTG1QUy04SzZ3S3lQa3BFaWFqVWFGOFFYYUMzT1ljUjVlT0t4UVV3YWlmLWJaMGloZ3ItZGxhdWJXMEp2emJieENodElzOXh1b0pxcDBwZzBQaE9QMWJ2VTlBSkd1NlRGSGg2b0h2XzNVYjBaNUx0ZDA4ek0yMEo4cG8zd1FMcFJEcVFqVXkyYk5Fb3hHNW82T1l3OHkzejJZbWlGX1JCaU1ZZFg5VWM2OWEtQQ?oc=5",
-     "t_id": "Serangan rudal Houthi merusak pelabuhan Saudi saat koalisi menggagalkan serangan terhadap pembangkit listrik"
-    }
-   ],
-   "title_id": "Koalisi Pimpinan Saudi Melaporkan Serangan Houthi di Pelabuhan Farasan; Mencegat Rudal, Drone"
-  },
-  {
    "id": "kesehatan-202612041820-a9fa",
    "cat": "kesehatan",
    "label": "Wabah & darurat kesehatan",
@@ -215,9 +215,9 @@
    "title": "Second measles death reported in New York amid ongoing outbreak",
    "src": "The Journal News | lohud.com",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONVVRUFZ2ekpjS1hXTTQ4VUoxNm5ITGNWNHlUa2lpdTI0cS14N0djZS1yVndPOEQwanpsWFVQN3RjUEl4QkR3bmpuT1RkdTNlcnhibWpqS05URDdESVlmSmNNT3BnM3dhMmNCZllTNHBUYURyNklROFN0X05TdU9HblJIcHEwallSTWFyOTBfRDA4TXREWDJN?oc=5",
-   "sources": 5,
+   "sources": 4,
    "recent6h": 1,
-   "score": 5.5,
+   "score": 4.5,
    "level": "sedang",
    "first": "2026-12-04T18:20:53Z",
    "last": "2026-12-05T15:33:00Z",
@@ -240,12 +240,6 @@
      "src": "ABC News - Breaking News, Latest News and Videos",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRXBnSjg2aHZtTXg0dURZOXU4dDRvZFUtZUZjdjNQWWtEdEwzUXhMalo3S3d5T190ZVJ3UVJJdENyUFRFTGQydzNBOTRGV1lwX1FkNkJCSFhBQnVoWmhUb3dZLTlDZlV0eXo1ZWR6a2VvdmNaT1VOZUlfVHJBX2RBLTlCXzFudTFqamhlU2FWamFpSDBWTGdSUGRjdnM4MjlH0gGmAUFVX3lxTE12R2ZjUmgtcmtLcE5QYXZsVjEtNUhna0hnSzVCYTBBaDQ5U0p0c2dtMkVEek1xUHdmMjZTNl9uOTN2dVpoS3ZxZThXV0t6YmVSVWhlRUMtVHJld3ZPM25RcHJXZTk2Rmwxa0ZUNkNtWjJRZWxRemJNb2J3bTJFQkdMU19VMXF5c2V1b2VfclJvbFExTkg1dzBBTzNBWlFDM3ZmUXlQOVE?oc=5",
      "t_id": "Indiana melaporkan kematian akibat campak pertama tahun ini, sedangkan New York mencatat kematian kedua akibat wabah ini"
-    },
-    {
-     "t": "New York reports second measles death in current outbreak",
-     "src": "Crain's New York",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTS1udFVybVZYNVBIc3NaamVQb2hvRmdYUU5VWnNIdGh6eUxHdHhzcVRXdGlBZDk5WVVtVWRjUmlXYy11YTJiRUJucGFpbGppWGFKTzUtaFdHY0h4VG4tLWw4TlpyeGE0aDNjdlRmaW16THV2aXo3QUQ2aVpYNjc1U1ExTWp2TkdnRzRuM1kwVlYyaW5sbjBpU1dyOGxIOW9MVGwtSQ?oc=5",
-     "t_id": "New York melaporkan kematian akibat campak kedua dalam wabah saat ini"
     }
    ],
    "title_id": "Kematian akibat campak kedua dilaporkan di New York di tengah wabah yang sedang berlangsung"
@@ -343,34 +337,6 @@
    "title_id": "Wabah Ebola mencapai 12.500 kasus ketika CDC di Afrika memperingatkan akan penyebaran yang terus berlanjut"
   },
   {
-   "id": "indonesia-202612042320-a7f7",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
-   "title": "Kepala Bappisus Ungkap Kecurigaan Makar Listyo Sigit Dimulai Sejak Demo Agustus 2025",
-   "src": "Mediadelegasi.id",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR19OTVNuNjVjeEdXbk82TVFoSk9TaXNOTC1zZXNFSFRQcEVtQ000amhteWZzTmhHcmczclV6clJtZUYtaXVaTDR2U3F0em9MN1R1TjZxQmxYbFJYclhzSklYbVJ6VU5xZzlKSWZRWGxIOVVaZ1ZpX3N2VmxvWEhlLXdxZmpla0U4d2dwWFdVTmZna0E0SlYzVkoyV0trcDFtX3FzTXBaSW9sUXQ5c0ZB?oc=5",
-   "sources": 3,
-   "recent6h": 0,
-   "score": 3.0,
-   "level": "sedang",
-   "first": "2026-12-04T23:20:55Z",
-   "last": "2026-12-05T04:29:00Z",
-   "assets": "IHSG, rupiah, SBN",
-   "more": [
-    {
-     "t": "Kepala Bappisus Curiga Dugaan Makar Terjadi sejak Demo 28 Agustus 2025: Gerakannya Terorganisasi",
-     "src": "iNews.ID",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc0NvSU1qbW0xeFBlMl9jLW0wN201TEJfMm9uaHRTOFFULVd4QnRyQ1pkLXRXRjRUdVRYNDdsQWNSNTkxeTE1Wmk1NzNzOF9fSm9uM3IteV9xbzdTWi1rcFFKbnBmd0R1SmtfQW5rRVpJNWZfTmpGVkVETS16QUtqMVFaMGxueGp3UkxlVTVZR2ZYajVrZnhTZGpnU3U3TjlMel9jRGRhTm9vWi1XT0lHbEkyM2VMaU4wWnVTMjViZkZzT3dFTFJOOS1n0gHPAUFVX3lxTE1BNldXSHN3RW0xT3Q0RFJaRWVCdmF5bXJWd3I2Ql9KSEw5cm5jUjNoS1p5OGFqLTBTRXFwb3QyaHF1RGVpck1SWVJVdVVUQi1RLVlpT3pfX0xkUzlFNEh0TUNzSzRfMlhXblRrcUtOdnItTE54RnBjOEpaWEFaZXdWYm1GUkNlY0NFcFlmSG52aFlNQl9oLU1NYnNnM0tLWGlsam9SVl93SnVGUUo2V0IxWXprRXVGOUtDNHRUdUFvOGhKZDJNaHJNOU13NDBHUQ?oc=5"
-    },
-    {
-     "t": "Kepala Bappisus Sudah Curiga Ada Makar Sejak Demo Besar 28 Agustus 2025",
-     "src": "SINDOnews Nasional",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQanY0RnNKNWJxZTNQaXhVdFI3YzdGb3VNOXNaWVBLUHMyUVpiX2hobXAtVmZhR2lLWjBZSzRfQ2p2X2NDYXFxSUZVTjl5WGNKMWZNbkNpOHZFSlluUjNZc3U5Qm5jc1ItY3NvX293eTRWX1Q5UHlMNi1mS054Zy1nLWVxcURCX0trQTNEd2tTd3VOb3VfUDNqWS1vY2xBUFRzTTN4bmZMaWRtSU5zWXhjRjEyV1lBZU81cUpiRHUySDZfa2VMNXJ0QdIBzgFBVV95cUxQdmJMcWRHMlpQb3NvVGtpQ09NNlVvTHgtM0JPaGhqZnN0alAzTW1VWUtoVmZ2QW1WNjlXNzJ4LTVGMHdpQzhPZ3U0R01MN05IMTR2bE9CeEFyZmlobFBlYXhBbXp2RzRLazU0b1B5bXlXSG9vVS0xWDdicEZ1QlJQWTA3eE5BOW0ya0R6eGNnZDFFU0kwQTZaNWJSdzFWWUpwQXpqQnJPT2tUejc5cDRrOVlBSld1cUhWVjEyamVROUtFWDRlVFFQakJNY0tTUQ?oc=5"
-    }
-   ]
-  },
-  {
    "id": "kerusuhan-202612051227-b20a",
    "cat": "kerusuhan",
    "label": "Kerusuhan & protes besar",
@@ -419,6 +385,29 @@
     }
    ],
    "title_id": "Bagaimana Anda bersiap menghadapi gangguan dunia maya atau teknologi? Apa yang disarankan para ahli setelah pemadaman Microsoft, FAA, dan Chase"
+  },
+  {
+   "id": "indonesia-202612042320-a7f7",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Kepala Bappisus Ungkap Kecurigaan Makar Listyo Sigit Dimulai Sejak Demo Agustus 2025",
+   "src": "Mediadelegasi.id",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR19OTVNuNjVjeEdXbk82TVFoSk9TaXNOTC1zZXNFSFRQcEVtQ000amhteWZzTmhHcmczclV6clJtZUYtaXVaTDR2U3F0em9MN1R1TjZxQmxYbFJYclhzSklYbVJ6VU5xZzlKSWZRWGxIOVVaZ1ZpX3N2VmxvWEhlLXdxZmpla0U4d2dwWFdVTmZna0E0SlYzVkoyV0trcDFtX3FzTXBaSW9sUXQ5c0ZB?oc=5",
+   "sources": 2,
+   "recent6h": 0,
+   "score": 2.0,
+   "level": "kecil",
+   "first": "2026-12-04T23:20:55Z",
+   "last": "2026-12-05T04:29:00Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Kepala Bappisus Curiga Dugaan Makar Terjadi sejak Demo 28 Agustus 2025: Gerakannya Terorganisasi",
+     "src": "iNews.ID",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc0NvSU1qbW0xeFBlMl9jLW0wN201TEJfMm9uaHRTOFFULVd4QnRyQ1pkLXRXRjRUdVRYNDdsQWNSNTkxeTE1Wmk1NzNzOF9fSm9uM3IteV9xbzdTWi1rcFFKbnBmd0R1SmtfQW5rRVpJNWZfTmpGVkVETS16QUtqMVFaMGxueGp3UkxlVTVZR2ZYajVrZnhTZGpnU3U3TjlMel9jRGRhTm9vWi1XT0lHbEkyM2VMaU4wWnVTMjViZkZzT3dFTFJOOS1n0gHPAUFVX3lxTE1BNldXSHN3RW0xT3Q0RFJaRWVCdmF5bXJWd3I2Ql9KSEw5cm5jUjNoS1p5OGFqLTBTRXFwb3QyaHF1RGVpck1SWVJVdVVUQi1RLVlpT3pfX0xkUzlFNEh0TUNzSzRfMlhXblRrcUtOdnItTE54RnBjOEpaWEFaZXdWYm1GUkNlY0NFcFlmSG52aFlNQl9oLU1NYnNnM0tLWGlsam9SVl93SnVGUUo2V0IxWXprRXVGOUtDNHRUdUFvOGhKZDJNaHJNOU13NDBHUQ?oc=5"
+    }
+   ]
   }
  ],
  "errors": []
