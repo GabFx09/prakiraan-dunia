@@ -2009,6 +2009,17 @@
       "ihsg": 5410.689,
       "usdidr": 18400.0,
       "ust10": 5.022
+    },
+    {
+      "t": "2026-12-05T12:57:43Z",
+      "risk": 83,
+      "btc": 42325.11,
+      "gold": 3783.3,
+      "brent": 91.63,
+      "spx": 7297.07,
+      "ihsg": 5410.689,
+      "usdidr": 18400.0,
+      "ust10": 5.022
     }
   ],
   "horizons": [
@@ -2587,10 +2598,10 @@
     },
     {
       "c": "neg",
-      "d": "-24,56% hari ini",
+      "d": "-28,10% hari ini",
       "h": "btc",
       "k": "Bitcoin",
-      "v": "$44.410"
+      "v": "$42.325"
     },
     {
       "c": "neu",
@@ -2622,9 +2633,9 @@
   ],
   "regimeText": "Fed hampir pasti menaikkan bunga meski pasar kerja AS melemah, sementara aksi jual saham AI dan kripto yang tajam memperburuk selera risiko global. Hormuz dan rupiah tetap menjadi sumber risiko utama.",
   "regimeTitle": "Bunga AS tinggi, saham AI dan kripto tertekan, Hormuz rapuh",
-  "risk": 82,
-  "riskNote": "Risiko tetap tinggi: kripto dan saham AI tertekan, Fed diperkirakan menaikkan bunga, Hormuz rapuh.",
-  "updatedAt": "2026-12-05T09:57:57Z",
+  "risk": 83,
+  "riskNote": "Risiko tinggi: Bitcoin jatuh lebih dalam, saham AI tertekan, Fed diperkirakan naik 9 Des, Hormuz rapuh.",
+  "updatedAt": "2026-12-05T12:57:43Z",
   "cycles": [
     {
       "id": "ekonomi",
@@ -2924,8 +2935,8 @@
     },
     {
       "k": "Valuasi saham",
-      "v": 88,
-      "note": "Nvidia -8%; BTC anjlok ke ~$44 ribu"
+      "v": 90,
+      "note": "BTC ~$42 ribu; Nvidia -8%"
     },
     {
       "k": "Likuiditas & dolar",
@@ -2942,11 +2953,11 @@
   "brief": {
     "date": "2026-12-05",
     "points": [
-      "Bitcoin ~$44.400, turun sekitar 24% dalam sehari dan terendah sejak 2024; tekanan jual kripto belum jelas mereda.",
-      "Wall Street ditutup melemah: S&P 500 turun 1,5% ke 7.297 karena saham AI (Nvidia) tertekan isu penundaan dokumen laporan dan keraguan pendapatan OpenAI.",
-      "Fed diperkirakan menaikkan bunga 25 bps pada 9 Des dan dua kali lagi di 2027 (Reuters); UST 10 tahun ~5,02%.",
-      "Rupiah ~Rp18.400 per dolar AS; BI membantah kabar kurs Rp18.800 di Google. IHSG 5.411, naik 1,35% sepekan.",
-      "Pantau: Hormuz (klaim ranjau saling dituduh AS-Iran), FOMC 9/12, CPI AS 10/12, RDG BI 15–16 Des."
+      "Bitcoin ~$42.300, turun sekitar 28% dalam sehari dan menembus level terendah multi-tahun; indeks ketakutan kripto di rekor.",
+      "S&P 500 ditutup turun 1,5% ke 7.297 karena saham AI (Nvidia) tertekan; selera risiko global lemah.",
+      "Fed diperkirakan menaikkan bunga 25 bps pada 9 Des (Reuters); UST 10 tahun ~5,02%.",
+      "Rupiah ~Rp18.400 per dolar AS; IHSG 5.411, naik sekitar 1,3% sepekan.",
+      "Pantau: Hormuz, FOMC 9/12, CPI AS 10/12, RDG BI 15–16 Des."
     ]
   },
   "calendar": [
@@ -3039,7 +3050,7 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5"
     },
     {
-      "t": "Bitcoin anjlok ~24% sehari ke ~$44.600, terendah sejak 2024",
+      "t": "Bitcoin anjlok ~28% sehari ke ~$42 ribu, terendah multi-tahun",
       "what": "Bitcoin jatuh di bawah $43.000 di tengah kekhawatiran keamanan kuantum, pemangkasan target Standard Chartered, dan likuidasi sekitar $2,3 miliar. Dilaporkan pula margin call pada pinjaman Trump Media (belum dikonfirmasi penuh).",
       "impact": "Selera risiko global melemah; aset kripto dan saham teknologi paling tertekan, dampak langsung ke IHSG relatif terbatas.",
       "assets": "Bitcoin, kripto, saham teknologi",
