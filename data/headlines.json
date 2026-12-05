@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T03:04:58Z",
+ "updatedAt": "2026-12-05T03:19:38Z",
  "source": "Google News RSS",
  "items": [
   {
@@ -217,15 +217,6 @@
    "t_id": "Wall Street mencatat penurunan tajam karena Nvidia memicu kekhawatiran baru terhadap AI"
   },
   {
-   "topic": "ai-teknologi",
-   "lang": "en",
-   "t": "US Stocks Sell Off on AI Earnings, Disclosure Fears; Nvidia Slides More Than 7%",
-   "src": "bloomingbit",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mWDZKd0tmYzh2NFVQdTAxWnlOcGRhbUFHRWRVZi1pNU05SVpjeGp1RURjRUVERkI1dnJXd2dBX1BBUVljcjR5aEJYaWxQWk9LMHdxNg?oc=5",
-   "time": "2026-12-04T21:28:57Z",
-   "t_id": "Saham AS Dijual Karena Pendapatan AI, Ketakutan Terhadap Pengungkapan; Nvidia Meluncur Lebih Dari 7%"
-  },
-  {
    "topic": "saham-as",
    "lang": "en",
    "t": "How major US stock indexes fared Friday 12/4/2026",
@@ -321,7 +312,7 @@
    "t": "Slower jobs growth won't thwart Fed's rate plans",
    "src": "Axios",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Pb3RET1B6eEFWcHdENFh2YU1RVHRYWVdtT2RiYmNNbnZXcnpEaTNmVVkwb1h2WmpnRFVPNkd0d3JZTHV5MlFBYmtGUW1uUXA1TE9FTEluakJYeGJGMUR0ZGxmNWZMcVR5a0Flb2VwLU5sNmVKWW9paDRGSkhNQQ?oc=5",
-   "time": "2026-12-04T17:12:37Z",
+   "time": "2026-12-04T17:13:08Z",
    "t_id": "Pertumbuhan lapangan kerja yang lebih lambat tidak akan menggagalkan rencana suku bunga The Fed"
   },
   {
@@ -332,6 +323,15 @@
    "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNUS01VG4tM1o1Nmc5aXZGODNnRjdnWVI2ekN2MTlZeW9nRlRqdTZfVVNSNUVfNjUxdjlOSGJOZ3JON3NVS2hMOTdoTFZlXzVJeXFpMjVJV1Ytc2FnVUZETFZ5RGxYeHEyY0QyeGs5UXF1RzNUYjF5VHRYRzdndU1DTHVuMEF2eDZ6bEU1NlViUlJodk1YcnNzNDgtbGtyZV9MZjU3UlcwUFlrU0pZNndfUS1YN2RvSk9lTmYwN3hPVE1ZSWhLUURVUXdIb2R3c2hHUzVzSjBLVEV2ZGZydVR4cERuUE83aFN1X0dNRHlBamQ5Q3R4dlBvU1JmemtJOU10V1pua0dhSGpacU8yNFFycHJoeDJWMW9TZ29wN0RNLWw?oc=5",
    "time": "2026-12-04T16:29:04Z",
    "t_id": "Federal Reserve memperbarui kebijakan suku bunganya di tengah laporan inflasi dan penjualan rumah minggu ini"
+  },
+  {
+   "topic": "ai-teknologi",
+   "lang": "en",
+   "t": "Nvidia, Anthropic end sharply lower as AI selloff resumes",
+   "src": "AFP.com",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zT1dHNmlvemxLVS1YUVp5Wm1iTnVzVk81RzFMck85WXV3M0hBbmVWM2ZoeW1nV1lCdFdWWnVIN09SemRMZmkwc051dw?oc=5",
+   "time": "2026-12-04T16:21:50Z",
+   "t_id": "Nvidia, Anthropic berakhir melemah tajam seiring berlanjutnya aksi jual AI"
   },
   {
    "topic": "geopolitik",
@@ -405,13 +405,12 @@
    "time": "2026-12-04T13:58:00Z"
   },
   {
-   "topic": "bank-sentral",
-   "lang": "en",
-   "t": "Despite Lackluster Job Gains, Fed Remains Focused on Inflation",
-   "src": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZU53MWZBX0tJQ3g5bFcwYmRhNVJMdzJ1bEVLSDVOTnFRWERKUGNUZWJuRThyZFRULXRXczQ3MFloUVpfY05TckdOMzBoeWJQVTZzeDRxUmRVRkhKMFMwYjZ2ZkFHdkpHUXR4T0tDQXhBb0lUQ3J6VmFQc05VdHpRd1ZHMUNPVlRfT2c?oc=5",
-   "time": "2026-12-04T13:55:06Z",
-   "t_id": "Meskipun Pertambahan Pekerjaan Kurang Baik, The Fed Tetap Fokus pada Inflasi"
+   "topic": "indonesia",
+   "lang": "id",
+   "t": "Pemda se-TIROSA Perkuat Sinergi Kendalikan Inflasi",
+   "src": "NTT Pembaruan",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMThXb1g4SlpDNTgzMTBmY2NRVXZmUy1WdmU1TnFNTmdsR1N2SXhKNE1lQy1vTVlXTm5iWjkxTGZmb19rek83MGVZTmdPRzdSQmp3VFhreFNGTVV4QlhDZkJfa2kweFBFaE1Rb0VTQk5OdUgwbWVISXNuV09MRkxESg?oc=5",
+   "time": "2026-12-04T13:43:27Z"
   },
   {
    "topic": "emas",
@@ -421,6 +420,14 @@
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaWtWT3hQeXBId2RWWjA5ZndQMWNvZUNwQ3VrQ01kcHZEbktFQ1NHalBIRTI2Q2hYSWhvLVh5VXhCcm1HMmR1bU1yRHdSYTBoTkUzZjU0Smk1VTVvaC1iendQMXY3aEptY3p5amdBbm1YQzN4RVRPbVpYblhvSE1RRi1xNURfcGJVbGVadzNQdW1qa3pvSDR2STJlMkRlLUt5Tnpjak5zY2p4Z0xva2pzSm1qNVVQNnZCRjAzeA?oc=5",
    "time": "2026-12-04T13:35:58Z",
    "t_id": "Harga emas melambung dari posisi terendah sesi setelah ekonomi AS kehilangan 6 ribu pekerjaan pada bulan November"
+  },
+  {
+   "topic": "indonesia",
+   "lang": "id",
+   "t": "Inflasi Nasional Melandai, Daerah Catat Harga Pangan Tinggi",
+   "src": "Limapagi",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zOFJPMU1FNmluV200eUgwaDF4OFRoeURxZEp4aDJsMVc2QzRRSDU2SnBDVUxWX3dESTFOM3hkOW9maFpBZGZDMzBmVld3Z3huS1g1amxUek5xd0ZKeHA2MTFoZ2F6cmQ3NHByRQ?oc=5",
+   "time": "2026-12-04T13:23:31Z"
   },
   {
    "topic": "indonesia",
@@ -435,7 +442,7 @@
    "lang": "id",
    "t": "Inflasi Daerah Tak Merata, Harga Pangan di Indonesia Timur Jauh Lebih Mahal",
    "src": "Kompas.com",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcC1QX0R4R3lZZ1NXalBfdm5EcldvcGR0NXpIaUJScmtHQ1JzYmtrRFI4ZktjRFRvQ2Y1b3EtekxpSG1tbnJ2cnFGZkpqejUzVkF6VHYwX3Y5TzdUaWVNejg4Um9sWWhvd0h6MWVmY1I0ZEtIdENxclBUNDh6eU5RZUhZU2otZGk2MnlxVzVnOEc5X0xGNnRsR1ZMUXJuUjdqeklWSkxfX002X3NyaGpZVW9pMWJQY241clpQNURsSEdjMVZsd3RmVW56ckQyU2dGLWZhVU9JaUNUeHM?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTGxaeDNzT0VlOXZQbHUtMjRhZ0pnWnh0ZHJ2S0drLXl2NGJfVDFDUWRWZlp2YzJLSkRoRU8xNWZuV0FEU1k1eVplWEVVdG1tNEEwSjFpclhmMXd4NEtsaXlyVE1UTEZpV084dzM1MWd6NHVVbkFKbGhIT2JOdlByckFNVm5fRWtHb0NQN0dxeGZCWlpzRzRGLUtIX3VIemFXcVdIRUsycDZyLU8wQ3c5Y2U3TXc1M1BlQzh6aFdFNXVuNjAxRTZIeFRBWGV4eUE?oc=5",
    "time": "2026-12-04T13:13:00Z"
   },
   {
@@ -482,14 +489,6 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeXVwZmM4aF9UR1dPZjVPVkNBTS1GaGtJQlZ6dHlaS0lnSjJtR3ZENmh0T0ZQaTYwbHhUZjFmWW5Ha0dUUU54MF9pdVBib050T3RON1NDbEkxQnpDZGJaUHcxbTN1Y290cTJTYVhra1M3WWROZWMyTzFGcE9Nbkk2S3V6WHVmdEZsUVhnQUEtOWs0OG9MMkFQVTVuV05WQjNmSENtUG9pZDlzR2s10gGyAUFVX3lxTE9Xd0d1ZWdqejVpNkgxNkU0dE1WX0p0VU9QOVRGWW90eXFCZGI2T0xVR19manVjM1NTT3d2MjJQU1hWUElwM3Y2dm1hemp0T19CNjVuNTBNcUZZYmFOVHVYazYtenBFRnNGTENuOEQ3ZUZjVmZrWlFScE94N254MDJqZ0UxUGcyYk5IMlBRQTFfaU5nbWctTWFiN3FodVpEeWJhTGc4cjhUbkZtaTZrOWQ5c0E?oc=5",
    "time": "2026-12-04T12:05:38Z",
    "t_id": "Mengapa serangan meningkat di Selat Hormuz dan apa yang terjadi selanjutnya?"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "Inflasi Melandai, BI Tetap Waspadai Ancaman El Nino terhadap Harga Pangan »",
-   "src": "dialeksis.com",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUkRxTnNRV2ZhN1BCTVF4eWhSUS1FVE1oQk5pekRuRWVUR0JKcXVwOFAxM29xOGppR3ZSb0VRcUVBREhWSWx4V1Z5ZWRYMmhvell0cDMxdG41c1dFVFpHLXRsYWJnWWJ1djQzTGxyMmc2X29VY1UzdlBzSTVpYm40Uk9mSGhLWEZrWHZmTkJ3VGJZRUNvVVh3R1JSWWlGTFgtS291dTFn0gGrAUFVX3lxTE41YTJCUmtzaW5FbVhvWC03cHBUWVNhRENBQVpfaVdjY0xDMnNKUjN0S0p6TzZvWDBYaVRiblVSNGlnSVhPZms4MG5aX0syUFlYb2w1bFBFWHJONU4ySVBKQkloTUpONkYxakFHd1BVM1JRMGpNSUJMSHpaVm95NFgtNGhSOExEMW1jYUlOVTd2ZGwyaWRTYllaNTRUNFN2VzdwRndMd3FESlNidw?oc=5",
-   "time": "2026-12-04T12:00:00Z"
   },
   {
    "topic": "ai-teknologi",
