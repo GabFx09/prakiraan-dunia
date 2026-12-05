@@ -1,7 +1,17 @@
 {
- "updatedAt": "2026-12-05T00:02:54Z",
+ "updatedAt": "2026-12-05T08:56:56Z",
  "channel": "Prakiraan Dunia",
  "items": [
+  {
+   "id": "ev-indonesia-202612041021-dcbe",
+   "time": "2026-12-05T08:56:56Z",
+   "orig": "Yusril Meminta Usut Tuntas Kerusuhan di Kendari dan Papua",
+   "level": "penting",
+   "kind": "peristiwa",
+   "title": "🌍 Indonesia: Yusril Meminta Usut Tuntas Kerusuhan di Kendari dan Papua",
+   "body": "Diberitakan 10 media (Tempo.co). Biasanya berdampak ke: IHSG, rupiah, SBN. Berita lain: Fakta Terbaru Kerusuhan Berdarah di Kendari dan Papua (CNN Indonesia); Polri Catat 62 Korban Jiwa akibat Kerusuhan Papua, Terbanyak di Wamena (Tribratanews)",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeDlMbDI4N2lTZ3ZDU01hVnhrd0toTHBzdllBd0l0YTBTdXd0RXk0R0NrcnpYRmh6SEQ1WHJ1VW9rOEh4bmR1SWxiNi1lMnVyTkMwSHFGWlZFV0F6Yzg4SmRNVjJwUVVFNHE1dE10UkpUY0xvOXlGdS0tYmUtOGIwbFJzM29peG9MVTNhaEJQNEhKV0hPVHU2RXFn?oc=5"
+  },
   {
    "id": "px-btc-20261205-down",
    "time": "2026-12-05T00:02:54Z",
@@ -589,16 +599,6 @@
    "title": "Emas anjlok 3,2% dalam sehari",
    "body": "Harga terakhir 3.740. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
    "url": "https://gabfx09.github.io/prakiraan-dunia/#gold"
-  },
-  {
-   "id": "px-usdidr-20261119-up",
-   "time": "2026-11-19T00:04:34Z",
-   "level": "kritis",
-   "kind": "harga",
-   "key": "usdidr",
-   "title": "Rupiah melemah tajam: USD/IDR 18.158 (+3,20%)",
-   "body": "Harga terakhir 18.158. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
-   "url": "https://gabfx09.github.io/prakiraan-dunia/#usdidr"
   }
  ],
  "sent": [
@@ -613,6 +613,7 @@
   "ev-indonesia-202612020432-8ced",
   "ev-indonesia-202612021536-2a4c",
   "ev-indonesia-202612021826-c768",
+  "ev-indonesia-202612041021-dcbe",
   "ev-kerusuhan-202611271222-6e69",
   "ev-perang-202611191305-88d5",
   "ev-perang-202611200100-280b",
@@ -659,7 +660,6 @@
   "px-spx-20261123-down",
   "px-spx-20261123-up",
   "px-spx-20261124-up",
-  "px-usdidr-20261119-up",
   "px-usdidr-20261120-up",
   "px-usdidr-20261121-up"
  ]
