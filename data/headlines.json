@@ -1,7 +1,24 @@
 {
- "updatedAt": "2026-12-06T14:03:03Z",
+ "updatedAt": "2026-12-06T14:17:44Z",
  "source": "Google News RSS",
  "items": [
+  {
+   "topic": "indonesia",
+   "lang": "id",
+   "t": "IHSG Bergerak Konsolidasi dengan Support 5.146 dan Resistance 5.455",
+   "src": "Limapagi",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZm1IZDZZZUNCc3U5VGpRU0wtNjB4dm9MOGl6dVFUcU9mY2Z6eE9LbUdzQVgtRmpWeUR1bzc5dGZ6d0ZfVGdreEYyVThLc0ItUEg0ci1UMU82Unp5dEtuaTkyeHpabGJSWDNTU1VRQWo0c1Zfc0xrWl9tYmt1VkloVTVVcUdYbkNtNFN1ZkJfV2RsMkk?oc=5",
+   "time": "2026-12-06T14:12:54Z"
+  },
+  {
+   "topic": "bank-sentral",
+   "lang": "en",
+   "t": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
+   "src": "MarketWatch",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNzdyVUk0TGxUQzZLUXRuSGh4MXZTY0dRWWJnZ0drVmp2RzBmaW13T214YTJaOURldEl1ci1faGRkWVFBNF82THFneG53ZF9oeV8wWHZYcVBrNmRLdTd3bzNOVDJmdWhtZEVkTno5b3o1ckdYMHd6NkFMNWQyLUJvajdPdHR6bDY3aTN1bmFQdW9ubzdiSTNFTXNOZmp0b04wR01PZXFnOFJQUGVwbjd3bkUzdlVPd2J1WDJxeFVGTk9xM0V2SzFNcFd3amZFUQ?oc=5",
+   "time": "2026-12-06T14:00:00Z",
+   "t_id": "Saham-saham menghadapi dua masalah besar: keraguan baru mengenai AI dan keputusan Fed selanjutnya mengenai suku bunga"
+  },
   {
    "topic": "saham-as",
    "lang": "en",
@@ -21,6 +38,15 @@
    "t_id": "Harga Bitcoin rebound di atas $46K karena Starknet melonjak 64%, Algorand melonjak 15%: Pengamatan pasar"
   },
   {
+   "topic": "geopolitik",
+   "lang": "en",
+   "t": "Iran Escalates Hostilities and Its Rhetoric",
+   "src": "Middle East Forum",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcXhKbzlfOEU3ZWtncTFJODByU2hjN2xQQVFKNzdmRjNzZG9Ya2xxNEFOTlN2RHdmVGxWRGJsOE5tbGMyU2hEMlBrbjJxY0dXUncyazE2MnlGR3dEWndrdS1SZWtMdjdkYXFWSkNoQWVzTU9sVVRUYlB0ZnRESy1JYkVZek1leFk?oc=5",
+   "time": "2026-12-06T12:32:04Z",
+   "t_id": "Iran Meningkatkan Permusuhan dan Retorikanya"
+  },
+  {
    "topic": "kripto",
    "lang": "en",
    "t": "Bitcoin Price Crashes Below $50,000 for First Time Since 2024",
@@ -28,6 +54,15 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfNjhmOENGTXJ6TGxXVnRselI1SVIyc0Z0Zk5iOTRRN2pvVFk0eFd6RWg5anl5TEJVMXFvU3RGbTZzN2JTVVN4MlNWdzlPR3hZWXBhc1lwd2Vva1hEN05xTmxYdFVWOWpEMTMtejFn?oc=5",
    "time": "2026-12-06T12:14:23Z",
    "t_id": "Harga Bitcoin Jatuh Di Bawah $50,000 untuk Pertama Kalinya Sejak 2024"
+  },
+  {
+   "topic": "geopolitik",
+   "lang": "en",
+   "t": "Iran Says Tanker Hit Mine East Of Hormuz",
+   "src": "Kurdistan24",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdm95RGFWMVA1cVotVWNKTlB6ejllQ0RSU2pKdjdZZHdtNU91VDhiQ3I3dFFhdDJiVDRNMFcxREpkNWo2cTVPbWRxeDU3cE9Cd2JHNld0QUltMjNHZUhaX2xuM0l0VTRXOWtnMldSbVZzQ2VFRWpkSzUwVmxocW1rTTlCb1plMEQ4Vy1ycA?oc=5",
+   "time": "2026-12-06T12:12:26Z",
+   "t_id": "Iran Mengatakan Tanker Menabrak Ranjau di Timur Hormuz"
   },
   {
    "topic": "emas",
@@ -50,10 +85,27 @@
   {
    "topic": "indonesia",
    "lang": "id",
-   "t": "IHSG Bakal Dihujani Data Penting, Pantau 6 Saham",
-   "src": "investor.id",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUEtETHdieHNHM0FmRkhpenV6NVFvbC05WS1IS2JTSkJJYXNFeDRRamNSU2J2MmtBU2lFYTFmMVN4MGJkN0xEVmhnRERNUzNXdDd5TlhJSnl4bkFwODVTU1lDV2hGa0FsNWhtdTJDUUsxUkpHVy04LUlja0pHYXFVNGZqbDAxNVNB?oc=5",
-   "time": "2026-12-06T12:01:00Z"
+   "t": "IHSG Melemah 0,05 Persen Usai Menguat Sepekan",
+   "src": "Demokratis.co.id",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJcGZvdFAtdW8ycWxES042T1h6RlVqVW1NQWtKXzVZRlF3Ry1fZkxKS292WWZRUU04OVRjU2Z1RnBCZ0FmTk9RZDhxTUlocVJSU0JpcGhsWS1DUWNJeXZwSEZxQ2pEdw?oc=5",
+   "time": "2026-12-06T11:44:26Z"
+  },
+  {
+   "topic": "kripto",
+   "lang": "en",
+   "t": "'The Price Will Rebound Quickly'—Elon Musk Suddenly Flips On Bitcoin",
+   "src": "Forbes",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMWo2c2p1eml4S0xaZnBtSG5LenlTTldPQklLcnFSRVZ5UHhrNUtfZ3NUU01aZ3JFLUNwNEVwNndwd1VHcTVVQzVoTEgzNmxsWEVtTDVsMC1EVGFRbFBOcDhlUnZSUGRLT2lSSk1oX0Y0dFlwZFJUTEZJaVRYZUh4UHB5S2JVMS1oNk9HY1JNRXB2RUtzcXhpYjRkN09vWFBkMzBLVXFXcXAwUDJYcEk1QTVKXzkwY29CbHRqWDZTcTVaVk9wM05rT0tJVW01cGdWdlRNb3AzMzRTYW53TlE?oc=5",
+   "time": "2026-12-06T11:39:00Z",
+   "t_id": "'Harga Akan Rebound Dengan Cepat'—Elon Musk Tiba-tiba Membalikkan Bitcoin"
+  },
+  {
+   "topic": "indonesia",
+   "lang": "id",
+   "t": "Simak Proyeksi IHSG, Senin (7/12), Banyak Data Ekonomi yang Dicermati Investor",
+   "src": "kontan.co.id",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdnl3X1E0cFdqUUQ1ZHIxUWd4VjZsTHRLZldIb0dlYU9BTEVTTlRpQjBsSU1TMnk0UEUyeEkwR3Q1Um0ySnNlejlCTzRkVzFIMGZUWjFzR2R1dDVMSWk3XzhoVnJnWHRiY2FVdU9zWWR1Vi1HeEpaWU5yM2JnTkNHNGlmNmsyYlE1bEo0cmN6bWZlQlg5TWlUbEI5SGRpd0p0WnM5ejV2aHdMWUNneHfSAaYBQVVfeXFMUDYxcnFiOExMck81UFBEWURZaGx0SDJBU2ZwYy10S3lFbnB2M2l4QzhvVUdCdUxQN0RtM1VjYk1WMEdVcW5QbmZHZkhWNWw1QmNyZ1BEVE0xTU5IS2d5ckxQRzROa08wejMzRnl1U1M1MURYT09ZcGc1a2J6NDVwNHYzNk54QlJvNGRmQ28wcUpUT2JfSkwzdi1tS0hWemJZQ2JzTVEwUQ?oc=5",
+   "time": "2026-12-06T11:38:34Z"
   },
   {
    "topic": "geopolitik",
@@ -82,32 +134,6 @@
    "t_id": "Astera Labs (ALAB) Menarik Minat S&P 500, Apakah Sahamnya Terlalu Mahal?"
   },
   {
-   "topic": "geopolitik",
-   "lang": "en",
-   "t": "Oil Posts Back-to-Back Losses on Abundant Supply Outlook",
-   "src": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZFpPNFdZSDRHR1pZb0M2cFZmNTVmZXVQUnlobXZxUWV1Z2tvSFZHOTVzVHNmXzdvRGExanpMOEtTTFYtZDJOR0dkSkVDQXVoOE5GZE9QdzNLSGdUeXRkeHNJUGkzSzBTdEF5WGtENWRZZlFBemVuZ19sTVBhdldWbTZwSHRCdnoxSUp0dTFjcHUxamxWczFvUzZFZEliTlJJcjl3Q1Qyaw?oc=5",
-   "time": "2026-12-06T11:13:38Z",
-   "t_id": "Minyak Mencatat Kerugian Berturut-turut karena Prospek Pasokan yang Berlimpah"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "Prof Henry: KDKMP Jadi Kunci Tekan Inflasi Daerah dan Gerakkan Ekonomi Desa",
-   "src": "JPNN.com",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQmV4OUJYemRtVG5VS3FLMlBLSm93dzVjbXZUVnFxQ2Vub0ZVWDNDWkFaT0RmaEpUbmJlQzZuN2hpVWs3MTItWXVCRDM1ZUZyUFVtN2xrUDZpZDdZSVE4T1ZXOTVWdDBLRDE0RW1PZURXeUM0TU5ERkt4SVcxeGtlY3ZkQUgzeF9PendjUmlXMzc0SUk5d1dfNUdValJ4Y3lRUGfSAaQBQVVfeXFMUHgzWDYwbU84QmRDaGlpQUhCTFhxaDVGbHl4bnRwZ01hU1UtZ0NpaFFBR3NBUF9wZ2k2SVk3YVUtSEc4MVpFU3NZUHFtbDlhdGRfcW1icGVQUW1iZE1nMkgyc2VBSmE4bFdVaWYyQmFvWVRiNmNVUDZFb3FNOXNWcExnWWN5R3RjUlFKd01HOE1TWVlXaFYyYm03Vl9JUkVRcU5SZ2Y?oc=5",
-   "time": "2026-12-06T10:59:21Z"
-  },
-  {
-   "topic": "kripto",
-   "lang": "en",
-   "t": "Will Bitcoin Recover? Antonopoulos Rejects Zero Scenario",
-   "src": "Bitcoin Foundation",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdFplS1ZnV3JhWThtTTVVZERmSzFiVTFWcEw2b1pFVEtXM2J3N0hSM1pKS293NlhZcGp3REdNWTZvREhLcndiQnpGWFlDTjc1TmJXSU1mdkdfVGNFRWxVUnEzUFJOdWhTdTVjQXQ1QnJsdFZackVycEhHMUFkdFQ0SzhfdnVHMUp3SmVnTTV3dlRaWmFtVHRMcUFEZUJRakdqNUxfdmhjdWdHOU9telZvcUcyQXJpSEM3WjVjVkRUSmktSGZSV3lmYw?oc=5",
-   "time": "2026-12-06T10:00:16Z",
-   "t_id": "Akankah Bitcoin Pulih? Antonopoulos Menolak Skenario Nol"
-  },
-  {
    "topic": "bank-sentral",
    "lang": "en",
    "t": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects",
@@ -132,14 +158,6 @@
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSlo1VExZNUpOVHNYWjVWeV80WmpBWXNWdC14NFZ3cUhHRWljWktja05lMEJRMXNkSFNKOHRfVnc3THlMcUJHV21Bd1JKSm9QSzc1dEJuSW1sVS1NRGZiOTM1bjdKV3FhVF9ScVNqa0E2d0dlZFNOLVZsVWFpblZzaHdPV2tNTWxISWpBN3pLeW1NY082RXZUUNIBmAFBVV95cUxOQUI0QXlnQU5zbTBLWDZoeGdPVElwWE5sS2J2bzdDb0Z4YWFGYjhVUVhEOVpsaHp0ZVJhSEROM0RZNWVKTkEyYng3RmU3T2d6VWhhaUk4V2hqX25iYW1hbUszNVVzdjZRaE1uMzRSeDllSlFHRVFRTDFUT0IyUGtONWNPdjk2MW1sNFVBVUxoVGlTNUJodGlYQg?oc=5",
    "time": "2026-12-06T09:39:05Z",
    "t_id": "Pengawal Revolusi Iran mengatakan mereka menyerang 5 kapal tanker di Selat Hormuz"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "Korea Investment & Sekuritas Proyeksi IHSG Melaju ke 6.000 pada Akhir 2027",
-   "src": "kontan.co.id",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOX0lVWDlJWWlNSXZGYTNoZUMxanZrUm1naW1aNXo0T2w3eXJjaHdjakJDT29Lb1dkaXNKTnQ5YTJwUlRmcS04RWY4ZHY1eXlrYlp1bWFhd2ZjMHZFcjhzNmhCeEo4cElYc3lZWUh2aURHZ0RrTkh5SkQ4QmJQcVNDV0NkdTdmcHVUMC1pcnM3aEQ1SlcxcWJ5MjlpNTItTnc4NmFLYXhjSVlaQUnSAaMBQVVfeXFMTzN0czFJTGxsamphWE5jY0poVVFQQUx1ZkVYcm13U0FKTXJSUFZGMHBsUWJ0VHlyeXFwR0lJa3lNSFRfcXg2U0VvQ0hEVGJSRTBzcGtVNU4teXlMN194LWpqeWpnYnhBUUg5ek9YeTN1dnJLc3pHd2UwY2ZFR2NRSzk2aFEzbGhOdlhoeWJZbm4ybFhRUXlnYVByYm5zMHBhN2ZZQQ?oc=5",
-   "time": "2026-12-06T09:15:41Z"
   },
   {
    "topic": "china",
@@ -167,14 +185,6 @@
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSHZGaVljd3QyaWQyNWJPQXdHTUswWmRZMENVSGJfWVlXTExjcnlXMk5yd296T3JNcFpQT1JlRVF4UnpQUlVTdHJxRTQ2V1NmQmlWUnJmcDhyXzlVLW9HcURnWFBKVmxoRENMYUFkMnVveUI1WHlNTkNBdUtxN2hJV0ZaLXhueDdab2RiUWNkSWhVdw?oc=5",
    "time": "2026-12-06T08:45:16Z",
    "t_id": "Akhir dari “Tiongkok Plus Satu”"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "Sentimen MSCI Batasi Peluang Window Dressing IHSG",
-   "src": "CentralBatam",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sUVpkVG5EVWRPZ1Z4Xy1yWFdrVlA0M2h3QklVZ2JSMTN4YTlueTlsRFFHemEyS094TnVLZlI0NUVZbHo1aS1PRlNNOGdSc2VnSy1FdEcxTi1ULTJ5clF5ZHN1eGNCdWd0WmpFSlBB?oc=5",
-   "time": "2026-12-06T08:19:41Z"
   },
   {
    "topic": "indonesia",
@@ -219,21 +229,13 @@
    "t_id": "Nvidia Menghadapi Pengawasan Baru Saat Reli AI Wall Street Memudar"
   },
   {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "IHSG Diproyeksi Menguat Senin (7/12), Cek Rekomendasi Saham ASII, BBCA & PTBA",
-   "src": "Bisnis.com - Market",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPREhaY19IOHJIREZ6NDNiSFRDS1NtZXB0UUFWdXR4Rm9SMGNEQlVDV1YwZ1JCMUpuY3R2MFVyeUlHcG9lWkVBc2lWTTZ3QklwT1hmc2J4d3piWEN2M2psdWtyNHduOWVnZkI3ZWstSi1WakVHcVh3Mm5vVXZqa3JVLWhyUENZM1hvTThZMWsxdmF6YVBhTnk1MXlBd0NodzI3TG9aemFhajRwZ216ZzdEeWhzQUR2Q3ViOHBGTg?oc=5",
-   "time": "2026-12-06T07:20:48Z"
-  },
-  {
    "topic": "china",
    "lang": "en",
-   "t": "DW News. . While Donald Trump is putting up trade barriers, India is busy expanding its trade partnerships. From Europe and the US to the Gulf region and Latin America, New Delhi is looking for new markets, investment, energy and critical minerals. But can India turn its growing network of trade deals into real economic power without becoming too dependent on any single partner? #dwbusiness #dwdip #DWNews",
+   "t": "DW News. . While Donald Trump is putting up trade barriers, India is busy expanding its trade partnerships. From Europe and the US to the Gulf region and Latin America, New Delhi is looking for new markets, investment, energy and critical minerals. But can I",
    "src": "Facebook",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMjRWajRyT2h3amtwSmpJSVFUazhaRkx3WXVTYV9DOEkyamVMNDNMVnFxaFlEcnBienRxbXptbW5pMUVMWWUtc05heko1T19jNE8yWjEwbmtOUWEwTnE1WDBkQ1A1NE9xMEdWekRhYVJXdFU5UEV0OG5KTWxGYXllUnJMeG9hUmZVQzdDcHFWeHVJWVVzeENjN0tka2FLMWgxVU9kNXN3UFNyWmxVQ3NPeVhGcw?oc=5",
    "time": "2026-12-06T06:55:08Z",
-   "t_id": "Berita DW. . Ketika Donald Trump menerapkan hambatan perdagangan, India sibuk memperluas kemitraan dagangnya. Dari Eropa dan Amerika hingga kawasan Teluk dan Amerika Latin, New Delhi mencari pasar, investasi, energi, dan mineral penting baru. Namun bisakah India mengubah jaringan perjanjian dagangnya yang berkembang menjadi kekuatan ekonomi nyata tanpa terlalu bergantung pada mitra mana pun? #dwbusiness #dwdip #DWNews"
+   "t_id": "Berita DW. . Ketika Donald Trump menerapkan hambatan perdagangan, India sibuk memperluas kemitraan dagangnya. Dari Eropa dan Amerika hingga kawasan Teluk dan Amerika Latin, New Delhi mencari pasar, investasi, energi, dan mineral penting baru. Tapi bisakah saya"
   },
   {
    "topic": "geopolitik",
@@ -243,14 +245,6 @@
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RTEt5YXJJV2NUT2piZEdnNTBiSUFRSkVDOVNpN19oV0hvaG5WZHJLbzlfdkVVVGFxRmdybEhPMFQ2MXRNVEdvWWJucEpudzYxS3oxOQ?oc=5",
    "time": "2026-12-06T06:55:00Z",
    "t_id": "Iran mengatakan lima kapal tanker minyak menabrak ranjau di Selat Hormuz"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "Inflasi Jakarta Terendah Nasional, Pramono Pastikan Harga Pangan Jelang Nataru Terkendali",
-   "src": "Suara.com",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOczdXMDI5c1h3U0VYMFU2bkNDWHc1bndzZWxwQkFBN240NVd5TlYtTy1XMWt3OU01YnhYRVhWZ0ZDbVhUTnN2YmZPdWplSG1RVzlHd1ZIMTVEcE9TOHBmREFseUdXZUlKNzR0a19RXzBNeHlvNk1OTGNQTWZyX2FEU2p2eXZ1RTZsWmNRUExmOUtJczhhOFl4OE1JdW1NY3NFeFdobVcxN3BXd21udWJIOTdHSG1pM0J5NmtUN2lLaHFjaVlwUzd5TzZJZU5zZ9IBzgFBVV95cUxPWkhvV1U5V1pOdkEwUG12aWVUN1BzTVFyMGp5UndyNkxSR1NpUnB0MjJ3QmJoS25PR01lWGJjQXBCeEl2WlowZnc0bWpvSU5Wel83UDdiS0F0UVkyMWJkUFdZaFlTdjFOVmNwTWtBbnRVYmVvWWFoQmN1am84V2ZoUE1nLUdPR1RZamNLSjM5eU5maWxwLTd1VjVfOXdkQ2tLMjFPTV9HRkFHUmlYeF8tMW10cEJSSFZ0NFBsQUZSN1FxSlhGYVgwdXJpM3RRZw?oc=5",
-   "time": "2026-12-06T06:37:55Z"
   },
   {
    "topic": "indonesia",
@@ -315,22 +309,6 @@
   {
    "topic": "indonesia",
    "lang": "id",
-   "t": "Jelang Natal dan Tahun Baru, Wabup Dony Lumenta Perkuat Sinergi Pengendalian Inflasi se-Sulut",
-   "src": "SuaraSulut.com",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZWtmOUtCeTJrZTBaMTlpZmZSd1BfRm9BdEhTRkhxLVhTZGpSNFhPaF96RzJvTHJBY2hQaEV2Z2FwYVlaWWpSdWZ1eC14Yy1keW54SGZRX3Q0TUc4aC1ZSWt0V1B3VGUyQ1I2S3VRaGFfb0szT2RIcnJtLWozSmlNcV9kemhHVkdnWjI5RVpzNUxxdUNYeUFMLU45aDI0Yjg4RHR6Sm9EZm5QT3cwWVl3QkhJV1dsR2V1aXI0ajlnYzVkY2c3Z0E?oc=5",
-   "time": "2026-12-06T03:43:25Z"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "Berhasil Tekan Inflasi, Pemkab Kotabaru Targetkan Pertumbuhan Ekonomi 7,8 Persen | JURNAL NUSANTARA",
-   "src": "Kompas.tv",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdDJvT05lWmJ5bjZLd0k4UFhWamVmNFBHTmZNendmMS1YVXJVWWlHcUZiS0pFRkFzdFdQSEdUOGZjVWx4cEZnaG9uSmtXRVZkRnV0dlR3bkRkVlBMZjRTTndwR1dsNDFMOXdHTTFXbGRranRvQW9YSXFSTHR4MXc4SWlTcmdsWk02NnlIMWFEc2haMl9QS2xKTS1YU0N0VExoQzZVZ2RwMFJJZm9UOHpTbmNJNk9RNjNxY3poNW5XbXg0cE8wdG43czB1RVcxcmvSAdQBQVVfeXFMTmQ5dGhnbDUzVHNnNUItYWp2LWlKTUQzUWozSmk2QzVKaUc4ZXJxVmN1SlN3ZUFxdXlZZWsxUnljcWowc2ZNYzdJN2ZwYlpzRmNLNVAyWkl0WVBVU0hxcmRpMVRIcC1zQkxERTVfdGNFM0JmRE45OV9HS1NFZlV5Z1hWUDRVQU1jcGNLdTNvX0QxemZwcl9mM1lXaTdvRUIxN2lXN0Z4a0VKM0drTG9NMndoZVJCRjRsb2dpZF83TWFnb0NwOE9kT21CaUxSa0dlbElLNGU?oc=5",
-   "time": "2026-12-06T02:19:00Z"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
    "t": "Apa Itu Saham HSC yang Didepak BEI dari Perhitungan IHSG?",
    "src": "CNN Indonesia",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPd1AtdGRpZGd3VWcxQkRNdnpDOXYyZlVhcFRwa1VsT2ZZaU1IaHJlVWNyenBzbEM3RDNMWkFJbnJLTkJyZ1JicHlienJwQUQ1RVRXZGtZNy1aZHBhdjZBdXFGZFhOZGJudzE4aU5Fb3BPTF9DZTMwdmFjZFc4MENvV2RRLVNTc3RlaXY5X2M5UkNqN3dRVjNiS2FEbDFPQUZpQnh1c19KUmQtd3ExSms1MVdnamRLcVplWGlZ?oc=5",
@@ -386,15 +364,6 @@
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTWJHMzY5WWgwb0tncnNpeUlXeTVuMndwWkNET3hiT09HN3N0WEdUZU1jenppNnFVa0lHTHA0TTVPa1A5S3dMeS1hSzB0bG94MHpyaENrOXY0YXJKQTFxeDFuT0NfenUtX3JFbW9iTjBuMVN2eXZYMVd1WTctVWFpVUNQUWFtVldGbno5Sk5EV2JySHZfMGdISmcxS1Nwa0ViWTd5MWlOZTlHTkdvSXpmWjlOd0ZRdnJycVhCU3RtMA?oc=5",
    "time": "2026-12-05T23:50:00Z",
    "t_id": "Wall Street Mengalami November yang Brutal. Inilah yang Dikatakan Sejarah Pasar Saham Hampir Satu Abad Akan Datang di Bulan Desember."
-  },
-  {
-   "topic": "geopolitik",
-   "lang": "en",
-   "t": "Iran Says 5 Oil Tankers Exploded In Strait Of Hormuz And Blames The Ships",
-   "src": "https://houseofsaud.com/",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16SU9vZkZIUE9XX3Y2Q0h2aFVUQzNmdEs0Q1FoT0pFelVUeWctUElJaFpqSUE4ck5qLXhSQ0M4V25LTlVlSThLSW15cm5wek51Nmc5MlhnM2YtYjlWRzJESFdpNDhNRF9za0lIcw?oc=5",
-   "time": "2026-12-05T23:47:02Z",
-   "t_id": "Iran Mengatakan 5 Kapal Tanker Minyak Meledak di Selat Hormuz dan Menyalahkan Kapalnya"
   },
   {
    "topic": "saham-as",
@@ -477,6 +446,14 @@
    "t_id": "Harga Bitcoin Bisa Rebound Dengan Cepat Dalam Satu Kondisi, Kata Tyler Winklevoss"
   },
   {
+   "topic": "indonesia",
+   "lang": "id",
+   "t": "Jelang Nataru, Pemprov Sumut dan BI Siapkan Lima Langkah Strategis Kendalikan Inflasi Pangan",
+   "src": "Koma.id",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVXlBaFI2NVg4eHluMjRKLWl5SEtpNnFUTmlGQkg0b28tTGRYQ0d0YzZxNFFLRzRvNS1VdmdSX0UxQUtUSWFabEUycEJYZ2VWeWxIWVNoNmo0NU1XQ3BhYnpsNGdDNVNLNkxzbWNSdWV4aWZkN1RTMEFSRlF0QWFvU0ZlVlpIVzY2V3QxWTN0U0dScGh2RDFFUkFFdk9PekJfVFZFVU5WNFB1WG1V?oc=5",
+   "time": "2026-12-05T17:00:38Z"
+  },
+  {
    "topic": "emas",
    "lang": "en",
    "t": "UBS Lowers Near-Term Gold Price Forecasts but Maintains $5,000 Target for End of 2027",
@@ -520,6 +497,31 @@
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObE9meWdub2FOS2dVY0pKYUxReEZrZGJhMnIyNG9JTEJpZlhISXFXMlZGZk1kSjRPWlRPejV6aTdXSHZnWWFkeHBvZVEydk9Sa1dLallzVGtIenB2OV9yR2daTDNrb2psQW5uZ2JSYnlOMUxmYzExZ1NBT1V3OGVlaERaZ1pPaVYwTDUyNVJCR1lJUkpoRFhhMzJha09TOVXSAaQBQVVfeXFMUGc0WHV5TzVaUnlTZjZ2Y1h3RHdSSnc0LWZoTzF3Uzk4WFkyQVByY1kxNkNoeDREX3Z6TDRSOUsyMmFvbHBGUWNlWUlXZGxJZFN6RFB5NWREWWtlRXUyMXJyUUlMTXo0cmh4NlpfT1pMUklyOGJLb1F5SDdteTItMzl5NVQybXk5U2ZQWkRGYmhnU0dJZ2hoTEFjb3FLaktRcjZNbDc?oc=5",
    "time": "2026-12-05T11:35:50Z",
    "t_id": "Fed mempertahankan suku bunga tetap stabil saat inflasi mencapai level tertinggi dalam 3 tahun"
+  },
+  {
+   "topic": "bank-sentral",
+   "lang": "en",
+   "t": "The Fed is expected to raise interest rates Dec. 9. Here’s what you can do now.",
+   "src": "The Washington Post",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaTc0Yk5CWWgyQ0xfYnQ5eHQ5Y2FFRUxyMEFYZmRhYVQtc0w3c1padUdZUnRjUXVFaTZOOEZZTzdtdnVSSUY2R1AyWllfWFV5TnlhQ3htTzRSZ1JwWThDaE94Q29BelZmMXJLRlFBRUNEMU1WSDlrRGUxZlpCdm16cFYxa2xXQ29GLUQtbDJfUUFONnl6VkVvcXZRLUV2MVNyQ3lmNDdzZU5vb3FlZ0hXVGMtcmp6NlcxSFZzRw?oc=5",
+   "time": "2026-12-05T11:01:53Z",
+   "t_id": "The Fed diperkirakan akan menaikkan suku bunga pada 9 Desember. Inilah yang dapat Anda lakukan sekarang."
+  },
+  {
+   "topic": "indonesia",
+   "lang": "id",
+   "t": "Pemkot Kupang berupaya kendalikan inflasi jelang Natal dan Tahun Baru",
+   "src": "ANTARA News",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZVpPSko2cC10T3FFN290TUY4dkdWQ2NlanM1bnYtRzlSNUpYOFN3UG9mZThnQVF5OGZleEJQVUhhYmhKS1pBd0VMRUdncmRjX1VNaWxIVTA1ckhTRDRpVjVzU1FEdmhjdHNaX0VaX0xMVHlIVUNra0NDOExQVFVqTW9maF9GX1pGQ0ZQdkY5Wi0tRXZyUGlJeXd5Mm4tNk9uTEFmcHByUEpwVTZVUkZnb0ZGMA?oc=5",
+   "time": "2026-12-05T09:15:06Z"
+  },
+  {
+   "topic": "indonesia",
+   "lang": "id",
+   "t": "Kita Alami Inflasi Politisi, Tapi Krisis Negarawan",
+   "src": "Indonesia Satu",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMGYtVTVPRUR3MXhrZkJfcGp0emJvak1DdU5vUXpzYVhaSV9BU1RrX3J6WGgxUGdLYkhWMU9yS1E4WTJpUnpFUE5NbmtzeFFSSkItejQ4M1lwNGt2WkRtNEQzWHUtYXBtRG5HeUhQeU84WlNEOGVWOG13OHg2T2pEU1o1MUEzNXgyVVE?oc=5",
+   "time": "2026-12-05T08:28:00Z"
   }
  ],
  "errors": []
