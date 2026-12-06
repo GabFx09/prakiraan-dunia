@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T13:00:15Z",
+ "updatedAt": "2026-12-06T13:13:57Z",
  "source": "Google News RSS",
  "items": [
   {
@@ -165,15 +165,6 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CR2NfNVo4a3AtM1dyLWpCZFJzNzk4dTlMNmFtbkFQWDFZTDcxYkxuYjlYSUd5R0V1dko2cTZUQ2hOcVlZVGFYblJZMkxLWUJfWFVYX24tdFFtZ3VPaWJj?oc=5",
    "time": "2026-12-06T07:36:55Z",
    "t_id": "Nvidia Menghadapi Pengawasan Baru Saat Reli AI Wall Street Memudar"
-  },
-  {
-   "topic": "geopolitik",
-   "lang": "en",
-   "t": "Oil Rises Despite Growing Supply Buffer Against Middle East Disruptions",
-   "src": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOckJjSE5rQ2p3VFQ4RURQLW1ISVRjdHZmaXhBM0JVUUQwZm5zY2twQlppSDByWEZfVkttTEt1WFdfb1VIU0hNWG1GTEp3SnhtMlNDdEIzLVpxWXBoa2VsOEljVzBYcUlUM3lmcVU1WXpmX2JrclF4QVE3TDZfOFBXa2pPSEFiSXFYdkFiaVV3cVB1aENXblhOaThoMkxMUTdxNTktOXZTXzhyRXZSLVE?oc=5",
-   "time": "2026-12-06T07:07:24Z",
-   "t_id": "Minyak Naik Meskipun Ada Peningkatan Penyangga Pasokan Terhadap Gangguan di Timur Tengah"
   },
   {
    "topic": "indonesia",
@@ -419,6 +410,15 @@
    "time": "2026-12-05T17:00:38Z"
   },
   {
+   "topic": "geopolitik",
+   "lang": "en",
+   "t": "Iran claims 5 oil tankers have exploded, and other Mideast news",
+   "src": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdlJXTGVNWkpUOWtUU0NBMG55aGFkQXNLeXpVVVpoLWZldDd4MGVpTmxqQUF1UEVuMmMtdGtveHJPNDdrN2FDa3BwYzUyUTVpVjdMUG9Oa0hYcVVYXzZkMExrZVlZa2w1UE13M0s5UDRUdGdDY1JfRVg1Z3dBaXc0cld2cXlnanR4ZFZGNUxqUFZraHNyeUVIRzJPQTF2Qnl6U3dUZjlVbG5vbllxR1E?oc=5",
+   "time": "2026-12-05T16:27:33Z",
+   "t_id": "Iran mengklaim 5 kapal tanker minyak meledak, dan berita Timur Tengah lainnya"
+  },
+  {
    "topic": "emas",
    "lang": "en",
    "t": "UBS Lowers Near-Term Gold Price Forecasts but Maintains $5,000 Target for End of 2027",
@@ -426,6 +426,15 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQWZ1YmhCWThYNEZ0OUgyQjlEcnJXN2tHODJMWVVUM1lQLUJpTmhKRkdFZkRhZmk0NU9SdzRBU0g4SnRoOE9GVk80UGlsSm1YTklmdnBETHF1Rzl1TmxzX2FQT3o4U041aVlIZk91ZjV2bjhGNEdVNVBXRWx1OWdEVGxPbkF2c3daQWxwb2FpNVljYkIxc1ZtMUt6TQ?oc=5",
    "time": "2026-12-05T15:53:12Z",
    "t_id": "UBS Menurunkan Perkiraan Harga Emas Jangka Pendek tetapi Mempertahankan Target $5,000 untuk Akhir tahun 2027"
+  },
+  {
+   "topic": "saham-as",
+   "lang": "en",
+   "t": "Weekly Stock Market: Wall Street Winners and Losers",
+   "src": "STL.News",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1INkUyY0ExWWhxaEZ5eUZhMndIeEhrdmhiNzhqSllYTnZURVMxNWk0LUF0Mm9yME0tR205SGItLU5fUGdoWGIwRGlSRTVROXgwemdaaC03ZzdzbU84cktfdGdKODFqRFJFclptRDI1bm5qTzNNTFczNWM1ZnM?oc=5",
+   "time": "2026-12-05T14:57:11Z",
+   "t_id": "Pasar Saham Mingguan: Pemenang dan Pecundang Wall Street"
   },
   {
    "topic": "china",
@@ -481,6 +490,15 @@
    "time": "2026-12-05T09:15:06Z"
   },
   {
+   "topic": "china",
+   "lang": "en",
+   "t": "US Trade Rep Greer says tariff policy 'hasn't changed' despite SCOTUS ruling",
+   "src": "ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdS1kSUdLMVlCZjZOT2YxYjVPMVlrVlZjb2pLRk42ZzVXdEsxZlAtcTIxM2FXS2NkMl9FOUVNYU1UaXdRblhCVEJCZzk5SEhuMWJvNThLem50empkS3pyVGNVUy1hLXF2MmhRNFg4ZGpLcFhWLUtKSGI1VzBwNFV4STFFcERCNXh6OTBhakxNXzJqTmdOVEdLU2hR0gGfAUFVX3lxTE9BLWdtYzR4aWs0NHhrazhZUW9ZcUY1SndkYkJxV1JKeHVySm9NWjItUzdMdVh1VzlMWXV3bnFVRDZCVUdMcmwwU2NBMFU0SFJfMEdFT3RyOW4yQzBLTG43Rk1XeWpxODRkVnh1NDJ0b0FBcHdMbU5ERHdXZmlGZENTVVhZVEhoWTc0LUZ4a3ViWVVOM3poektYLWRXRTgyWQ?oc=5",
+   "time": "2026-12-05T09:06:10Z",
+   "t_id": "Perwakilan Dagang AS Greer mengatakan kebijakan tarif 'tidak berubah' meskipun SCOTUS mengambil keputusan"
+  },
+  {
    "topic": "indonesia",
    "lang": "id",
    "t": "Bursa Sepekan Semarak: IHSG Ditutup Menguat 1,35%",
@@ -497,30 +515,12 @@
    "time": "2026-12-05T07:50:13Z"
   },
   {
-   "topic": "china",
-   "lang": "en",
-   "t": "Malaysia and Singapore push joint economic zone as US tariffs, chip curbs bite",
-   "src": "South China Morning Post",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaHNnOE83YkR6R29aQk9yakpIVW92bDNpWUJreU0zT3pPUGNVX3lqS3M3d3Q3bmlpazYtb1pSMWpBZFRkYkMzcFdUU0FBN19EdEVVOW1GR3FSQk9XX2s5QWRJeEphZkhab0NIZ3JfVU5OZ1J6bTRMQ2dyaUZ5a3Y2V2RWX1NWZndQbFkxTjdjY0ZuVU5pMmNZVHljMGR0Q3lNNk5iTjVqbkRvT3pCaWp4dmw2ODg3ZkZ2Mm9qY0c2YWUxZmRCcl8yN3FB0gHKAUFVX3lxTE5RV0dHTWxtOUF3SUVpVEl6dlRCWWhhVUZpNHBWT0dKZ2JMTWxCdkd2TnVJd3YtaXQ2STEyMkJOa3dtbWl2ZEV5bXVMWVE4MzVTaVVCOW8yNldLUUNuTDBzWVQtZ19waVBVNnFKNVk2ZlE2enRHQS1PU2MwSWZuaDZ2YjNqdXJfNmVrQXRLUm9Vd1htcDRSY25KS0ozaW9QRk1wLW9lZTZpcFpkSUVLdmlRb3EwQXdRTnF2bnBkdlFxS29EcUUzRDY5VWc?oc=5",
-   "time": "2026-12-05T05:43:00Z",
-   "t_id": "Malaysia dan Singapura mendorong zona ekonomi bersama karena tarif AS dan pembatasan chip berdampak buruk"
-  },
-  {
    "topic": "indonesia",
    "lang": "id",
    "t": "Ekonomi Kalteng Tumbuh 2,05 Persen, Inflasi Tembus 4,05 Persen",
    "src": "Berita Seputar Borneo",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONnEwYnFnNk9XS3g3dHJTZEUzRXl5akFFcmRXMjZhZ1BIbkMyUzJQRjBaZlRDN2JIRUlhbHFxS2VUQXVmNkw0LWRYQm1qNFB6emM5NXFMZDk4MVI4YWdGZWxERmJ2ZnNZOGlfN0JjTVpFWHVyU2dyZXAyVzBQTEhucms1TnRPZ3F2RmlzMDJLSkpVUjRoSTVjZ0xTZjZnR3lSRm1j?oc=5",
    "time": "2026-12-05T04:49:00Z"
-  },
-  {
-   "topic": "ai-teknologi",
-   "lang": "en",
-   "t": "Stocks slip on Nvidia filing delay",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5",
-   "time": "2026-12-04T23:55:33Z",
-   "t_id": "Saham tergelincir karena penundaan pengajuan Nvidia"
   }
  ],
  "errors": []
