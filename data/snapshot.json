@@ -185,17 +185,6 @@
   ],
   "history": [
     {
-      "t": "2026-11-14T01:05:00Z",
-      "risk": 76,
-      "btc": 68318.97,
-      "gold": 3887.6,
-      "brent": 96.08,
-      "spx": 7561.67,
-      "ihsg": 5344.406,
-      "usdidr": 18149.0,
-      "ust10": 5.154
-    },
-    {
       "t": "2026-11-14T03:58:00Z",
       "risk": 76,
       "btc": 66913.72,
@@ -2031,6 +2020,17 @@
       "ihsg": 5410.689,
       "usdidr": 18415.0,
       "ust10": 5.022
+    },
+    {
+      "t": "2026-12-06T21:58:00Z",
+      "risk": 82,
+      "btc": 46580.34,
+      "gold": 3783.3,
+      "brent": 91.63,
+      "spx": 7297.07,
+      "ihsg": 5410.689,
+      "usdidr": 18415.0,
+      "ust10": 5.022
     }
   ],
   "horizons": [
@@ -2477,6 +2477,22 @@
   },
   "news": [
     {
+      "t": "Iran menyebut sebuah kapal tanker minyak meledak setelah menabrak ranjau laut di timur Selat Hormuz",
+      "src": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWjQyVktlcUwtMVZ3T3FSYjVzTXhQY3l3VjhFTXZ0Q0hZeXduN211dGhMTGl2d3JDcnZpMTVOdWZOdG9vVG5lLXIxZF9QbDZ5MEFBWlRHalVKLVBGUUY3aFJNX0NkekhFLTYtVmpUQTIzdmllWjl2Ml85a0ZwR2VtU1dwSTNsRDFEUncyaGtZRDc1NDUzSkNFZFBOdW02dklBTW9DR2lVTFcxSlBRRkg4V2JGck5nTDVUUkh4RA?oc=5",
+      "time": "2026-12-06T21:39:34Z",
+      "impact": "naik",
+      "assets": "Minyak Brent, emas, rupiah"
+    },
+    {
+      "t": "Trump menuntut pemangkasan bunga Fed yang 'besar' hanya beberapa hari sebelum The Fed diperkirakan menaikkan bunga",
+      "src": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaUtZM21TTHk5QWptNThLc0xoeTUtUmJ0dXpQZWdHWWZrdkxwTEFnNVdmenptdGVFTUdIQTVOc29aX1pRYVc2bWN3eG9PUFN3OUYxNy1UZnktd1JYR0sydF9Na1l4emZhMENacWVodWdFWDIySjYxNGhCX2ltdElnWmpKVXlsbkVTNV8xdkJQRDZjTldzNWN1eTU5V0xQRWFoR2hCOFZjRk5WNjA?oc=5",
+      "time": "2026-12-06T18:09:29Z",
+      "impact": "netral",
+      "assets": "USD, emas, UST, saham AS"
+    },
+    {
       "t": "Bank Indonesia membantah kabar rupiah Rp18.800 per dolar AS; kurs disebut masih di kisaran Rp18.400",
       "src": "Kompas.com",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNEU5aGJaTTJVN2xvUWJRdXpnY2V3ejlaYU1RNlBiYUVFbFA5azM0d1RBNlU4dXM2THJET3UyZ3dVZ0IxSEFKTXgwOXotUDlBN3JDVW9DUEdDSkhNZWZqb25DVUlsYWpvaGRveFk2TVlvdHhXN0hXd1MzMUpJTS05TThqTjRJRTFJaHpraUI4d3NydkRzMzh5ZzNJZ0Z4bGQyTm9hZDFXQWZlMFRs?oc=5",
@@ -2555,22 +2571,6 @@
       "time": "2026-12-04T11:00:00Z",
       "impact": "turun",
       "assets": "Saham, obligasi, rupiah"
-    },
-    {
-      "t": "Garda Revolusi Iran: tiga tanker minyak terkena ranjau laut di Selat Hormuz",
-      "src": "The Times of Israel",
-      "time": "2026-12-04T09:30:48Z",
-      "impact": "naik",
-      "assets": "Minyak, rupiah, emas",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVGVHTkFsZDEzcGI4S2xNUG5IYzR3dW11blZPZGNkRHNUUWl3Mk42X010RHZXVTgyQmxsWFo1eFB5TVoyT1N4Ty10SWhLYktjR3IzVzJkc0prbUd1ODgyc1h2TGVWQVl2N0Q5SDdmNEFQR1NZNVhZLVdGSGZZeEZyOGo0WnlLaTF1YWFZZUtvUDh6TGtSN1N5VlNUdk5SeTlvelVCQzdlMkYtcDE4bW5GZl9ZMVNWbnRpay1ET0VZNjNfOWMxSXNST3d3?oc=5"
-    },
-    {
-      "t": "The Fed diperkirakan hampir pasti menaikkan suku bunga pekan depan",
-      "src": "The Motley Fool",
-      "time": "2026-12-04T09:27:02Z",
-      "impact": "turun",
-      "assets": "Saham, obligasi, rupiah",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLWlpTGNTbjAtMjNrdFI1Q1JaY1FYdTc3QmRZVzdGekh0ckZQY0lFdFJ2cU13N0tydWh3M2xSTEUwNWlvMjROYTJCc0I4RWNYXzhqdURuZ1ZwOV80RHN5eHFLdmRlMTNxaFhCZTBJTzRPWWp3N3Q4YWl3QkpIRXhtcnpGcFNoSnhvLWRTcTE2QzBDczcwNE9zWFBMMWJsX08zM1Vob01Fc3duaHNYZlFaWkdFLVJ0V19WaWpPbWV4bGp4U1k?oc=5"
     }
   ],
   "readings": [
@@ -2609,10 +2609,10 @@
     },
     {
       "c": "neu",
-      "d": "+1,41% hari ini",
+      "d": "+2,69% hari ini",
       "h": "btc",
       "k": "Bitcoin",
-      "v": "$46.000"
+      "v": "$46.580"
     },
     {
       "c": "neu",
@@ -2646,7 +2646,7 @@
   "regimeTitle": "Bunga AS tinggi, saham AI dan kripto tertekan, Hormuz rapuh",
   "risk": 82,
   "riskNote": "Risiko tinggi: Fed diperkirakan naik 9 Des, klaim Hormuz belum terverifikasi penuh, kripto rebound terbatas; pasar tutup akhir pekan.",
-  "updatedAt": "2026-12-06T18:58:00Z",
+  "updatedAt": "2026-12-06T21:58:00Z",
   "cycles": [
     {
       "id": "ekonomi",
@@ -2964,11 +2964,11 @@
   "brief": {
     "date": "2026-12-06",
     "points": [
-      "Bitcoin ~$46.000, rebound terbatas di bawah $50.000; pasar saham tutup akhir pekan.",
-      "Iran mengklaim lima tanker terbakar di timur Hormuz; UKMTO baru mengonfirmasi satu kapal terkena proyektil di dekat Fujairah, sisanya belum terverifikasi. Brent ~$91,6.",
-      "Fed diperkirakan menaikkan bunga 25 bps pada 9 Des; UST 10 tahun ~5,02%. S&P 500 ditutup 7.297 (-1,5%).",
-      "Rupiah ~Rp18.415 per dolar AS; IHSG 5.411, analis menyorot support 5.146 dan resistance 5.455. Kerusuhan Papua masih menjadi sorotan.",
-      "Pantau: FOMC 9/12, CPI AS 10/12, RDG BI 15-16 Des, kabar Hormuz dan kerusuhan Papua."
+      "Pasar saham tutup akhir pekan; bursa AS dibuka kembali Senin. S&P 500 terakhir 7.297 (-1,5%), Bitcoin rebound ke ~$46.600.",
+      "Iran menyebut satu tanker meledak karena ranjau di timur Hormuz; klaim lima tanker terbakar belum sepenuhnya terverifikasi. Brent ~$91,6.",
+      "Fed diperkirakan menaikkan bunga 25 bps pada 9 Des, sementara Trump menuntut pemangkasan; UST 10 tahun ~5,02%.",
+      "Rupiah ~Rp18.415 per dolar AS; IHSG 5.411. Kerusuhan Papua dan isu hoaks masih jadi sorotan.",
+      "Pantau: FOMC 9/12, CPI AS 10/12, RDG BI 15-16 Des, kabar Hormuz."
     ]
   },
   "calendar": [
