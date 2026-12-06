@@ -1,7 +1,17 @@
 {
- "updatedAt": "2026-12-05T23:34:12Z",
+ "updatedAt": "2026-12-06T00:03:17Z",
  "channel": "Prakiraan Dunia",
  "items": [
+  {
+   "id": "px-btc-20261206-down",
+   "time": "2026-12-06T00:03:17Z",
+   "level": "kritis",
+   "kind": "harga",
+   "key": "btc",
+   "title": "Bitcoin anjlok 26,6% dalam sehari",
+   "body": "Harga terakhir 43.227. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
+   "url": "https://gabfx09.github.io/prakiraan-dunia/#btc"
+  },
   {
    "id": "ev-indonesia-202612041519-a215",
    "time": "2026-12-05T23:34:12Z",
@@ -589,16 +599,6 @@
    "title": "🌍 Siber/gangguan sistem: Trump memecat direktur dunia maya setelah pemadaman teknologi memicu kritik",
    "body": "Diberitakan 9 media (Dawn). Biasanya berdampak ke: Saham teknologi & perusahaan terdampak. Judul asli: Trump ousts cyber director after tech outages spark criticism. Berita lain: Direktur Siber Nasional Trump Sean Cairncross Akan Mundur di Tengah Banyak Gangguan Teknologi: Laporkan (ABP Live English); Gedung Putih memecat direktur siber nasional karena pemadaman listrik yang meluas (AOL.co.uk)",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZE5KNFl2TGhoSXVBenhHaXh1ZWw4X2plbF9mVDZ0SjhKY0lwdjdjS2NBSjZjTEhHZ3kwMWNRWlkyZDJRdFM0eV8yQzQ3bW13UzJGMHg3RjBUa0lHejdYN25Ccm1tQUR3cjNNMUF1S3RIWXl1LXNHMWt6NkV1eTZsOV9fYjdURWF1QTJNSERnX0dJYkVLcDk3bklBYw?oc=5"
-  },
-  {
-   "id": "px-gold-20261120-down",
-   "time": "2026-11-20T00:09:45Z",
-   "level": "penting",
-   "kind": "harga",
-   "key": "gold",
-   "title": "Emas anjlok 3,6% dalam sehari",
-   "body": "Harga terakhir 3.606. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
-   "url": "https://gabfx09.github.io/prakiraan-dunia/#gold"
   }
  ],
  "sent": [
@@ -643,7 +643,7 @@
   "px-btc-20261203-down",
   "px-btc-20261204-down",
   "px-btc-20261205-down",
-  "px-gold-20261120-down",
+  "px-btc-20261206-down",
   "px-gold-20261121-down",
   "px-gold-20261122-down",
   "px-gold-20261123-up",
