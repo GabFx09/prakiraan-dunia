@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T11:02:09Z",
+ "updatedAt": "2026-12-06T11:16:51Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -7,17 +7,22 @@
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
    "lang": "id",
-   "title": "Meutya Hafid Ajak Warga Jeli Saring Informasi Usai Kerusuhan Papua dan Kendari",
-   "src": "Inforiau",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTlI5UllsRGZleWJ3THh6Z1dHTDhPUndpX2gxQ3JONzd2Mzg1ZEJaWVdUODIxbFFtTmF1SEN3WE9Jd0NENFQ2MmwySUlBOHpha3NrcmhQdUpaU1pydUItVnZtRVZndWhnWGNodU1NdFVSb3pqWFhqZnlDV1dGUEwtUEpwS1QtNG9OZ3lvSDk3aDBRSDg1cnJyYVVJSjhSelkyUG80TFk2NG9qNVVm?oc=5",
-   "sources": 8,
-   "recent6h": 1,
-   "score": 8.5,
+   "title": "Kerusuhan Papua Tengah Buat 1.669 Warga Nabire Mengungsi, Tewaskan 4 Orang, 34 Luka-luka",
+   "src": "Tribun-medan.com",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdEhidnRGcFNNVjJoa2Q2SlZQMTMwR2I0T09EQi1FRWUwcEwzanV3UlUyekQ2Wnk4dGp0N2VtRmFBbTRDSEg2QklmQmFSSW1wdDU4QUtLN3FMYUc2aUM3Z0dBTTF0ajJFMnBJX0NLVHlJeElwaHI5RHdOU241R1cxS3N0ZVJ6bU1zQjk0MTd6WkNndV9JSjA1VXNsdV9sR1ZmTHEwVzJSaV8wRUtZcklWS0lqa1U5MzRnRk1KMENUUnc2ZHZuWVE?oc=5",
+   "sources": 9,
+   "recent6h": 2,
+   "score": 10.0,
    "level": "besar",
    "first": "2026-12-05T02:35:20Z",
-   "last": "2026-12-06T07:31:14Z",
+   "last": "2026-12-06T11:04:22Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
+    {
+     "t": "Meutya Hafid Ajak Warga Jeli Saring Informasi Usai Kerusuhan Papua dan Kendari",
+     "src": "Inforiau",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTlI5UllsRGZleWJ3THh6Z1dHTDhPUndpX2gxQ3JONzd2Mzg1ZEJaWVdUODIxbFFtTmF1SEN3WE9Jd0NENFQ2MmwySUlBOHpha3NrcmhQdUpaU1pydUItVnZtRVZndWhnWGNodU1NdFVSb3pqWFhqZnlDV1dGUEwtUEpwS1QtNG9OZ3lvSDk3aDBRSDg1cnJyYVVJSjhSelkyUG80TFk2NG9qNVVm?oc=5"
+    },
     {
      "t": "Buntut Kerusuhan di Kendari dan Papua, Menkomdigi Minta Masyarakat Tak Sebarkan Hoaks",
      "src": "tvOneNews",
@@ -32,11 +37,6 @@
      "t": "Polisi Tangkap Penyebar Hoaks Pemicu Kerusuhan Sorong",
      "src": "bsinews.id",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wOHNVamFqNEV4amRIX2N5WDRJSEV1RFBGRl9PaFFqdFM2aEtaemJUd09sZ001WlpjaWYwQWpjSEJhYzJQVFlGQXFmSU9DM3NRelRjV2M4eFo4SEU4ZU5vRlhQOWRzdw?oc=5"
-    },
-    {
-     "t": "Polisi Tangkap Penyebar Hoaks Pemicu Kerusuhan Sorong",
-     "src": "BeritaJejaring.co.id",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMRHdxdnZtUjVkYWRTYVRHa0IwLUtKQXdaNG0tUzNXeGwtZ29QTVl6bVExRDdrdzBnRG5jalIxLTVueTVmQk1PTFExZGhOc1FwXzBvSHcxWW82NDVkeUphSkZDX1dqTFVoTG5wUmhlNA?oc=5"
     }
    ]
   },
@@ -382,7 +382,5 @@
    ]
   }
  ],
- "errors": [
-  "bencana: HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }
