@@ -185,17 +185,6 @@
   ],
   "history": [
     {
-      "t": "2026-11-13T19:10:00Z",
-      "risk": 75,
-      "btc": 68809.98,
-      "gold": 3883.2,
-      "brent": 96.1,
-      "spx": 7554.54,
-      "ihsg": 5344.406,
-      "usdidr": 18149.0,
-      "ust10": 5.141
-    },
-    {
       "t": "2026-11-13T22:05:00Z",
       "risk": 76,
       "btc": 68237.68,
@@ -2031,6 +2020,17 @@
       "ihsg": 5410.689,
       "usdidr": 18400.0,
       "ust10": 5.022
+    },
+    {
+      "t": "2026-12-06T15:58:11Z",
+      "risk": 82,
+      "btc": 46688.86,
+      "gold": 3783.3,
+      "brent": 91.63,
+      "spx": 7297.07,
+      "ihsg": 5410.689,
+      "usdidr": 18415.0,
+      "ust10": 5.022
     }
   ],
   "horizons": [
@@ -2609,10 +2609,10 @@
     },
     {
       "c": "neu",
-      "d": "+3,88% hari ini",
+      "d": "+2,93% hari ini",
       "h": "btc",
       "k": "Bitcoin",
-      "v": "$47.117"
+      "v": "$46.689"
     },
     {
       "c": "neu",
@@ -2630,10 +2630,10 @@
     },
     {
       "c": "neu",
-      "d": "+0,83% hari ini",
+      "d": "+0,91% hari ini",
       "h": "usdidr",
       "k": "USD/IDR",
-      "v": "18.400"
+      "v": "18.415"
     },
     {
       "c": "neu",
@@ -2645,8 +2645,8 @@
   "regimeText": "Fed hampir pasti menaikkan bunga meski pasar kerja AS melemah, sementara aksi jual saham AI dan kripto yang tajam memperburuk selera risiko global. Hormuz dan rupiah tetap menjadi sumber risiko utama.",
   "regimeTitle": "Bunga AS tinggi, saham AI dan kripto tertekan, Hormuz rapuh",
   "risk": 82,
-  "riskNote": "Risiko tinggi: kripto rebound terbatas, Fed diperkirakan naik 9 Des, Hormuz rapuh; pasar tutup akhir pekan.",
-  "updatedAt": "2026-12-06T12:58:00Z",
+  "riskNote": "Risiko tinggi: Fed diperkirakan naik 9 Des, klaim Hormuz belum terverifikasi penuh, kripto rebound terbatas; pasar tutup akhir pekan.",
+  "updatedAt": "2026-12-06T15:58:11Z",
   "cycles": [
     {
       "id": "ekonomi",
@@ -2964,10 +2964,10 @@
   "brief": {
     "date": "2026-12-06",
     "points": [
-      "Bitcoin rebound ~3,9% ke ~$47.100 akhir pekan, tetapi masih di bawah $50.000 dan sentimen kripto rapuh; pasar saham tutup.",
-      "Iran mengklaim lima tanker terkena ranjau/serangan di timur Hormuz; UKMTO baru mengonfirmasi satu kapal, jadi klaim belum terverifikasi. Brent ~$91,6.",
+      "Bitcoin ~$46.689, rebound terbatas di bawah $50.000; pasar saham tutup akhir pekan.",
+      "Iran mengklaim lima tanker terbakar di timur Hormuz; UKMTO baru mengonfirmasi satu kapal terkena proyektil di dekat Fujairah, sisanya belum terverifikasi. Brent ~$91,6.",
       "Fed diperkirakan menaikkan bunga 25 bps pada 9 Des; UST 10 tahun ~5,02%. S&P 500 ditutup 7.297 (-1,5%).",
-      "Rupiah ~Rp18.400 per dolar AS; BI membantah kabar Rp18.800. IHSG 5.411, naik ~1,35% sepekan.",
+      "Rupiah ~Rp18.415 per dolar AS; IHSG 5.411, analis menyorot support 5.146 dan resistance 5.455.",
       "Pantau: FOMC 9/12, CPI AS 10/12, RDG BI 15-16 Des, kabar Hormuz dan kerusuhan Papua."
     ]
   },
@@ -3038,7 +3038,7 @@
   "events": [
     {
       "t": "Iran klaim lima tanker minyak meledak di Selat Hormuz",
-      "what": "Garda Revolusi Iran menyebut lima tanker terbakar di timur Hormuz karena memakai rute tanpa izin. UKMTO baru melaporkan satu kapal terkena proyektil tak dikenal di Teluk Oman (awak selamat, api padam); laporan lain menyebut tiga kapal, jadi jumlahnya belum terkonfirmasi.",
+      "what": "Garda Revolusi Iran menyebut lima tanker terbakar di timur Hormuz karena memakai rute tanpa izin. UKMTO baru melaporkan satu kapal terkena proyektil tak dikenal di dekat Fujairah (awak selamat, api padam); jumlah kapal lain belum terkonfirmasi independen.",
       "impact": "Risiko pasokan minyak naik dan bisa menekan rupiah lewat harga energi, meski Brent turun karena stok AS naik.",
       "assets": "Minyak, rupiah, emas",
       "sev": "tinggi",
