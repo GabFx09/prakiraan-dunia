@@ -185,17 +185,6 @@
   ],
   "history": [
     {
-      "t": "2026-11-13T22:05:00Z",
-      "risk": 76,
-      "btc": 68237.68,
-      "gold": 3878.1,
-      "brent": 96.39,
-      "spx": 7561.67,
-      "ihsg": 5344.406,
-      "usdidr": 18149.0,
-      "ust10": 5.154
-    },
-    {
       "t": "2026-11-14T01:05:00Z",
       "risk": 76,
       "btc": 68318.97,
@@ -2031,6 +2020,17 @@
       "ihsg": 5410.689,
       "usdidr": 18415.0,
       "ust10": 5.022
+    },
+    {
+      "t": "2026-12-06T18:58:00Z",
+      "risk": 82,
+      "btc": 45999.65,
+      "gold": 3783.3,
+      "brent": 91.63,
+      "spx": 7297.07,
+      "ihsg": 5410.689,
+      "usdidr": 18415.0,
+      "ust10": 5.022
     }
   ],
   "horizons": [
@@ -2609,10 +2609,10 @@
     },
     {
       "c": "neu",
-      "d": "+2,93% hari ini",
+      "d": "+1,41% hari ini",
       "h": "btc",
       "k": "Bitcoin",
-      "v": "$46.689"
+      "v": "$46.000"
     },
     {
       "c": "neu",
@@ -2646,7 +2646,7 @@
   "regimeTitle": "Bunga AS tinggi, saham AI dan kripto tertekan, Hormuz rapuh",
   "risk": 82,
   "riskNote": "Risiko tinggi: Fed diperkirakan naik 9 Des, klaim Hormuz belum terverifikasi penuh, kripto rebound terbatas; pasar tutup akhir pekan.",
-  "updatedAt": "2026-12-06T15:58:11Z",
+  "updatedAt": "2026-12-06T18:58:00Z",
   "cycles": [
     {
       "id": "ekonomi",
@@ -2947,7 +2947,7 @@
     {
       "k": "Valuasi saham",
       "v": 90,
-      "note": "BTC ~$47 ribu; Nvidia -8% pekan ini"
+      "note": "BTC ~$46 ribu; Nvidia -8% pekan ini"
     },
     {
       "k": "Likuiditas & dolar",
@@ -2964,10 +2964,10 @@
   "brief": {
     "date": "2026-12-06",
     "points": [
-      "Bitcoin ~$46.689, rebound terbatas di bawah $50.000; pasar saham tutup akhir pekan.",
+      "Bitcoin ~$46.000, rebound terbatas di bawah $50.000; pasar saham tutup akhir pekan.",
       "Iran mengklaim lima tanker terbakar di timur Hormuz; UKMTO baru mengonfirmasi satu kapal terkena proyektil di dekat Fujairah, sisanya belum terverifikasi. Brent ~$91,6.",
       "Fed diperkirakan menaikkan bunga 25 bps pada 9 Des; UST 10 tahun ~5,02%. S&P 500 ditutup 7.297 (-1,5%).",
-      "Rupiah ~Rp18.415 per dolar AS; IHSG 5.411, analis menyorot support 5.146 dan resistance 5.455.",
+      "Rupiah ~Rp18.415 per dolar AS; IHSG 5.411, analis menyorot support 5.146 dan resistance 5.455. Kerusuhan Papua masih menjadi sorotan.",
       "Pantau: FOMC 9/12, CPI AS 10/12, RDG BI 15-16 Des, kabar Hormuz dan kerusuhan Papua."
     ]
   },
