@@ -1,14 +1,15 @@
 {
- "updatedAt": "2026-12-06T19:41:15Z",
+ "updatedAt": "2026-12-06T19:56:01Z",
  "source": "Google News RSS",
  "items": [
   {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "Kurs Dolar AS di Bank UOB Capai Rp18.604 saat Rupiah Tertekan",
-   "src": "Salingka Media",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aZVlUdFNnSXlHakMtTW5pZjV3Z3ppTlZiN1lJMENpdXRZd0trelBEZjByNUdNa0RRanR5QnEzOVVjdXdQV2JnUWpJUHZSb0pzMW1GRVBpNkE1MVlsS3IyWXJSSzVaN3JuUWtoSQ?oc=5",
-   "time": "2026-12-06T18:53:36Z"
+   "topic": "kripto",
+   "lang": "en",
+   "t": "A requiem for Bitcoin",
+   "src": "Noahpinion",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tSzRFV1pYTDlMT0FDX0ZUaTJNeDlSNlFfNEhsYUFRbHdiNVNnZGVyUk80b2YwV3Q2TE5jUDlhY2F0cW81U2NwSkxQSWlCaHBPTGltZWpWekt4d0NoOXZXUg?oc=5",
+   "time": "2026-12-06T18:52:35Z",
+   "t_id": "Persyaratan untuk Bitcoin"
   },
   {
    "topic": "emas",
@@ -36,15 +37,6 @@
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLWxKS29aVkFDaDMzX3pGV3RfSFJocW9UOVlPVnRWUy1ESHRDQXNJTGJ3XzJUVEU2MWlIX2F1MzZnb0lwSUdrSGJqd0NGVi1iWWM0RlpyLW90VnhCR1RQVlVrMFZQak1MaVFyT21Ub20wcEJtbU5LNFgwX1pKUTMtdU9xWTFJQ1R0bXRGZ2t6YzF4WndRdGhhTWktRWRaR3NFMXc?oc=5",
    "time": "2026-12-06T18:30:42Z",
    "t_id": "Saham Nvidia yang diberi Token Melonjak 4% Sebelum Pasar Saham AS Dibuka Kembali"
-  },
-  {
-   "topic": "kripto",
-   "lang": "en",
-   "t": "Bitcoin Price Roars Back 14.7% but Bears Refuse to Surrender",
-   "src": "Bitcoin News",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZFR0VDNKeHM5cldXRWlPY2VqZGxSVFM0WmJXcEFhd18wQmlJdlRrYkRXY1RnbXktNTV5ODA3VndVNmp0OFprSk0wM2NybW1xUjZLUkVZTUFERzd0bWk3RVlvYldhbzJTOXRFdE90eGx1aUxwaUVYT2J5VEk3RVA5ZXYzNC1BWC13QlJmU3hEUEIweHkxeEoyelJvcnNzLTRtV0E?oc=5",
-   "time": "2026-12-06T18:30:19Z",
-   "t_id": "Harga Bitcoin Meraih Kembali 14.7% tetapi Beruang Menolak untuk Menyerah"
   },
   {
    "topic": "saham-as",
@@ -125,6 +117,14 @@
    "src": "Industry.co.id",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPY0lJNUp4blZ3Z1k3S3pheUZ3TzJBY1hKYU14TEhaSEwtZXhKTk1YZHpSQUxHcHd1WW1MQ0l2TmR5Umtza21ZTVhseEFQUkxHcnB2Z0RpS2VCTmFHeU9haVI4VXp1Sy16SGlqd21UREdTSVN4aWpxWnN0SmZSZGgzRkpyM21sRERPUzJ6MU1uYUJzU2NjQmUyWTU0YXhvZlJyak52RW4tT2pkb2ZXUXJhSjdrMmRQc0lQN0J1T3g1QURvWWppOGl3d3o4YzRlWU0?oc=5",
    "time": "2026-12-06T17:30:00Z"
+  },
+  {
+   "topic": "indonesia",
+   "lang": "id",
+   "t": "BI Pertahankan Cadangan Devisa Indonesia di USD146,8 Miliar",
+   "src": "شبكة تواصل الإخبارية",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0ZW02XzBMTFV5dlhjUXgzSTdfaThWNG1JdnIwVVV5a0RMLTFlblM5blJ3dXM2WFZ4RjJpb2tXRndKWHdNemtGVHlYR0lMRGl6dFRR?oc=5",
+   "time": "2026-12-06T17:24:51Z"
   },
   {
    "topic": "china",
@@ -217,9 +217,9 @@
    "topic": "geopolitik",
    "lang": "en",
    "t": "Oil tanker catches fire after striking sea mine near Strait of Hormuz",
-   "src": "Yahoo",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcmRodGZEWW5EVXR3Y2hYaGJYTllHZlh4Mkd1ZlQxMkdvU1FXb21uN2czRy1HQ0thTnAyNlduMjl3bHk5d2FZZktoeGxpOHJNYUxGaHlaVlE0R21DRFpEa3EtV0tNeUl2b04wcDVJa1Bzb09IUDk3RWFtS1FUdmRGVUlQdVlubzlpbS1PRm9LOXQzdjA?oc=5",
-   "time": "2026-12-06T14:52:23Z",
+   "src": "NewsNation",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oeVJjMC1hcTVBSVdSVnA3SkZ6OWhGZktCejlndmZveElxdmlieDFDbjI0d0VadDd2dDZweWxtd1lzdkdNMjVsQUltYzFPSHZNYjNhT05OQnRlWnJRLWVlcVZuM0k4aVN4cVhRVVV30gFzQVVfeXFMTXRrU3JVMUVlbFZsUW9tMGo0UVI1anUxM01ITm5pM255S1VKaml3SGZLSFRNcHVWWnpET3NpS3djVWVFQUstc3FRVE8zYzhBU3QwNkQxWHVuYVF1NnRFOUctTG5sRXpvLW9YSkRjdmVDUlR1NA?oc=5",
+   "time": "2026-12-06T14:37:37Z",
    "t_id": "Kapal tanker minyak terbakar setelah menabrak ranjau laut dekat Selat Hormuz"
   },
   {
@@ -325,15 +325,6 @@
    "time": "2026-12-06T11:27:15Z"
   },
   {
-   "topic": "saham-as",
-   "lang": "en",
-   "t": "Astera Labs (ALAB) Draws S&P 500 Interest, Is The Stock Too Pricey?",
-   "src": "Simply Wall St",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMEE4VHdHV19aNE1yaW1OOVpQSzdXdV9SMFBYSW9ZdVhuUnR2ZXp1VXlOcXBPRWpCWk5ENTVxc09hWnZXZkNFelFhdTBYV2xMa0cyWkpXTlpfLTZ1S19zV2xZaGNybUx3YzhLUUo3V0ZscGdicS1zclJ4WDVacXBSNDI1aHh5MUt2QlJsNnhwUW92cXgtRVBrOENCajJOWDdsYk1zT1V5d04xd3oyTnZCVWQ0aTJXYXl0WmVoa2tuZTQ2OFJTa19FemhHYTlxM0t3ME5DQkVtWdIB1wFBVV95cUxOMEE4VHdHV19aNE1yaW1OOVpQSzdXdV9SMFBYSW9ZdVhuUnR2ZXp1VXlOcXBPRWpCWk5ENTVxc09hWnZXZkNFelFhdTBYV2xMa0cyWkpXTlpfLTZ1S19zV2xZaGNybUx3YzhLUUo3V0ZscGdicS1zclJ4WDVacXBSNDI1aHh5MUt2QlJsNnhwUW92cXgtRVBrOENCajJOWDdsYk1zT1V5d04xd3oyTnZCVWQ0aTJXYXl0WmVoa2tuZTQ2OFJTa19FemhHYTlxM0t3ME5DQkVtWQ?oc=5",
-   "time": "2026-12-06T11:13:41Z",
-   "t_id": "Astera Labs (ALAB) Menarik Minat S&P 500, Apakah Sahamnya Terlalu Mahal?"
-  },
-  {
    "topic": "bank-sentral",
    "lang": "en",
    "t": "Trump lashes out at Federal Reserve over interest rate hike expected this week",
@@ -380,10 +371,10 @@
   {
    "topic": "indonesia",
    "lang": "id",
-   "t": "Investor Soroti Data Ekonomi di Tengah Pelemahan Rupiah",
-   "src": "Tempo.co",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUWxNS0VvTVpNd2lBdEVqWDdOTUZTUDYySmY1RG94TGJjcGQtM0hGWEZkdWdVTURUODdXWGcxYmlsSkhQWVdQUjRVbkRLZWdpNS1BX0Q4cGl0RzRONXpNVHcteW1MS0JHNnRTbFFEWXBwS3JZcXllOWQ4YVNJZEI2V2dueFZwUVQ5ZV9B?oc=5",
-   "time": "2026-12-06T07:45:00Z"
+   "t": "Masih Dibayangi Tekanan Dolar AS, Simak Prospek Rupiah Senin (7/12)",
+   "src": "kontan.co.id",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV2lDMEVNZ284QVI3dGpUb0dLdVpfejNyTUxQZnk1WUZCeEE3YkFQS2hWVVZCMUtrcDNPeW5ZX2lUWm9LbVdlQV9rUjJZQkFPYVY0TEJob3pJTEJIb0pjNVJnbG1CclhkRGt4YXBQMDFmWUx3ejZtV3NoS0Z5UGxiR1ZYYTN0TjNKVUhCNVBuRmtNOWZJVXFtcE5JRHNNQTlv0gGYAUFVX3lxTFBPenk3RHZMWjNUVEExOWwtRENiUDUyMWlhOFp5ZG5UUmdBOXYwMkFQSk9oODduZ1lHQ25oMTAzWjFwSVhsR2tfb1MtMlJvSElmV1ExWE1QTk9QRVY3cmV0VVlMTFo3NHdZSHI3ZGptRjFoN2t5OUVlLWpfUUs4dnhwOHZGQ3B6LUROUXlyX0RLdG01NDY0cFQ1?oc=5",
+   "time": "2026-12-06T07:55:24Z"
   },
   {
    "topic": "ai-teknologi",
@@ -397,11 +388,11 @@
   {
    "topic": "china",
    "lang": "en",
-   "t": "DW News. . While Donald Trump is putting up trade barriers, India is busy expanding its trade partnerships. From Europe and the US to the Gulf region and Latin America, New Delhi is looking for new markets, investment, energy and critical minerals. But can I",
+   "t": "DW News. . While Donald Trump is putting up trade barriers, India is busy expanding its trade partnerships. From Europe and the US to the Gulf region and Latin America, New Delhi is looking for new markets, investment, energy and critical minerals. But can India turn its growing network of trade deals into real economic power without becoming too dependent on any single partner? #dwbusiness #dwdip #DWNews",
    "src": "Facebook",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMjRWajRyT2h3amtwSmpJSVFUazhaRkx3WXVTYV9DOEkyamVMNDNMVnFxaFlEcnBienRxbXptbW5pMUVMWWUtc05heko1T19jNE8yWjEwbmtOUWEwTnE1WDBkQ1A1NE9xMEdWekRhYVJXdFU5UEV0OG5KTWxGYXllUnJMeG9hUmZVQzdDcHFWeHVJWVVzeENjN0tka2FLMWgxVU9kNXN3UFNyWmxVQ3NPeVhGcw?oc=5",
    "time": "2026-12-06T06:55:08Z",
-   "t_id": "Berita DW. . Ketika Donald Trump menerapkan hambatan perdagangan, India sibuk memperluas kemitraan dagangnya. Dari Eropa dan Amerika hingga kawasan Teluk dan Amerika Latin, New Delhi mencari pasar, investasi, energi, dan mineral penting baru. Tapi bisakah saya"
+   "t_id": "Berita DW. . Ketika Donald Trump menerapkan hambatan perdagangan, India sibuk memperluas kemitraan dagangnya. Dari Eropa dan Amerika hingga kawasan Teluk dan Amerika Latin, New Delhi mencari pasar, investasi, energi, dan mineral penting baru. Namun bisakah India mengubah jaringan perjanjian dagangnya yang berkembang menjadi kekuatan ekonomi nyata tanpa terlalu bergantung pada mitra mana pun? #dwbusiness #dwdip #DWNews"
   },
   {
    "topic": "geopolitik",
@@ -411,14 +402,6 @@
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RTEt5YXJJV2NUT2piZEdnNTBiSUFRSkVDOVNpN19oV0hvaG5WZHJLbzlfdkVVVGFxRmdybEhPMFQ2MXRNVEdvWWJucEpudzYxS3oxOQ?oc=5",
    "time": "2026-12-06T06:55:00Z",
    "t_id": "Iran mengatakan lima kapal tanker minyak menabrak ranjau di Selat Hormuz"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "Dolar AS Bertahan di Kisaran Rp 18.400, Bank Indonesia Ungkap Faktor Global dan Langkah Stabilisasi",
-   "src": "KoranIndopos.com",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLXBoNHZpcnNac1NrcTkzLVlaVm1pT3NaMXpiN3hiSWR6cHgwVUJCSkRFWTlYdmduLW1BS0Q4N3B3aUJvdXdBRk0xamdBOXRBSUZWaFAyNVg5cmlXRkNJWWJWVDB1b0hqbnE5NnJERkxoLTF6RHNwNUVlQ2wwMmZUZ0VoZ2I3dmxrNjFQbGJhbW9lZzJfUTV0TWZNRFozdXZNLWkydmpDeENWQkxWQ2s0a0lvYThaTWU3ODdZUWtTM2hfUQ?oc=5",
-   "time": "2026-12-06T06:20:29Z"
   },
   {
    "topic": "geopolitik",
@@ -463,6 +446,14 @@
    "src": "CNN Indonesia",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPd1AtdGRpZGd3VWcxQkRNdnpDOXYyZlVhcFRwa1VsT2ZZaU1IaHJlVWNyenBzbEM3RDNMWkFJbnJLTkJyZ1JicHlienJwQUQ1RVRXZGtZNy1aZHBhdjZBdXFGZFhOZGJudzE4aU5Fb3BPTF9DZTMwdmFjZFc4MENvV2RRLVNTc3RlaXY5X2M5UkNqN3dRVjNiS2FEbDFPQUZpQnh1c19KUmQtd3ExSms1MVdnamRLcVplWGlZ?oc=5",
    "time": "2026-12-06T02:01:57Z"
+  },
+  {
+   "topic": "indonesia",
+   "lang": "id",
+   "t": "BI Stabilkan Rupiah di Tengah Penguatan Dolar AS",
+   "src": "Demokratis.co.id",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Ma25IZWpCNGR0SzZJSEpQV2JrS2E1VzROcDRBcnF3dDgxSHU3Rnh6cExLdFlka0hWZktnaUNILWtGWnB0SDh2YUpRTUNOX1hmR0NNX3JqUURDNEhMVWZn?oc=5",
+   "time": "2026-12-06T01:09:30Z"
   },
   {
    "topic": "indonesia",
@@ -523,6 +514,15 @@
    "src": "Cyrustimes.com",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVTVHRm51ODJRNkNZdUlQeU02eVRyRXM1ZzlnSWlER1dHRjd1QmZpYkxLa2NSTzhWczN5ejh6bF9maXNQb2k4QlNCQllua3BGdFQtQ2hrYldiWU5ET3ZyS0hyY2d6ZTJUdE9Bc0sxaHlMc05QeHFORDl5a292c0NSOEpmb2psMnhFUXFLWjBZV2NwZw?oc=5",
    "time": "2026-12-05T23:10:00Z"
+  },
+  {
+   "topic": "ai-teknologi",
+   "lang": "en",
+   "t": "Better AI Stock: Anthropic vs. Nvidia",
+   "src": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNzB1MTJKa1BPSnhQV0Y5ZDczTjdidW85aHE1RlpuLUY0T3Z6bWZwX181bTRLcUtNMHZHZU4yQW1SOG92RXZSNnlxcXd5dWRrRDlJS0JVNnR1d0NzajBXTUt0WjQwYktNdUhpdmpVLXp2MEh0M0JuY0tlM3dZY0xSbmtnVWNkUkZoUHhoWGUwRTN0aGhmd2o2Vw?oc=5",
+   "time": "2026-12-05T21:30:02Z",
+   "t_id": "Stok AI yang Lebih Baik: Antropis vs. Nvidia"
   }
  ],
  "errors": []
