@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T09:47:02Z",
+ "updatedAt": "2026-12-07T09:58:29Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -11,8 +11,8 @@
    "src": "Media 24 Jam",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSEFUZWZtdmJ1aEhtbFpLQWNSR2FrdTFUNXZzY2FqRV9fc0VxSGIyTWhQQXJ0VTM0U2RRRXFPOWtkT3g2UVdBZTgzZjlLQTl6UUFmRzFvRjdIUGtLYkdEVThpaHc5YWZVMnFtM00zVkR1NFZCSjVCelpaVnVQYXpwcDFzMWVaVjc5OUpmYV9zcl9DLTRzWE5tWTVoeURTdmloeVZ3UUREajRGTnM?oc=5",
    "sources": 6,
-   "recent6h": 3,
-   "score": 7.5,
+   "recent6h": 2,
+   "score": 7.0,
    "level": "besar",
    "first": "2026-12-06T10:08:44Z",
    "last": "2026-12-07T07:30:10Z",
@@ -206,26 +206,49 @@
    "title_id": "Pemadaman Standard Chartered Banking: Internet Banking Mati Selama Lebih Dari 24 Jam"
   },
   {
+   "id": "indonesia-202612062005-4535",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Kerusuhan Kendari dan Papua: Kenapa Mata Tertuju Pada Jokowi dan LSP?",
+   "src": "Gelora News",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02VEJoN2xaX1JFZDFSNTAweWRBTGphb0RDYmpyOUVnVndfSVliWUJtaThTMl9FNUdTelRSYjRiT1J3bkdWRW9CckhHRzN4ZGFQb2FYYUVhTjgtVldVcFpYMmJ2aFNoS0V5VnpfWGltdTFDa1Q4cGtDaENjYTVkUVU?oc=5",
+   "sources": 3,
+   "recent6h": 1,
+   "score": 3.5,
+   "level": "sedang",
+   "first": "2026-12-06T20:05:17Z",
+   "last": "2026-12-07T08:07:00Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "PA98 Soroti Potensi Kelalaian Aparat di Konflik Kendari dan Kerusuhan Papua, Desak Tim Independen dan Evaluasi Polri - Cirebon Raya",
+     "src": "Cirebon Raya",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQUVhYNVJxTDdDU2k1Y2I3alhjRHpIWldkOXFFRXR4VUFULUx6R0dpQUhuQ2tLU3RaUk5iUDNHTzlCeElvYTZCY19fd3JsaGYxUDFtVkRtdmhrVkFVSE14SUlrZkczMVVFM0pWNHp0OHZCV1oxY2h4UkxZY1RJR0dIbXJtRzdNZW1ZMDI4eDlvTUZrTTd4b2pkdEZVTnk4N1J4dlM3V25MVkNYMmJpVnlieER4OHNyakE4SkhLQmlscVZ0RGN5LWRjU0ZLN1p4LThWWWMtekR2Ym1lRnlSYzNvVXR0RnVUMVFnRlIwRTJqOFdYWXN5MTNKRUtR0gH_AUFVX3lxTE1WT045M01hZDNsSE1HT0tNNWI4ZnRQTnlGMHNOOFhsbkpEcEh0MkN4SGlQS2FvRUl6SkhFaVgwOVdtU0QzTUhIUkJUaElTSmZYMnpVUUVjNDV5WUQwdFk0MFRHS3BCWlNaNmpxTVBzdEtfaHFtckp1UXNQZ2ozMkQ4bmJJeEdfd2MwbEN4S1Nib3B4dGhsN3o0Z09GcG1Fcy1IXzJXMElPbHdoVjRnNkZoT1F2X1BtODFMMmpSV1BlUkhpc0kxdlYtMlBuYUxUSUtwMng0dmJMV3BXRmpFN0taSzQ2TlV2bXRpYmZaYXZLYVpZa1pFV3BTRWNMT2RrQQ?oc=5"
+    },
+    {
+     "t": "KIM Gerak Cepat Tangani Kerusuhan Papua Kendari",
+     "src": "zonamerahnews",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNEpmcVVlTWs2ZkRrVVo0eWkxMXh4N0tVbXRiV3I2clpBZVFEVGs3NzEycFljMVZhTDBTZEVnQTdfZkdRSHJfSFRBeXhhM0RtXzRPdWNSa2dSWVZBMzV4dS1KYzVlaE80aWNPa1JMYm43bk1FTG95XzMtTEdPQURGVnllbzVrUU5RVVZMRnBLQkFFUQ?oc=5"
+    }
+   ]
+  },
+  {
    "id": "indonesia-202612060248-cf7f",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
    "lang": "id",
    "title": "Polda Papua fasilitasi pemulihan trauma anak korban kerusuhan Wamena",
-   "src": "ANTARA News",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMDB1OThlRk1GemFyV3l0N1pmN21zdlRiUGRzYVI0WHJmdVpmenVFVnM4SHAtZGZ2VE83bkFDN1pJQWlBWk53cEZ6Vm1rNGRxWURRNDJ1YkFPd3otWkM0RFhPOXNLdWxTRFBFQ29iRnlZWTRYS0oxX3dfd3JNMzJ0SlJ1dnQ4dHVWY2hjMXJMcmZyNW1adlg1eExqTllOWG1XblY4bmtyR1o3WGg0dFdnTklR0gG3AUFVX3lxTE1UeXFIMGNsSF81NmNBRnhxUWlXcEo3Uk94RmxXMWhBVWZtLTJwQS00WTEwci13UTB4QzRLQTJIbnE5X2tOTFVhb0FfbDdnMGRmZEltdU5Tb3F1Zl9CMEhrTDY3U290RWd2aHFmS0pwaG9NSERqQzhuNTZmOHZncXVocDVCRS1UcEhSUDRNcjM2dk5VdjczT2V0V1J6ZHIyOGFkcHByRXNZMVQyQk1WSVFvcmpVYTJhUQ?oc=5",
-   "sources": 4,
-   "recent6h": 0,
-   "score": 4.0,
+   "src": "ANTARA News Papua",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNm83aUxwYWJHUDJUZ0tQaW1qR2FZLVAxNVh0UUlIY01zUDRxVGFjcTFUZW5TM01QN0FSOVhtMUF6Q2JFSm5qcjRfN0NkTW5ZdDVOTkVHVm5BTmNIaDlZa2trQzdETEVmVkJPUlZsaUdxTlRvNzBlVnVZUWIzczRaSzlsSTF3RzUydVlDYkFCR1dNVlBVbnVFcnZ3aHZ4OXF0QzVEMGV6VXhQMWlVZmtmcA?oc=5",
+   "sources": 3,
+   "recent6h": 1,
+   "score": 3.5,
    "level": "sedang",
    "first": "2026-12-06T02:48:11Z",
-   "last": "2026-12-07T02:12:08Z",
+   "last": "2026-12-07T07:59:31Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
-    {
-     "t": "Ribuan Pengungsi Wamena dan Oksibil Tiba di Jayapura Usai Pecahnya Kerusuhan Papua - Cakra Krisna FM",
-     "src": "Cakra Krisna FM",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQ0ZfV3IxQ1hvSEZoOVF1VUdFUmtMNFYxR1ZqblMyY3BIODVoVDR2bzQ2Y01KVEdfeHdSYWEyX1lfMG5Yb3JNY1lLMktnZTFJTWRVQkF1dXFQV2d4Zm1FeVdXWkNLMDRzanhLYUhJVDlCUHJIaFcxQ1Fjb0syLTdZd2ZPQXVoMENUZnZrcGNYQmRRSGJFOGVjTklfdzd3YVlDbC04U1c5SlFzVXZJTzdqMnMxOGQ4N0lpZVZlMS15TnJPNTIzcjhWSFpn0gHPAUFVX3lxTE5yUTRxTlRDTXRsOVJ6UEd6ei1ZZzV4Z28xWHpuemh2dzdSOWpYYlAxeHM4LW1NOThOM0VtQTYxZUxObVkzMHRmcGtDOG1UbXJoUThRR0dITmF0QWcyenlQVlBDcXBYUW5MRHlwZ2QzRGJ2Ry1kOGJhWEhfYm5pX3lqQ1FKdUdQakRVcGFHTHd1Zmk4WEZsMHBNX0ZQcEE3cHBMaHFvZUFFQmFLbzZZbHZRZENTWlotVF9lc3NPczlOd3ptV0Rfd1JJcW9yNTkxbw?oc=5"
-    },
     {
      "t": "Banser Kedunggalar Antar Rahmat Satria Korban Kerusuhan Wamena ke Peristirahatan Terakhir",
      "src": "Jurnal Ngawi",
@@ -267,29 +290,6 @@
    ]
   },
   {
-   "id": "indonesia-202612070351-adc1",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
-   "title": "Kapolsek Sidamanik redam rencana demo warga ke PTPN IV",
-   "src": "Instagram",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83Q1NCbFFpd01vU2JiVG0wbnd3RkE1VDVNcWY2ZEtyNkhWT01fRHU4aktzc19xM0pVYVl3ZVVfWEtGaDFldDFtZ0ZqZFZxTEtVcXc?oc=5",
-   "sources": 2,
-   "recent6h": 2,
-   "score": 3.0,
-   "level": "kecil",
-   "first": "2026-12-07T03:51:24Z",
-   "last": "2026-12-07T07:00:03Z",
-   "assets": "IHSG, rupiah, SBN",
-   "more": [
-    {
-     "t": "Banjir Rendam 21 Rumah di Bukit Rejo, Kapolsek Sidamanik Turun Tangan Redam Rencana Demo ke PTPN IV",
-     "src": "Tribun-medan.com",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOS1dSQ2JfaVk5Rnc2SVhVTkdoRVgyVmtZSURfUWVUb2V4MFh6NWZaOGh3TEtDbHBqQTh3UkxiNjVjUmxaMzJQSXVwWUY2a3YwWmwtVGxkYlJCNGROSDRXMzktc2tkUnM5LV9wNWFKaW1FS2NaQ3FkS2ZpUnZseEllZEFJVHVwbU1ndlJuTHctcnA2VWk2ZElockx3b1pNdUdnbmlXYk1xNUY3cFBXN1NCV0t3RW5fdzNnNU5lVTlpdGZobWhwa2lucTFXcVhEUmE5elFBUE9qdjZCYjNqcmVXZQ?oc=5"
-    }
-   ]
-  },
-  {
    "id": "indonesia-202612061510-e308",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
@@ -314,6 +314,34 @@
      "t": "Hoax Picu Kerusuhan, Meutya Desak Platform Digital Bertanggung Jawab",
      "src": "detikInet",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORVJmdlRMQWh6dVR2NVE3SXQ1N0RKeG5MemJNQ1NyaElteDA5dGtscVVnTVU0cGNkTmwySEhyV3F0US1ObzFmR0x1YmdLNU9XZE5kM0VIUy02REZIaFFwWnhoZE8tLS1rLUVZbmlEZ2lScXB1Y09LQ080c0ZjWVZJc3ZDSmxzWWs0a0xEZFd2TnhhTFE2Q1hCLUphRXJZUnNhQVRsRzE0M0VvQTF2Y0lWZnFqdTdTZzDSAbwBQVVfeXFMTUNWQUVOLXlEV1M0Rl9GamFrYnRDaWN2b1N5c0hTVXJWQ1NuMFJxU0VpNXN3cXVZc0l2NnpZUFdpNzhuZHRjenMzMHpjMmxJOTAzVklueFVPVHFud1lPeEhKMHY3cGFkREpJVkVCc2pWbXZmZTVVU0xKNFd6XzdPWnpGeDB4aTlyb2RPb3FPT19sNnVNaW9lTEg1eTJxZmVZblh1YTd6WFF2MWYzck9EanAyVWlKRkpGaFJzdks?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "indonesia-202612060255-7195",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Prabowo Ungkap Ada Mafia Kekayaan Alam di RI, Bikin Hoax & Kerusuhan",
+   "src": "CNBC Indonesia",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPczhJTTE3a0hDanhXZGd6MjNOMkdGN0E2djBrdW84S0ozQ0JOcjZsd28wUkVOc1V2V2tybUY1VnV0WmZ4SFktaWhZWjN3X3RVaXB1dzBkclBiNk04M3NtUk4zcXFfdjNZR211Y1JLc3d0REhoeVhCcVNDZHlDRDZqTVFDUE9YOHo4czJwSXlIdVhzVnctREJaUFVsaG03R014TWdkS205TEVHWEUtalFhMGhuT3loOVphWUVwdkt4WFJHdnNRSFE00gHHAUFVX3lxTE9zOElNMTdrSENqeFdkZ3oyM04yR0Y3QTZ2MGt1bzhLSjNDQk5yNmx3bzBSRU5zVXZXa3JtRjVWdXRaZnhIWS1paFlaM3dfdFVpcHV3MGRyUGI2TTgzc21STjNxcV92M1lHbXVjUktzd3RESGh5WEJxU0NkeUNENmpNUUNQT1g4ejhzMnBJeUh1WHNWdy1EQlpQVWxobTdHTXhNZ2RLbTlMRUdYRS1qUWEwaG5PeWg5WmFZRXB2S3hYUkd2c1FIUTQ?oc=5",
+   "sources": 3,
+   "recent6h": 0,
+   "score": 3.0,
+   "level": "sedang",
+   "first": "2026-12-06T02:55:00Z",
+   "last": "2026-12-07T01:25:17Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Prabowo Bongkar Kekuatan Gelap di Balik Perlawanan Pemerintah: Mafia Disebut Danai Hoaks hingga Kerusuhan!",
+     "src": "Go Parlement",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQzR5X1AyQk1abU1ZQ3dKMWxrR1hCV1VHYjJWMHFqOGpvSlJ4ZXZCdDdJMldCN21FMTZkZjVXTTdTcE1ZS1NIUzFMVGpncjFZQ0ViZjc0NzQteUxZZWIydkRraHA4azI0UURvaEl1Q2tGV290OEdweTlMR192UHVldGxLZllPTFU?oc=5"
+    },
+    {
+     "t": "Prabowo Tuding Kelompok Mafia Bikin Hoaks, Biayai Kerusuhan",
+     "src": "Bloomberg Technoz",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZkNoYWxUMHMyNDZyaUFLa0xlMXA3cmY0cUJJV0tCSU5JbmhsUTExSXdnYU1wcXk3Qy1XMnd3S052Y3hvNjdyTm9TSFNVOGt6b1BlN3FzWFhlckthWmhyY1FZQnBTU3FvMlZQYTBfdkRGSjE2aldqNjdsS2FSSUZBdXlKenpwRG85em05aGtHdmJEcUM5T3cwMDNYdi1ZNmRmeklfTGNJYVJfUDl0MDFR?oc=5"
     }
    ]
   },
@@ -349,48 +377,25 @@
    "title_id": "Pertandingan Liga Belanda ditunda karena wabah virus"
   },
   {
-   "id": "indonesia-202612062005-4535",
+   "id": "indonesia-202612070351-adc1",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
    "lang": "id",
-   "title": "PA98 Soroti Potensi Kelalaian Aparat di Konflik Kendari dan Kerusuhan Papua, Desak Tim Independen dan Evaluasi Polri - Cirebon Raya",
-   "src": "Cirebon Raya",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQUVhYNVJxTDdDU2k1Y2I3alhjRHpIWldkOXFFRXR4VUFULUx6R0dpQUhuQ2tLU3RaUk5iUDNHTzlCeElvYTZCY19fd3JsaGYxUDFtVkRtdmhrVkFVSE14SUlrZkczMVVFM0pWNHp0OHZCV1oxY2h4UkxZY1RJR0dIbXJtRzdNZW1ZMDI4eDlvTUZrTTd4b2pkdEZVTnk4N1J4dlM3V25MVkNYMmJpVnlieER4OHNyakE4SkhLQmlscVZ0RGN5LWRjU0ZLN1p4LThWWWMtekR2Ym1lRnlSYzNvVXR0RnVUMVFnRlIwRTJqOFdYWXN5MTNKRUtR0gH_AUFVX3lxTE1WT045M01hZDNsSE1HT0tNNWI4ZnRQTnlGMHNOOFhsbkpEcEh0MkN4SGlQS2FvRUl6SkhFaVgwOVdtU0QzTUhIUkJUaElTSmZYMnpVUUVjNDV5WUQwdFk0MFRHS3BCWlNaNmpxTVBzdEtfaHFtckp1UXNQZ2ozMkQ4bmJJeEdfd2MwbEN4S1Nib3B4dGhsN3o0Z09GcG1Fcy1IXzJXMElPbHdoVjRnNkZoT1F2X1BtODFMMmpSV1BlUkhpc0kxdlYtMlBuYUxUSUtwMng0dmJMV3BXRmpFN0taSzQ2TlV2bXRpYmZaYXZLYVpZa1pFV3BTRWNMT2RrQQ?oc=5",
+   "title": "Kapolsek Sidamanik redam rencana demo warga ke PTPN IV",
+   "src": "Instagram",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83Q1NCbFFpd01vU2JiVG0wbnd3RkE1VDVNcWY2ZEtyNkhWT01fRHU4aktzc19xM0pVYVl3ZVVfWEtGaDFldDFtZ0ZqZFZxTEtVcXc?oc=5",
    "sources": 2,
-   "recent6h": 0,
-   "score": 2.0,
+   "recent6h": 1,
+   "score": 2.5,
    "level": "kecil",
-   "first": "2026-12-06T20:05:17Z",
-   "last": "2026-12-07T01:49:54Z",
+   "first": "2026-12-07T03:51:24Z",
+   "last": "2026-12-07T07:00:03Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
     {
-     "t": "KIM Gerak Cepat Tangani Kerusuhan Papua Kendari",
-     "src": "zonamerahnews",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNEpmcVVlTWs2ZkRrVVo0eWkxMXh4N0tVbXRiV3I2clpBZVFEVGs3NzEycFljMVZhTDBTZEVnQTdfZkdRSHJfSFRBeXhhM0RtXzRPdWNSa2dSWVZBMzV4dS1KYzVlaE80aWNPa1JMYm43bk1FTG95XzMtTEdPQURGVnllbzVrUU5RVVZMRnBLQkFFUQ?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "indonesia-202612060255-7195",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
-   "title": "Prabowo Ungkap Ada Mafia Kekayaan Alam di RI, Bikin Hoax & Kerusuhan",
-   "src": "CNBC Indonesia",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPczhJTTE3a0hDanhXZGd6MjNOMkdGN0E2djBrdW84S0ozQ0JOcjZsd28wUkVOc1V2V2tybUY1VnV0WmZ4SFktaWhZWjN3X3RVaXB1dzBkclBiNk04M3NtUk4zcXFfdjNZR211Y1JLc3d0REhoeVhCcVNDZHlDRDZqTVFDUE9YOHo4czJwSXlIdVhzVnctREJaUFVsaG03R014TWdkS205TEVHWEUtalFhMGhuT3loOVphWUVwdkt4WFJHdnNRSFE00gHHAUFVX3lxTE9zOElNMTdrSENqeFdkZ3oyM04yR0Y3QTZ2MGt1bzhLSjNDQk5yNmx3bzBSRU5zVXZXa3JtRjVWdXRaZnhIWS1paFlaM3dfdFVpcHV3MGRyUGI2TTgzc21STjNxcV92M1lHbXVjUktzd3RESGh5WEJxU0NkeUNENmpNUUNQT1g4ejhzMnBJeUh1WHNWdy1EQlpQVWxobTdHTXhNZ2RLbTlMRUdYRS1qUWEwaG5PeWg5WmFZRXB2S3hYUkd2c1FIUTQ?oc=5",
-   "sources": 2,
-   "recent6h": 0,
-   "score": 2.0,
-   "level": "kecil",
-   "first": "2026-12-06T02:55:00Z",
-   "last": "2026-12-07T01:25:17Z",
-   "assets": "IHSG, rupiah, SBN",
-   "more": [
-    {
-     "t": "Prabowo Tuding Kelompok Mafia Bikin Hoaks, Biayai Kerusuhan",
-     "src": "Bloomberg Technoz",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZkNoYWxUMHMyNDZyaUFLa0xlMXA3cmY0cUJJV0tCSU5JbmhsUTExSXdnYU1wcXk3Qy1XMnd3S052Y3hvNjdyTm9TSFNVOGt6b1BlN3FzWFhlckthWmhyY1FZQnBTU3FvMlZQYTBfdkRGSjE2aldqNjdsS2FSSUZBdXlKenpwRG85em05aGtHdmJEcUM5T3cwMDNYdi1ZNmRmeklfTGNJYVJfUDl0MDFR?oc=5"
+     "t": "Banjir Rendam 21 Rumah di Bukit Rejo, Kapolsek Sidamanik Turun Tangan Redam Rencana Demo ke PTPN IV",
+     "src": "Tribun-medan.com",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOS1dSQ2JfaVk5Rnc2SVhVTkdoRVgyVmtZSURfUWVUb2V4MFh6NWZaOGh3TEtDbHBqQTh3UkxiNjVjUmxaMzJQSXVwWUY2a3YwWmwtVGxkYlJCNGROSDRXMzktc2tkUnM5LV9wNWFKaW1FS2NaQ3FkS2ZpUnZseEllZEFJVHVwbU1ndlJuTHctcnA2VWk2ZElockx3b1pNdUdnbmlXYk1xNUY3cFBXN1NCV0t3RW5fdzNnNU5lVTlpdGZobWhwa2lucTFXcVhEUmE5elFBUE9qdjZCYjNqcmVXZQ?oc=5"
     }
    ]
   },
