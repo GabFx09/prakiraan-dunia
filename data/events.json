@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T14:40:25Z",
+ "updatedAt": "2026-12-07T14:55:04Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -117,27 +117,21 @@
    ]
   },
   {
-   "id": "kesehatan-202612071118-0f6e",
+   "id": "kesehatan-202612071118-ea72",
    "cat": "kesehatan",
    "label": "Wabah & darurat kesehatan",
    "lang": "en",
-   "title": "Congo Ebola Outbreak Sparks Australia Health Alert",
-   "src": "NewsBricks",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYVE1N0FWaXpPc1ppNTNsbl91RFdqQ0EtTmpqak9NMWtJNE5kSFBxVzRvNS1iSmRYNkZkek1DX0pRMl9lOXVKTmNQdGlYVTFEYU1nM2t0X2NLMm1qTFFBeTRQYldjSW4wQUZjZlVaVUVkdnZkUDZleEJHVm01bUF3b3d0S2V6TU9LTWV4YjJNdWY?oc=5",
-   "sources": 5,
-   "recent6h": 5,
-   "score": 7.5,
+   "title": "Nigeria Declares Ebola Outbreak Over After 42 Days",
+   "src": "The Whistler Newspaper",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXRjJiYkt1NVBUelhTczdmNGdVcXA0R090Znk3RTZ0R0FtNk9EV3dzbWtuanpLNlhyYl8zSjhjLXMtNWlfdlZuZmU5VzdBMW81SnFaLTYyOG5CUktaa3BBQ1dLZkgtWjl0bUxDU3RpMUlqZEpYMzVrTzMzUGt6VmM?oc=5",
+   "sources": 4,
+   "recent6h": 4,
+   "score": 6.0,
    "level": "sedang",
    "first": "2026-12-07T11:18:22Z",
-   "last": "2026-12-07T13:35:00Z",
+   "last": "2026-12-07T13:13:08Z",
    "assets": "Saham farmasi, maskapai, pasar luas",
    "more": [
-    {
-     "t": "Nigeria Declares Ebola Outbreak Over After 42 Days",
-     "src": "The Whistler Newspaper",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXRjJiYkt1NVBUelhTczdmNGdVcXA0R090Znk3RTZ0R0FtNk9EV3dzbWtuanpLNlhyYl8zSjhjLXMtNWlfdlZuZmU5VzdBMW81SnFaLTYyOG5CUktaa3BBQ1dLZkgtWjl0bUxDU3RpMUlqZEpYMzVrTzMzUGt6VmM?oc=5",
-     "t_id": "Nigeria Menyatakan Wabah Ebola Berakhir Setelah 42 Hari"
-    },
     {
      "t": "Nigeria Declares Ebola Outbreak Over After 42 Days Without New Infections",
      "src": "Arise News",
@@ -157,7 +151,7 @@
      "t_id": "BREAKING: Pemerintah Federal Mengonfirmasi Berakhirnya Wabah Ebola di Nigeria"
     }
    ],
-   "title_id": "Wabah Ebola di Kongo Memicu Peringatan Kesehatan Australia"
+   "title_id": "Nigeria Menyatakan Wabah Ebola Berakhir Setelah 42 Hari"
   },
   {
    "id": "siber-202612070250-c5dc",
@@ -211,8 +205,8 @@
    "src": "The New Voice of Ukraine",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN0hMNGo1NEdWcjdvWHVlWXhGWDdDWHhFLWc1azVwUEJ4TnJITERzMFR0QWVLeVZKMEQ2cjMxMGMxellwbm1YYVRjZXVyYndqWk9oc0dwN1FpZWxkQlVkamk5ZjZnZmVkT2M4WVotekVFMWNjT1pVRlVjOHZENlhFbi1DeURmTzF4RUlzTXF1Nnl1eElGSmNyakRzUVJsX0RsQWNxM0ZuNXJqbEx4VWhGckxsWG9Cb1k2VVhtVjFR0gG-AUFVX3lxTFA3SEw0ajU0R1ZyN29YdWVZeEZYN0NYeEUtZzVrNXBQQnhOckhMRHMwVHRBZUt5VkowRDZyMzEwYzF6WXBubVhhVGNldXJid2paT2hzR3A3UWllbGRCVWRqaTlmNmdmZWRPYzhZWi16RUUxY2NPWlVGVWM4dkQ2WEVuLUN5RGZPMXhFSXNNcXU2eXV4SUZKY3JqRHNRUmxfRGxBY3EzRm41cmpsTHhVaEZyTGxYb0JvWTZVWG1WMVE?oc=5",
    "sources": 4,
-   "recent6h": 2,
-   "score": 5.0,
+   "recent6h": 1,
+   "score": 4.5,
    "level": "sedang",
    "first": "2026-12-06T18:48:30Z",
    "last": "2026-12-07T09:53:00Z",
@@ -269,31 +263,6 @@
     }
    ],
    "title_id": "Pemadaman Standard Chartered Banking: Internet Banking Mati Selama Lebih Dari 24 Jam"
-  },
-  {
-   "id": "siber-202612062104-c4ec",
-   "cat": "siber",
-   "label": "Serangan siber & gangguan sistem",
-   "lang": "en",
-   "title": "Principal Financial Group outage disrupts services after security breach",
-   "src": "Beinsure",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdWZRTnBDd1c1MWNjTlhhdFRNbFI2ckpVRHZOLUhOd3JoLU1GTER1a1dscDJMemNrYUNoQzY2a21UenRsd2JWbGJDWWVYTVl0ZEE1T2FGZ3pCbWZNQU53cTB5amNLSTRPeXFHMUxCcG1DRU50MDZadkNoeVBTSktXZ2kxdkk4T2QwZmNZWk9weHB5dWRxbUFuVm9hZG9xTFk2?oc=5",
-   "sources": 2,
-   "recent6h": 1,
-   "score": 2.5,
-   "level": "kecil",
-   "first": "2026-12-06T21:04:12Z",
-   "last": "2026-12-07T09:41:50Z",
-   "assets": "Saham teknologi & perusahaan terdampak",
-   "more": [
-    {
-     "t": "Principal Financial: All systems down after security incident",
-     "src": "SecNews.gr",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZnRxaWVBMlpCQ202bU5HUno0VFNSLXdQeG5MRVZYcE15dHNENnF3WGlMR0duLU9qaFNGNEUyQ2RBRkdiVzNYeVNrS0tyVkQ2U3lqcFdOVnF5cnU1bUFHUGsyZlZZRm9KNFZ3QVRudFRPSVdaejQ1QkdLWl9PQUh4Tg?oc=5",
-     "t_id": "Keuangan Utama: Semua sistem mati setelah insiden keamanan"
-    }
-   ],
-   "title_id": "Pemadaman Principal Financial Group mengganggu layanan setelah pelanggaran keamanan"
   },
   {
    "id": "indonesia-202612061145-60f5",
