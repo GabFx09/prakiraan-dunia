@@ -1,23 +1,28 @@
 {
- "updatedAt": "2026-12-07T06:05:55Z",
+ "updatedAt": "2026-12-07T06:20:34Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
-   "id": "indonesia-202612061008-2ecd",
+   "id": "indonesia-202612061008-e1c7",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
    "lang": "id",
-   "title": "TNI Kerahkan 170 Personel Kesehatan untuk Layani Warga Terdampak Kerusuhan di Papua",
-   "src": "tvOneNews",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUVNvQWJjMHdTOXFIMnk4NTVaMExkRFJxcU5vbUZDWWg4ZUphelNxbXJHa1c2clJKZU5wMGJRZE5CVEJ3QjU0ZWFOaXR6YkJKdlJEWU51bFlIVnFWQ0RfaElLOWg0czFCRDRSM0hBV3VITlg0SHBneWhCVTczckhmQlpXNnBsQUYwODlGTGlfSTR1YkhIZ25Mb05wMU91c1dDZFhpYWVIOTlNNXp6RWx0cGN2U041UVRpQ1hWbUQyU0TSAcYBQVVfeXFMTVRfYmhSV3F4ZUJwUkNpQlNhOU1lWXhkLWVCSWRzdGtTSWQxbnB1UmJRVVZzbDl4T3JlZU4xTnRFWTd4NzByUmZFeXZGbFNBT0lzZGRaNkw5YkJJNWZfbzZSVl9QSTRjSzBUdWlMeXBJR0VXbEpMbXVLd3pLMko5UHhvNGItS1VDTFBiSjllTjZBNmxyOVlMQ2ZIZGpkTzBpelM2TkdPT2RZZ1FOWVNpVFpwdGk1bmlhTVh0RzNhUGpHYW50d09R?oc=5",
-   "sources": 5,
-   "recent6h": 4,
-   "score": 7.0,
-   "level": "sedang",
+   "title": "1000 Warga Sumut Terjebak Kerusuhan Wamena, Bobby Minta Bantuan DPR RI",
+   "src": "Metro Langkat",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNanhaQzBoUVJ3TTJGWHhhZ29KU0NURUVPS19fODI1VUNoamNET3dfc3I4TkUxcG1LLVdPc1FtSGZFMmE0RDhSS3dIZGJXOXhWMDgxeFJvOTE5Ni1YbVVjRzhMVU9NX3JZRlRLLTF6Z3RSdDdmanVIS1dxdDB1MHdmRERtQjRUZURqdlNvWGRUc3VIOWl5ODZxekhiRTRWWWFNSlFjR05obU8?oc=5",
+   "sources": 6,
+   "recent6h": 5,
+   "score": 8.5,
+   "level": "besar",
    "first": "2026-12-06T10:08:44Z",
-   "last": "2026-12-07T03:56:00Z",
+   "last": "2026-12-07T06:08:00Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
+    {
+     "t": "TNI Kerahkan 170 Personel Kesehatan untuk Layani Warga Terdampak Kerusuhan di Papua",
+     "src": "tvOneNews",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUVNvQWJjMHdTOXFIMnk4NTVaMExkRFJxcU5vbUZDWWg4ZUphelNxbXJHa1c2clJKZU5wMGJRZE5CVEJ3QjU0ZWFOaXR6YkJKdlJEWU51bFlIVnFWQ0RfaElLOWg0czFCRDRSM0hBV3VITlg0SHBneWhCVTczckhmQlpXNnBsQUYwODlGTGlfSTR1YkhIZ25Mb05wMU91c1dDZFhpYWVIOTlNNXp6RWx0cGN2U041UVRpQ1hWbUQyU0TSAcYBQVVfeXFMTVRfYmhSV3F4ZUJwUkNpQlNhOU1lWXhkLWVCSWRzdGtTSWQxbnB1UmJRVVZzbDl4T3JlZU4xTnRFWTd4NzByUmZFeXZGbFNBT0lzZGRaNkw5YkJJNWZfbzZSVl9QSTRjSzBUdWlMeXBJR0VXbEpMbXVLd3pLMko5UHhvNGItS1VDTFBiSjllTjZBNmxyOVlMQ2ZIZGpkTzBpelM2TkdPT2RZZ1FOWVNpVFpwdGk1bmlhTVh0RzNhUGpHYW50d09R?oc=5"
+    },
     {
      "t": "Terdampak Kerusuhan Papua, 1.000 Warga Sumut di Wamena Ingin Pulang",
      "src": "Eranasional.com",
@@ -32,49 +37,6 @@
      "t": "Bobby Nasution Upayakan Pemulangan 1.000 Warga Sumut Terdampak Kerusuhan Wamena",
      "src": "DNABerita",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV3AtSl9jLUFPT0VDTkxwcTR3VE5FQkJzZnVyWHV4RHE1TXJoV2EtNXRIeW91ZE9RdkdxSWRyWHZNS0NXUDVETGlEVHUxbEU0NlFFbzJ0OEpLQmZFS040dGJqaTUwZHZqNFotSWFHRGVoMDV2M3owVTZQMnJUVlpFQkdidGU5Y1dkNDg1d0RYMG1zUzhzUHR4eU9NMXVtTnFMa3g1RQ?oc=5"
-    },
-    {
-     "t": "22 Warga Pamekasan Terdampak Kerusuhan di Wamena, Sebagian Mengungsi di Kodim dan Polres",
-     "src": "beritajatim.com",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZmFNb19USDZUVWt6TWo1YlVUV3hlWlB3T0xIUVVGczNLcmd1Nk10Q0Y2RUVaT1BtejhkcUhjVTV6dzZXdklvTHVLV2k3YU9qYmVYcVdybzBDODVLcV9hek5FT0hjd1lLVHQ3ZkZ3ZUJNNTdiZ00wRDdUSUZBZllZS1cwMk05dTlSejVmMERwaThUN0hsYXh2dGkzRDMxMzJ2V0EzTHN3OUNEaXZUTDhvRQ?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "indonesia-202612060255-7195",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
-   "title": "Prabowo Ungkap Ada Mafia Kekayaan Alam di RI, Bikin Hoax & Kerusuhan",
-   "src": "CNBC Indonesia",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPczhJTTE3a0hDanhXZGd6MjNOMkdGN0E2djBrdW84S0ozQ0JOcjZsd28wUkVOc1V2V2tybUY1VnV0WmZ4SFktaWhZWjN3X3RVaXB1dzBkclBiNk04M3NtUk4zcXFfdjNZR211Y1JLc3d0REhoeVhCcVNDZHlDRDZqTVFDUE9YOHo4czJwSXlIdVhzVnctREJaUFVsaG03R014TWdkS205TEVHWEUtalFhMGhuT3loOVphWUVwdkt4WFJHdnNRSFE00gHHAUFVX3lxTE9zOElNMTdrSENqeFdkZ3oyM04yR0Y3QTZ2MGt1bzhLSjNDQk5yNmx3bzBSRU5zVXZXa3JtRjVWdXRaZnhIWS1paFlaM3dfdFVpcHV3MGRyUGI2TTgzc21STjNxcV92M1lHbXVjUktzd3RESGh5WEJxU0NkeUNENmpNUUNQT1g4ejhzMnBJeUh1WHNWdy1EQlpQVWxobTdHTXhNZ2RLbTlMRUdYRS1qUWEwaG5PeWg5WmFZRXB2S3hYUkd2c1FIUTQ?oc=5",
-   "sources": 5,
-   "recent6h": 2,
-   "score": 6.0,
-   "level": "sedang",
-   "first": "2026-12-06T02:55:00Z",
-   "last": "2026-12-07T01:54:00Z",
-   "assets": "IHSG, rupiah, SBN",
-   "more": [
-    {
-     "t": "Diungkap Prabowo: Mafia Sebar Hoaks, Bayar Kerusuhan",
-     "src": "RM.ID",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdzlWVE5XUXd0NG1LSExPaWlmR1JhSl81Q09nNTRDbERyUjVtRXFxcVJTZmZPREM1b0NLN1hRR2xhM1EtcmdzTHJNTUNyc25aLWltRzNzWTVIbXRTb3hUZGxacm9KNE9BMi1WMkJEUkNLbHVOTFVpT3BVUW9qR1FlX0hXMUE4MjdUbVpoQlZNMkg2YTc2NW1j?oc=5"
-    },
-    {
-     "t": "Prabowo Bongkar Kekuatan Gelap di Balik Perlawanan Pemerintah: Mafia Disebut Danai Hoaks hingga Kerusuhan!",
-     "src": "Go Parlement",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQzR5X1AyQk1abU1ZQ3dKMWxrR1hCV1VHYjJWMHFqOGpvSlJ4ZXZCdDdJMldCN21FMTZkZjVXTTdTcE1ZS1NIUzFMVGpncjFZQ0ViZjc0NzQteUxZZWIydkRraHA4azI0UURvaEl1Q2tGV290OEdweTlMR192UHVldGxLZllPTFU?oc=5"
-    },
-    {
-     "t": "Prabowo Tuding Kelompok Mafia Bikin Hoaks, Biayai Kerusuhan",
-     "src": "Bloomberg Technoz",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZkNoYWxUMHMyNDZyaUFLa0xlMXA3cmY0cUJJV0tCSU5JbmhsUTExSXdnYU1wcXk3Qy1XMnd3S052Y3hvNjdyTm9TSFNVOGt6b1BlN3FzWFhlckthWmhyY1FZQnBTU3FvMlZQYTBfdkRGSjE2aldqNjdsS2FSSUZBdXlKenpwRG85em05aGtHdmJEcUM5T3cwMDNYdi1ZNmRmeklfTGNJYVJfUDl0MDFR?oc=5"
-    },
-    {
-     "t": "Prabowo Soroti Kelompok Mafia yang Bikin Hoaks dan Bayar Kerusuhan",
-     "src": "Kaltimtoday.co",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaEY3SXktc3lBb3dZb0hITHA0b1Yzd0h2bzlKc2J5dFhWR29vVExtc1BiTTVUQ2R2TWdlOEphTFhjTlZsTW5kbERTYU1HRGo3VUh1WjNnR2dxZFpLN2ZhbVdhSWxseks4SVJqYmVhdGtSS0ExYzNZX0prZ012ZHRnRTJJelRJR1JaXzBhNGZXMk9PX0E?oc=5"
     }
    ]
   },
@@ -144,6 +106,39 @@
      "t": "Ratusan Perantau di Papua Pulang Kampung Imbas Kerusuhan Besar yang Terjadi - Melintas",
      "src": "Melintas",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVXJIaVp0RzRDcjJOWG9LdXJ2TmdrczVubTQ4bFBYamtaMWNwOHlXSmpVNWxER3YtaDNpbmJ2ajdubm4wUGZWanhaNjhERkhzdmRBTUxYN3FTQkhOLVlXbWlkeUZIc0Y2WWthdXlRTVFlSnJjZ0VXdVdja1ZJUlZ2Q0Uya3hkd2MtZlpUMHplM2N3eFp5V3h6T2tpM3BuZ2d2aUNKeGJUMjdMYjlyOGJCaFhOZEzSAboBQVVfeXFMT3lCaFRQOFZpQndXV3M5cDNwaDM5UkNPRlM1UHJrT0t0b21HSldyWlVRc2U3a24xdlFaRG9fcGozQXd6RWVlWTY5c2RTYzJQdG5PakFSam1mTEFEOERfRG1Ec2s0RkhZSDZ1Z0NvWkx6MFZnT18yVkgzMXNuVU1QSS1CUUs1NnlmOUV6SE9UeVdXemJxTXZwMVdHQ3FuZ29Nb2VRNHF4ek5ZMmEyMVEtOTY5cl9PcGU0SEpR?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "indonesia-202612060255-7195",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Prabowo Ungkap Ada Mafia Kekayaan Alam di RI, Bikin Hoax & Kerusuhan",
+   "src": "CNBC Indonesia",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPczhJTTE3a0hDanhXZGd6MjNOMkdGN0E2djBrdW84S0ozQ0JOcjZsd28wUkVOc1V2V2tybUY1VnV0WmZ4SFktaWhZWjN3X3RVaXB1dzBkclBiNk04M3NtUk4zcXFfdjNZR211Y1JLc3d0REhoeVhCcVNDZHlDRDZqTVFDUE9YOHo4czJwSXlIdVhzVnctREJaUFVsaG03R014TWdkS205TEVHWEUtalFhMGhuT3loOVphWUVwdkt4WFJHdnNRSFE00gHHAUFVX3lxTE9zOElNMTdrSENqeFdkZ3oyM04yR0Y3QTZ2MGt1bzhLSjNDQk5yNmx3bzBSRU5zVXZXa3JtRjVWdXRaZnhIWS1paFlaM3dfdFVpcHV3MGRyUGI2TTgzc21STjNxcV92M1lHbXVjUktzd3RESGh5WEJxU0NkeUNENmpNUUNQT1g4ejhzMnBJeUh1WHNWdy1EQlpQVWxobTdHTXhNZ2RLbTlMRUdYRS1qUWEwaG5PeWg5WmFZRXB2S3hYUkd2c1FIUTQ?oc=5",
+   "sources": 4,
+   "recent6h": 1,
+   "score": 4.5,
+   "level": "sedang",
+   "first": "2026-12-06T02:55:00Z",
+   "last": "2026-12-07T01:25:17Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Prabowo Bongkar Kekuatan Gelap di Balik Perlawanan Pemerintah: Mafia Disebut Danai Hoaks hingga Kerusuhan!",
+     "src": "Go Parlement",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQzR5X1AyQk1abU1ZQ3dKMWxrR1hCV1VHYjJWMHFqOGpvSlJ4ZXZCdDdJMldCN21FMTZkZjVXTTdTcE1ZS1NIUzFMVGpncjFZQ0ViZjc0NzQteUxZZWIydkRraHA4azI0UURvaEl1Q2tGV290OEdweTlMR192UHVldGxLZllPTFU?oc=5"
+    },
+    {
+     "t": "Prabowo Tuding Kelompok Mafia Bikin Hoaks, Biayai Kerusuhan",
+     "src": "Bloomberg Technoz",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZkNoYWxUMHMyNDZyaUFLa0xlMXA3cmY0cUJJV0tCSU5JbmhsUTExSXdnYU1wcXk3Qy1XMnd3S052Y3hvNjdyTm9TSFNVOGt6b1BlN3FzWFhlckthWmhyY1FZQnBTU3FvMlZQYTBfdkRGSjE2aldqNjdsS2FSSUZBdXlKenpwRG85em05aGtHdmJEcUM5T3cwMDNYdi1ZNmRmeklfTGNJYVJfUDl0MDFR?oc=5"
+    },
+    {
+     "t": "Prabowo Soroti Kelompok Mafia yang Bikin Hoaks dan Bayar Kerusuhan",
+     "src": "Kaltimtoday.co",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaEY3SXktc3lBb3dZb0hITHA0b1Yzd0h2bzlKc2J5dFhWR29vVExtc1BiTTVUQ2R2TWdlOEphTFhjTlZsTW5kbERTYU1HRGo3VUh1WjNnR2dxZFpLN2ZhbVdhSWxseks4SVJqYmVhdGtSS0ExYzNZX0prZ012ZHRnRTJJelRJR1JaXzBhNGZXMk9PX0E?oc=5"
     }
    ]
   },
@@ -251,7 +246,38 @@
    ]
   },
   {
-   "id": "indonesia-202612060900-e89f",
+   "id": "kesehatan-202612061432-c64b",
+   "cat": "kesehatan",
+   "label": "Wabah & darurat kesehatan",
+   "lang": "en",
+   "title": "Dutch League match postponed over virus outbreak",
+   "src": "Business News Nigeria",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZUNialZvckZzTlBaWGhzZXltMmJwNGZOOXpwaVFVd0RlczhqZWlZbHFjZU5CRWhibnhrWV8xdWxSVjBGUGRrVnZqdDFCVlo1VTd0aE9uc2Jya3lrV3BvYXg5RE1EX3JDb2JPczNOdExWZ3lHX1d4MlJyMjNtRDZYbzh2UkRadkF5R3RMS3otbk8?oc=5",
+   "sources": 3,
+   "recent6h": 1,
+   "score": 3.5,
+   "level": "sedang",
+   "first": "2026-12-06T14:32:04Z",
+   "last": "2026-12-07T00:58:22Z",
+   "assets": "Saham farmasi, maskapai, pasar luas",
+   "more": [
+    {
+     "t": "Contagious virus outbreak forces late postponement of Dutch top-flight football match just hours before k",
+     "src": "The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOUVJIcFQ2aTdwOUFGbjROMUpSTm42T1dUdnFWS25wWGZtS3BhbUN2YklwVDlaUnAyT2xfQVdDMGdEMXZSMy15QzV5ejhmWEZYUDN3TXprREt4OGRQdjZOb2YyeUpZREp2Y3U2SmE3VndCbEdpeHZ1T2lBSHJHRkhGYVZUcGZudkp0TnpfY01oVjBtcTNIem52aTJVSi13Z2tjbnhRTHJpX0hnb3o0YnJfV0M1dEJ1WXV2LXloelhlQVU5LUdZcWd5YUhlaDVZczdZTmxIS2R1UFRCbnpoWnRXRjdCbkI4UkVhVUNsNHQtY2h2b1ppUW1wX0VfQW9rX2JiZnQ2MFA5UDZpLW9sdnpkaWdFbjF0ZGNnQUtrcXMwVG1EX2xaZ2UybWNn0gGvAkFVX3lxTE11ODc3Si1fTFR6V0ZnSTNpSXlKYVE1TC1WTG53WWpaVHhVMWNJY0xDclF3Y3ltaWtGenJhSVJYREtTaVcyMU9oV3VsZk1HTTB3STl6cS15MkJhRUl3c3Z2eGtmTWMzYU1URGJNMVFkZ0FkZXZwTGFsMXk5WDhHRldUODEySTZaVVlMVXFnMlJidXowb1dfZ1J2SUJWc25YanJxRDJDVnNUNGlDeUpqcjNsMVFpNVdGVVV5NUlRRm9wQWhCQ29nVllnUk1URXBzQ19aaWY2VXZTbDdERXd5YVdEWl8yU25TVy1lS2VOTmQ0N0kxejZZblJuaTkxdnM5LVA5TWlZOXBfQ05mWmxHYXJxQnEzUktVcGxMWjU4Vm14M29ORTVGUkc3ZWxFWDFRcw?oc=5",
+     "t_id": "Wabah virus menular memaksa penundaan pertandingan sepak bola papan atas Belanda hanya beberapa jam sebelum k"
+    },
+    {
+     "t": "Soccer-Excelsior virus outbreak forces postponement of Eredivisie match",
+     "src": "SRN News",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQczVMZ295dmltQnhSeTdFeUVPR2g0X0Uyb0JlaXNIbmpFcGpaUW5wU1BjUHpQeFZGLWRNVmVnTjM4eUJrT2RuSDAtVzJDVG1WWVQ4Mnk4Z1BRdlhWMmVRRG5oV2NRTnpCdzdfRWxLdzRIUGRPeDhob0doUTJlXzF6VHRZeERyQm9NT3l3d2ZFRlBvZDd2Wmcw?oc=5",
+     "t_id": "Wabah virus Soccer-Excelsior memaksa penundaan pertandingan Eredivisie"
+    }
+   ],
+   "title_id": "Pertandingan Liga Belanda ditunda karena wabah virus"
+  },
+  {
+   "id": "indonesia-202612061008-2ecd",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
    "lang": "id",
@@ -391,8 +417,5 @@
    ]
   }
  ],
- "errors": [
-  "kesehatan: HTTP Error 429: Too Many Requests",
-  "energi: HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }
