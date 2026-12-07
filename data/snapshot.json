@@ -185,17 +185,6 @@
   ],
   "history": [
     {
-      "t": "2026-11-14T22:05:00Z",
-      "risk": 78,
-      "btc": 64337.98,
-      "gold": 3886.3,
-      "brent": 95.84,
-      "spx": 7561.67,
-      "ihsg": 5344.406,
-      "usdidr": 18190.0,
-      "ust10": 5.154
-    },
-    {
       "t": "2026-11-15T00:58:00Z",
       "risk": 78,
       "btc": 63745.96,
@@ -2031,6 +2020,17 @@
       "ihsg": 5357.995,
       "usdidr": 18324.0,
       "ust10": 5.018
+    },
+    {
+      "t": "2026-12-07T18:58:00Z",
+      "risk": 81,
+      "btc": 47824.75,
+      "gold": 3788.6,
+      "brent": 90.68,
+      "spx": 7224.53,
+      "ihsg": 5357.995,
+      "usdidr": 18324.0,
+      "ust10": 5.016
     }
   ],
   "horizons": [
@@ -2477,6 +2477,22 @@
   },
   "news": [
     {
+      "t": "Iran menyebut empat tanker terkena ranjau dan terbakar di Selat Hormuz",
+      "src": "Al Arabiya English",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb1ZSVVdSTURYNVdVcElmcldGT0xXWjNGNHY5TVFibU0zMElFRDhYZXpGOU9ERzJxWDVyZ2JrMFBSZjF6RVd2ekNWWmpBRTVNNFVNWEI0VUVzalp3YzJtOU1PN0NHNjFYNnVFUXc1WmNkWC0yUDRqTkhYWEdGMmhLbm1BMFE2cGVWRllNWmtrRkFseEVmT1djSUlFNTlRY0YwcHlTYnVUV2VXczFURk5DVU5fNFY5VER4N2doeGVyNTVocUJE0gHKAUFVX3lxTFBteG5MdGVpMUdCd1NKSDUtWGI1Y21QWjFOZHQ1UHVUWm42R0JsY0d4VGNveWttX1paRnNIOGszNzZjdnNvQ25uRXhqM29sX00yc0NKbXlwLXFualZDZEZtSXRub0FKZ0hvQjFESEl2ci1LV0lnQ2FEVnhhX0xQY1Q4cllCS3hseFhTRlZhYThmTXdYZkw3djIxbjRNbVdTRjAtQzNzZ3prUXJwMmVuYWo2MS1IcmpJem1Qdm9OTFZGdFE3X2VBOG1ydmc?oc=5",
+      "time": "2026-12-07T18:22:00Z",
+      "impact": "naik",
+      "assets": "Minyak Brent, emas, rupiah"
+    },
+    {
+      "t": "Saham AS fluktuatif, Nvidia membuat pelaku pasar waspada jelang keputusan Fed",
+      "src": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUkltcHZPbzdfblRtWFl6XzlkMlNDbTJXc3hUc3VvMzFaRmR3Rko2MlZ2QjFmb3JVanFDVUZISDZKcW5zcUE1QU9XSTNVQnc5TnJWRVY5MXhlcVpTVHd4Qk5RYVJlRmthcUFXUnJNcEJkcjF5bkNlUW5XdzdvcUJfeEctU3dnOGNxclJpTFlnTXpmcE5mRVJzSXA1RVBHT2ZpNnpickFXdm5MN1JYUzRoZTEwQ1o?oc=5",
+      "time": "2026-12-07T17:38:21Z",
+      "impact": "turun",
+      "assets": "S&P 500, Nasdaq, Bitcoin"
+    },
+    {
       "t": "Angkatan Laut Iran laporkan tanker terbakar di timur Selat Hormuz",
       "src": "WANA News Agency",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRzVvUzVIampSUFVyZzNuV0E0eXdzNVloanlRNWY0eFc3ZzZncGc1RFRjT1lRdUxVLVphM2tKZWJQSjlXcHZhbUZQLXRieHFIaVhjZkZsMkI5UU1PU2pWSXQwMXJmRDNRN3FFUUlBTmJSNG9pMTdhTlRsUnpvcG9RY2s5b2tleTRlSldzXw?oc=5",
@@ -2555,22 +2571,6 @@
       "time": "2026-12-05T05:39:00Z",
       "impact": "netral",
       "assets": "Rupiah, IHSG"
-    },
-    {
-      "t": "IHSG menguat 1,35% sepekan dengan nilai transaksi BEI naik 23%",
-      "src": "BeritaSatu.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX2MtdjlZaHAtVkJTM1BXdU5vTFViS1RrUENHU0xUeENpZ252dndXSFVtdTBFeEEyaDVXbHFJWFB2dThGQlBMN18xX3R0NmZXV1lrSVVwRk1GV3VERDN4NWR5R1p1UW9SNUVtc1VIY09ES1hyUHVwS3d5Q1dVOTd5UnZtQVlybk5fSDJnR1hDQjBWaDBLYlFGYmpvOE1iSE9SVVhyVk9n?oc=5",
-      "time": "2026-12-05T03:30:41Z",
-      "impact": "netral",
-      "assets": "IHSG"
-    },
-    {
-      "t": "Reuters: Fed diperkirakan menaikkan bunga pekan depan dan dua kali lagi pada 2027",
-      "src": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5",
-      "time": "2026-12-04T22:55:51Z",
-      "impact": "turun",
-      "assets": "Rupiah, SBN, saham"
     }
   ],
   "readings": [
@@ -2588,38 +2588,38 @@
     },
     {
       "c": "neu",
-      "d": "-0,08% hari ini",
+      "d": "-0,12% hari ini",
       "h": "ust10",
       "k": "Obligasi AS 10 thn",
       "v": "5,02%"
     },
     {
       "c": "pos",
-      "d": "+0,03% hari ini",
+      "d": "-1,04% hari ini",
       "h": "brent",
       "k": "Minyak Brent",
-      "v": "$91,66"
+      "v": "$90,68"
     },
     {
       "c": "neu",
-      "d": "+0,27% hari ini",
+      "d": "+0,14% hari ini",
       "h": "gold",
       "k": "Emas / oz",
-      "v": "$3.794"
+      "v": "$3.789"
     },
     {
       "c": "neu",
-      "d": "+2,70% hari ini",
+      "d": "+3,05% hari ini",
       "h": "btc",
       "k": "Bitcoin",
-      "v": "$47.664"
+      "v": "$47.825"
     },
     {
       "c": "neu",
-      "d": "-0,93% hari ini",
+      "d": "-0,99% hari ini",
       "h": "spx",
       "k": "S&P 500",
-      "v": "7.229"
+      "v": "7.225"
     },
     {
       "c": "neu",
@@ -2646,7 +2646,7 @@
   "regimeTitle": "Bunga AS tinggi, saham AI dan kripto tertekan, Hormuz rapuh",
   "risk": 81,
   "riskNote": "Risiko tinggi: Fed diperkirakan naik, Hormuz buntu, rupiah tertekan, saham AI rapuh; inflasi RI turun dan cadev naik sedikit menenangkan.",
-  "updatedAt": "2026-12-07T15:58:00Z",
+  "updatedAt": "2026-12-07T18:58:00Z",
   "cycles": [
     {
       "id": "ekonomi",
@@ -2962,12 +2962,12 @@
   ],
   "alerts": [],
   "brief": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "points": [
-      "Pekan ini: keputusan Fed (kenaikan 25 bps diperkirakan), CPI AS 10/12, lalu RDG BI 15-16 Des.",
-      "USD/IDR ~Rp18.324 setelah melonjak +1,69% hari ini; IHSG ~5.358 turun 4 hari beruntun, tetapi cadangan devisa naik ke US$147,9 miliar dan inflasi November turun ke 3,01%.",
-      "Hormuz masih tegang: laporan tanker terbakar di timur selat menahan Brent di ~$92.",
-      "Saham AI tertekan (Nvidia, Micron), S&P 500 ~7.229 (-0,9%); Bitcoin ~$47.700, emas ~$3.794.",
+      "Pekan ini: keputusan Fed 9 Des (kenaikan 25 bps diperkirakan), CPI AS 10/12, lalu RDG BI 15-16 Des.",
+      "Iran menyebut empat tanker terkena ranjau dan terbakar di Selat Hormuz; Brent turun ke ~$91 karena stok AS naik, tetapi risiko pasokan tetap tinggi.",
+      "Saham AI masih rapuh (Nvidia dan Tesla tertekan, penyelidikan DOJ); S&P 500 ~7.225 (-1,0%), Bitcoin ~$47.800, emas ~$3.789.",
+      "Rupiah ~Rp18.324 (melemah 1,7% hari ini), IHSG ~5.358 turun 4 hari; inflasi November 3,01% dan cadev US$147,9 miliar sedikit menenangkan.",
       "Pantau: Fed, CPI AS, kabar Hormuz, arus asing di saham Indonesia."
     ]
   },
@@ -3037,8 +3037,8 @@
   ],
   "events": [
     {
-      "t": "Iran klaim lima tanker minyak meledak di Selat Hormuz",
-      "what": "Garda Revolusi Iran menyebut lima tanker terbakar di timur Hormuz karena memakai rute tanpa izin. UKMTO baru melaporkan satu kapal terkena proyektil tak dikenal di dekat Fujairah (awak selamat, api padam); jumlah kapal lain belum terkonfirmasi independen. Terpisah, AS menyebut F-16 yang jatuh dekat Hormuz pada 4 Des ditembak pesawat AS sendiri, bukan Iran (investigasi berlangsung).",
+      "t": "Iran sebut empat tanker terkena ranjau dan terbakar di Selat Hormuz",
+      "what": "Iran menyebut empat tanker minyak terkena ranjau dan terbakar di timur Hormuz; UKMTO sebelumnya hanya melaporkan satu kapal terkena proyektil. AS menyebut F-16 yang jatuh pada 4 Des ditembak pesawat AS sendiri.",
       "impact": "Risiko pasokan minyak naik dan bisa menekan rupiah lewat harga energi, meski Brent turun karena stok AS naik.",
       "assets": "Minyak, rupiah, emas",
       "sev": "tinggi",
