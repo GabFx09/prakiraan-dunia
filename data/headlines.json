@@ -1,7 +1,16 @@
 {
- "updatedAt": "2026-12-07T14:54:48Z",
+ "updatedAt": "2026-12-07T15:06:25Z",
  "source": "Google News RSS",
  "items": [
+  {
+   "topic": "ai-teknologi",
+   "lang": "en",
+   "t": "Nvidia stock leads chip sector lower as Micron gets a downgrade",
+   "src": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcEdETFVqbnRSOG1HV3VoejA5TjZFMkFucm5qejNhb1FQdWZINFBUUm1EUFVIWGZFX1pQV3o5elg0OE1ReGtXVlFNWjQ0RDAtSGpLNU5Za2ZOblEzM1F2UjZkLWk3SE1Ea3FoYlg1VnRWeTlMdzl4VFE1OEgwMmM4cUYzOTNka0Y5Y0ZqUlhjbmtNaFcyUlk0cjN4QmdDWG4tQXZVUmNRYUZuOFBlVldpSQ?oc=5",
+   "time": "2026-12-07T14:48:48Z",
+   "t_id": "Saham Nvidia memimpin sektor chip lebih rendah karena Micron mengalami penurunan peringkat"
+  },
   {
    "topic": "indonesia",
    "lang": "id",
@@ -65,6 +74,15 @@
   {
    "topic": "saham-as",
    "lang": "en",
+   "t": "Wall Street Futures Fall Sharply as Tesla and Nvidia Decline Ahead of Federal Reserve Rate Decision: Dow Jones, S&P, Nasdaq",
+   "src": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdjN5MWhaeVJ0cDg1N2xlWkJOUThvTHZYbWVGSUE3REpTN2ZCUnE3Rm9weG9Hd3ltcG9rdGNpQmxpZWZ6QnRXNXFPTXgzMGQwemhFd3pqNXhUOHlLY2QyVzczTHY2ejFsZDNwVHhkLURQOEtWY05QWHZNeUdZMG13bEhmWGlkYjZQcTJ2UnMyeVotM3A0cGpwWDA1X2Nsdw?oc=5",
+   "time": "2026-12-07T14:17:39Z",
+   "t_id": "Wall Street Futures Turun Tajam seiring Penurunan Tesla dan Nvidia Menjelang Keputusan Suku Bunga Federal Reserve: Dow Jones, S&P, Nasdaq"
+  },
+  {
+   "topic": "saham-as",
+   "lang": "en",
    "t": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
    "src": "24/7 Wall St.",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVDRkREFrdFRxRmZyLU1wbDJHYmJ5LVI4NEZZS3hJMHo2OVdnemFCck1TMURZVU9BNFVuM3JOVTE5eVNxQWgtZEpLakYxZ0IwTmxTR3Fxd2d1cDFrS052TEZzdElPaXpBNEQyVjAweFVEVzRsQ1g4WnpQQ1ZMYzZ1OEpFZ3kzelN4XzhyNV9mbldnS0hCUWZwQ0Jab0JmXzFyaTZlT3lDNlpQYzZuWmZqLUFqVmNEdw?oc=5",
@@ -117,24 +135,6 @@
    "t_id": "Pasar Saham Hari Ini: Dow, S&P 500, Nasdaq Berjangka Bervariasi Setelah Trump Menyerukan Pemotongan Suku Bunga Fed 'Raksasa' — MOD"
   },
   {
-   "topic": "kripto",
-   "lang": "en",
-   "t": "Current price of Bitcoin for December 7, 2026",
-   "src": "Fortune",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KX2tJSEN3NnNOVkVzd3RBRjRSQVFzVGZudXRYV2dqNFFwMzVtOE1IWUloUkxGb0NnNHFCRy1jNHpBRGFkQnhmR3RuemdqYzZtNEotRC1qS0x3czdaZG5McVVobGVoUlk?oc=5",
-   "time": "2026-12-07T13:30:00Z",
-   "t_id": "Harga Bitcoin saat ini untuk 7 Desember 2026"
-  },
-  {
-   "topic": "ai-teknologi",
-   "lang": "en",
-   "t": "Nvidia leads chip stocks lower as Micron gets a downgrade",
-   "src": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcEdETFVqbnRSOG1HV3VoejA5TjZFMkFucm5qejNhb1FQdWZINFBUUm1EUFVIWGZFX1pQV3o5elg0OE1ReGtXVlFNWjQ0RDAtSGpLNU5Za2ZOblEzM1F2UjZkLWk3SE1Ea3FoYlg1VnRWeTlMdzl4VFE1OEgwMmM4cUYzOTNka0Y5Y0ZqUlhjbmtNaFcyUlk0cjN4QmdDWG4tQXZVUmNRYUZuOFBlVldpSQ?oc=5",
-   "time": "2026-12-07T13:28:23Z",
-   "t_id": "Nvidia memimpin penurunan saham chip karena Micron mengalami penurunan peringkat"
-  },
-  {
    "topic": "geopolitik",
    "lang": "en",
    "t": "Oil rises as tanker attacks add to supply concerns",
@@ -153,12 +153,13 @@
    "t_id": "MicroStrategy Membeli Bitcoin dengan Harga Terendah Sejak 2024"
   },
   {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "BI Jabar bersama Botasupal musnahkan 21.561 lembar uang palsu",
-   "src": "ANTARA News",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeGFIS2JpQXhIRHZkQ2V2VjlMdENuVG1uQUhHcDVEY1dnUU5kN0lOOHdyZG1PRGZHbm1pMHNjMVNsem52aVJNWEpGNlpTUEFtcllaMXNab1dpSUp4ZDlLSDBRaGpROGxqbTZrcHp6X2luSmRKb21XdExlV1VFdVFMUTRLeER6Nm5TRzlHLTNGMVlHMlQ0czNsZDY3SGpMWGhIV2ZrbVBqd9IBpwFBVV95cUxNeGFIS2JpQXhIRHZkQ2V2VjlMdENuVG1uQUhHcDVEY1dnUU5kN0lOOHdyZG1PRGZHbm1pMHNjMVNsem52aVJNWEpGNlpTUEFtcllaMXNab1dpSUp4ZDlLSDBRaGpROGxqbTZrcHp6X2luSmRKb21XdExlV1VFdVFMUTRLeER6Nm5TRzlHLTNGMVlHMlQ0czNsZDY3SGpMWGhIV2ZrbVBqdw?oc=5",
-   "time": "2026-12-07T13:05:28Z"
+   "topic": "kripto",
+   "lang": "en",
+   "t": "Current price of Bitcoin for Dec. 7, 2026",
+   "src": "Fortune",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KX2tJSEN3NnNOVkVzd3RBRjRSQVFzVGZudXRYV2dqNFFwMzVtOE1IWUloUkxGb0NnNHFCRy1jNHpBRGFkQnhmR3RuemdqYzZtNEotRC1qS0x3czdaZG5McVVobGVoUlk?oc=5",
+   "time": "2026-12-07T13:03:07Z",
+   "t_id": "Harga Bitcoin saat ini untuk 7 Desember 2026"
   },
   {
    "topic": "geopolitik",
@@ -309,15 +310,6 @@
    "t_id": "Perkiraan Pasar Saham Wall Street 2027 Sudah Masuk. Inilah Mengapa Saya Mengabaikannya."
   },
   {
-   "topic": "saham-as",
-   "lang": "en",
-   "t": "S&P 500 risks pullback toward 6,910 as 23-hour Wall Street trading begins",
-   "src": "JournalArta",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObmlJZnZLa0R0cDVyT3gyaHJfd09qMVF4RHJuY0ZpdGZ4b1lCQ1BFUnJka2tXdUQzYVRrdmVaRkt3MUJORDByYlNHdVZmNnMyQzh6OHdBcFZLWlpEODF4TzNLaTRYMjZzZ2VKLUM1WmtuaWozRE5PM2ZEWnhJUXExVkhuTWR6S3JBdlAxR19zYUpxLWxCXzFxUTY1MFprU3FabXVHSTctYmJ2TmctMWVZ?oc=5",
-   "time": "2026-12-07T10:44:37Z",
-   "t_id": "S&P 500 berisiko mundur menuju 6.910 saat perdagangan Wall Street 23 jam dimulai"
-  },
-  {
    "topic": "bank-sentral",
    "lang": "en",
    "t": "Inside the Federal Reserve’s interest rate dilemma",
@@ -329,10 +321,10 @@
   {
    "topic": "indonesia",
    "lang": "id",
-   "t": "IHSG Merosot 0,98% ke 5.357, Seluruh Sektor Melemah Jelang Keputusan The Fed",
-   "src": "FXStreet",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM3NRWlNfYlRsWGw4RUpBbktrNWFqQnpjV25CN2tTX1BrWUltc2pzZ1FzNGdrOFVicU5zcUxIS0FFbEhhX2pER2hiVUUtLWNsQ0psWE9jbU5fZlhHOUtGdVNWa3hrcExUZlFFOGh4VVV3d2w0TG5mMnRidTVuT2k3X01sTkV0WXdfN2VxWDZtV3VYMGNNN2FQOE1uVU1FUTA5bXRJbVFBWENHOVNSSmJuNTdkcWtBVWUyVUdj?oc=5",
-   "time": "2026-12-07T10:26:12Z"
+   "t": "Bursa Saham Indonesia Memerah, IHSG Ditutup di Level 5.357,99",
+   "src": "Suara Surabaya",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVFpSbjBiM0N3Yy1GZ3ROYmlhbEtHbkRVOW5EYzNqU0RvLUN5c2ljYjFhUUxWTzVkUF90THJNVEdTaWlvNUNBcEVEeVdUT004a2gyU3hCajl2TDYxYUtnc25ybTlmblBMNW1Cd1RNR3ZXMjlhdVNjWnhhTVZjRk9uWUQ0dkVUcF92UmFHZ1lqQ1dxVnhWbDdVMDQ3UElmTGpLajQ5a0otbk4tamxlNEE?oc=5",
+   "time": "2026-12-07T10:30:54Z"
   },
   {
    "topic": "ai-teknologi",
@@ -404,15 +396,6 @@
   {
    "topic": "china",
    "lang": "en",
-   "t": "China pledges to speed up transformation as exports carry economy",
-   "src": "Free Malaysia Today",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ0JHcXFUem1YMmlCanV0N3lXQk0yTVgyU29ROUZWNGtNSkZrckNOV2ZlOC01LVZHbzIxM2liZ0dsV2dLSW1IWkZNeXB4Z1A2VzhiaVY0bng0QTNOd3FHQ3NNN0NKTm9LYjZGNmRBblZXNmoyY2NobTcyRXJvUW1sal83eGZqY3hEbDJpel9wbElXcnVEdW1zNGJSUmdfVEZfMjJfZk1PaWJaMFYtOEQwMlRsYmQ3YjNoazIxczI0VkM5VHF1Z3FHTVlpSVBkWlFmWmNZ?oc=5",
-   "time": "2026-12-07T08:50:00Z",
-   "t_id": "Tiongkok berjanji untuk mempercepat transformasi seiring dengan ekspor yang membawa perekonomian"
-  },
-  {
-   "topic": "china",
-   "lang": "en",
    "t": "EU to Launch Tariff, Export Curb Plan to Break China Dependence",
    "src": "Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUlJwcnh3VmVxdVNkejhkLTUxc2JOVmtfcDBBQ1lXaEtPTzNTdHh1dG9aaXRZbXZoNkVOOVZ2WkE0dnh1blY5WmI3Q0poWG1zeERnMEZ1RDhDMWNFcE1qWEJsX1Z5c0dHVXN0Q0FydHNsOTBaQVVudHZVSzJqYXVFc19TYXRvU2MxVEZHZXdrTWlIZ255MFRGSHAwOUxDUW93UkFJelB1Z0lIWm5KbVdTSVk1VQ?oc=5",
@@ -427,6 +410,15 @@
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVERjSkd1NU96SVNYbWw2d3hfbFFhcl9MZU5BTEVvN0Q5blhQOEVJbGdSdHZJMEYxUkFuNzFTRUdpNDV1eWt3RklyeEF1M3drVXRPbEh1amVOVllOVlhwLWFLSnBSWGRNN2NLdExMQUFGUFNOTUo5LUl3SzZRV2NQVGNSOU9pemw3OWk3ZllhX1JZRHlHZnA0TmQyR1owUlFGN3JNVXVtdGdMbmMxRTg3TGtlNFA0M28?oc=5",
    "time": "2026-12-07T08:49:00Z",
    "t_id": "Tiongkok berjanji untuk mendorong peningkatan industri seiring dengan ekspor yang mendukung perekonomiannya"
+  },
+  {
+   "topic": "china",
+   "lang": "en",
+   "t": "Trump set to impose sweeping tariffs on 60 trade partners",
+   "src": "ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa1BDcjdFRHFWaGlkYlMzZi1ZY2hCaVR5dGRpalctVTI1Q2poOGxFcXZqdmZfX2lqaVZxRmo3MWZIZ2ZUU0xCMm44OFdibDRCNF9BOVNmT1VHNURxR0tabkNtaVdoNTRaTW81cVIyVUdvanhBUS1rX3pEZFdyQmNSbDVDa0VMM2tPVGhYbDkwR1VhcUJJTDJXVmhNZVVVNi1L?oc=5",
+   "time": "2026-12-07T08:29:27Z",
+   "t_id": "Trump akan mengenakan tarif besar-besaran pada 60 mitra dagangnya"
   },
   {
    "topic": "indonesia",
@@ -521,6 +513,14 @@
    "src": "IDNFinancials",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZlFqS3ZqMkVreDllaFdaX2lObmFVdTdmS2g5Z3lneFQ1QnJFb1V3c3lQQWFYc3JwZnlkYWRsV3BXdkVHNWxzZXNoeFV6ZXp6V2Q4VlJVMW1fRWtVaUI0Ykk3eElwUnNfTF9QV0NUM2VWWFRWVUhodmRnVlJCSGtDcVRFeHZLajJoZWI2T2JmOVUyajBMOVcxNWNXTEJZT3ZpSHZpVkVTZ0U?oc=5",
    "time": "2026-12-07T04:30:00Z"
+  },
+  {
+   "topic": "indonesia",
+   "lang": "id",
+   "t": "Breaking! IHSG Turun 1%, Ini Penyebabnya",
+   "src": "CNBC Indonesia",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV19ubl8xblBaSFdST05zcy12eXNocmc5SURldTA4eEFkMEJDN3MwUnFmSkpTVXdyTFU4eWxyOFE0aXlnSEt3UzdQQjQzdnoxSlNlSGVKSTJWdHNuTFlvTEt5SEJmdnRYc2ROdjNuLXY0R2hBSFpDcUVESXdrOHFxVmxhWW5DeHB3cVF5UmFWT3pMNFdieVg1cl9LTXZjUWJx0gGmAUFVX3lxTE5heW5zZlpHSV80MmFxRllVeW5CcHBqVmJHYVN1SjJnUktPLWEzQVV4cjlqWHItbnhZY2E0VVdTaENQd050RE9CcmFZZFRpRzFJalo4MDhIS0VRSDR4dWZDX0Nndm5PVVdja2lDdV9rdFlXdHFsVU9iVlJMNVFYTG9QV0ZXYm1scjNWNUdGd3A5ZUxWbE9wRVdZaE9xeE9wenZXRzV3Nnc?oc=5",
+   "time": "2026-12-07T04:06:51Z"
   }
  ],
  "errors": []
