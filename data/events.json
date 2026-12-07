@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T01:28:14Z",
+ "updatedAt": "2026-12-07T01:42:50Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -48,14 +48,19 @@
    "title": "Dampak Ekonomi Kerusuhan",
    "src": "Langgam.id",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9kX1BENk9YeTFteVQ0czB4RGplcm04RTRDQ0k3QjlMek0zTXgycGtOODdwUlVzY2VOZS1TdHRUVjhibV9ITHI0SmZaUW1KZnRxQk1HNXhLMA?oc=5",
-   "sources": 4,
+   "sources": 5,
    "recent6h": 1,
-   "score": 4.5,
+   "score": 5.5,
    "level": "sedang",
    "first": "2026-12-06T05:01:00Z",
    "last": "2026-12-06T23:46:40Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
+    {
+     "t": "Pastikan Fasilitas Dan Layanan Optimal Bagi Kepulangan Warga Jatim Penyintas Kerusuhan Wamena, Pemprov Jatim Berikan Bantuan",
+     "src": "https://bandung.ketik.com/",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZjZFRmNINmhIRU9idGZJWkNKTm00eXpVQkFzSWd4NGtJZ1g0amZZam1GZVhLRHZOemlNUWxlZEpwV25yOU9rUGlNdGdKUkVuMkIwZFUyN01XaUFHMk41V05EM2J0S0pPQUtuaGFSTjMwZEwwOVZzUjEtS2ladUhRYmkwS2taamYzbVpnWTlPNlVZUzYwT2VQcElvZW5fdmtjYlRlQWw0MnAxMFdQcTc1MFJVcmxUMXJZMkpUN3VjMHJmdWZvMG5Zak1tV0F0Zl95ME0xWjJJSHJTTHFLc19BLUZsZkxfWjhTbTNJaQ?oc=5"
+    },
     {
      "t": "DPP PKPS Galang Donasi untuk Perantau Pessel Korban Kerusuhan Papua",
      "src": "Metrokini.com",
@@ -184,6 +189,54 @@
    ]
   },
   {
+   "id": "indonesia-202612061008-f71e",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Bobby Nasution Upayakan Pemulangan 1.000 Warga Sumut Terdampak Kerusuhan Wamena",
+   "src": "DNABerita",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV3AtSl9jLUFPT0VDTkxwcTR3VE5FQkJzZnVyWHV4RHE1TXJoV2EtNXRIeW91ZE9RdkdxSWRyWHZNS0NXUDVETGlEVHUxbEU0NlFFbzJ0OEpLQmZFS040dGJqaTUwZHZqNFotSWFHRGVoMDV2M3owVTZQMnJUVlpFQkdidGU5Y1dkNDg1d0RYMG1zUzhzUHR4eU9NMXVtTnFMa3g1RQ?oc=5",
+   "sources": 2,
+   "recent6h": 1,
+   "score": 2.5,
+   "level": "kecil",
+   "first": "2026-12-06T10:08:44Z",
+   "last": "2026-12-07T01:12:12Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "22 Warga Pamekasan Terdampak Kerusuhan di Wamena, Sebagian Mengungsi di Kodim dan Polres",
+     "src": "beritajatim.com",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZmFNb19USDZUVWt6TWo1YlVUV3hlWlB3T0xIUVVGczNLcmd1Nk10Q0Y2RUVaT1BtejhkcUhjVTV6dzZXdklvTHVLV2k3YU9qYmVYcVdybzBDODVLcV9hek5FT0hjd1lLVHQ3ZkZ3ZUJNNTdiZ00wRDdUSUZBZllZS1cwMk05dTlSejVmMERwaThUN0hsYXh2dGkzRDMxMzJ2V0EzTHN3OUNEaXZUTDhvRQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "perang-202612060041-9bc3",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
+   "lang": "en",
+   "title": "Fire reported near Russian plant linked to cruise missile fuel",
+   "src": "Moldova 1",
+   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE50dkR2d2syeFNnV1c2bFZRU25WQjVaS29FVlA2QXZYY3lnb1Zuemc4LWxaOERiT2lpblM3YnhOa2o?oc=5",
+   "sources": 2,
+   "recent6h": 0,
+   "score": 2.0,
+   "level": "kecil",
+   "first": "2026-12-06T00:41:10Z",
+   "last": "2026-12-06T18:00:00Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "more": [
+    {
+     "t": "Drones hit Russian plant producing cruise missile fuel components in Tver Oblast",
+     "src": "The New Voice of Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQS2tHa2RHdVdoRVB0TVR5X1dYZXhNU1NmYnl4QUtlR0dyQnhPMXB4YnBnMFRTTXowc3d6cFc5OE1NckFMNUQxcHNqN0dBcWdJbW5zcmMyTGlnd19iWk1DQWd6SWN2ODJfX21NbWhXQmlqRUU5dkswWGl5VjcxMDh2ZnhyZHRkbjNQRThDclJPUFJkQ0NocDhBTHVpaGtLRjY4aTUtVDhRVVRXTEp4YVR4THZuTHhWTDI4N1U2SE81VHlySkdRcl9v0gG8AUFVX3lxTFBydl9GWTA1eHVvWmtvZ1RDRS1JalRkOWhidXpRSG5CeXhuSE93MmZPZmh1NU9HRHk4VGVfM0IzM0doeFNMVlhWRG1RR3REaGxRWEx6cGV1NXhiTVJ6MUJ1WHBoNkNXQ29FU3dSckdmV1lnRW5PT3lyY1YwaDZfcW1EcXN1UzlYMTNub2hlWTdkTjMwb3pfamlIMHJkNU1BdzFjQXctWVZvTndUdkZPMDU2ZmlpSXJDMjg5MEVu?oc=5",
+     "t_id": "Drone menghantam pabrik Rusia yang memproduksi komponen bahan bakar rudal jelajah di Oblast Tver"
+    }
+   ],
+   "title_id": "Kebakaran dilaporkan terjadi di dekat pabrik Rusia yang terkait dengan bahan bakar rudal jelajah"
+  },
+  {
    "id": "perang-202612061617-560a",
    "cat": "perang",
    "label": "Perang & serangan militer",
@@ -228,54 +281,6 @@
      "t": "Hoax Picu Kerusuhan, Meutya Desak Platform Digital Bertanggung Jawab",
      "src": "detikInet",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORVJmdlRMQWh6dVR2NVE3SXQ1N0RKeG5MemJNQ1NyaElteDA5dGtscVVnTVU0cGNkTmwySEhyV3F0US1ObzFmR0x1YmdLNU9XZE5kM0VIUy02REZIaFFwWnhoZE8tLS1rLUVZbmlEZ2lScXB1Y09LQ080c0ZjWVZJc3ZDSmxzWWs0a0xEZFd2TnhhTFE2Q1hCLUphRXJZUnNhQVRsRzE0M0VvQTF2Y0lWZnFqdTdTZzDSAbwBQVVfeXFMTUNWQUVOLXlEV1M0Rl9GamFrYnRDaWN2b1N5c0hTVXJWQ1NuMFJxU0VpNXN3cXVZc0l2NnpZUFdpNzhuZHRjenMzMHpjMmxJOTAzVklueFVPVHFud1lPeEhKMHY3cGFkREpJVkVCc2pWbXZmZTVVU0xKNFd6XzdPWnpGeDB4aTlyb2RPb3FPT19sNnVNaW9lTEg1eTJxZmVZblh1YTd6WFF2MWYzck9EanAyVWlKRkpGaFJzdks?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "perang-202612060041-9bc3",
-   "cat": "perang",
-   "label": "Perang & serangan militer",
-   "lang": "en",
-   "title": "Fire reported near Russian plant linked to cruise missile fuel",
-   "src": "Moldova 1",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcXgxSDFCaWFBaUFianlqS3JUS2Y0UzdBSDVjYjVwODBEWlAwdDlMUkhrLTdZb0pfZjZfZVFUZFFDNThTQTFKQzBmbktacDgzbkpCYW5XdVNjS3gwb3RpbzRmZzQ5ZGgyc1VJLUZQaXBmYUNDQW9ZLVpDS0tjZ2g0bmE0dHBHOENXaGlxQWxRV0F6cWR5?oc=5",
-   "sources": 2,
-   "recent6h": 0,
-   "score": 2.0,
-   "level": "kecil",
-   "first": "2026-12-06T00:41:10Z",
-   "last": "2026-12-06T16:18:06Z",
-   "assets": "Minyak, emas, dolar AS, saham pertahanan",
-   "more": [
-    {
-     "t": "Drones hit Russian plant producing cruise missile fuel components in Tver Oblast",
-     "src": "The New Voice of Ukraine",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQS2tHa2RHdVdoRVB0TVR5X1dYZXhNU1NmYnl4QUtlR0dyQnhPMXB4YnBnMFRTTXowc3d6cFc5OE1NckFMNUQxcHNqN0dBcWdJbW5zcmMyTGlnd19iWk1DQWd6SWN2ODJfX21NbWhXQmlqRUU5dkswWGl5VjcxMDh2ZnhyZHRkbjNQRThDclJPUFJkQ0NocDhBTHVpaGtLRjY4aTUtVDhRVVRXTEp4YVR4THZuTHhWTDI4N1U2SE81VHlySkdRcl9v0gG8AUFVX3lxTFBydl9GWTA1eHVvWmtvZ1RDRS1JalRkOWhidXpRSG5CeXhuSE93MmZPZmh1NU9HRHk4VGVfM0IzM0doeFNMVlhWRG1RR3REaGxRWEx6cGV1NXhiTVJ6MUJ1WHBoNkNXQ29FU3dSckdmV1lnRW5PT3lyY1YwaDZfcW1EcXN1UzlYMTNub2hlWTdkTjMwb3pfamlIMHJkNU1BdzFjQXctWVZvTndUdkZPMDU2ZmlpSXJDMjg5MEVu?oc=5",
-     "t_id": "Drone menghantam pabrik Rusia yang memproduksi komponen bahan bakar rudal jelajah di Oblast Tver"
-    }
-   ],
-   "title_id": "Kebakaran dilaporkan terjadi di dekat pabrik Rusia yang terkait dengan bahan bakar rudal jelajah"
-  },
-  {
-   "id": "indonesia-202612061008-f71e",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
-   "title": "Bobby Nasution Upayakan Pemulangan 1.000 Warga Sumut Terdampak Kerusuhan Wamena",
-   "src": "MedanDaily.com",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcmNMYU9MOWdJempVNUpwSlFXS2ZCN3RxZklCZS1rbjcxaXZHYmttbFY4SnhUNm94SE9NS1EybWlfWURUSjVsLWxwMVdPSzkyQ1ZaZXF4M1JEc1NpaFlnajU1Y2hKRlFDVHAyalN6dVRqNXA1U09VNG1Zc0REWG5FT3NieEc5cm5sOGVuZ2phOXJTVzNVTkJjeFFkN1lCOXhsWXFNZEU0SWtoU0ZrQ0HSAbMBQVVfeXFMTkxqYkxQLUctVENvdkZYRTZ3REVKMERnNE8xWTl1SmUtLU01eWdOY1Vhb19mbkhRVEVYZ2lvXzRhZW85eWV6R041Z0FsclkwaHVVTi12Y1VVZGlES1FJVXN2NmFaZkVBUFVGU1I2QnVCMmplcGpBOEQxdFQ3U1NvQjJJWnYxbm5iaHNPbElOc0xMdENjbjQxUFlPU1l5TGVYY2JvUkxydEk0cW5VaVFGR1Bod0E?oc=5",
-   "sources": 2,
-   "recent6h": 0,
-   "score": 2.0,
-   "level": "kecil",
-   "first": "2026-12-06T10:08:44Z",
-   "last": "2026-12-06T14:44:49Z",
-   "assets": "IHSG, rupiah, SBN",
-   "more": [
-    {
-     "t": "22 Warga Pamekasan Terdampak Kerusuhan di Wamena, Sebagian Mengungsi di Kodim dan Polres",
-     "src": "beritajatim.com",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZmFNb19USDZUVWt6TWo1YlVUV3hlWlB3T0xIUVVGczNLcmd1Nk10Q0Y2RUVaT1BtejhkcUhjVTV6dzZXdklvTHVLV2k3YU9qYmVYcVdybzBDODVLcV9hek5FT0hjd1lLVHQ3ZkZ3ZUJNNTdiZ00wRDdUSUZBZllZS1cwMk05dTlSejVmMERwaThUN0hsYXh2dGkzRDMxMzJ2V0EzTHN3OUNEaXZUTDhvRQ?oc=5"
     }
    ]
   },
