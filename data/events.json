@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T00:44:15Z",
+ "updatedAt": "2026-12-07T00:58:48Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -48,14 +48,19 @@
    "title": "Dampak Ekonomi Kerusuhan",
    "src": "Langgam.id",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9kX1BENk9YeTFteVQ0czB4RGplcm04RTRDQ0k3QjlMek0zTXgycGtOODdwUlVzY2VOZS1TdHRUVjhibV9ITHI0SmZaUW1KZnRxQk1HNXhLMA?oc=5",
-   "sources": 5,
+   "sources": 6,
    "recent6h": 1,
-   "score": 5.5,
-   "level": "sedang",
+   "score": 6.5,
+   "level": "besar",
    "first": "2026-12-06T05:01:00Z",
    "last": "2026-12-06T23:46:40Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
+    {
+     "t": "Pastikan Fasilitas Dan Layanan Optimal Bagi Kepulangan Warga Jatim Penyintas Kerusuhan Wamena, Pemprov Jatim Berikan Bantuan",
+     "src": "https://bandung.ketik.com/",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZjZFRmNINmhIRU9idGZJWkNKTm00eXpVQkFzSWd4NGtJZ1g0amZZam1GZVhLRHZOemlNUWxlZEpwV25yOU9rUGlNdGdKUkVuMkIwZFUyN01XaUFHMk41V05EM2J0S0pPQUtuaGFSTjMwZEwwOVZzUjEtS2ladUhRYmkwS2taamYzbVpnWTlPNlVZUzYwT2VQcElvZW5fdmtjYlRlQWw0MnAxMFdQcTc1MFJVcmxUMXJZMkpUN3VjMHJmdWZvMG5Zak1tV0F0Zl95ME0xWjJJSHJTTHFLc19BLUZsZkxfWjhTbTNJaQ?oc=5"
+    },
     {
      "t": "DPP PKPS Galang Donasi untuk Perantau Pessel Korban Kerusuhan Papua",
      "src": "Metrokini.com",
@@ -70,11 +75,6 @@
      "t": "Anggia Dorong Pemerintah Prioritaskan Pemulihan Ekonomi Korban Kerusuhan Papua",
      "src": "Liputan Jatim",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWFNleGdCNVJsV2NCNVRNZnZvQ2hHNk0xTHM3a281bWVYdGRFVkkyZWg2R083bVVXOHRhUjZWQ1ZqMmRVS1Z0WEJIczdQbllHZ2p1bkNUeWNDdS1kUnBEcnRFb1pMQ0xsWGo0N1FGNFZyOU5nS1UzNC1JRnI4R2l0TE5IY1g1UmF2SmNJanh0V2pHSGs3RnA2TXo2Q1pKZUI5UTZjQTdTNWdhS2FtcUlR?oc=5"
-    },
-    {
-     "t": "Mensos RI Pastikan Korban Kerusuhan di Papua Dapat Bantuan dan Pendampingan",
-     "src": "tvOneNews",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSWc4SEExb090cTRsZ081MXRPcXhVSnMwVGRXUUNRQzZGSHdyZ01sNmVhNWtJMDZMbzJla1BPOUJpbzF2T3FVT0o3bDg2ZWNEbmhob1BBdUFVY1c1Y0pyeE0wM093YVU3aUVhWW1UUUl2UDhRXzBqQ0RGYzB3dmN0by1nMEx5UzJEQ1BmUG8tZUd2SThxOEM1cGpHT25oRjZJYlRHVDdXbldBRHBfRml5ZV9fekpCWXNjV0NGd1JR0gHDAUFVX3lxTE1IdGFnNzJfd1RheVRyQmRTTDRwaWF1Xy01YXN4SFVnVTB1eFY4aFQwYmkyX1VfdThNaG5jcFJoZWxFTnhVQnBmMjg2eDgyZkhzYUVlTU1JUUNTR1U4ZWZBWUNRS0ZaSWdwdTdCSFhDNk5iVGE5VDBqUE5LaWhtNERLZ2J0M29WRXlhVFh2SmczR3ROVk1WT24yTGc3MFNSaVgyOG1RNTVwV1hSOTlVcE9NTkc5QlRLOU1NSTRFbjQ4Z2VNUQ?oc=5"
     }
    ]
   },
@@ -112,39 +112,6 @@
    ]
   },
   {
-   "id": "indonesia-202612060255-7195",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
-   "title": "Prabowo Bongkar Kekuatan Gelap di Balik Perlawanan Pemerintah: Mafia Disebut Danai Hoaks hingga Kerusuhan!",
-   "src": "Go Parlement",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQzR5X1AyQk1abU1ZQ3dKMWxrR1hCV1VHYjJWMHFqOGpvSlJ4ZXZCdDdJMldCN21FMTZkZjVXTTdTcE1ZS1NIUzFMVGpncjFZQ0ViZjc0NzQteUxZZWIydkRraHA4azI0UURvaEl1Q2tGV290OEdweTlMR192UHVldGxLZllPTFU?oc=5",
-   "sources": 4,
-   "recent6h": 0,
-   "score": 4.0,
-   "level": "sedang",
-   "first": "2026-12-06T02:55:00Z",
-   "last": "2026-12-06T12:20:00Z",
-   "assets": "IHSG, rupiah, SBN",
-   "more": [
-    {
-     "t": "Prabowo Tuduh Mafia Dan Kelompok Korupsi Danai Kerusuhan",
-     "src": "MediaKompeten",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zOFNRSUk4dWp6Qmllb0RBNEZIb0JuakZYa1BtRlJKLVMtaGdVdGstbFZCa2x6NFE4NlJQV0NlQ0hzNTlOaXdPOWJtRXl3NTBPNUJkZEVuM3VWRERFSUJmNnNDWmpnTUNTRUlqdWVvUWpZRzRpN1E?oc=5"
-    },
-    {
-     "t": "Prabowo Tuding Kelompok Mafia Bikin Hoaks, Biayai Kerusuhan",
-     "src": "Bloomberg Technoz",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZkNoYWxUMHMyNDZyaUFLa0xlMXA3cmY0cUJJV0tCSU5JbmhsUTExSXdnYU1wcXk3Qy1XMnd3S052Y3hvNjdyTm9TSFNVOGt6b1BlN3FzWFhlckthWmhyY1FZQnBTU3FvMlZQYTBfdkRGSjE2aldqNjdsS2FSSUZBdXlKenpwRG85em05aGtHdmJEcUM5T3cwMDNYdi1ZNmRmeklfTGNJYVJfUDl0MDFR?oc=5"
-    },
-    {
-     "t": "Prabowo Soroti Kelompok Mafia yang Bikin Hoaks dan Bayar Kerusuhan",
-     "src": "Kaltimtoday.co",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaEY3SXktc3lBb3dZb0hITHA0b1Yzd0h2bzlKc2J5dFhWR29vVExtc1BiTTVUQ2R2TWdlOEphTFhjTlZsTW5kbERTYU1HRGo3VUh1WjNnR2dxZFpLN2ZhbVdhSWxseks4SVJqYmVhdGtSS0ExYzNZX0prZ012ZHRnRTJJelRJR1JaXzBhNGZXMk9PX0E?oc=5"
-    }
-   ]
-  },
-  {
    "id": "kesehatan-202612061432-0524",
    "cat": "kesehatan",
    "label": "Wabah & darurat kesehatan",
@@ -174,6 +141,34 @@
     }
    ],
    "title_id": "Pertandingan Liga Belanda ditunda karena wabah virus"
+  },
+  {
+   "id": "indonesia-202612060255-7195",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Prabowo Bongkar Kekuatan Gelap di Balik Perlawanan Pemerintah: Mafia Disebut Danai Hoaks hingga Kerusuhan!",
+   "src": "Go Parlement",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQzR5X1AyQk1abU1ZQ3dKMWxrR1hCV1VHYjJWMHFqOGpvSlJ4ZXZCdDdJMldCN21FMTZkZjVXTTdTcE1ZS1NIUzFMVGpncjFZQ0ViZjc0NzQteUxZZWIydkRraHA4azI0UURvaEl1Q2tGV290OEdweTlMR192UHVldGxLZllPTFU?oc=5",
+   "sources": 3,
+   "recent6h": 0,
+   "score": 3.0,
+   "level": "sedang",
+   "first": "2026-12-06T02:55:00Z",
+   "last": "2026-12-06T12:20:00Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Prabowo Tuding Kelompok Mafia Bikin Hoaks, Biayai Kerusuhan",
+     "src": "Bloomberg Technoz",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZkNoYWxUMHMyNDZyaUFLa0xlMXA3cmY0cUJJV0tCSU5JbmhsUTExSXdnYU1wcXk3Qy1XMnd3S052Y3hvNjdyTm9TSFNVOGt6b1BlN3FzWFhlckthWmhyY1FZQnBTU3FvMlZQYTBfdkRGSjE2aldqNjdsS2FSSUZBdXlKenpwRG85em05aGtHdmJEcUM5T3cwMDNYdi1ZNmRmeklfTGNJYVJfUDl0MDFR?oc=5"
+    },
+    {
+     "t": "Prabowo Soroti Kelompok Mafia yang Bikin Hoaks dan Bayar Kerusuhan",
+     "src": "Kaltimtoday.co",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaEY3SXktc3lBb3dZb0hITHA0b1Yzd0h2bzlKc2J5dFhWR29vVExtc1BiTTVUQ2R2TWdlOEphTFhjTlZsTW5kbERTYU1HRGo3VUh1WjNnR2dxZFpLN2ZhbVdhSWxseks4SVJqYmVhdGtSS0ExYzNZX0prZ012ZHRnRTJJelRJR1JaXzBhNGZXMk9PX0E?oc=5"
+    }
+   ]
   },
   {
    "id": "perang-202612060041-9bc3",
