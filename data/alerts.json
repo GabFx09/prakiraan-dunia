@@ -1,7 +1,17 @@
 {
- "updatedAt": "2026-12-06T04:11:19Z",
+ "updatedAt": "2026-12-07T15:07:13Z",
  "channel": "Prakiraan Dunia",
  "items": [
+  {
+   "id": "px-usdidr-20261207-up",
+   "time": "2026-12-07T15:07:13Z",
+   "level": "penting",
+   "kind": "harga",
+   "key": "usdidr",
+   "title": "Rupiah melemah tajam: USD/IDR 18.324 (+1,69%)",
+   "body": "Harga terakhir 18.324. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
+   "url": "https://gabfx09.github.io/prakiraan-dunia/#usdidr"
+  },
   {
    "id": "ev-indonesia-202612050647-f92d",
    "time": "2026-12-06T04:11:19Z",
@@ -589,16 +599,6 @@
    "title": "🌍 Perang/militer: Rudal Kh-101 Rusia dan drone bertenaga jet jatuh di Polandia selama serangan besar di Ukraina",
    "body": "Diberitakan 9 media (EUalive). Biasanya berdampak ke: Minyak, emas, dolar AS, saham pertahanan. Judul asli: Russian Kh-101 missiles and jet-powered drone crash in Poland during major attack on Ukraine. Berita lain: Dua rudal Kh-101 Rusia dan drone Shahed bertenaga jet jatuh di Polandia – Kementerian Pertahanan (RBC-Ukraine); Dua Rudal Rusia, Termasuk Kh-101, dan Drone Bertenaga Jet Jatuh di Polandia Saat Menyerang Ukraina (UNITED24 Media)",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaWg2OHFoUWpoV3VLclpGOGgtMWZTUktsOC1NWXNBeTJXUWdvNEhvZkl3Z3N6WUwtZlZfaHQ3ejBkNWNwVVBpQVNEd3FhLThhdHhRYllXUnNic3hYV3hYWHgteTRtNU1IQm16RVJ1cXc0SWFEVkptWThDNXFYZlBVd1ZjMXBGQ0ZXTDlmXzB4X2ROdWptaEVNMUtPQkNmcTEyM1pEWXdPRnpwa0hiM2N0Nk0xbw?oc=5"
-  },
-  {
-   "id": "ev-perang-202611191305-88d5",
-   "time": "2026-11-20T10:26:17Z",
-   "orig": "Ukrainian air defenses down 82 missiles and 380 drones in massive overnight Russian barrage",
-   "level": "penting",
-   "kind": "peristiwa",
-   "title": "🌍 Perang/militer: Pertahanan udara Ukraina menjatuhkan 82 rudal dan 380 drone dalam serangan besar-besaran Rusia semalam",
-   "body": "Diberitakan 6 media (The New Voice of Ukraine). Biasanya berdampak ke: Minyak, emas, dolar AS, saham pertahanan. Judul asli: Ukrainian air defenses down 82 missiles and 380 drones in massive overnight Russian barrage. Berita lain: Ukraina Mencegat 462 Rudal dan Drone Rusia Selama Serangan Besar-besaran Semalam - Oj (Odessa Journal); Rusia Tewaskan Lima Orang dalam Serangan Rudal dan Drone di Ukraina (SuaraGarut.ID)",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdHBBSTBYYml1bC1tWThFOU5rQUJMcGk0aTNucWo5dE40VlBJY0RtQ3lYS09HNWRBUy1HWVh1RUwwODkzRkpjYXNqR1VUb1RwYi1samlCdGlMdGJwc2E3VFdGSkg0TkRVR1ppZEl2YlBzT3VIR0w1dG50VGlYbXFMdEdHRWFNRTlZLXUyY2oyYk00X2VXLWVVYS1MU2R0cktIQU1YQXVXQWdGc3JWbEVBTm5FU183bFFNbllkM9IBuAFBVV95cUxPVGRoUTEzdEdWSjJuNllSTk0wTzdVUUgwSjB2ai04LXhzOXhNQlpNcjRJTHl1aDJ2T0N5Ti14WVVBREhpVUloZGJoaUFJTzV1cUQzYmY5UkVEOHhIZDIzMmxHOFVlVXpWRHI2TWJ6aXd0OUE4VkpDeEMxbGZKX3RtUUp5aWc5aENjTnVyRk5mbmNxclBVNDlPWHRaYjVVYkIwY2FZa2d5UUU1VkxNNGVJeDVlNHF6dVVG?oc=5"
   }
  ],
  "sent": [
@@ -618,7 +618,6 @@
   "ev-indonesia-202612050647-f92d",
   "ev-kerusuhan-202611271222-6e69",
   "ev-kesehatan-202612041820-a9fa",
-  "ev-perang-202611191305-88d5",
   "ev-perang-202611200100-280b",
   "ev-perang-202611201236-71a4",
   "ev-perang-202611280313-98c2",
@@ -661,6 +660,7 @@
   "px-spx-20261123-down",
   "px-spx-20261123-up",
   "px-spx-20261124-up",
-  "px-usdidr-20261121-up"
+  "px-usdidr-20261121-up",
+  "px-usdidr-20261207-up"
  ]
 }
