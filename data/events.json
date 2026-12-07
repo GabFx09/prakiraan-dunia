@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T13:27:06Z",
+ "updatedAt": "2026-12-07T13:41:47Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -48,11 +48,11 @@
    "title": "Bobby Nasution Upayakan Pemulangan 1.000 Warga Sumut Terdampak Kerusuhan Wamena",
    "src": "Media 24 Jam",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSEFUZWZtdmJ1aEhtbFpLQWNSR2FrdTFUNXZzY2FqRV9fc0VxSGIyTWhQQXJ0VTM0U2RRRXFPOWtkT3g2UVdBZTgzZjlLQTl6UUFmRzFvRjdIUGtLYkdEVThpaHc5YWZVMnFtM00zVkR1NFZCSjVCelpaVnVQYXpwcDFzMWVaVjc5OUpmYV9zcl9DLTRzWE5tWTVoeURTdmloeVZ3UUREajRGTnM?oc=5",
-   "sources": 7,
+   "sources": 8,
    "recent6h": 4,
-   "score": 9.0,
+   "score": 10.0,
    "level": "besar",
-   "first": "2026-12-07T02:16:49Z",
+   "first": "2026-12-07T00:30:54Z",
    "last": "2026-12-07T12:48:50Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
@@ -83,17 +83,22 @@
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
    "lang": "id",
-   "title": "Kronologi Hoaks Mahasiswa di Kendari Pemicu Kerusuhan Papua",
-   "src": "MetroTVNews.com",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWThZUFkwbXoxUWFRN3YzbTlvRWdhUVR6dFpJNk1CSlliVEFYbllIYVlpWTJRVTZablBYLU00bFJvT2tHRzduSUxpa3dJVjNRTEdZVTFzamk3LXVlRWwtTHZwUEZBblFVcXpOS0dkZWpUWDdDeEJkOE1XeEtYZXBpYU9YdHBCMk9tUGZNYm8tWnpSclpGVWpHal95dWppaGE1Z2Nr?oc=5",
-   "sources": 6,
-   "recent6h": 3,
-   "score": 7.5,
+   "title": "Polri Tetapkan 8 Tersangka Penyebar Hoaks Pemicu Kerusuhan di Papua, 2 Pelaku Masih Diburu",
+   "src": "tvOneNews",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMXdYak80TEFJX2ozbDFKX2RiQ2w0NnRIVGpfMEREQnZCSTB3cU9TTXo1NlVPOXZEcmNoZ2VSRHlYdWNxVGtrNjliWWJyY19GNExFbnNNM0RxMlFjamg0WDNueEdiMmhjS0c0d0NQWkJMdVp1cDBFTzllSF9Za1R0cEtLLTNPcUZwVlRreGo1Y2NOX2dhNHBqWjZCUzJXQzlOWXdtQ2dNVTZ6VmvSAbABQVVfeXFMTWQyOWhYZnppeFdPRk1NX3lPWWc5a2FHdXhaUHVOb001aVZZSVJ3SGZETXdLNmVMVlBNZUtZeU1TYkRvcmJzY255QjgxUC1PdVZqMmFOT1pnWlhDZW9Fdzd3ZDB5NGNHaE9wcjZqZXgwLUJUZ3JlbEQzRTFGT1JDTWlSZDJVNGZNR2RWaHpXcmdyeW9UbG56NmhDNU84Z2diOEpFNWJiN2FwS3dXY05DbEk?oc=5",
+   "sources": 7,
+   "recent6h": 4,
+   "score": 9.0,
    "level": "besar",
    "first": "2026-12-06T23:47:22Z",
-   "last": "2026-12-07T11:20:43Z",
+   "last": "2026-12-07T13:27:00Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
+    {
+     "t": "Kronologi Hoaks Mahasiswa di Kendari Pemicu Kerusuhan Papua",
+     "src": "MetroTVNews.com",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWThZUFkwbXoxUWFRN3YzbTlvRWdhUVR6dFpJNk1CSlliVEFYbllIYVlpWTJRVTZablBYLU00bFJvT2tHRzduSUxpa3dJVjNRTEdZVTFzamk3LXVlRWwtTHZwUEZBblFVcXpOS0dkZWpUWDdDeEJkOE1XeEtYZXBpYU9YdHBCMk9tUGZNYm8tWnpSclpGVWpHal95dWppaGE1Z2Nr?oc=5"
+    },
     {
      "t": "Polri Tetapkan Delapan Tersangka Penyebar Hoaks Pemicu Kerusuhan di Papua",
      "src": "satusuaraexpress.co",
@@ -108,11 +113,40 @@
      "t": "Update Kerusuhan Papua: 41 Meninggal, Ratusan Mengungsi",
      "src": "jurnas.com",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM2lTQS1kYy1xMnFieTNvQWJUYWZZdmF6aGxoT2FkZGxtSlgxOGkza2pjUjk4YTJBbDN4aC1tV056cUNBMEMzV2FSUW9uME9JY0Nqem1iVGVhX3dVSE5xNFZ5ZkNTVDlyS2dvSi1oMUZlRHlnVWpyTXdaa01Oa2ZjcVNCWlpTM1BEbTFYdW5jOWVBLVI5?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "kesehatan-202612071248-0f6e",
+   "cat": "kesehatan",
+   "label": "Wabah & darurat kesehatan",
+   "lang": "en",
+   "title": "Congo Ebola Outbreak Sparks Australia Health Alert",
+   "src": "NewsBricks",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYVE1N0FWaXpPc1ppNTNsbl91RFdqQ0EtTmpqak9NMWtJNE5kSFBxVzRvNS1iSmRYNkZkek1DX0pRMl9lOXVKTmNQdGlYVTFEYU1nM2t0X2NLMm1qTFFBeTRQYldjSW4wQUZjZlVaVUVkdnZkUDZleEJHVm01bUF3b3d0S2V6TU9LTWV4YjJNdWY?oc=5",
+   "sources": 4,
+   "recent6h": 4,
+   "score": 6.0,
+   "level": "sedang",
+   "first": "2026-12-07T12:48:01Z",
+   "last": "2026-12-07T13:35:00Z",
+   "assets": "Saham farmasi, maskapai, pasar luas",
+   "more": [
+    {
+     "t": "Nigeria Declares Ebola Outbreak Over After 42 Days",
+     "src": "The Whistler Newspaper",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXRjJiYkt1NVBUelhTczdmNGdVcXA0R090Znk3RTZ0R0FtNk9EV3dzbWtuanpLNlhyYl8zSjhjLXMtNWlfdlZuZmU5VzdBMW81SnFaLTYyOG5CUktaa3BBQ1dLZkgtWjl0bUxDU3RpMUlqZEpYMzVrTzMzUGt6VmM?oc=5"
     },
     {
-     "t": "62 Warga Tewas, 11 Ribu Mengungsi! Polri Tetapkan 5 Tersangka Kerusuhan Papua",
-     "src": "Gelora News",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9XT2wyeWowSWFiaEV6YXdtYkFabWxrajdnS1BVSXdwX1N5R2RjeFNrVFJUclRDbHZ1S3dVcnloUENEOU9lQWRqRHpScDktbzRLaFRoT0V1RmVDRGdDNF9NUC1QS0RrMkhod1NMZFpmUkJJRUt4V2tUVU9qTS1GQQ?oc=5"
+     "t": "Nigeria Declares Ebola Outbreak Over After 42 Days Without New Infections",
+     "src": "Arise News",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOUtQTXlscTlJcURqYmNlOG15WjdzYzlSSll1eS1NVlNqTlVNbEtNdTZxNkFONFhsUWFMX1FhYUJyNV9jY3JrQ01hMUlaOTYySHFpQmdUQTlYUF9NWHlwMEdjYVp3ZEZXMWhTYVlfOUxpZklieXA4bnRfOGItYVdFcFRRVkxXZ256R2hrVURzNUxFRkg0N0ozSlNmaw?oc=5"
+    },
+    {
+     "t": "Nigeria Declares Ebola Outbreak Over After 42 Days Without New Infections.",
+     "src": "Uzalendo News",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSFctLVV1ampjQ2QwQVo4ZGx0clM5UjRrbG5nXzFmamh2emp6LTNqbUQ4bGg3d0VpREJpQ1AwMmlVUVoyWUsxLU5DZThhbFhzT3NMb0ZQemxUNG9zMGtsVGNPbVdnbTlSTE9lMm9qTVBKMDhTaE8wdVM4d0FYVlRoVGkyQ3pZaUI2Ym9EUUpxcU9YY2s4ckI3ZjRsNG5jQ2JYSUE?oc=5",
+     "t_id": "Nigeria Menyatakan Wabah Ebola Berakhir Setelah 42 Hari Tanpa Infeksi Baru."
     }
    ]
   },
@@ -162,8 +196,8 @@
    "src": "The Economic Times",
    "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNdHlrRUJGRlI5OUYzc2NRaDFjSW1iVnNlUW9oazktVFVLbDl4SHJBcFFybXlxNUxwMzU0S1l6dEl3ek5hQ1Awak1aNkJCaC13SFN4clIxWXZCZ3JBS3NRXzB1OFJjNWF4UjJsVXNVbmhsdUg1Wjd5UnU2SWhaT0pOUFBYQ25RNUZSTlJXWElpY1UtZTdJTzVmSmNNNXFBY2JLVGlMaVNXU0puc1FNLVRXSWQ5TEg5RndrcnlFdXZTUDRvenVHY2hsVE1QVUk4bDRrOFJIWlFleDl5VTJZcDhQV25QTlAzOXJsYWg0UVJRYVhEUlJJV0ozMVJKcl9BRFladEFoRTRvdUIxdzZTcTQ3bGVVcU9IWi16Q2F4cHBMMHdPb1d1Z0tmWDhBS0TSAbICQVVfeXFMT240Xy15TE5oSVdCRGhaSXN4NnVESzVMd2lndGt0ZXRZTld6ZW81dnlmbUdMblNnWmM2dnppQVFfOUF6RmtPMWRydEt5NUJ5a2ExUnhXd3dBV3hzcTAwMFJ5bjFlcHVOTDFUanE1dERYZ1hDeGJRcXJCTC1PRmw3dlBUSE5pSWhHZTFKWVo4RFlrQ2R1MzVjNy1hcTVYLVlBRkROcTZ0OEpuNVBtMzc2NDVSb21MOGFiWmswdmJqT3FYOEhUSVJhUVBqNzNnYTRwM1l0YndqU212aE1NaDF1VDJtNzFhY0hGNUhNbWJWRG55Tm53cV9CM2dVcEVZQ2xuYUwwRXdtZU1GR0tZZXFOR3AzTFVKYTNMOFd1T1dlSk83TmlHaktSYzU3STd0bDRndlZ3?oc=5",
    "sources": 4,
-   "recent6h": 2,
-   "score": 5.0,
+   "recent6h": 1,
+   "score": 4.5,
    "level": "sedang",
    "first": "2026-12-07T02:50:03Z",
    "last": "2026-12-07T11:33:58Z",
@@ -189,63 +223,6 @@
     }
    ],
    "title_id": "Serangan siber LG Energy Solution: Dua peretasan dalam dua minggu, inilah yang kami ketahui sejauh ini tentang dugaan tersebut"
-  },
-  {
-   "id": "kesehatan-202612071105-50bf",
-   "cat": "kesehatan",
-   "label": "Wabah & darurat kesehatan",
-   "lang": "en",
-   "title": "Nigeria Declares Ebola Outbreak Over After 42 Days",
-   "src": "The Whistler Newspaper",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXRjJiYkt1NVBUelhTczdmNGdVcXA0R090Znk3RTZ0R0FtNk9EV3dzbWtuanpLNlhyYl8zSjhjLXMtNWlfdlZuZmU5VzdBMW81SnFaLTYyOG5CUktaa3BBQ1dLZkgtWjl0bUxDU3RpMUlqZEpYMzVrTzMzUGt6VmM?oc=5",
-   "sources": 3,
-   "recent6h": 3,
-   "score": 4.5,
-   "level": "sedang",
-   "first": "2026-12-07T11:05:50Z",
-   "last": "2026-12-07T13:13:08Z",
-   "assets": "Saham farmasi, maskapai, pasar luas",
-   "more": [
-    {
-     "t": "Nigeria Declares Ebola Outbreak Over After 42 Days Without New Infections",
-     "src": "Arise News",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOUtQTXlscTlJcURqYmNlOG15WjdzYzlSSll1eS1NVlNqTlVNbEtNdTZxNkFONFhsUWFMX1FhYUJyNV9jY3JrQ01hMUlaOTYySHFpQmdUQTlYUF9NWHlwMEdjYVp3ZEZXMWhTYVlfOUxpZklieXA4bnRfOGItYVdFcFRRVkxXZ256R2hrVURzNUxFRkg0N0ozSlNmaw?oc=5"
-    },
-    {
-     "t": "Nigeria Declares Ebola Outbreak Over After 42 Days Without New Infections.",
-     "src": "Uzalendo News",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSFctLVV1ampjQ2QwQVo4ZGx0clM5UjRrbG5nXzFmamh2emp6LTNqbUQ4bGg3d0VpREJpQ1AwMmlVUVoyWUsxLU5DZThhbFhzT3NMb0ZQemxUNG9zMGtsVGNPbVdnbTlSTE9lMm9qTVBKMDhTaE8wdVM4d0FYVlRoVGkyQ3pZaUI2Ym9EUUpxcU9YY2s4ckI3ZjRsNG5jQ2JYSUE?oc=5",
-     "t_id": "Nigeria Menyatakan Wabah Ebola Berakhir Setelah 42 Hari Tanpa Infeksi Baru."
-    }
-   ]
-  },
-  {
-   "id": "indonesia-202612062347-1587",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
-   "title": "Polisi Bekuk Tersangka Baru Penyebar Hoaks, Kapolda Papua Barat Daya Ungkap Indikasi Aktor Besar di Balik Kerusuhan",
-   "src": "lampungtoday.com -",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOek5kNmxvYWhkRk5pY1lkdm9ja01BQzVJeE5hX2dkN3ZfLWxpaW1EQ0hVaWczUG9DeGVUbWlSeV9CbDZJMzRXcGVPM0hWUlp1Z3FPTmhrMEEwXzVhY1ZFOVVQbWNfV0FhWFRqU3VQWHBQT3ZjZHdKd1oyVTc5R0h2YmxIRHp6b3o3Q3hkX0JWNnRLMEFiSnlBaGpOc0tGSDFaZDc0RU0wNzkzM1ZXVDZFQlk3MEVHRDBFYzh6SkozQTFWMURKZFJYOHNJZmZWczNwX3lEaUtxOA?oc=5",
-   "sources": 3,
-   "recent6h": 3,
-   "score": 4.5,
-   "level": "sedang",
-   "first": "2026-12-06T23:47:22Z",
-   "last": "2026-12-07T12:25:35Z",
-   "assets": "IHSG, rupiah, SBN",
-   "more": [
-    {
-     "t": "Polisi Tangkap Tersangka Baru Penyebar Hoaks, Kapolda PBD: Ada Aktor Besar di Balik Kerusuhan",
-     "src": "MataPapua",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbFM5Y3NCNUFvWnN0V21wLVVNRmItVGVsbkdEYmc0dmhDZlBRNTNXS2YyX2JkeW1qOWZlNldvSUs1YmR5QzlFRDB6cVIzalZhWUdMTzNOemROTWdwOFpNT2hqcm9rdi1ZQVUxbERMWG42QVRvaHRpVXROYWhSN0w5QzZaRUp3VG1Xc0RJTEZXUW5LQklWNGpnN00xbFNNcWpEdm5ya1pXclBRZmxhNGNNaFI4dw?oc=5"
-    },
-    {
-     "t": "Polri Tangkap 14 Pemilik Akun Medsos Penyebar Hoaks dan Provokasi Kerusuhan Malang-Papua",
-     "src": "Tribratanews",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc05CUkJpRkV3OS1FMUVPeFVPdVNvelZuRDlmNDd6cWM3YUNtQkhYbXZjRVVqT3FOUnFWcHVGQlRkRUhfN1NlLW43a2NzUWs2TlBvVE5SYzQ5ckhLVFF4aE9icjdkXzZSS3lkZFhod3lBMmQtRFQzQnA1M2RtY3FKZDJqYXNqTEc0THU1dXlfQ1BQMnQxVmpKRTVuMmhJQTZFNUMxbk9KdElyaFhyLXpqZmdoSEU1Zy16bkswTnc3cE9IdWVYeWRGYQ?oc=5"
-    }
-   ]
   },
   {
    "id": "indonesia-202612062005-4bfd",
