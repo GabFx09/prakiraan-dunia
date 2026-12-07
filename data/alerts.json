@@ -1,7 +1,17 @@
 {
- "updatedAt": "2026-12-07T15:07:13Z",
+ "updatedAt": "2026-12-07T17:19:25Z",
  "channel": "Prakiraan Dunia",
  "items": [
+  {
+   "id": "ev-siber-202612070250-c5dc",
+   "time": "2026-12-07T17:19:25Z",
+   "orig": "LG Energy Solution, Halted by Cyberattack, Resumes Production at 10 of 15 Plants...5 Including Ochang to Restart in Stages",
+   "level": "penting",
+   "kind": "peristiwa",
+   "title": "🌍 Siber/gangguan sistem: LG Energy Solution, Halted by Cyberattack, Resumes Production at 10 of 15 Plants...5 Including Ochang to Restart in",
+   "body": "Diberitakan 7 media (파이낸셜뉴스). Biasanya berdampak ke: Saham teknologi & perusahaan terdampak. Berita lain: LG Energy Solution Menghentikan Produksi Baterai Global Setelah Serangan Siber (Glitchwire); Serangan siber LG Energy Solution: Dua peretasan dalam dua minggu, inilah yang kami ketahui sejauh ini tentang dugaan tersebut (The Economic Times)",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kdS1Ra3R4bDFPdmRnNUVPbnFXbG1jcGg1X1hsdU1Cd1hIYy1HZ0NpNWZTalV3azZ0eXFmNDJfdXAyNkFUX01ZNmhnVk95QXN6Mm5QOGNmMGI?oc=5"
+  },
   {
    "id": "px-usdidr-20261207-up",
    "time": "2026-12-07T15:07:13Z",
@@ -589,16 +599,6 @@
    "title": "S&P 500 anjlok 3,2% dalam sehari",
    "body": "Harga terakhir 6.943. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
    "url": "https://gabfx09.github.io/prakiraan-dunia/#spx"
-  },
-  {
-   "id": "ev-perang-202611200100-280b",
-   "time": "2026-11-20T12:48:39Z",
-   "orig": "Russian Kh-101 missiles and jet-powered drone crash in Poland during major attack on Ukraine",
-   "level": "penting",
-   "kind": "peristiwa",
-   "title": "🌍 Perang/militer: Rudal Kh-101 Rusia dan drone bertenaga jet jatuh di Polandia selama serangan besar di Ukraina",
-   "body": "Diberitakan 9 media (EUalive). Biasanya berdampak ke: Minyak, emas, dolar AS, saham pertahanan. Judul asli: Russian Kh-101 missiles and jet-powered drone crash in Poland during major attack on Ukraine. Berita lain: Dua rudal Kh-101 Rusia dan drone Shahed bertenaga jet jatuh di Polandia – Kementerian Pertahanan (RBC-Ukraine); Dua Rudal Rusia, Termasuk Kh-101, dan Drone Bertenaga Jet Jatuh di Polandia Saat Menyerang Ukraina (UNITED24 Media)",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaWg2OHFoUWpoV3VLclpGOGgtMWZTUktsOC1NWXNBeTJXUWdvNEhvZkl3Z3N6WUwtZlZfaHQ3ejBkNWNwVVBpQVNEd3FhLThhdHhRYllXUnNic3hYV3hYWHgteTRtNU1IQm16RVJ1cXc0SWFEVkptWThDNXFYZlBVd1ZjMXBGQ0ZXTDlmXzB4X2ROdWptaEVNMUtPQkNmcTEyM1pEWXdPRnpwa0hiM2N0Nk0xbw?oc=5"
   }
  ],
  "sent": [
@@ -618,7 +618,6 @@
   "ev-indonesia-202612050647-f92d",
   "ev-kerusuhan-202611271222-6e69",
   "ev-kesehatan-202612041820-a9fa",
-  "ev-perang-202611200100-280b",
   "ev-perang-202611201236-71a4",
   "ev-perang-202611280313-98c2",
   "ev-perang-202611290359-51cf",
@@ -626,6 +625,7 @@
   "ev-politik-202611231527-08cd",
   "ev-siber-202611221953-b54c",
   "ev-siber-202611222123-81e9",
+  "ev-siber-202612070250-c5dc",
   "ev-transportasi-202611221057-4a3a",
   "ev-transportasi-202612011027-8301",
   "news-2026112021-wallstreet-koreksi-nvidia",
