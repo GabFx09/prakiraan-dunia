@@ -185,17 +185,6 @@
   ],
   "history": [
     {
-      "t": "2026-11-14T03:58:00Z",
-      "risk": 76,
-      "btc": 66913.72,
-      "gold": 3887.6,
-      "brent": 96.08,
-      "spx": 7561.67,
-      "ihsg": 5344.406,
-      "usdidr": 18190.0,
-      "ust10": 5.154
-    },
-    {
       "t": "2026-11-14T06:58:14Z",
       "risk": 76,
       "btc": 67224.89,
@@ -2031,6 +2020,17 @@
       "ihsg": 5410.689,
       "usdidr": 18415.0,
       "ust10": 5.022
+    },
+    {
+      "t": "2026-12-07T01:10:00Z",
+      "risk": 81,
+      "btc": 46593.28,
+      "gold": 3844.0,
+      "brent": 91.54,
+      "spx": 7297.07,
+      "ihsg": 5410.689,
+      "usdidr": 18415.0,
+      "ust10": 5.022
     }
   ],
   "horizons": [
@@ -2477,6 +2477,14 @@
   },
   "news": [
     {
+      "t": "AS menyatakan F-16 yang jatuh dekat Hormuz pada 4 Des tertembak pesawat AS sendiri, bukan oleh Iran; investigasi berlangsung",
+      "src": "The Japan Times",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbmtLYkp1UGk0c3VpS0pXQmV3ZWFZc20ta0k5c1pPM1JfU3J0Z3ExeHlWLVVNNjdPT21ycmpSbGNxRk8ycV9qZFVqTS0ydC1hTWhZZEtwQ2ZEOG5XV1BEVWpreFVvSk1kRTNIUzJHRHFka3RlMmhzaElRUVNFMkZZQUJyTDVHUQ?oc=5",
+      "time": "2026-12-06T22:49:00Z",
+      "impact": "netral",
+      "assets": "Minyak Brent, emas, rupiah"
+    },
+    {
       "t": "Iran menyebut sebuah kapal tanker minyak meledak setelah menabrak ranjau laut di timur Selat Hormuz",
       "src": "Anadolu Ajansı",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWjQyVktlcUwtMVZ3T3FSYjVzTXhQY3l3VjhFTXZ0Q0hZeXduN211dGhMTGl2d3JDcnZpMTVOdWZOdG9vVG5lLXIxZF9QbDZ5MEFBWlRHalVKLVBGUUY3aFJNX0NkekhFLTYtVmpUQTIzdmllWjl2Ml85a0ZwR2VtU1dwSTNsRDFEUncyaGtZRDc1NDUzSkNFZFBOdW02dklBTW9DR2lVTFcxSlBRRkg4V2JGck5nTDVUUkh4RA?oc=5",
@@ -2563,14 +2571,6 @@
       "time": "2026-12-04T13:30:00Z",
       "impact": "netral",
       "assets": "Saham, emas, dolar, obligasi"
-    },
-    {
-      "t": "Survei ekonom: Fed diperkirakan menaikkan bunga dua kali lagi dalam beberapa bulan ke depan",
-      "src": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVDVSdDFnMEJUbHpMbFhKVzBWdnlyNmZyU0hNM3ZnTXNYWmVMR2NhblkyU3I3MF9zMjVzTHRta2drbHpWSDhBRmtIa1hFaVMyeHhZOXhoN1VTSXhBWVZLQUNhcTJEQ0xiRHNGOUJQTEhEbGx0c3JnUHAta0lJanYzczhpdEpZekJOZ2NIVDgycmtvbnJxTEFTMDF2b0xweFB5Z2pDamFJemRrbjl6LW5KYUJKSQ?oc=5",
-      "time": "2026-12-04T11:00:00Z",
-      "impact": "turun",
-      "assets": "Saham, obligasi, rupiah"
     }
   ],
   "readings": [
@@ -2595,24 +2595,24 @@
     },
     {
       "c": "pos",
-      "d": "-1,41% hari ini",
+      "d": "-0,10% hari ini",
       "h": "brent",
       "k": "Minyak Brent",
-      "v": "$91,63"
+      "v": "$91,54"
     },
     {
       "c": "neu",
-      "d": "+0,33% hari ini",
+      "d": "+1,60% hari ini",
       "h": "gold",
       "k": "Emas / oz",
-      "v": "$3.783"
+      "v": "$3.844"
     },
     {
       "c": "neu",
-      "d": "+2,69% hari ini",
+      "d": "+2,72% hari ini",
       "h": "btc",
       "k": "Bitcoin",
-      "v": "$46.580"
+      "v": "$46.593"
     },
     {
       "c": "neu",
@@ -2644,9 +2644,9 @@
   ],
   "regimeText": "Fed hampir pasti menaikkan bunga meski pasar kerja AS melemah, sementara aksi jual saham AI dan kripto yang tajam memperburuk selera risiko global. Hormuz dan rupiah tetap menjadi sumber risiko utama.",
   "regimeTitle": "Bunga AS tinggi, saham AI dan kripto tertekan, Hormuz rapuh",
-  "risk": 82,
+  "risk": 81,
   "riskNote": "Risiko tinggi: Fed diperkirakan naik 9 Des, klaim Hormuz belum terverifikasi penuh, kripto rebound terbatas; pasar tutup akhir pekan.",
-  "updatedAt": "2026-12-06T21:58:00Z",
+  "updatedAt": "2026-12-07T01:10:00Z",
   "cycles": [
     {
       "id": "ekonomi",
@@ -2936,8 +2936,8 @@
   "riskParts": [
     {
       "k": "Geopolitik",
-      "v": 80,
-      "note": "Klaim 5 tanker Hormuz; belum terverifikasi"
+      "v": 79,
+      "note": "Hormuz rapuh; F-16 jatuh (friendly fire)"
     },
     {
       "k": "Inflasi & suku bunga",
@@ -2962,13 +2962,13 @@
   ],
   "alerts": [],
   "brief": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "points": [
-      "Pasar saham tutup akhir pekan; bursa AS dibuka kembali Senin. S&P 500 terakhir 7.297 (-1,5%), Bitcoin rebound ke ~$46.600.",
-      "Iran menyebut satu tanker meledak karena ranjau di timur Hormuz; klaim lima tanker terbakar belum sepenuhnya terverifikasi. Brent ~$91,6.",
-      "Fed diperkirakan menaikkan bunga 25 bps pada 9 Des, sementara Trump menuntut pemangkasan; UST 10 tahun ~5,02%.",
-      "Rupiah ~Rp18.415 per dolar AS; IHSG 5.411. Kerusuhan Papua dan isu hoaks masih jadi sorotan.",
-      "Pantau: FOMC 9/12, CPI AS 10/12, RDG BI 15-16 Des, kabar Hormuz."
+      "Pekan ini dipenuhi acara besar: keputusan Fed 9/12 (kenaikan 25 bps diperkirakan), CPI AS 10/12, lalu RDG BI 15-16 Des.",
+      "Pasar Asia dan kontrak berjangka AS rebound setelah aksi jual saham AI; Bitcoin stabil di ~$46.600, emas ~$3.844.",
+      "Hormuz masih rapuh: Iran klaim tanker kena ranjau; AS menyebut F-16 yang jatuh 4/12 ditembak pesawat AS sendiri (investigasi berlangsung). Brent ~$91,5.",
+      "Rupiah ~Rp18.415 per dolar AS; IHSG 5.411, pasar menunggu Fed dan hasil klasifikasi MSCI.",
+      "Pantau: Fed 9/12, CPI AS 10/12, cadangan devisa BI, kabar Hormuz."
     ]
   },
   "calendar": [
@@ -3038,7 +3038,7 @@
   "events": [
     {
       "t": "Iran klaim lima tanker minyak meledak di Selat Hormuz",
-      "what": "Garda Revolusi Iran menyebut lima tanker terbakar di timur Hormuz karena memakai rute tanpa izin. UKMTO baru melaporkan satu kapal terkena proyektil tak dikenal di dekat Fujairah (awak selamat, api padam); jumlah kapal lain belum terkonfirmasi independen.",
+      "what": "Garda Revolusi Iran menyebut lima tanker terbakar di timur Hormuz karena memakai rute tanpa izin. UKMTO baru melaporkan satu kapal terkena proyektil tak dikenal di dekat Fujairah (awak selamat, api padam); jumlah kapal lain belum terkonfirmasi independen. Terpisah, AS menyebut F-16 yang jatuh dekat Hormuz pada 4 Des ditembak pesawat AS sendiri, bukan Iran (investigasi berlangsung).",
       "impact": "Risiko pasokan minyak naik dan bisa menekan rupiah lewat harga energi, meski Brent turun karena stok AS naik.",
       "assets": "Minyak, rupiah, emas",
       "sev": "tinggi",
