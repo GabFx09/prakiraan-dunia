@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T15:50:43Z",
+ "updatedAt": "2026-12-07T15:58:49Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -117,6 +117,44 @@
    ]
   },
   {
+   "id": "indonesia-202612071015-3626",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "[VIDEO] Bagaimana Hoaks Memantik Kerusuhan Papua, Simak Penjelasannya",
+   "src": "Kompas.com",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMnJvUFpyeHd0SHNOeVpRVGNpZ0kyb0xQVEMzWHZiZElkY3ZFSExhNXMtLWU1QW1QbmJVMnQtSVVvSGlxZENxUUpXTDlMckJueTZkd2tlbVBka1IzTHh0bURqZEotQWVKelpic0NaZFpldHBld0tFWnk3ZmFCWTl1MnhQTFE4bElLZlFMdzZrV1B4NGNtNlEybEwxUE16ZmhRX2pSUGtiWVVKcHZVZU5PdVNDR0JGLUI4cDNKUlNSdkRuUVU?oc=5",
+   "sources": 6,
+   "recent6h": 2,
+   "score": 7.0,
+   "level": "besar",
+   "first": "2026-12-06T23:47:22Z",
+   "last": "2026-12-07T13:55:00Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Polri Tetapkan Delapan Tersangka Penyebar Hoaks Pemicu Kerusuhan di Papua",
+     "src": "satusuaraexpress.co",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWmJWV1B6Yy1nMGNVcElYakd6ejhNNG15eEFMcVpkM01GYnlJRURPcDAxbUxYNTEwSlVzcVlXb3JZSjdRYzg4bm9vZDhGUHhaUkpWM3ZHYkVIUWdkaEN0MGFyUHBJalp5ZmdLZkJFU2FfdmtEQW82M0Y3RU9QaGk3U3Brb05YQUdnVWhFY0JXUVBITlFITzdtQlp1WmtjaXpXaEtCMzhtRlJpajZqOWVSTTVqYw?oc=5"
+    },
+    {
+     "t": "Kerusuhan di Sejumlah Wilayah Papua, Ratusan Warga Pendatang Mulai Tinggalkan Papua",
+     "src": "Pewarta Nusantara",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWjhDZFBuYW4xSFlkcGhPQVozcnB4djBMcHBRR1FqRmhxcWdVbEwxNWhRMnNtUWkzcGJmenBrZkRzMm5DckdieWtNdlFnNDFfUFo2bURKWno0d2lRcjFOdTBST0p2TFBHV25VM0d6Yld4Ymd2N09uZlAzWG9ERnFRUTRlZW52Z2lmdldKWlZNalFORm0tWnEwOUdLMU83YlBvMHM0dzF4NmhveGxTLTk1b0lXOVlaUjRSTmFRam5lZ0o?oc=5"
+    },
+    {
+     "t": "Update Kerusuhan Papua: 41 Meninggal, Ratusan Mengungsi",
+     "src": "jurnas.com",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM2lTQS1kYy1xMnFieTNvQWJUYWZZdmF6aGxoT2FkZGxtSlgxOGkza2pjUjk4YTJBbDN4aC1tV056cUNBMEMzV2FSUW9uME9JY0Nqem1iVGVhX3dVSE5xNFZ5ZkNTVDlyS2dvSi1oMUZlRHlnVWpyTXdaa01Oa2ZjcVNCWlpTM1BEbTFYdW5jOWVBLVI5?oc=5"
+    },
+    {
+     "t": "62 Warga Tewas, 11 Ribu Mengungsi! Polri Tetapkan 5 Tersangka Kerusuhan Papua",
+     "src": "Gelora News",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9XT2wyeWowSWFiaEV6YXdtYkFabWxrajdnS1BVSXdwX1N5R2RjeFNrVFJUclRDbHZ1S3dVcnloUENEOU9lQWRqRHpScDktbzRLaFRoT0V1RmVDRGdDNF9NUC1QS0RrMkhod1NMZFpmUkJJRUt4V2tUVU9qTS1GQQ?oc=5"
+    }
+   ]
+  },
+  {
    "id": "kesehatan-202612071118-ea72",
    "cat": "kesehatan",
    "label": "Wabah & darurat kesehatan",
@@ -205,8 +243,8 @@
    "src": "The New Voice of Ukraine",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN0hMNGo1NEdWcjdvWHVlWXhGWDdDWHhFLWc1azVwUEJ4TnJITERzMFR0QWVLeVZKMEQ2cjMxMGMxellwbm1YYVRjZXVyYndqWk9oc0dwN1FpZWxkQlVkamk5ZjZnZmVkT2M4WVotekVFMWNjT1pVRlVjOHZENlhFbi1DeURmTzF4RUlzTXF1Nnl1eElGSmNyakRzUVJsX0RsQWNxM0ZuNXJqbEx4VWhGckxsWG9Cb1k2VVhtVjFR0gG-AUFVX3lxTFA3SEw0ajU0R1ZyN29YdWVZeEZYN0NYeEUtZzVrNXBQQnhOckhMRHMwVHRBZUt5VkowRDZyMzEwYzF6WXBubVhhVGNldXJid2paT2hzR3A3UWllbGRCVWRqaTlmNmdmZWRPYzhZWi16RUUxY2NPWlVGVWM4dkQ2WEVuLUN5RGZPMXhFSXNNcXU2eXV4SUZKY3JqRHNRUmxfRGxBY3EzRm41cmpsTHhVaEZyTGxYb0JvWTZVWG1WMVE?oc=5",
    "sources": 4,
-   "recent6h": 1,
-   "score": 4.5,
+   "recent6h": 0,
+   "score": 4.0,
    "level": "sedang",
    "first": "2026-12-06T18:48:30Z",
    "last": "2026-12-07T09:53:00Z",
@@ -382,31 +420,6 @@
     }
    ],
    "title_id": "Pertandingan Liga Belanda ditunda karena wabah virus"
-  },
-  {
-   "id": "kerusuhan-202612062356-00c0",
-   "cat": "kerusuhan",
-   "label": "Kerusuhan & protes besar",
-   "lang": "en",
-   "title": "STATE OF EMERGENCY: Tornado leaves dozens injured",
-   "src": "Fox News",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tUHF1UUV1c0JjbkRMTlhWRVl2UlFidFhWeEVHRTVXSzMzVW9qYlYxaDZPbUtMU1IzOW1uaFNFTGRzZGVIdS1Eci14U0lnRXpiNjF6cVpn?oc=5",
-   "sources": 2,
-   "recent6h": 0,
-   "score": 2.0,
-   "level": "kecil",
-   "first": "2026-12-06T23:56:42Z",
-   "last": "2026-12-07T00:41:43Z",
-   "assets": "Mata uang lokal, saham negara terkait, emas",
-   "more": [
-    {
-     "t": "Dozens injured after tornado tears through Siloam Springs, Arkansas, prompting a state of emergency",
-     "src": "Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ3RfRWo4bXJpaldqTHZQZUM4SmdEV2dOMmFwSTJxbUFnVlRSZktmUXFiQTRaa0h0N2xNcXFSUXdXcjlPTlhXWnJXaUJEU092QW5XX2YxdXQ4bG5ZNUJvWHZMWVkyR0xCR19UV2V5cFlSSlUtVVlrX1ZwXzBNV0RNQmFXUzBGdWt5UTkyUElXYkJNaUppbEJuYUVEaGRYUC1rSlNrQXlCMTI1UQ?oc=5",
-     "t_id": "Lusinan orang terluka setelah tornado melanda Siloam Springs, Arkansas, yang memicu keadaan darurat"
-    }
-   ],
-   "title_id": "KEADAAN DARURAT: Tornado menyebabkan puluhan orang terluka"
   }
  ],
  "errors": []
