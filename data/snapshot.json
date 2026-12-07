@@ -185,17 +185,6 @@
  ],
  "history": [
   {
-   "t": "2026-11-14T12:58:29Z",
-   "risk": 77,
-   "btc": 67067.65,
-   "gold": 3886.3,
-   "brent": 95.84,
-   "spx": 7561.67,
-   "ihsg": 5344.406,
-   "usdidr": 18190.0,
-   "ust10": 5.154
-  },
-  {
    "t": "2026-11-14T14:30:00Z",
    "risk": 77,
    "btc": 66514.54,
@@ -2031,6 +2020,17 @@
    "ihsg": 5375.06,
    "usdidr": 18400.0,
    "ust10": 5.022
+  },
+  {
+   "t": "2026-12-07T06:58:00Z",
+   "risk": 81,
+   "btc": 48280.7,
+   "gold": 3793.3,
+   "brent": 92.86,
+   "spx": 7297.07,
+   "ihsg": 5360.22,
+   "usdidr": 18402.0,
+   "ust10": 5.022
   }
  ],
  "horizons": [
@@ -2477,6 +2477,14 @@
  },
  "news": [
   {
+   "t": "Minyak naik lebih dari $1 per barel di tengah kekhawatiran pasokan dan laporan serangan tanker di Hormuz",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2xEOUVaLU81akVkdzBqc0NJRVUzOElhT3RPOUE3NHhEekhwTnZVaFliT0xmQ2l6N3JOSkJ0b2ZMRnRULXNweWo2V3haQ1hLTWkzTzhoUmhxUm82UUZmRG1wS2Zja0o1OFNLSWFLeXlaemE0UDhxXzlKS1dRVEt4MGoxUFl4WHBBdDJuNjdUX3RGM1pxT2R4UHBhUWxSVDFhd1g5dUVrXzc2UGVjMm9md1AyZHZlSllk?oc=5",
+   "time": "2026-12-07T05:17:17Z",
+   "impact": "naik",
+   "assets": "Minyak Brent, rupiah, emas"
+  },
+  {
    "t": "AS menyatakan melumpuhkan tanker yang mencoba menembus blokade Iran; perundingan Hormuz buntu",
    "src": "CNBC",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sS0trY3d4UW5Yd3ZPdTRwck94cVkwY1djMkV1ODF4cGtsMDU4TGNMcllrdFNUdk45UVpydjFYUllxVVVnemFHNFRPTTloRTd4UktvUTU0ajhyVkh2T1pySzVGZk5rS2tFVG8weGdEZ9IBdEFVX3lxTE1iSEZLaTZYZFFLQnFIVFB1aW1lbWZ4VEl6ZUhMOE5NQ28waktKR1Bqc0l4aC1ieUFRUHVfejdhSkc2S3dqUjVhUkQzV2lxMndXTUNwOVg2akNXa1RwNzRKUGRJcEs3QUwya0xpZTY5QV84ellJ?oc=5",
@@ -2563,14 +2571,6 @@
    "time": "2026-12-04T17:12:00Z",
    "impact": "turun",
    "assets": "S&P 500, saham teknologi, Bitcoin"
-  },
-  {
-   "t": "Saham AS turun dipimpin aksi jual saham AI di tengah kekhawatiran pendapatan OpenAI",
-   "src": "cwibc.co.id",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE42MkZsLWMyTWdlbHJJRGJvZWt4VzZGNElSQ2Y5dnZmaUlMeTFyeVhkUnp4NFl5eUJFck5jeGxCeGNwWEw3eGNjcl9Nd1p6ejMtdmdUUWxudGNYdkpWaGQzeGhpLVlVb3d6Y2htOE5EZl9RM2RDek1EN3hMNA?oc=5",
-   "time": "2026-12-04T15:45:11Z",
-   "impact": "turun",
-   "assets": "Saham global, Bitcoin"
   }
  ],
  "readings": [
@@ -2595,24 +2595,24 @@
   },
   {
    "c": "pos",
-   "d": "+1,41% hari ini",
+   "d": "+1,34% hari ini",
    "h": "brent",
    "k": "Minyak Brent",
-   "v": "$92,92"
+   "v": "$92,86"
   },
   {
    "c": "neu",
-   "d": "+0,23% hari ini",
+   "d": "+0,26% hari ini",
    "h": "gold",
    "k": "Emas / oz",
-   "v": "$3.792"
+   "v": "$3.793"
   },
   {
    "c": "neu",
-   "d": "+3,92% hari ini",
+   "d": "+6,44% hari ini",
    "h": "btc",
    "k": "Bitcoin",
-   "v": "$47.134"
+   "v": "$48.281"
   },
   {
    "c": "neu",
@@ -2623,17 +2623,17 @@
   },
   {
    "c": "neu",
-   "d": "-0,66% hari ini",
+   "d": "-0,93% hari ini",
    "h": "ihsg",
    "k": "IHSG",
-   "v": "5.375"
+   "v": "5.360"
   },
   {
    "c": "neu",
-   "d": "+0,83% hari ini",
+   "d": "+0,84% hari ini",
    "h": "usdidr",
    "k": "USD/IDR",
-   "v": "18.400"
+   "v": "18.402"
   },
   {
    "c": "neu",
@@ -2646,7 +2646,7 @@
  "regimeTitle": "Bunga AS tinggi, saham AI dan kripto tertekan, Hormuz rapuh",
  "risk": 81,
  "riskNote": "Risiko tinggi: Fed diperkirakan naik 9 Des, Hormuz buntu, saham AI dan kripto rapuh; cadev RI naik sedikit menenangkan.",
- "updatedAt": "2026-12-07T03:58:00Z",
+ "updatedAt": "2026-12-07T06:58:00Z",
  "cycles": [
   {
    "id": "ekonomi",
@@ -2965,9 +2965,9 @@
   "date": "2026-12-07",
   "points": [
    "Pekan ini penuh acara besar: keputusan Fed 9/12 (kenaikan 25 bps diperkirakan), CPI AS 10/12, lalu RDG BI 15-16 Des.",
-   "Cadangan devisa RI naik ke US$147,9 miliar, sedikit menopang rupiah yang masih di sekitar Rp18.400 per dolar AS; IHSG ~5.375.",
-   "Hormuz masih tegang: AS menyatakan melumpuhkan tanker yang menembus blokade Iran dan perundingan buntu; Brent naik ke ~$92,9.",
-   "Saham AS tertekan isu pendapatan OpenAI dan Nvidia; Bitcoin rebound ke ~$47.100, emas ~$3.792.",
+   "Rupiah ~Rp18.402 per dolar AS (melemah ~0,8%) dan IHSG ~5.360 (-0,9%) tertekan dolar kuat dan sentimen global.",
+   "Hormuz masih tegang: laporan ledakan kapal tanker yang dikawal AS dan perundingan buntu mendorong Brent ke ~$92,9.",
+   "Saham AI/teknologi tertekan isu pendapatan OpenAI dan Nvidia; Bitcoin rebound ke ~$48.300 setelah pekan terburuk sejak 2022.",
    "Pantau: Fed 9/12, CPI AS 10/12, kabar Hormuz, arus asing di saham Indonesia."
   ]
  },
