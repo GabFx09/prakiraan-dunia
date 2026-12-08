@@ -1,7 +1,25 @@
 {
- "updatedAt": "2026-12-08T10:22:30Z",
+ "updatedAt": "2026-12-08T10:37:17Z",
  "source": "Google News RSS",
  "items": [
+  {
+   "topic": "china",
+   "lang": "en",
+   "t": "A Third of Everything Is Now Made in China. It’s a Huge Problem for Everyone Else.",
+   "src": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZjBqeE1uLXJVeDBJZmJmWDQ3M2NGZGtWeTNaLWpBcFpMWmI1RmtKMDc3MXlWS0d4bTF2c1FuNmpZcUcwNzBfUU9HU3hIUzJUcURFNHJFWVhYc2tCN0YxbWVvOVlROXM4QjBDS3V0ZVhuTW5YazAzaTBxSXVwdk5fd1RR?oc=5",
+   "time": "2026-12-08T10:24:10Z",
+   "t_id": "Sepertiga Semuanya Sekarang Dibuat di Tiongkok. Ini adalah Masalah Besar bagi Semua Orang."
+  },
+  {
+   "topic": "ai-teknologi",
+   "lang": "en",
+   "t": "World stocks advance after Nvidia and other AI stocks drag Wall St lower",
+   "src": "WFTV",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNGgwNXBzSldQWUVabHBRMUxuMnBLaEtTX0ViX2dYaHgwWTZqaUpIdEozeHJBSzdqQ081YnRMZ01hblJIbk1iZUExZmhpM2NlNmlUaTB3X2JZemFXWlN6T1hTVmE5bWt2ajJicXd2c25mcGNuTW5yUTd3VVZXOU5rakpvVkRBd9IBmgFBVV95cUxOem81ZGtoUmRnUGtBOUcteld0TENpMzFyLTg4Q21rdUFhU09kLW1HN3d6QTRERENuQ3Y0U3NNUHFsYl85WFRXLTdORkxhZWJ2eVpNeU1CUVdOanRtOU9rYXBQdUpEcFhYSFN0RHo5b3pFcTk4NjRwTFlTdV9JaHVTTHB2UmNsZGVXc1F2T3g1c0dneERuQk9NWVdR?oc=5",
+   "time": "2026-12-08T10:12:03Z",
+   "t_id": "Saham dunia menguat setelah Nvidia dan saham AI lainnya menyeret Wall St lebih rendah"
+  },
   {
    "topic": "indonesia",
    "lang": "id",
@@ -27,14 +45,6 @@
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yN3hxWk50R3l5MHAwUGlrZFdLS1MyVzJIRFl4MUNfMzgtLTE1MjhscFdTTzV4NHdXbmlJZ21fNkEzSl9sWDM5N1FRMTNleURpbks3Mg?oc=5",
    "time": "2026-12-08T10:07:00Z",
    "t_id": "Kapal tanker minyak terbakar setelah menabrak ranjau laut dekat Selat Hormuz"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "Apa Penyebab Kenaikan Cadangan Devisa Indonesia?",
-   "src": "Kompas.id",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOW52aF9QdDZIWWxjVDhhcU5BcGxMbkRNS3VqRUhObkJJSllIYzkwdzF3VjdQOW5UNlppNWNKbC1PblpVaHF0WnVnckpITmlubTJsa2NNc09fNXZqNlg1N0l4TktrXy1zQ3BWZGNyWTB0MVJPRzRhLUdmeXNDQURNTWsyRnM1YzQzaFo3RG9FQ2htTnMyckJrNmNwbm05WXVCQlpiYQ?oc=5",
-   "time": "2026-12-08T10:00:48Z"
   },
   {
    "topic": "indonesia",
@@ -122,14 +132,6 @@
    "t_id": "Emas stabil menjelang keputusan suku bunga Fed dan data inflasi AS"
   },
   {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "Inflasi Indonesia 2026 Melandai Berkat Pasokan Pangan dan Stabilitas Harga",
-   "src": "شبكة تواصل الإخبارية",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEcjJINVRiM2pTN3VmZ1lHNlNmRkZDOGN5dUJreDhUbkQwMUxNSE92LVB5ZzQ4aWFManRFMmpDdnViQ2YwUDViMFdYTVFNUWxnRzM0?oc=5",
-   "time": "2026-12-08T08:17:55Z"
-  },
-  {
    "topic": "ai-teknologi",
    "lang": "en",
    "t": "Market Movers blog: US markets fall as Nvidia dives another 7% after reporting delay",
@@ -137,6 +139,14 @@
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mZHNUUnlOeExDV2hSRjhxWEs0blpwaGhqUzIzQ054d1JaTnNIcGZWbkhtTDVwZFdwUXM5ekRkX2Z5UFJEWW5uMGtRSzVnd2NwZDFRUWZnYm9JWHFlTUptZzJGSHdKOS1oTEJxOUk0bFRWdw?oc=5",
    "time": "2026-12-08T08:12:12Z",
    "t_id": "Blog Penggerak Pasar: Pasar AS jatuh karena Nvidia turun 7% lagi setelah penundaan pelaporan"
+  },
+  {
+   "topic": "indonesia",
+   "lang": "id",
+   "t": "Pasokan Pangan Menekan Proyeksi Inflasi Indonesia 2026",
+   "src": "شبكة تواصل الإخبارية",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oTnRmSUdFN2NkZDFza1VBeGFEdFFVVzd3QnhMd28zNFF3SGo1aWNzWXpfTC1ldXlYSnJEN0pUZXFrS1ZGakdzbFR4c1FVdVBCUWc4?oc=5",
+   "time": "2026-12-08T08:09:42Z"
   },
   {
    "topic": "kripto",
@@ -190,6 +200,15 @@
    "time": "2026-12-08T07:50:00Z"
   },
   {
+   "topic": "china",
+   "lang": "en",
+   "t": "China’s $1.16 trillion trade surplus raises stakes for Xi-Trump summit",
+   "src": "KELO-AM",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOemJkcnFFcEowdkJtLXlGM3E4ZHVWUGljdUthSDV4OFJvZ3UtdGhtU0ZucUk2S2lta1dDTVBOTjNjUm5qeTJKNjA4LXVfRGktNi16YTRXdkJDWk1GYmtXYUJaQVAwbXV2Z0FPZ2xFU0hLd2Rva3dsU3ZiekZXM2I2dXlhOEVLbUhKcFppcnB3ZkJGakZMNFFCVGNPc3ZuT1pP?oc=5",
+   "time": "2026-12-08T07:41:36Z",
+   "t_id": "Surplus perdagangan Tiongkok sebesar $1,16 triliun meningkatkan pertaruhan bagi KTT Xi-Trump"
+  },
+  {
    "topic": "geopolitik",
    "lang": "en",
    "t": "Oil extends decline as surplus concern outweighs Hormuz shipping risk",
@@ -206,15 +225,6 @@
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbENlR25LeGY5bHFtazZOWTlBUUJlV2J4X3QwRFNjMzg1LUpEYkx3LWtaTHRkajE2dlNEQkYxLWNQTWpoM29rdDFJMXFsWndUWmVDQk8tamp4dzgtdktDNEx6THpOT2FCdGZtQ1BzeTRKV0U0ZUltTnlNN2hSd3ZvdlRBb3Rhb2NlS2o5aVZoUm1QMTRaTTlNcW1pTmo?oc=5",
    "time": "2026-12-08T07:23:00Z",
    "t_id": "Saham Asia menguat setelah Nvidia dan saham AI lainnya menyeret Wall St lebih rendah"
-  },
-  {
-   "topic": "china",
-   "lang": "en",
-   "t": "Is the US Finally Retreating From Southeast Asia?",
-   "src": "CounterPunch.org",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeFhTWXpzMEZic1diZkpUY3Y5U2NrV3JZVjRlR3RONDh2R3ItZXJLT0tSaVBNNXlURHFLa1h1VVdmdVB3d09FT19tQ0dUUmtPN1g3V1FvTkdmb1F2bzBCZjctSS1iZ0dfS3Z6Y09KRnpOZTA3SEkxYm5ySk54NXptczlVbUctNHBic0h1dktFTEs2VjA?oc=5",
-   "time": "2026-12-08T07:04:51Z",
-   "t_id": "Apakah AS Akhirnya Mundur dari Asia Tenggara?"
   },
   {
    "topic": "indonesia",
@@ -397,22 +407,13 @@
    "t_id": "Badai Kontrol Internal Nvidia Memicu Penjualan AI; Saham Taiwan Tergelincir Di Bawah 40.000 karena Institusi Mengincar Dua Variabel Utama"
   },
   {
-   "topic": "china",
+   "topic": "bank-sentral",
    "lang": "en",
-   "t": "China’s trade surplus is on track for a record year as November exports soar",
-   "src": "WGNO",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWjdPR0lRU3dXNHhNQk5oQ19IZTg4LXBVMjJrTVIzU002Rno5RGdvb19OZEIwMHd2V1BBUHZwUWd1RUt1ZUJKV2gwaFRSMW9iaGRZRi1ZQ0M3NXdWZWF1SUhaVXNmZXhxQXpCWjBtcHBpMWFtaE1KOVFGeUtsd2lLdkVocEdlQ3N6MUk5UEtCNFNJcTM0QjlPOUl4UDlWZE9PYjNIUFNxQ3RDR19HeEJwOEI4NVFzbDhpaGfSAboBQVVfeXFMUFo3T0dJUVN3VzR4TUJOaENfSGU4OC1wVTIya01SM1NNNkZ6OURnb29fTmRCMDB3dldQQVB2cFFndUVLdWVCSldoMGhUUjFvYmhkWUYtWUNDNzV3VmVhdUlIWlVzZmV4cUF6QlowbXBwaTFhbWhNSjlRRnlLbHdpS3ZFaHBHZUNzejFJOVBLQjRTSXEzNEI5TzlJeFA5VmRPT2IzSFBTcUN0Q0dfR3hCcDhCODVRc2w4aWhn?oc=5",
-   "time": "2026-12-08T00:30:13Z",
-   "t_id": "Surplus perdagangan Tiongkok berada di jalur yang tepat untuk mencapai rekor tahun ini seiring dengan melonjaknya ekspor pada bulan November"
-  },
-  {
-   "topic": "ai-teknologi",
-   "lang": "en",
-   "t": "Kospi opens sharply lower on lingering AI woes sparked by Nvidia",
-   "src": "Korea JoongAng Daily",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdmRieURyVVlta3AwZzFxNkVRbWJscGdVdFpvMzFoSG1LWmJyYURrZ0lXdlJ1ZDlYazVOZENqV0lkNFVFWjdOdDF1QkNpUldIS1F0WVNhZGI2bTBQMldOdDIycGhrRndMdGVrVU1yc2s3TDMyVXJhWHhzQjdWdXBwOFpSRlNodTQ1NXhCU1lKWXBwaVFRZU1QTENYQV9SV3d2TEhFRVJvdTZjZXltZDlMQWppOFpCaUNN?oc=5",
-   "time": "2026-12-08T00:19:24Z",
-   "t_id": "Kospi dibuka melemah tajam karena permasalahan AI yang dipicu oleh Nvidia"
+   "t": "The Federal Reserve's interest rate decision is imminent! A December rate hike is all but certain, with market focus shifting to how long elevated rates will be maintained.",
+   "src": "Moomoo",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWXVLWmtEaUt0U3dJSElvazNGQ2xfc1FnM3dFbHVQeS1rdkxFNTZ3TWIzTTdDSmlhNEpRdzVReU9leW14N240c1ctR05QaHVzQTlIN2stOUl6NnV2YjZvYTlsY3ZDWlRuY2tLbWxDZC1VX1NFLXlzNGtoREM0UFJwTEd4Y0FSbHpZSWZ4NlZpRzlmakpuZmVaWjJwU2VXQ0djdW9fSw?oc=5",
+   "time": "2026-12-07T23:50:28Z",
+   "t_id": "Keputusan suku bunga Federal Reserve sudah dekat! Kenaikan suku bunga pada bulan Desember sudah pasti terjadi, dengan fokus pasar beralih ke berapa lama kenaikan suku bunga akan dipertahankan."
   },
   {
    "topic": "geopolitik",
@@ -441,13 +442,22 @@
    "time": "2026-12-07T22:43:15Z"
   },
   {
+   "topic": "saham-as",
+   "lang": "en",
+   "t": "US Stock Market today: Reasons behind S&P 500, Nasdaq, Dow Jones, Russell 2000 big fall, check key Wall St",
+   "src": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPNXF2Q01jTnlBQUUzWUdPTWRNTFNuMHVCamVpRGpKUFNXRmh1OE9aNnNESVdhTXZSa3ZOU2lwYjZ5bi1PY05MbUthVUpVSFEzbzJsQUJQd2c4a3RCZXNUVWdnV0V5ZW5kb0IyY01sWkJoZkhSeG5PWEg2bEJrd1gydlh0YUFtcDFGMDE1NnhxbGdKS25POG80Y1ZnSUFaa29zS1BfN2NSZVlnWVBVeGEzVkYzbHhyM1lYT002WVZKUjFNS21wclN2OFJlYnpQNFJWU3owZVVKSkszVFZ6bGxnMkNvcWlaRnByRFVMQ01qWDBLRWdWLWZNdFBWbjVsaHFMdVpiU19jblN0X0RWYUgwOHNCNzRTMXBIUlEyT9IBogJBVV95cUxNZUFHSU9fd21feTZaTW11ZHFXVGFsdkh1dF8wbHpTd0ZSMDhWN1VkNm5rTG0zcVpNN19zeC11a2hpNDVvZnJ4WDQwTlJDSFdKbnVmNHdRQktVZWlKT3lNUUFSTnlqRXBlOFcwLWhTNGJqajcyNWhlZU5rTS1vS1pCNzlXRVE4RjhONkVwVTVSbVlGSWkwS3VQTzQzbU5OckVJVlMtZjNLeml3eFpXMjBveEVQNnZDWmRHSVg3T3dDTEhPeEJUdHhSblFqanRpUnRoMnJuUFpBUXVQWHd5cHhnOUdCa1RleGVWRjB4Z3VFd1lKbUNQUHV1bnJxMkhnVGJNSnpjdkl4aV9Nb3BITmVtbnQzV3hwS2hFTGtaZUpuZkVWUQ?oc=5",
+   "time": "2026-12-07T22:37:53Z",
+   "t_id": "Pasar Saham AS hari ini: Alasan di balik kejatuhan besar S&P 500, Nasdaq, Dow Jones, Russell 2000, periksa kunci Wall St"
+  },
+  {
    "topic": "kripto",
    "lang": "en",
-   "t": "Bitcoin Drops on NSA Encryption Warning",
-   "src": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUHRrLXR5M1pYVG1FNkFKZ3VZMmFzU2tzLUV5cjI1UkhQREd4Sldfd0VTbDhFTnFWTFdhenBIQ255YlNPQWd3c1RNaFExV1JHRHpEUVVjTTJhRWVYWUFzOUVaVm5vbkJwVzItVDJ6R2xpMmV4WnpiWDlZaU5HV2RvZWZrdXZBalJEZ3Zqa19rQ19XQTNDMkVXZnBreGpyMDhRaVE?oc=5",
-   "time": "2026-12-07T22:34:01Z",
-   "t_id": "Bitcoin Turun karena Peringatan Enkripsi NSA"
+   "t": "Why is bitcoin plunging? Experts explain",
+   "src": "ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeTU5Ym1sSXNmNm5xM1Z4VnZqRXhKcm9Ga3I1WC1OQ2hDM3pSSG1ZRDJSbnNGZmpZaVdkVURWaWhSUUVLU1JjRG44RGNMYXcxelNjcDVUcDJEUGRmbkgzcnc5RWtFWi0tR0U5SlJsWUV5MkxoczhkenFfYzNnLVhWX1RDUWFUYVHSAYwBQVVfeXFMUEdxMVlwT2RnR21uUDJhUmJXUkd0MU5UTGNTcFV2N3F0MzlMblhWV2F1TFBzbmFqS2l5UmVvWExQdXZYNEF4Z3hzaEtBdUo2OUd3MjRlR1BYVE05d0FQMm11dzNFdG5zdmU2Z3F4V01fbDRQaTVRcTJPQ1FoZy05SGpzWnY1NUJ1dGs3NnI?oc=5",
+   "time": "2026-12-07T22:37:28Z",
+   "t_id": "Mengapa bitcoin anjlok? Para ahli menjelaskan"
   },
   {
    "topic": "kripto",
@@ -476,6 +486,14 @@
    "t_id": "Akankah The Fed Menaikkan Suku Bunga Minggu Ini?"
   },
   {
+   "topic": "indonesia",
+   "lang": "id",
+   "t": "BI Jawa Barat dan Botasupal Musnahkan 21.561 Lembar Uang Palsu di Bandung",
+   "src": "Pikiran Rakyat Koran",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbDB4QWtZMERNeTZXZnZiRG1SSXo3NVMtLVY5TUNlcHRUT095R1QxTXp5YkZvcEdmQWZ5TklfblJ2dDdvVFdKQWV0Q1FxTE5JR1IwMjUyRlJvLU50UThuX2lVUjc5WGJMY1hDaDd0RFFlck9vRHRSeVpwbmVNaE1idWRvLW9JM0I5Z1F3a3JPZWUxaFBUTHRIZzBucVVvS3hqTmJBUHZFSzlhRmJ4LWhjeUlXYXM4YS1HaFJtaUVIaGEwUGJZaElN?oc=5",
+   "time": "2026-12-07T22:00:00Z"
+  },
+  {
    "topic": "saham-as",
    "lang": "en",
    "t": "Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10%",
@@ -501,24 +519,6 @@
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdUtWeDlMN3ctRFd3TGJvMmw1UzFGS1NFQ3U3RHNleGZXLThYVTlNQ2Zxd3J5MmlTTW80WVczZVVRR2lpSmlwT0NMUWo0T1ItNjltQjgtb1BfeHp3UjNRUi1PY2tFSFR6ZGVNYWV1UFpHcGd6MmZZRWpjNHB4RW8yemVRdHoyNklueFVwN013VDhqVVhfTFdtblRxazdPS01HbHUxV252S2NtcmI1aEE?oc=5",
    "time": "2026-12-07T21:33:06Z",
    "t_id": "Cerebras Tenggelam 6%, Nvidia Turun 6% karena Penjualan Chip AI Meningkat Menjelang Fed"
-  },
-  {
-   "topic": "saham-as",
-   "lang": "en",
-   "t": "How major US stock indexes fared Monday 12/7/2026",
-   "src": "The Herald Journal",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNjZpV1I4OTc2akdnSlJhODlqMnNOaVdoQmhOTDVXc1ZvUTNINFVyN2w0V2llenNJNkdmRlRob0R6TWVtRlVXZVVDLVR6T1l6VzZZSkt6dmg5OEgyZzFGR2xZZVZQSnY3bFY4VTVBcFB2N014bHNyM3VLM2NQZWJlV0xiRF9GMnhrSmIxTTBOZGxnNG5Zd2p6Q0Q5R0JlOElISUo1XzNEVFlIek5EblpRUHd2dEpwZ25hUEhHQjRTSlZuQzFTMWJ4M2dGOFJNd2FGeEE?oc=5",
-   "time": "2026-12-07T21:26:55Z",
-   "t_id": "Bagaimana nasib indeks saham utama AS pada Senin 12/7/2026"
-  },
-  {
-   "topic": "china",
-   "lang": "en",
-   "t": "India finds itself on the horns of a trade dilemma with China",
-   "src": "Atlantic Council",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTVBqSVpKcUNlUkVSOURvZXJqeGljVW9pQ2VaeWVrbWNjMFZ0VG9hRGtRMTd5M2NCSXNyZ1hfTzU3T2g2eFZKaFpGbnhLSWd1eEhXaVJETnVnMUlCUnBWZm9PYkhKTkJSbXFVTFdmbVBOTTZPV2FkZUVKZlVxai03eXd5aDFlMnBWcjFTbzJ4TUNhNmtMWDk2bVYyZ01zdlliYnhSY1pBLWVTNkZwMVIyWUlIYWg?oc=5",
-   "time": "2026-12-07T21:24:00Z",
-   "t_id": "India berada di ambang dilema perdagangan dengan Tiongkok"
   }
  ],
  "errors": []
