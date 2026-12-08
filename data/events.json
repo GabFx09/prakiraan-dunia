@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T07:25:41Z",
+ "updatedAt": "2026-12-08T07:40:21Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -49,8 +49,8 @@
    "src": "LEADERSHIP Newspapers",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeDdxbXk3NEtsUV9jNGJqNVphakZaUzZ4NThtblJYZkx4VnJXZURsUWN6YnRDaHlQMkIxcGhvZUtSRjBtalh6TXdoTmlxcmpjZGtnUlNHSDlSeWRmMUMxX0xDbngtZGVDYUpocEpMeWZ4UEkwZFdqM2ZqYWZWUVF6REFjYm1NWlpId1VRMkVfRGlxNnNUTW1uWVlyTQ?oc=5",
    "sources": 8,
-   "recent6h": 3,
-   "score": 9.5,
+   "recent6h": 2,
+   "score": 9.0,
    "level": "besar",
    "first": "2026-12-07T12:23:06Z",
    "last": "2026-12-08T06:21:54Z",
@@ -165,21 +165,27 @@
    ]
   },
   {
-   "id": "perang-202612071201-058d",
+   "id": "perang-202612071201-1d16",
    "cat": "perang",
    "label": "Perang & serangan militer",
    "lang": "en",
-   "title": "Saudi defenses intercept Houthi missile and drone strikes on Riyadh and Western region",
-   "src": "Al-Bawaba",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR0VVNGdva2JJei14bnlMUUJKbjVDZktPUGdlQmxSdkJaa09RZ0RiLTZlMEgwemVMQUt4dE5TbWtqTTY5WHpNWko2Qi1pSjA2amxGWmJqZEltUFl4Ukc1NXlEVEZUWnl1eTBMZFJuTW9pUDJkLTNvY05uOFB4RFNqRlQxUQ?oc=5",
-   "sources": 3,
-   "recent6h": 0,
-   "score": 3.0,
+   "title": "Saudi Arabia intercepts missile headed for Riyadh ᐉ News from Fakti.bg - World",
+   "src": "Fakti.bg",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaldncExzNXltNWpyNnhDakdGR004U1BTVHJnWlNlRVNUN21URmFoeWZpU0RsSC11NXZwM0ZlYm1ZZFhQZDU0eVdkWW1qOC1DUTJWaS1sc1N2UkpFNXFvOVMwSW9BVjdYUlkwb3plNlMtOVFJMkFMTnA0bUlBZVBwVG9BcGxWNlQzczlvcUhaZEg?oc=5",
+   "sources": 4,
+   "recent6h": 1,
+   "score": 4.5,
    "level": "sedang",
    "first": "2026-12-07T12:01:06Z",
-   "last": "2026-12-08T00:25:36Z",
+   "last": "2026-12-08T03:57:00Z",
    "assets": "Minyak, emas, dolar AS, saham pertahanan",
    "more": [
+    {
+     "t": "Saudi defenses intercept Houthi missile and drone strikes on Riyadh and Western region",
+     "src": "Al-Bawaba",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR0VVNGdva2JJei14bnlMUUJKbjVDZktPUGdlQmxSdkJaa09RZ0RiLTZlMEgwemVMQUt4dE5TbWtqTTY5WHpNWko2Qi1pSjA2amxGWmJqZEltUFl4Ukc1NXlEVEZUWnl1eTBMZFJuTW9pUDJkLTNvY05uOFB4RFNqRlQxUQ?oc=5",
+     "t_id": "Pertahanan Saudi mencegat serangan rudal dan drone Houthi di Riyadh dan wilayah Barat"
+    },
     {
      "t": "Houthis say Saudi airstrikes killed 8 after Riyadh drone attack",
      "src": "NewsBytes",
@@ -193,7 +199,7 @@
      "t_id": "Houthi Menyerang Bangunan Terkenal Riyadh, Serangan Udara Saudi Tewaskan Delapan Orang di Yaman"
     }
    ],
-   "title_id": "Pertahanan Saudi mencegat serangan rudal dan drone Houthi di Riyadh dan wilayah Barat"
+   "title_id": "Arab Saudi mencegat rudal menuju Riyadh ᐉ Berita dari Fakti.bg - Dunia"
   },
   {
    "id": "indonesia-202612070909-5b1e",
@@ -375,7 +381,7 @@
    "title_id": "\"Bagian Depan Stabil, Situasi Tidak Kritis\": Drapatyi Mengatakan Kyiv Tidak Punya Alasan Untuk Membuat Konsesi, Rincian Menyerang Produksi Rudal dan Drone Rusia Dan Mengatakan Ukraina Sedang Menguji Rudal Pencegatnya Sendiri Untuk Jet Shahed"
   },
   {
-   "id": "perang-202612071201-1d16",
+   "id": "perang-202612071201-058d",
    "cat": "perang",
    "label": "Perang & serangan militer",
    "lang": "en",
