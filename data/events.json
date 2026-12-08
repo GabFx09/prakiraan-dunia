@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T22:04:39Z",
+ "updatedAt": "2026-12-08T22:19:21Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -48,20 +48,14 @@
    "title": "Saudi Arabia destroys Houthi ballistic missile launch site in Saada",
    "src": "صوت الإمارات",
    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQcV9HQTQ3YUMtVXNScVRrX3g5V0ZOdUdrd096WUdBM1dMYUdUYUlMbWNqQTlidkNDcGtGVTQtTkE1d3phNUdNTHJaVGRLNHJ5MUctRDNybnJNNXpSbWZxRW1fanZENUdrTjE2aExJT0hLYWtxbmF5aWZBZ2NwVENyNExBWGdrQ2R1Qk9XVmtsQURaaHk5OVhTUlpTT3QzaGtFRDc0TU96eDBWYS03aXhRYnZoc0VhNkpJNVpKSGFfMWxtWVRPYXZYYnktWnBGcEwyREExOG1QbzZSc1c4N3pDdkl5T2JvMXpWWjV1Mjd4Zk5Fak94Qk5jbjNMaXBFbEg2N2VUMw?oc=5",
-   "sources": 6,
+   "sources": 5,
    "recent6h": 1,
-   "score": 6.5,
-   "level": "besar",
+   "score": 5.5,
+   "level": "sedang",
    "first": "2026-12-08T00:25:36Z",
    "last": "2026-12-08T19:39:58Z",
    "assets": "Minyak, emas, dolar AS, saham pertahanan",
    "more": [
-    {
-     "t": "Houthi drone attack injures 4 at petrol pump in Saudi Arabia",
-     "src": "The Siasat Daily",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTFQwZVF6YjlPdnk5ZVRmajBJLVVCdXRQV1FqdUFGQVFDQTBzV3QxVUdkZmpabFJsd21XblNpY1d0c1hQazVBaEVMVVJxU2cydHF5VEpObjZ3MHlucnNWOUEwN3M1dWxZdEx2UU51X21VM2ZqN2xyc2g0a3JwbVQzZEZSbVR6dXJQUllWZDdkT3Y0MGJWWlpj0gGcAUFVX3lxTE1uRUNVNWFUSXh0Z1ZocmtEaGNyc0hacnZxVHU4dWp6d0prMkk4ZlFMci1wQzJLT1IxYlA0eERTbDZCNVd0bzZOY1RfZkZVcmR3S1ZLUV9kT0JzaldEMWJwYjdBZ1ZwRm1zeHZqbjd4Y0pXYktnRUlFejV0YkRuM0doY3pTeHJ2clY1c0d0ZEJJWEpjazZyUHIwNXNLbg?oc=5",
-     "t_id": "Serangan drone Houthi melukai 4 orang di pompa bensin di Arab Saudi"
-    },
     {
      "t": "4 injured in Houthi drone attack on gas station in Saudi Arabia",
      "src": "Anadolu Ajansı",
@@ -79,6 +73,12 @@
      "src": "Fakti.bg",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaldncExzNXltNWpyNnhDakdGR004U1BTVHJnWlNlRVNUN21URmFoeWZpU0RsSC11NXZwM0ZlYm1ZZFhQZDU0eVdkWW1qOC1DUTJWaS1sc1N2UkpFNXFvOVMwSW9BVjdYUlkwb3plNlMtOVFJMkFMTnA0bUlBZVBwVG9BcGxWNlQzczlvcUhaZEg?oc=5",
      "t_id": "Arab Saudi mencegat rudal menuju Riyadh ᐉ Berita dari Fakti.bg - Dunia"
+    },
+    {
+     "t": "Saudi defenses intercept Houthi missile and drone strikes on Riyadh and Western region",
+     "src": "Al-Bawaba",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR0VVNGdva2JJei14bnlMUUJKbjVDZktPUGdlQmxSdkJaa09RZ0RiLTZlMEgwemVMQUt4dE5TbWtqTTY5WHpNWko2Qi1pSjA2amxGWmJqZEltUFl4Ukc1NXlEVEZUWnl1eTBMZFJuTW9pUDJkLTNvY05uOFB4RFNqRlQxUQ?oc=5",
+     "t_id": "Pertahanan Saudi mencegat serangan rudal dan drone Houthi di Riyadh dan wilayah Barat"
     }
    ],
    "title_id": "Arab Saudi menghancurkan situs peluncuran rudal balistik Houthi di Saada"
@@ -153,16 +153,47 @@
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOa0EtVjdKNGJlR2d3NlVPOWdYLTRwR0xIdm9pQnJ2ejI5U3p3Rmd5d3ByZVdPQlNKek4zZVNwNnJuSl9kOUlneWN4R2FrVzl1YVNRWENhejN1NHJ6VVRjWk5TWUJHU1dpQ0ZkcDZlbFNVUERDVUpDcU5tbkVaOENtSzBhU3pTTVE3bXhpZGY5aHpHdjhjTFFoMkU5VzdsQmJtNGRBX2tnUVNld2tVTVhvVWNSckJEck9Zb1NEUNIBwgFBVV95cUxPMy1GOHRObzhFTmJYQUxtekV6Y1FBcVlSY2hQcUNhYWhVbk1lbEt3X2x4RFotRUdqOUdKWElBdXkwaHFUU2hCWVcxSDFJWERhTGJtNFgwb2lWY01sRmVTdEx4emtlXzNCMDBsMXhJTElSSlhZZkgwNng3OEQ5VEZQZ25TNTgzSW0zYmpMZ0Fzb0dTS01RWXRrSzh3ZkNXUldaYnpFWGwwTVRCQllvOF95Z2lWa005Unc3MDNRV0FjaEhkZw?oc=5"
     },
     {
-     "t": "Kabar Terkini! Kerusuhan Wamena Telan Korban 38 Jiwa, Polisi Amankan 21 Orang dan 2 Jadi Tersangka - Esn Banten",
-     "src": "ESN Banten",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcGJhNHIzQTVjd2VDWV9sTzhlYXlwSXVLQ0d2QTVHamJwcVNyZVA5QnQybGd3RWhfaHhFQVpNQWdSRG05OEdPOFhLY0RMbHlGSVBUbkZDYW9Fd2gxXy1RanBWZmNLbVZoUkRnc1pqcW93Y0ZyZzNTbmNwRklNbmxoN1lUc2pHTDBLYV9YTDdSaHNUWmpBZlJFME96djVnaThlU3ZMMm90NVFrZGU4NDVxWGtiWlVsel9TMUpZdDFjLW16dXhZVHd1b0JLakFlaUNPbHlYVnl5ONIB3AFBVV95cUxPc0VsNTl3UHZwYXBtalU0SlNiQVU1bFpvdWhyQUZfTGNPQXliSHFDMzdDMW9TY3NNYXBiRlEyNHdSMUxDdjc0dmY4WUZrcl9vY1RvWU1BOEVlWVdId3FPUTJmajlTY2JEd05DM3lqSHQ3ODZvZzNXNGJRQjFMMWxBcW1mMFBuVks3MC1GNUVacVduOFh2N29lUWk1T2ZndEN5eEVqMnp0akRLOGdiLVpuYWp1SVJlT1g2S1ZxOEc4RVB1NkM4OFdYRkhzVkdJLTBzelJSdVRKelRfV1BT?oc=5"
-    },
-    {
      "t": "Gegara Sebar Hoaks! Hingga Picu Kerusuhan Papua, Berimbas 18 Mahasiswa Tewas, Pemilik Akun Olla Kambuay Jadi Tersangka, Polisi Cari Pelaku Lain! - Esn Banten",
      "src": "ESN Banten",
      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPeWExVUF2SWJpVXNNMmozb0k3QXpZRm10Z2h2OWRYSXAyUkNSVEVnNmJJZWhVUDV6cTd1aU1BYTZXcDJEYTd4a09BZWRBZmlLWGNkVnJuUmxyY3ZTbkFDaXhKTnRqaDRDT3l0WU9Nb2hHQ3JSWDlaN2Uzbm9paU4yWDRTVFZsSDloMmdFaVRlaDJWRndvRWFfMm1ZWURHX2FNUk1yWDdBWmh0c28xb1laaVNkMjNwWHFGSkR0OHJLT3pzQ1JVeFBkdGMxVkhReGlVR1RRaTZYdGI4SzNnVzlZcW1Ga1hEQngwVW9pcFk1SUhOQzkyeWdWaVhXUmExOUVFSEhvTE1kTnRYcEQ4RUZXOdIBlgJBVV95cUxNRGF3ckFIZS1tZ09oVGhfZ0dYcDY3NEJrMFhLbW1IYjBJVzNJVm5PTDU2Y1Ixb1hvNmU5elVIZUM4UlAyQkFkanBkbXo1Vnk4YXFUVTl5aThCMUxkNDhNaTlMZEtHNG92ZEY0b3JhaFVUYzdCel9qTllNZmN3OGRRbF9JTWtOTjE4c0xFOFRDSDlnR2tvbWtkQmxjSTF1bTR1VkZoeHcxbUxGZE14WENKWkJZbEpUbTVEZkRKcGhGU3EzLXFFNDBHU0JtZW85MW55OXh1LW9OYkpScDk4SFhEVU5lLXZXZzlVaU1fb0RJaVJkR1FZTXZ3Vno5bzc0RnNvV0UxaWZQYkpFQWs3NDJtMVJFd29FQQ?oc=5"
+    },
+    {
+     "t": "Terkuak! 8 Akun Penyebar Hoaks Pemicu Kerusuhan Papua",
+     "src": "radarjakarta.id",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQ0tiQ2xHWE4wWkRyeXgxcmd5aW15cGRLVlBXQnVaU2pRVHpnNEt1NG9hdEt6YzVmb1dENXV3bjEzR09SRUk3RklZN0FwSEdoOGpnaHJVN2pYWHU1TWJGdGttSFRZUVFBajNfN0NHN2lwS2tOUEJuYXBQUW0yZ0dtbE15QQ?oc=5"
     }
    ]
+  },
+  {
+   "id": "siber-202612081910-f165",
+   "cat": "siber",
+   "label": "Serangan siber & gangguan sistem",
+   "lang": "en",
+   "title": "Bell restoring service after outage impacted thousands of cell customers on Bell, Telus networks",
+   "src": "Toronto Star",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWnZVNDF2REV2aWFiX3JVU0xKenptZlJxZXdBTDg4VkNSNWxxSkpxTmNLQ3pDbUo5N3U0SGJoTERsdUdkTzNVNHhPNTRjemdKT0l0WndFck9FMk5ad3U3R2l2UFdzMzlSVzJyblFOUzFOWDJyT1F4X19HLUFZWVBSVG1YVmRheVBORlBUd0RYOXVfVzlFUzVOWUxzWGlDSjlsaDlIZWROVXNxS3Q3M3ZTYlJ4UXZUVWdUVlVnanlVQVpqd2psOF82S0FCVmFCblpKY0d5clU2ZkFuWEFKbzVtNnd2Y05aOEE?oc=5",
+   "sources": 3,
+   "recent6h": 3,
+   "score": 4.5,
+   "level": "sedang",
+   "first": "2026-12-08T19:10:18Z",
+   "last": "2026-12-08T21:43:05Z",
+   "assets": "Saham teknologi & perusahaan terdampak",
+   "more": [
+    {
+     "t": "Bell Canada outage disrupts Ontario and Manitoba, affecting Telus customers",
+     "src": "Beinsure",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ldnBOUGlRRW5HQVg3U2lIMGExeWVHTEMwc01qY2RwSWNwdG9aZ19CYVU3VXI1Q0xCaHFWZnoybU1WZFF2cWpjWHhfUHBYMEdLVUc5LWRyLWt3Ymxwd2lwZ1hrVHlvNHNJOENLQjcweDZQWmE2QVI2bFFKNjA?oc=5",
+     "t_id": "Pemadaman Bell Canada mengganggu Ontario dan Manitoba, sehingga berdampak pada pelanggan Telus"
+    },
+    {
+     "t": "Bell customers in Ontario, Manitoba hit by service outages",
+     "src": "CBC",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Nell1YnNsMDlKMmY5UWNXNUVaRXhUM2dycktRZ19pVGNURFhUVDRrX2Z5TnQ4WkVLUFJqc0s4Y2FocENrUE1aRVFHRkNoc2tXWi03NUlpemU3ZVRqNTVCNzFwRFZONFZkbzZERHNNeXBGbEs1THc?oc=5",
+     "t_id": "Pelanggan Bell di Ontario, Manitoba terkena pemadaman layanan"
+    }
+   ],
+   "title_id": "Layanan pemulihan Bell setelah pemadaman berdampak pada ribuan pelanggan seluler di jaringan Bell, Telus"
   },
   {
    "id": "kesehatan-202612072232-36eb",
