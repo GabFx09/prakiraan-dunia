@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T09:53:26Z",
+ "updatedAt": "2026-12-08T09:58:12Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -10,9 +10,9 @@
    "title": "Gubernur Papua Barat Daya tetapkan status darurat pascakerusuhan",
    "src": "ANTARA News",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRG5sZGxpQlJEdnhOZzY0UzJGZUhqUTRIa3lkSDlzdlBmR3NJWGVmV0dfTzlaVklDOGRNN2RrLUlLR1NreGtNa0hwTDdBc2xCb2RvWkE5QV81aXFZMHRxbDc1dUVycnRDWmIxV2ZRLUVnRFhmV2xBdDRlS3JJdmtSTnJHaDl2aU9wX0hsaFlXTWhuWHEyMGlBZXZnWm1TYnpjcnVGRzJfSE1lUdIBrAFBVV95cUxQRGNkY0l3bGtsaDZQd3VBVGNWQS1ucThmWTNvQ3lxQVp1NE5YMDBDcWJKUUVZLXkzLW5Bd0JhVDRua2hSdHlQOUh2UEgxZG1OQVY3c0VBd3ZVckUyUHNpdUY0WGRxU19ObjNLamluWEl5dVNSdHY0bUVvWXdhNW9nMXNrZXEtT2xlcHB6UHFfNlM4M29WUDB0Wm5VUldpaFdQMElpUUhjem5ObVlF?oc=5",
-   "sources": 12,
+   "sources": 13,
    "recent6h": 6,
-   "score": 15.0,
+   "score": 16.0,
    "level": "besar",
    "first": "2026-12-07T09:00:00Z",
    "last": "2026-12-08T09:30:00Z",
@@ -165,21 +165,27 @@
    "title_id": "LG Energy Solution, yang Dihentikan karena Serangan Siber, Melanjutkan Produksi di 10 dari 15 Pabrik...5 Termasuk Ochang yang Akan Memulai Kembali Secara Bertahap"
   },
   {
-   "id": "perang-202612071201-1d16",
+   "id": "perang-202612072129-b812",
    "cat": "perang",
    "label": "Perang & serangan militer",
    "lang": "en",
-   "title": "Saudi Arabia intercepts missile headed for Riyadh ᐉ News from Fakti.bg - World",
-   "src": "Fakti.bg",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaldncExzNXltNWpyNnhDakdGR004U1BTVHJnWlNlRVNUN21URmFoeWZpU0RsSC11NXZwM0ZlYm1ZZFhQZDU0eVdkWW1qOC1DUTJWaS1sc1N2UkpFNXFvOVMwSW9BVjdYUlkwb3plNlMtOVFJMkFMTnA0bUlBZVBwVG9BcGxWNlQzczlvcUhaZEg?oc=5",
-   "sources": 5,
+   "title": "Houthis Fire Ballistic Missile At Riyadh And Air Defences Blow It Up",
+   "src": "https://houseofsaud.com/",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaW5qWk5ieHYxNDJndzNrS21tS1NKd09VRDF2akFEMUZ5LXRHWVRoanNfYjR0NG0wX1BTX0hNbVVRdTU3YWFrcl9yV0hwRGxQUS1kY3ktX3JzblQycEl4RG9EYVBLZk9VV0p2czhTTkdRTFB6Yl8xMGdTRDBibFZyTFVn?oc=5",
+   "sources": 4,
    "recent6h": 1,
-   "score": 5.5,
+   "score": 4.5,
    "level": "sedang",
-   "first": "2026-12-07T12:01:06Z",
-   "last": "2026-12-08T03:57:00Z",
+   "first": "2026-12-07T21:29:27Z",
+   "last": "2026-12-08T05:53:53Z",
    "assets": "Minyak, emas, dolar AS, saham pertahanan",
    "more": [
+    {
+     "t": "Saudi Arabia intercepts missile headed for Riyadh ᐉ News from Fakti.bg - World",
+     "src": "Fakti.bg",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaldncExzNXltNWpyNnhDakdGR004U1BTVHJnWlNlRVNUN21URmFoeWZpU0RsSC11NXZwM0ZlYm1ZZFhQZDU0eVdkWW1qOC1DUTJWaS1sc1N2UkpFNXFvOVMwSW9BVjdYUlkwb3plNlMtOVFJMkFMTnA0bUlBZVBwVG9BcGxWNlQzczlvcUhaZEg?oc=5",
+     "t_id": "Arab Saudi mencegat rudal menuju Riyadh ᐉ Berita dari Fakti.bg - Dunia"
+    },
     {
      "t": "Saudi defenses intercept Houthi missile and drone strikes on Riyadh and Western region",
      "src": "Al-Bawaba",
@@ -187,24 +193,13 @@
      "t_id": "Pertahanan Saudi mencegat serangan rudal dan drone Houthi di Riyadh dan wilayah Barat"
     },
     {
-     "t": "Houthis say Saudi airstrikes killed 8 after Riyadh drone attack",
-     "src": "NewsBytes",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWU1NUHdUbTBsbmZIcXdaYUpjbmhrcnJmbjQ0OU03enM3Ulh4Mml4MnR3ZTAtcXU1cXEycmVwOXYxT3pQYzdOYlRHY08tQXplU2V4ckxzWFJMWEVONFZpT1Ffc19HZUc5TXFZUnhBMERLNVFLRmJBVUNnMVpoTV8tVjlIck5wYmdYTjNUZk5hMUtKTEFHRHc5UXBtU3Jfak1MRk9wcWdxN0tiZnlo?oc=5",
-     "t_id": "Houthi mengatakan serangan udara Saudi menewaskan 8 orang setelah serangan pesawat tak berawak di Riyadh"
-    },
-    {
-     "t": "8 killed in Saudi airstrikes in Yemen, Houthi rebels hit Riyadh with drones",
-     "src": "Balkanweb.com",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNVVOX3FOc0hVWlQzVXk4RGVjQWlfeVBUcWlqdmtEZVNIcFlhZ1VaUExLaExQenpvbW1sQXNBei14eF9vU09wYVFncU04RVdIME9NTFNaOE8xZ2VOWjV5X01hYS1GRUtzRUxfMXZvOGszaDlKbWUzQ0xWTVhWTGU0RF95RXBhcHNWYXNGdzNNZFVRQTJ4RXRlWTQ0Zk5hUTVUQXlUNXRjd1pmbERNeFdBcE8ySQ?oc=5"
-    },
-    {
-     "t": "Houthis Strike Riyadh Landmark, Saudi Airstrikes Kill Eight in Yemen",
-     "src": "Deccan Chronicle",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMThBVE9rdFlRVDRTWFVVNzI4Qk9obURncDVmYnVjOEtWWUhSNE5oRDl1bGYwVEpOdERsNWRoUEltUUUzZzRLdXQ2VGVRdHQxenZCZFRDOVdRY196djRoRUVLWmp1V2dkQXpIdnNuU2stMVpjRGExc05nNzktLUtBVTFiR3Q1bDNYYmpJQW5WcXZyWVdaMEtDaDVkUTd4RklGU1ppSkM2VEhTTk0xTEI2bFJacGs5dzRn0gG4AUFVX3lxTE0xOEFUT2t0WVFUNFNYVVU3MjhCT2htRGdwNWZidWM4S1ZZSFI0TmhEOXVsZjBUSk50RGw1ZGhQSW1RRTNnNEt1dDZUZVF0dDF6dkJkVEM5V1FjX3p2NGhFRUtaanVXZ2RBekh2c25Tay0xWmNEYTFzTmc3OS0tS0FVMWJHdDVsM1hiaklBblZxdnJZV1owS0NoNWRRN3hGSUZTWmlKQzZUSFNOTTFMQjZsUlpwazl3NGc?oc=5",
-     "t_id": "Houthi Menyerang Bangunan Terkenal Riyadh, Serangan Udara Saudi Tewaskan Delapan Orang di Yaman"
+     "t": "Saudi air defenses intercept a ballistic missile over Riyadh",
+     "src": "جريدة القدس",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOU0yUFVjTFpGMU9uRWRfaGpZRjVtM2ZOVm1SUDY1NXlyVS1kMkFTZzJJLS1feHQyeld2Sl9hUG40OTljdjRudHAyWHNCN2t2cHU2b1ctaHhPVlNLRHJ2Vzk5ejdweFJNS0VCTXlYMnk4RTM0RzBnMXM5aW13SUFDSFF0R2RXWDZoSUpYanJIUUx0WWNIMUJPUDhTYw?oc=5",
+     "t_id": "Pertahanan udara Saudi mencegat rudal balistik di Riyadh"
     }
    ],
-   "title_id": "Arab Saudi mencegat rudal menuju Riyadh ᐉ Berita dari Fakti.bg - Dunia"
+   "title_id": "Houthi Tembakkan Rudal Balistik ke Riyadh dan Pertahanan Udara Meledakkannya"
   },
   {
    "id": "kesehatan-202612071853-3248",
@@ -257,6 +252,31 @@
    "title_id": "Kota New York memperpanjang keadaan darurat akibat wabah campak setelah seorang anak lainnya meninggal"
   },
   {
+   "id": "perang-202612072232-69a9",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
+   "lang": "en",
+   "title": "Escalation of military confrontations in Yemen with deaths and injuries reported in airstrikes",
+   "src": "جريدة القدس",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQek9EdDA0MFVHU0tISTNNRVhYcTU4d0pxSmxvdFFqM3BtWjZQTm4zNHQ3WmdwMC1PTTd3b2o3SE5KUlg4ckI5cDhiQzExRWFqRmNQdWc0WXFjbU5RSk16anQyR0M2VmxKa3lhTVktWVRjMGtQUk9zQW03a0EyX1hFa2k0bHRqOTZXSmVoUFJ1ZDQtTFFvVTBZb0k5SlRTYlBBLWpHWVRHbEdtdUpRajVGQjUweEkzdw?oc=5",
+   "sources": 2,
+   "recent6h": 0,
+   "score": 2.0,
+   "level": "kecil",
+   "first": "2026-12-07T22:32:35Z",
+   "last": "2026-12-08T03:30:04Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "more": [
+    {
+     "t": "Deadly week in Yemen: 640 airstrikes and missiles, 47 killed and 168 injured in Saudi-American escalation",
+     "src": "وكالة سبأ",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpdEFueEpuZ3ZWd3dld1FBbUZHbGtscnlyTGZGN21CT0pMb0dYcmkwUEF1NlYzbEV4UFJUU3RNTTdmYXNoRU5IOEhSbUJ0Wkk?oc=5",
+     "t_id": "Minggu mematikan di Yaman: 640 serangan udara dan rudal, 47 tewas dan 168 luka-luka dalam eskalasi Saudi-Amerika"
+    }
+   ],
+   "title_id": "Meningkatnya konfrontasi militer di Yaman dengan kematian dan cedera dilaporkan dalam serangan udara"
+  },
+  {
    "id": "indonesia-202612070552-cab9",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
@@ -286,7 +306,7 @@
    "lang": "id",
    "title": "Mungkinkah Kerusuhan Papua-Kendari Bagian dari Skenario Makar?",
    "src": "Rmol.id",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb3NRZkV5WGtiNEFWRkZ4dEt2MjlpTDB3YTVjb0RrSEFkdlpaS0NndmdidzNWTExveG9wWm1NNEF6cG9KbHRrNzMxaGpmYXVxcW90aWtyVkRRMkRwYm81OC1lRE9LcXdiVS1pS2pvMVRBeVNhNEwtaEFiWUR5dGh3UWhnMVNNWV9pUmdPZDBXc29jQ3g1Tl9UMndCcXVkcThLYVRnSXB2WlQwRWZZ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbk9XaXlKYTN3c093Sk5ZVk45aVpWT3Vkb0dzYnQ3SWh2OVdSU1hGWlBfYVY0NWZISzd4U0lBRjNHSVRWcnhxQ1NPS2NyV2g4RjRZcmoyM1JqS1BPb2ExcGk4WmcwZWhoc0NCUkZyZUNVRmVUWVJScEhJazc1R25XbEU5YTl4YTliNGhMMWlrcGlyRnVJVUw0X0M0QVhSVEstdXc?oc=5",
    "sources": 2,
    "recent6h": 0,
    "score": 2.0,
@@ -351,6 +371,31 @@
     }
    ],
    "title_id": "Allstate Akan Membayar Agen $10 Juta Atas Pemadaman"
+  },
+  {
+   "id": "perang-202612071201-6fe6",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
+   "lang": "en",
+   "title": "Houthis say Saudi airstrikes killed 8 after Riyadh drone attack",
+   "src": "NewsBytes",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWU1NUHdUbTBsbmZIcXdaYUpjbmhrcnJmbjQ0OU03enM3Ulh4Mml4MnR3ZTAtcXU1cXEycmVwOXYxT3pQYzdOYlRHY08tQXplU2V4ckxzWFJMWEVONFZpT1Ffc19HZUc5TXFZUnhBMERLNVFLRmJBVUNnMVpoTV8tVjlIck5wYmdYTjNUZk5hMUtKTEFHRHc5UXBtU3Jfak1MRk9wcWdxN0tiZnlo?oc=5",
+   "sources": 2,
+   "recent6h": 0,
+   "score": 2.0,
+   "level": "kecil",
+   "first": "2026-12-07T12:01:06Z",
+   "last": "2026-12-07T17:57:18Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "more": [
+    {
+     "t": "Houthis Strike Riyadh Landmark, Saudi Airstrikes Kill Eight in Yemen",
+     "src": "Deccan Chronicle",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMThBVE9rdFlRVDRTWFVVNzI4Qk9obURncDVmYnVjOEtWWUhSNE5oRDl1bGYwVEpOdERsNWRoUEltUUUzZzRLdXQ2VGVRdHQxenZCZFRDOVdRY196djRoRUVLWmp1V2dkQXpIdnNuU2stMVpjRGExc05nNzktLUtBVTFiR3Q1bDNYYmpJQW5WcXZyWVdaMEtDaDVkUTd4RklGU1ppSkM2VEhTTk0xTEI2bFJacGs5dzRn0gG4AUFVX3lxTE0xOEFUT2t0WVFUNFNYVVU3MjhCT2htRGdwNWZidWM4S1ZZSFI0TmhEOXVsZjBUSk50RGw1ZGhQSW1RRTNnNEt1dDZUZVF0dDF6dkJkVEM5V1FjX3p2NGhFRUtaanVXZ2RBekh2c25Tay0xWmNEYTFzTmc3OS0tS0FVMWJHdDVsM1hiaklBblZxdnJZV1owS0NoNWRRN3hGSUZTWmlKQzZUSFNOTTFMQjZsUlpwazl3NGc?oc=5",
+     "t_id": "Houthi Menyerang Bangunan Terkenal Riyadh, Serangan Udara Saudi Tewaskan Delapan Orang di Yaman"
+    }
+   ],
+   "title_id": "Houthi mengatakan serangan udara Saudi menewaskan 8 orang setelah serangan pesawat tak berawak di Riyadh"
   },
   {
    "id": "indonesia-202612070925-507c",
