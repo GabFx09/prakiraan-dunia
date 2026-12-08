@@ -185,17 +185,6 @@
  ],
  "history": [
   {
-   "t": "2026-11-15T03:58:00Z",
-   "risk": 78,
-   "btc": 64718.32,
-   "gold": 3886.3,
-   "brent": 95.84,
-   "spx": 7561.67,
-   "ihsg": 5344.406,
-   "usdidr": 18190.0,
-   "ust10": 5.154
-  },
-  {
    "t": "2026-11-15T07:05:00Z",
    "risk": 78,
    "btc": 64419.15,
@@ -2031,6 +2020,17 @@
    "ihsg": 5357.995,
    "usdidr": 18324.0,
    "ust10": 5.014
+  },
+  {
+   "t": "2026-12-08T00:57:39Z",
+   "risk": 82,
+   "btc": 47683.35,
+   "gold": 3803.1,
+   "brent": 89.51,
+   "spx": 7222.54,
+   "ihsg": 5357.995,
+   "usdidr": 18324.0,
+   "ust10": 5.004
   }
  ],
  "horizons": [
@@ -2477,6 +2477,22 @@
  },
  "news": [
   {
+   "t": "Wall Street anjlok karena kekhawatiran pertumbuhan AI; Tesla turun ~10% dan Nvidia tertekan jelang keputusan Fed",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE?oc=5",
+   "time": "2026-12-07T21:00:57Z",
+   "impact": "turun",
+   "assets": "Saham AS, saham AI, Bitcoin"
+  },
+  {
+   "t": "Minyak Brent turun sekitar 2% ke ~$89,5 di tengah prospek pasokan yang beragam",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2xEOUVaLU81akVkdzBqc0NJRVUzOElhT3RPOUE3NHhEekhwTnZVaFliT0xmQ2l6N3JOSkJ0b2ZMRnRULXNweWo2V3haQ1hLTWkzTzhoUmhxUm82UUZmRG1wS2Zja0o1OFNLSWFLeXlaemE0UDhxXzlKS1dRVEt4MGoxUFl4WHBBdDJuNjdUX3RGM1pxT2R4UHBhUWxSVDFhd1g5dUVrXzc2UGVjMm9md1AyZHZlSllk?oc=5",
+   "time": "2026-12-07T20:19:31Z",
+   "impact": "turun",
+   "assets": "Brent, inflasi, rupiah"
+  },
+  {
    "t": "Iran menyebut empat tanker terkena ranjau dan terbakar di Selat Hormuz",
    "src": "Al Arabiya English",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb1ZSVVdSTURYNVdVcElmcldGT0xXWjNGNHY5TVFibU0zMElFRDhYZXpGOU9ERzJxWDVyZ2JrMFBSZjF6RVd2ekNWWmpBRTVNNFVNWEI0VUVzalp3YzJtOU1PN0NHNjFYNnVFUXc1WmNkWC0yUDRqTkhYWEdGMmhLbm1BMFE2cGVWRllNWmtrRkFseEVmT1djSUlFNTlRY0YwcHlTYnVUV2VXczFURk5DVU5fNFY5VER4N2doeGVyNTVocUJE0gHKAUFVX3lxTFBteG5MdGVpMUdCd1NKSDUtWGI1Y21QWjFOZHQ1UHVUWm42R0JsY0d4VGNveWttX1paRnNIOGszNzZjdnNvQ25uRXhqM29sX00yc0NKbXlwLXFualZDZEZtSXRub0FKZ0hvQjFESEl2ci1LV0lnQ2FEVnhhX0xQY1Q4cllCS3hseFhTRlZhYThmTXdYZkw3djIxbjRNbVdTRjAtQzNzZ3prUXJwMmVuYWo2MS1IcmpJem1Qdm9OTFZGdFE3X2VBOG1ydmc?oc=5",
@@ -2555,22 +2571,6 @@
    "time": "2026-12-06T21:39:34Z",
    "impact": "naik",
    "assets": "Minyak Brent, emas, rupiah"
-  },
-  {
-   "t": "Trump menuntut pemangkasan bunga Fed yang 'besar' hanya beberapa hari sebelum The Fed diperkirakan menaikkan bunga",
-   "src": "NBC News",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaUtZM21TTHk5QWptNThLc0xoeTUtUmJ0dXpQZWdHWWZrdkxwTEFnNVdmenptdGVFTUdIQTVOc29aX1pRYVc2bWN3eG9PUFN3OUYxNy1UZnktd1JYR0sydF9Na1l4emZhMENacWVodWdFWDIySjYxNGhCX2ltdElnWmpKVXlsbkVTNV8xdkJQRDZjTldzNWN1eTU5V0xQRWFoR2hCOFZjRk5WNjA?oc=5",
-   "time": "2026-12-06T18:09:29Z",
-   "impact": "netral",
-   "assets": "USD, emas, UST, saham AS"
-  },
-  {
-   "t": "Bank Indonesia membantah kabar rupiah Rp18.800 per dolar AS; kurs disebut masih di kisaran Rp18.400",
-   "src": "Kompas.com",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNEU5aGJaTTJVN2xvUWJRdXpnY2V3ejlaYU1RNlBiYUVFbFA5azM0d1RBNlU4dXM2THJET3UyZ3dVZ0IxSEFKTXgwOXotUDlBN3JDVW9DUEdDSkhNZWZqb25DVUlsYWpvaGRveFk2TVlvdHhXN0hXd1MzMUpJTS05TThqTjRJRTFJaHpraUI4d3NydkRzMzh5ZzNJZ0Z4bGQyTm9hZDFXQWZlMFRs?oc=5",
-   "time": "2026-12-05T05:39:00Z",
-   "impact": "netral",
-   "assets": "Rupiah, IHSG"
   }
  ],
  "readings": [
@@ -2588,38 +2588,38 @@
   },
   {
    "c": "neu",
-   "d": "-0,16% hari ini",
+   "d": "-0,36% hari ini",
    "h": "ust10",
    "k": "Obligasi AS 10 thn",
-   "v": "5,01%"
+   "v": "5,00%"
   },
   {
    "c": "pos",
-   "d": "-1,29% hari ini",
+   "d": "-2,31% hari ini",
    "h": "brent",
    "k": "Minyak Brent",
-   "v": "$90,45"
+   "v": "$89,51"
   },
   {
    "c": "neu",
-   "d": "+0,08% hari ini",
+   "d": "+0,52% hari ini",
    "h": "gold",
    "k": "Emas / oz",
-   "v": "$3.786"
+   "v": "$3.803"
   },
   {
    "c": "neu",
-   "d": "+2,36% hari ini",
+   "d": "+2,75% hari ini",
    "h": "btc",
    "k": "Bitcoin",
-   "v": "$47.504"
+   "v": "$47.683"
   },
   {
    "c": "neu",
-   "d": "-1,15% hari ini",
+   "d": "-1,02% hari ini",
    "h": "spx",
    "k": "S&P 500",
-   "v": "7.213"
+   "v": "7.223"
   },
   {
    "c": "neu",
@@ -2644,9 +2644,9 @@
  ],
  "regimeText": "Fed hampir pasti menaikkan bunga meski pasar kerja AS melemah, sementara aksi jual saham AI dan kripto yang tajam memperburuk selera risiko global. Hormuz dan rupiah tetap menjadi sumber risiko utama.",
  "regimeTitle": "Bunga AS tinggi, saham AI dan kripto tertekan, Hormuz rapuh",
- "risk": 81,
+ "risk": 82,
  "riskNote": "Risiko tinggi: Fed diperkirakan naik, Hormuz buntu, rupiah tertekan, saham AI rapuh; inflasi RI turun dan cadev naik sedikit menenangkan.",
- "updatedAt": "2026-12-07T21:58:00Z",
+ "updatedAt": "2026-12-08T00:57:39Z",
  "cycles": [
   {
    "id": "ekonomi",
@@ -2946,29 +2946,29 @@
   },
   {
    "k": "Valuasi saham",
-   "v": 90,
-   "note": "BTC ~$46 ribu; Nvidia -8% pekan ini"
+   "v": 91,
+   "note": "Nasdaq -1,5%; Nvidia & Tesla anjlok"
   },
   {
    "k": "Likuiditas & dolar",
-   "v": 76,
+   "v": 77,
    "note": "UST10 ~5,0%; dolar masih kuat"
   },
   {
    "k": "Indonesia",
-   "v": 77,
-   "note": "Rupiah ~18.415; Papua; inflasi"
+   "v": 78,
+   "note": "Rupiah ~18.324; IHSG turun 4 hari"
   }
  ],
  "alerts": [],
  "brief": {
   "date": "2026-12-08",
   "points": [
-   "Pekan ini: keputusan Fed 9 Des (kenaikan 25 bps diperkirakan), CPI AS 10/12, lalu RDG BI 15-16 Des.",
-   "Iran menyebut empat tanker terkena ranjau dan terbakar di Selat Hormuz; Brent ~$90 setelah turun tajam, tetapi risiko pasokan tetap tinggi.",
-   "Saham AI masih rapuh (Nvidia dan Tesla tertekan, penyelidikan DOJ); S&P 500 ~7.213 (-1,2%), Bitcoin ~$47.500, emas ~$3.786.",
-   "Rupiah ~Rp18.324 (melemah 1,7% hari ini), IHSG ~5.358 turun 4 hari; inflasi November 3,01% sedikit menenangkan.",
-   "Pantau: Fed, CPI AS, kabar Hormuz, arus asing di saham Indonesia."
+   "Wall Street turun pada Senin: Nasdaq -1,5%, Nvidia dan Tesla (-10%) memimpin aksi jual saham AI menjelang keputusan Fed 9 Des (kenaikan 25 bps diperkirakan).",
+   "Iran menyebut tiga-empat tanker menabrak ranjau dan terbakar di Selat Hormuz; AS dan Iran masih buntu. Brent turun ke ~$89,5 meski risiko pasokan tinggi.",
+   "Rupiah ~Rp18.324 per dolar (melemah 1,7%), IHSG 5.358 turun 4 hari dengan jual bersih asing; inflasi November 3,01% dan cadev US$147,9 miliar sedikit menenangkan.",
+   "Emas ~$3.803, Bitcoin ~$47.700, yield UST10 ~5,0%.",
+   "Pantau: Fed 9 Des (WIB 10 Des dini hari), CPI AS 10 Des, RDG BI 15-16 Des, kabar Hormuz."
   ]
  },
  "calendar": [
@@ -3038,7 +3038,7 @@
  "events": [
   {
    "t": "Iran sebut empat tanker terkena ranjau dan terbakar di Selat Hormuz",
-   "what": "Iran menyebut empat tanker minyak terkena ranjau dan terbakar di timur Hormuz; UKMTO sebelumnya hanya melaporkan satu kapal terkena proyektil. AS menyebut F-16 yang jatuh pada 4 Des ditembak pesawat AS sendiri.",
+   "what": "Iran menyebut empat tanker menabrak ranjau dan terbakar di timur Selat Hormuz, sementara perundingan AS-Iran buntu dan blokade berlanjut.",
    "impact": "Risiko pasokan minyak naik dan bisa menekan rupiah lewat harga energi, meski Brent turun karena stok AS naik.",
    "assets": "Minyak, rupiah, emas",
    "sev": "tinggi",
@@ -3098,7 +3098,7 @@
   },
   {
    "t": "Serangan siber di Asia hentikan pabrik baterai LG Energy di seluruh dunia",
-   "what": "Media melaporkan serangan siber menghentikan operasi pabrik baterai LG Energy Solution secara global. Penyebab dan lamanya gangguan belum dikonfirmasi penuh.",
+   "what": "Serangan siber menghentikan pabrik baterai LG Energy Solution di seluruh dunia; produksi mulai dilanjutkan di 10 dari 15 pabrik dan sisanya bertahap.",
    "impact": "Dampak pasar kecil; bisa mengganggu rantai pasok baterai kendaraan listrik dan saham terkait.",
    "assets": "Saham baterai, rantai pasok EV",
    "sev": "rendah",
