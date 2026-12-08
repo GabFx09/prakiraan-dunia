@@ -185,17 +185,6 @@
   ],
   "history": [
     {
-      "t": "2026-11-15T13:00:00Z",
-      "risk": 79,
-      "btc": 65456.45,
-      "gold": 3886.3,
-      "brent": 95.84,
-      "spx": 7561.67,
-      "ihsg": 5344.406,
-      "usdidr": 18190.0,
-      "ust10": 5.154
-    },
-    {
       "t": "2026-11-15T15:58:00Z",
       "risk": 79,
       "btc": 64695.39,
@@ -2031,6 +2020,17 @@
       "ihsg": 5359.926,
       "usdidr": 18375.0,
       "ust10": 5.004
+    },
+    {
+      "t": "2026-12-08T09:58:00Z",
+      "risk": 82,
+      "btc": 47585.64,
+      "gold": 3804.3,
+      "brent": 90.0,
+      "spx": 7222.54,
+      "ihsg": 5352.618,
+      "usdidr": 18375.0,
+      "ust10": 5.004
     }
   ],
   "horizons": [
@@ -2595,24 +2595,24 @@
     },
     {
       "c": "pos",
-      "d": "-0,20% hari ini",
+      "d": "+0,12% hari ini",
       "h": "brent",
       "k": "Minyak Brent",
-      "v": "$89,71"
+      "v": "$90,00"
     },
     {
       "c": "neu",
-      "d": "+0,59% hari ini",
+      "d": "+0,52% hari ini",
       "h": "gold",
       "k": "Emas / oz",
-      "v": "$3.807"
+      "v": "$3.804"
     },
     {
       "c": "neu",
-      "d": "+2,57% hari ini",
+      "d": "+0,38% hari ini",
       "h": "btc",
       "k": "Bitcoin",
-      "v": "$47.601"
+      "v": "$47.586"
     },
     {
       "c": "neu",
@@ -2623,10 +2623,10 @@
     },
     {
       "c": "neu",
-      "d": "+0,04% hari ini",
+      "d": "-0,10% hari ini",
       "h": "ihsg",
       "k": "IHSG",
-      "v": "5.360"
+      "v": "5.353"
     },
     {
       "c": "neu",
@@ -2646,7 +2646,7 @@
   "regimeTitle": "Bunga AS tinggi, saham AI dan kripto tertekan, Hormuz rapuh",
   "risk": 82,
   "riskNote": "Risiko tinggi: Fed diperkirakan naik, Hormuz buntu, rupiah tertekan, saham AI rapuh; inflasi RI turun dan cadev naik sedikit menenangkan.",
-  "updatedAt": "2026-12-08T06:58:00Z",
+  "updatedAt": "2026-12-08T09:58:00Z",
   "cycles": [
     {
       "id": "ekonomi",
@@ -2965,9 +2965,9 @@
     "date": "2026-12-08",
     "points": [
       "Wall Street turun Senin (S&P 500 -1,0%) karena kekhawatiran pertumbuhan AI; Nvidia dan Tesla tertekan menjelang keputusan Fed 9 Des (kenaikan 25 bps diperkirakan).",
-      "Iran menyebut tiga-empat tanker terkena ranjau di Selat Hormuz, tetapi Brent justru turun tipis ke ~$89,7 karena kekhawatiran surplus pasokan.",
-      "Rupiah ~Rp18.375 per dolar; IHSG ~5.360 setelah turun empat hari. Gubernur BI menilai rupiah masih undervalue.",
-      "Emas ~$3.807, Bitcoin ~$47.600 (rebound), yield UST10 ~5,0%. Surplus dagang China rekor $1,16 triliun.",
+      "Iran menyebut tiga-empat tanker terkena ranjau di Selat Hormuz; Brent bertahan ~$90 karena kekhawatiran surplus pasokan.",
+      "Rupiah ~Rp18.375 per dolar; IHSG ditutup 5.352,6 (-0,10%), melemah empat hari beruntun. Survei konsumen BI ikut menggerakkan rupiah.",
+      "Emas ~$3.804 menunggu keputusan Fed, Bitcoin ~$47.600, yield UST10 ~5,0%. Surplus dagang China rekor $1,16 triliun.",
       "Pantau: Fed 9 Des (WIB 10 Des dini hari), CPI AS 10 Des, RDG BI 15-16 Des, kabar Hormuz."
     ]
   },
