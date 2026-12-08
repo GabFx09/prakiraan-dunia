@@ -1,7 +1,16 @@
 {
- "updatedAt": "2026-12-08T12:23:21Z",
+ "updatedAt": "2026-12-08T12:38:04Z",
  "source": "Google News RSS",
  "items": [
+  {
+   "topic": "china",
+   "lang": "en",
+   "t": "A Third of Everything Is Now Made in China. It’s a Huge Problem for Everyone Else.",
+   "src": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZjBqeE1uLXJVeDBJZmJmWDQ3M2NGZGtWeTNaLWpBcFpMWmI1RmtKMDc3MXlWS0d4bTF2c1FuNmpZcUcwNzBfUU9HU3hIUzJUcURFNHJFWVhYc2tCN0YxbWVvOVlROXM4QjBDS3V0ZVhuTW5YazAzaTBxSXVwdk5fd1RR?oc=5",
+   "time": "2026-12-08T12:31:20Z",
+   "t_id": "Sepertiga Semuanya Sekarang Dibuat di Tiongkok. Ini adalah Masalah Besar bagi Semua Orang."
+  },
   {
    "topic": "ai-teknologi",
    "lang": "en",
@@ -12,12 +21,39 @@
    "t_id": "Prediksi Harga Nvidia (NVDA): Tom Lee Memprediksi Reli 10x Lagi"
   },
   {
+   "topic": "emas",
+   "lang": "en",
+   "t": "Gold price today, Tuesday, December 8, 2026: Gold prices open lower ahead of Fed meeting later today",
+   "src": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQUkZVNWpxNGpLV0tnb3Y0b25vc2lIMEpydGJtd2tSUnFteHp4eEFMMjZQeDhHZy1FcnZkazVsVkFMZ0R2S2J3dXV3MEN6c1ZHN2hkNGppdVlhWUxndmlWYmYyUkgxNDhFcWlqMUJPWEJ6NUdRd0hjWmg0V21uQmlpaGVVUU1hbWNzeVM1bWZGa1BXMzVveVJBVTNULVEyNTVQUExKNlVYbVo0UkpIVVFyMXRqQ1p5a0JTYlJGYjkxZTZWU05XaldQMWg2UFg1N2lwY1J1MW5WNEE2TmMtZ3JtcEl1bHJSbWFSYzVFMm5hZmhaV1N0dW5oSW1SUVV0bXNwSVE?oc=5",
+   "time": "2026-12-08T12:19:10Z",
+   "t_id": "Harga emas hari ini, Selasa 8 Desember 2026: Harga emas dibuka melemah menjelang pertemuan The Fed hari ini"
+  },
+  {
    "topic": "indonesia",
    "lang": "id",
    "t": "Rupiah Sentuh Rp 18.400 per Dolar AS, Gubernur BI Tegaskan Terus Jaga Rupiah - kumparan.com",
    "src": "kumparan",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcXJLaHZyc3BuVHhNOHBaNkI2bHVBaXFvU0xFQk9DNF8tNzlrSWhrbXZRNjlHeldOWUs0T1FpZXZUQkdjTi04Q0pQRk5qVkhENFBRU2twb3RpMi1oWllfMk1udU9mVHJmbUhHVTgzQklaUHhzQ0dsejY0NGVuTmJkUWxxR0dyblQ1dXJRdjI0cVpsUi0wbXVuc1k2VXU3OFMyVklCUmtDbjNrSEdtRlA0NHhESlJIOUxvMHJaZDBKQkPSAcgBQVVfeXFMTmNXZVh4NnpYVVBTQ1I5WWRFbXNIYzRJUEF1SkktMXEzQkFaNDA1RFE2b0dJTmg4UzBrbmJPSEVDeG5JbFFKX3hJeUJ2V2lZbGJ6aURjWVdlSGlSdG1fbk1LQWpocWpvei1EMnVUbHI3WktKZTZhTU1nT0tZX1R5LUJobFBtRzdfekx3RzVmSTlJaEEtSF93c25wTkVTbUJlMGdZOWlyUzhwb3I3UlF5YmJzT0dJZUtRcHdmTUNvdUVFRkwwVWJmb3A?oc=5",
    "time": "2026-12-08T12:04:00Z"
+  },
+  {
+   "topic": "kripto",
+   "lang": "en",
+   "t": "Bitcoin Rises While Ethereum, XRP Fall. What History Suggests Happens Next for Cryptos.",
+   "src": "Barron's",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jTWw0QVNzY3gwYnV4U2hQel9QU09nRlgzTk13SDFnRUNrTWc5UGwyOERpM1Z2aFZPRi1RZVR1SGdfd2VTcTBNWlRpeFlBMVVBNGFIdXFtRUZpQThFTmw3Zy05MUZJaWV2YXNCRExVc2ZiSmdZT0l1c3dEY3JETHc?oc=5",
+   "time": "2026-12-08T11:49:00Z",
+   "t_id": "Bitcoin Naik Sementara Ethereum, XRP Jatuh. Sejarah Menyarankan Apa yang Terjadi Selanjutnya pada Kripto."
+  },
+  {
+   "topic": "geopolitik",
+   "lang": "en",
+   "t": "Oil prices rise as Hormuz shipping risk outweighs surplus concern",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc=5",
+   "time": "2026-12-08T11:37:12Z",
+   "t_id": "Harga minyak naik karena risiko pengiriman Hormuz melebihi kekhawatiran berlebih"
   },
   {
    "topic": "ai-teknologi",
@@ -72,15 +108,6 @@
   {
    "topic": "emas",
    "lang": "en",
-   "t": "Tether Gold Price (XAUT - USD) price chart",
-   "src": "Business Insider",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqWndUZ2ZnVzhJV1dfWEZpblROc0ZIT2lLS2RkY3d4RXRNbVpGaFVnMHZjZjduMjE0cWdTT1pmRWRyRU4wOGVJZmNjdGFfV3ppOVFWRFNpdUlCVnBmazd3M1hoVWFHdw?oc=5",
-   "time": "2026-12-08T11:11:16Z",
-   "t_id": "Grafik harga Harga Emas Tether (XAUT - USD)."
-  },
-  {
-   "topic": "emas",
-   "lang": "en",
    "t": "Gold Price Today on December 08, 2026",
    "src": "USA Today",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT08yRlhISElQQXE5NFJ4ZXBKd3g3ODMyZ1dxM1NjbkMxM2ZWVW5tMzRRMnpfdEpZdzZfTlN2dGRIQU1KbFY5aHVXOWlMc2hVbjBfamlOMDl1Z1NsWVktb1plcDlGeG1NZDdEN2FTd2d4bXp2bmdoREZuNzU4bnVtcE1hVTRlNzVVUnE5UEx1QzY1VERXTWhBSk5NWW1iY3NkUDNJ?oc=5",
@@ -95,6 +122,15 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOG5XRWgwX0hEcGpqN0h4RU1xb0NGY29XM2U3UGNJa0dkY1FXTzBjYThWdGJGWXh4U1BkSm56WkdjTHQ4bXpjUk5pb3JVdjNaRGZaQUFRWGtfNE00VThiU0xVelhRTU9fQlYwT0tIQmRiS0ZFZGRVNjdSVDNIXzB2MGhMUmwwa1hoVnQtMmVrWmRhMXQ5ODZYeVBHNHhYWFdRQmVBTFJuYU02VjQ?oc=5",
    "time": "2026-12-08T11:03:00Z",
    "t_id": "Pengarahan Pagi: Saham Teknologi Naik Setelah Aksi Jual yang Dipicu Nvidia"
+  },
+  {
+   "topic": "bank-sentral",
+   "lang": "en",
+   "t": "What to Expect from the US Fed’s Last Meeting of 2026",
+   "src": "Morningstar",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcXN3Q21MczJLWGRTSE83X25zTnJKTVRCS0dsYXhOVTJFTjE0amlFR05UUTVzYjZLWV9henVEUVRQSldwNGdIMFI1SWtSanJTcGhGN1pvcWFMSjVKOVo1MG1na0NiV1kxYzc2cDVuLURJaWdkcWViN1hXa29qSlkyZXZ3YlVkNVZqa1E?oc=5",
+   "time": "2026-12-08T11:01:14Z",
+   "t_id": "Apa yang Diharapkan dari Pertemuan Terakhir Fed AS pada tahun 2026"
   },
   {
    "topic": "indonesia",
@@ -127,15 +163,6 @@
    "src": "FXStreet",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcFRNUDBjVzlVTnpmVTBhTHdLcTVxQ1k5SFlOc1JYdFpnSGNsWHpmMGNYXzEzRzFwWEFrVzVvemRWckhNc3NyUE5FR1ZVWnlWdFJhT3VDY3huUVRGRHRFZ29sX0xBOE41UW54X092TDVmZ2tuMDRROTAyNExfRnVuN0ZLd3pIZ29oSFJ3eEpHUTBqM2RJMUpOWnhqMDZSTG1xSU1XczA5bjRkZ212MDJORG00c2FBcDd2YlNzT2xYU2lhNGRNbC0yb2ZPR3l3NHRM?oc=5",
    "time": "2026-12-08T10:45:32Z"
-  },
-  {
-   "topic": "geopolitik",
-   "lang": "en",
-   "t": "Oil prices steady as surplus concern outweighs Hormuz shipping risk",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc=5",
-   "time": "2026-12-08T10:30:31Z",
-   "t_id": "Harga minyak stabil karena kekhawatiran akan surplus lebih besar daripada risiko pengiriman Hormuz"
   },
   {
    "topic": "emas",
@@ -172,6 +199,14 @@
    "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPR0QzUjI1dGpDdkxxNXBYTURBWTEyRUNZUzJwb0NCcW9WN0l5M0xkV3UtbS1DTUFHUHgwNTBPWllCM3REcENhMFA2Q05BS29nSjFSUEc2Vk00ZnNFMzdnM3lEdmI1LVVESXZVbDh4anFab3VRZ3BVRUlrT0JpN0Vja01LZXdmOWFxeVZ6Z0p3YWxTYkFFOTNfdXFJMm1UalBnZXhkeG1kVW9vYjFXUmVSdkh1Z09NRVBxdTYxZUpOTHFHUVZ1dERFS1pyLUxRVVlLNVVlM2xsSDg0RFRsRnNmUEV6Y1h1blk4TGNXX19ReUJ5d2RmeWRNQkl0OFc1VUdJQ05qYVNJczBHM3lacXlSZUpIRHlfNmhNSkppdg?oc=5",
    "time": "2026-12-08T10:07:44Z",
    "t_id": "Pasar Saham Hari Ini: Dow Jones, Kontrak Berjangka S&P 500 Naik karena Iran Memberi Sinyal Penawaran Hormuz, Bessent Flags Zero Iran"
+  },
+  {
+   "topic": "indonesia",
+   "lang": "id",
+   "t": "Apa Penyebab Kenaikan Cadangan Devisa Indonesia?",
+   "src": "Kompas.id",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNazY1T1BxdjJhd3ZjbFY3MVMzbEFSaVB2ejh0RHB5VUQ0cDVob24tRGF6NnNudGdlTGNneFoxMkFLd2NRQmctZkpIQXNSandCbkpsNm1BVngxdXZ2TDJuelh5Y28wLS1ZQkxra3d0d1dhdnhMTnBmcFpjaDhxUUpfNkFJQU1TcDZXSE1lbDdPdWYyTWYzNDdiOEJJdE5OdjAwdERBTE10VW9wRFNObXc?oc=5",
+   "time": "2026-12-08T10:00:48Z"
   },
   {
    "topic": "indonesia",
@@ -226,12 +261,13 @@
    "t_id": "Harga Emas Hari Ini di India, 08 Des 2026 - Harga Emas 18K, 22K & 24K Langsung"
   },
   {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "BI dan BOTASUPAL Sultra Musnahkan 852 Lembar Uang Rupiah Palsu",
-   "src": "MNC Trijaya Kendari",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORzdORTFoLThkYVNINkFzYUE1TlhXMVVib3lOR0dOWWUwZ09JbU1oWXJhUGloLU5xaU9rUzllTklKYXBFczRWbWhwZU5WYTdoVDdtcnJxeEstNDI2eWdkdXFJOTVPZE5GWGx4N2stUEhWVE5PNHhfVkxYQmlCYkE0d0FEMjFIQVdsTEJ1NVowLW1zTGhsWXBGdTdR?oc=5",
-   "time": "2026-12-08T09:20:46Z"
+   "topic": "geopolitik",
+   "lang": "en",
+   "t": "Qatari LNG Tanker Ablaze After Strike in Strait of Hormuz",
+   "src": "Crude Oil Prices Today | OilPrice.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbTVkS0RPSHd3RE81OHJXX1MzTVp5ZTZhZWVoZUQtU2xZR1ZwV3c1Z1lIS0pEZXpTeTJZc2ZzMjFoWWV6Yy03NnZsTk5DMnFRTXJIRUJST1d4T0Q0bEdZS2VfTldlaHEyUVhHOGxiMFlUYWQtWjFGTUpRUVVGV3lxZVJJeTBJVzY1TGtoVjZXVzdPdFlDT0p4aWhRRUpobHIwME5XRmx5OWx6Y0N0TXpZT0V4SdIBuAFBVV95cUxNT0hlOVZTZDV2NkZSTnZIOWJtTjhiOVE0M29rUEx3YUFyOGIzWkxPcHgzc2dlVDB0VWFUSFFiSHlyekdwNC02TkUyeGVobGtLZndMVGlNSXRtYU9ub2pwVGc2YTlWSG9QNmtoendQNmNvNnlnZWJUNm1ZZGxndGU5MlJLcWdIdkRUeG1RM2xoMW9SazBJb2U4Mk5lbWJvbjNtZXdmaEhSRUNzSTZjcVNXbXpsQTZvLUNF?oc=5",
+   "time": "2026-12-08T09:15:00Z",
+   "t_id": "Tanker LNG Qatar Terbakar Setelah Serangan di Selat Hormuz"
   },
   {
    "topic": "indonesia",
@@ -240,15 +276,6 @@
    "src": "Kabar Timur",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeWlva01iMl84VHRqY3dkNzRPR3VicDNWZWJWb0FhdEFWenZfUmhYMnY4UlZuMjZlQUNvcmJBbzNjc3VCMVhaTkJwZVBrdnRwbmxfNGQ1YVN5SFhia3lybVpuTWZVbDJXcExXYS1BQ3NPMDd5cDhOS2pkTGtValpwSjlaQU82Q3BfblNnTFVvNG52QzJicjBMMGVjc2RXZkVpWWx3V3d5a3huaUHSAbABQVVfeXFMTm1Bc3VjV2JfajZVemxRZmNFam5Qd2E2QzhVakRvYTlXZ2tuVnZwM3NpeDZzQlFLcE80QWMyY0xxNDJ6MktscGVIYllpdTBqWW5VS2FfZk9tQVBOeDhERnk4dzVjTDVLc0pvOUVhRDlScmIyaUdDRmNuRHdhLUlKbjJSYVU4cnFJMzF3SkNVVWxwUDV2eURjLXRBbnVYcnlKWklpanFkV3pob19rckIxMlI?oc=5",
    "time": "2026-12-08T08:59:11Z"
-  },
-  {
-   "topic": "china",
-   "lang": "en",
-   "t": "A Third of Everything Is Now Made in China. It’s a Huge Problem for Everyone Else.",
-   "src": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZjBqeE1uLXJVeDBJZmJmWDQ3M2NGZGtWeTNaLWpBcFpMWmI1RmtKMDc3MXlWS0d4bTF2c1FuNmpZcUcwNzBfUU9HU3hIUzJUcURFNHJFWVhYc2tCN0YxbWVvOVlROXM4QjBDS3V0ZVhuTW5YazAzaTBxSXVwdk5fd1RR?oc=5",
-   "time": "2026-12-08T08:54:10Z",
-   "t_id": "Sepertiga Semuanya Sekarang Dibuat di Tiongkok. Ini adalah Masalah Besar bagi Semua Orang."
   },
   {
    "topic": "bank-sentral",
@@ -300,15 +327,6 @@
    "src": "Limapagi",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5NLUNHVG5CQm81R3RjYXR6OXBHNnFkQjRwTWExc3pEdjhSYlNweFJmZ05MbzcxQjFseWlvN284dDc0QWhRVTAzUkdLcEV5emh4RmNabVBpQ19qdTBDNVdkUUJVYXlVZw?oc=5",
    "time": "2026-12-08T07:59:32Z"
-  },
-  {
-   "topic": "geopolitik",
-   "lang": "en",
-   "t": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
-   "src": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83TVlKT0t6Z2M4OXNjY1BRemN5X0NkbFBQV0p6ZWxOZTgzclg3VjFxdmh2RklkNG9fNEJ5R2w1RWliTEpFRlFibVRoRHVBY2swRmJveDdleE5IcWJkRUk3emhXLVRjbDNhcWxOLUZZNNIBdEFVX3lxTE9rMlBpQWF6UjdvT1lySDNrRE9YbF9TaS01MWEzUkpaRVpNWW1uaWVMUmlQY1Z2U1d5TFhrZWNocGpycVo0ckJKRVpjaTdla0dEUWRLRlBWUlpxSUJPWFVNWERYYV9ZNjdZU2x6U0xUVVRrR0c2?oc=5",
-   "time": "2026-12-08T07:53:49Z",
-   "t_id": "Kapal tanker LNG diserang di Hormuz ketika Vance mengatakan AS tidak mengincar ‘operasi tempur besar’ terhadap Iran"
   },
   {
    "topic": "indonesia",
@@ -435,8 +453,8 @@
    "topic": "china",
    "lang": "en",
    "t": "China’s trade surplus is on track for a record year as November exports soar",
-   "src": "WSAV-TV",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLWd5VjlwVHpMdHNCOWRYM1lrTUhETW1NVzNkWVhCX2ZldEgxWTA5SFVIUi0yeW5jOWR0ZURNTzcyVmhQaXEzSEhRMjV3dXFleHJpcWZRM190OVRoQUJBNFF0STR6eWdzMVVpREdRZkFKNW9TZ29ZRVEyUWtZZzctVHI2M1B3bFZoSWVtRU9sZWJpb3REWFFuZm43MHVKRll6UU1aaG5Mbndnc0dzQUdtcDNUS0xsZWNDWjRUb0xOTFhpUUh3WnFpRdIByAFBVV95cUxOLWd5VjlwVHpMdHNCOWRYM1lrTUhETW1NVzNkWVhCX2ZldEgxWTA5SFVIUi0yeW5jOWR0ZURNTzcyVmhQaXEzSEhRMjV3dXFleHJpcWZRM190OVRoQUJBNFF0STR6eWdzMVVpREdRZkFKNW9TZ29ZRVEyUWtZZzctVHI2M1B3bFZoSWVtRU9sZWJpb3REWFFuZm43MHVKRll6UU1aaG5Mbndnc0dzQUdtcDNUS0xsZWNDWjRUb0xOTFhpUUh3WnFpRQ?oc=5",
+   "src": "WSYR",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQURxQWhTNDM4M2dRTHdQVFpUR2dkcFFPWjJvVUx2R0xYVHZ6cXBsdGJsbTE2a0tfdEdjb1VQSmtrTTdLUVpKQmFpX3NoQmxMNEI5aUZzR2VJWkJ1cmNBOENwMEZBeGg1akE5cVdNZ01LRUtaYnFETThIMzFTVTRnOGdqZEZwbWU5ekpkbFFCWW54eW82VXUwbUVUbEs0ZmNuNlJMUkhZSlVGaVVNaFc1UjJKTDlISF9wRGdpSFBmU2RqdnpmZUhObGczWl9jV2JVd0pDZ9IB1AFBVV95cUxPQURxQWhTNDM4M2dRTHdQVFpUR2dkcFFPWjJvVUx2R0xYVHZ6cXBsdGJsbTE2a0tfdEdjb1VQSmtrTTdLUVpKQmFpX3NoQmxMNEI5aUZzR2VJWkJ1cmNBOENwMEZBeGg1akE5cVdNZ01LRUtaYnFETThIMzFTVTRnOGdqZEZwbWU5ekpkbFFCWW54eW82VXUwbUVUbEs0ZmNuNlJMUkhZSlVGaVVNaFc1UjJKTDlISF9wRGdpSFBmU2RqdnpmZUhObGczWl9jV2JVd0pDZw?oc=5",
    "time": "2026-12-08T01:30:13Z",
    "t_id": "Surplus perdagangan Tiongkok berada di jalur yang tepat untuk mencapai rekor tahun ini seiring dengan melonjaknya ekspor pada bulan November"
   },
@@ -457,15 +475,6 @@
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU1tdWFDbEwyc2R5ZEFYN3Y4Q3czZEZKX2ZMWUZWUjVDaHljOVZXY1dTX1h1LXFMSlNJcGtad1VURWhBaHFPWm5nNmY5YzJDX1B1RU1ISDFKWEs1US1TNkptS3lIYXVyWUZsdUM4OTFzRk8zOU1abWE5M3IwV0dtX2VqWlhBUW5mbERvOVVoU2EyR25PQk5qbk9PNXBfbmZ3NTFlR1hXVVZNUQ?oc=5",
    "time": "2026-12-08T01:10:37Z",
    "t_id": "DIPEtakan: Perdagangan Minyak Melalui Selat Hormuz Berdasarkan Negara – Visual Capitalist"
-  },
-  {
-   "topic": "kripto",
-   "lang": "en",
-   "t": "Why Bitcoin’s Price Is Crashing and What It Means for Crypto",
-   "src": "Bitcoin News",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWlBU1VKLUdnMG5pNHNZMHFtQ3UtVmNhTThNWXg3WE5Hcnp1QVg5Q09WMUtaY2ZfdWVCWk43Z01WcTgxRTBSaWFPRV9hQ1gyeUd0TFJ0cjJkaTV4VThmOFZCcHVrcWhjNWFNZ2NHemctYzRJemQ3Q1RIRHBqbEItQzJ2S3hyUHFNZHVVb0hlZDVQbG1CNC1UcGNTQmhTcXZGMTBldk13?oc=5",
-   "time": "2026-12-08T01:00:00Z",
-   "t_id": "Mengapa Harga Bitcoin Jatuh dan Apa Artinya bagi Kripto"
   },
   {
    "topic": "bank-sentral",
@@ -493,15 +502,6 @@
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZHVOUWpRMzRLejF4eEhvQThfYVdxNnVFY1NiVFVaWm1pRGhQYlJXQ1ZqX2l3bFZseUY4aWxmTG1Qc0V2UVpXV0FnRHBYcTZ6ODY1eTN1UHQyRGhpOVRLUUluMnQ4MHNWNGFBS2xyUGltZTJOeE1jZGV5ZkVuZDlRVXJ5MllzMWV0U1o0Yjg0aTBVanBFcjBrV2RCZ0xWdnAxUlVnWGx4MUNxZw?oc=5",
    "time": "2026-12-07T23:00:00Z",
    "t_id": "ASEAN: Terjebak di antara lonjakan ekspor Tiongkok dan tarif baru AS"
-  },
-  {
-   "topic": "kripto",
-   "lang": "en",
-   "t": "Bitcoin, Ethereum, and XRP Prices Rise. 3 Reasons Crypto Pain Isn’t Over Yet.",
-   "src": "Barron's",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZbTYwajA0aDJ4MWdXRXlsZXBJbTlySGpiazhfM0VmTWRQVzFRd29LM1ZUT0dWQm8zTVdLMm0xSmZlVnZxOW4ycTdhdjNYWlI5U2NrNUVHQ3FIbi1mbFR2dkx0WkNONUNySDdfTXJlWUhYc0g4UWFmVWRibw?oc=5",
-   "time": "2026-12-07T22:23:00Z",
-   "t_id": "Harga Bitcoin, Ethereum, dan XRP Naik. 3 Alasan Kepedihan Kripto Belum Berakhir."
   },
   {
    "topic": "indonesia",
