@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T19:37:59Z",
+ "updatedAt": "2026-12-08T19:52:42Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -9,10 +9,10 @@
    "lang": "id",
    "title": "Guru Besar UT soroti struktur Pemda yang terpecah dalam penanganan kerusuhan Papua",
    "src": "Elshinta",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaFRTSlZsU1FjZ3lVNkRYMDQ4dkFYYWxUZXJuSldaMTZtRHhydGV4eUxsOWh3dUVNVVV4UTJxWHdXVjhtbHJ1cU8tZTJQZDJ3Z2x0NF9xZG1ZZTFBdXBsUGk3U21GU0ZKSHpBci1pRlduTkNtYUo3c0NTWG5fZEVtaUNlV2xSdXppR2hDYWxfRGVyZTZBTVFnY3d1UTBwSHYyaTRSUlRIZnk1U1JiRnVRNkNhN3dBdmZZcjVkU093?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLW9WUGtmSTBiVXlCTEhLZWxhUHhkQ3VhZnY4ZThlaGRlajNBTjloeFJUY1cyX0xBZzBUNlp4QWtHWEhQNzB3RHRHVHlzOUw2VEcxTFIwOHdyUW9oTVc5WnJSVXdCTHVlM1UtSjAzSWN2UURKd3JqWFlYaW8yM2Q4NTVSMFBxYUxSb01pZGc2c1MyMlV5R2RJWld5OEZ0MU83Q1JnWnY1cWdVYUk2OWtLT0luaHA0dlE3MGFrTEdWQ3gwNmM?oc=5",
    "sources": 12,
-   "recent6h": 6,
-   "score": 15.0,
+   "recent6h": 4,
+   "score": 14.0,
    "level": "besar",
    "first": "2026-12-08T01:17:00Z",
    "last": "2026-12-08T16:30:33Z",
@@ -45,17 +45,23 @@
    "cat": "perang",
    "label": "Perang & serangan militer",
    "lang": "en",
-   "title": "Middle East latest: Four injured in Houthi drone attack on gas facility in Saudi Arabia",
-   "src": "The National",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOXZ1bVlXblF6bWo1cmpCWk8tV25fVWR4Yk81cDR3dlNJdWNsRG9ibHdkWU9hcHhWRUJEbXhUdTh2TzV2NzZHU2hnYUptanZTanBhdmh1U2t5b0gxcmpPYVR6WUNRNVQ0eTl4SmhHSFdmbnhtZGd2YkJpZklMeUkyZXdWSXZYLUs5M0dNNS05MFVURU0?oc=5",
-   "sources": 8,
+   "title": "Saudi Arabia destroys Houthi ballistic missile launch site in Saada",
+   "src": "صوت الإمارات",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQcV9HQTQ3YUMtVXNScVRrX3g5V0ZOdUdrd096WUdBM1dMYUdUYUlMbWNqQTlidkNDcGtGVTQtTkE1d3phNUdNTHJaVGRLNHJ5MUctRDNybnJNNXpSbWZxRW1fanZENUdrTjE2aExJT0hLYWtxbmF5aWZBZ2NwVENyNExBWGdrQ2R1Qk9XVmtsQURaaHk5OVhTUlpTT3QzaGtFRDc0TU96eDBWYS03aXhRYnZoc0VhNkpJNVpKSGFfMWxtWVRPYXZYYnktWnBGcEwyREExOG1QbzZSc1c4N3pDdkl5T2JvMXpWWjV1Mjd4Zk5Fak94Qk5jbjNMaXBFbEg2N2VUMw?oc=5",
+   "sources": 9,
    "recent6h": 2,
-   "score": 9.0,
+   "score": 10.0,
    "level": "besar",
    "first": "2026-12-07T21:29:27Z",
-   "last": "2026-12-08T17:44:11Z",
+   "last": "2026-12-08T19:39:58Z",
    "assets": "Minyak, emas, dolar AS, saham pertahanan",
    "more": [
+    {
+     "t": "Middle East latest: Four injured in Houthi drone attack on gas facility in Saudi Arabia",
+     "src": "The National",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOXZ1bVlXblF6bWo1cmpCWk8tV25fVWR4Yk81cDR3dlNJdWNsRG9ibHdkWU9hcHhWRUJEbXhUdTh2TzV2NzZHU2hnYUptanZTanBhdmh1U2t5b0gxcmpPYVR6WUNRNVQ0eTl4SmhHSFdmbnhtZGd2YkJpZklMeUkyZXdWSXZYLUs5M0dNNS05MFVURU0?oc=5",
+     "t_id": "Timur Tengah terbaru: Empat orang terluka dalam serangan drone Houthi terhadap fasilitas gas di Arab Saudi"
+    },
     {
      "t": "Saudi-Led Coalition Says It Downed Houthi Ballistic Missile Fired at Riyadh",
      "src": "The Defense Post",
@@ -73,15 +79,9 @@
      "src": "Gulf News",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTEZFeVZmVm5od3M3TGc4VGJYMzEyOWQycnQxdTJkV3BuSFRQcVpLTVJTRmN3RTloaV9mRVNCaVc2Y0pjQzdUa2h2akNyWkg3a0VqNEdkMzBvSFlFbEhFTmpQaGlDLURVWmZkWWNHR3hLZDdGTldieFlranEwdG0xWm9wYWNYVmJla3lITXdUWVp3OXRKUEVCSm5mNjNZNEdNOTJQOG9xamkzUXBqT0ZORUhZSdIByAFBVV95cUxNNzBFVndQbndaRFZmblFCdGpYUkM4dXotME9lN1BTQkc4WGJLa08tdjZZWW9lTzI3RFdDZFJaQzl0TnB2aC1qbVdoN1hBc3NybUNHV2VZM2JPeGpsem5YR21yU1VKOVRzelIzTm1VV1dJa1NSb2l3cXYwSVdpX3pLM1UzTENqcEdsSjcxcS0wTFg3anJRMDBLNl9BSEpNTkxXbUJONjNIUGxSSXNMaFdzallZUW12ZUlaZk90bmwwZ3BRa0xGMld1aw?oc=5",
      "t_id": "Empat orang terluka dalam serangan drone Houthi di pompa bensin Saudi; UEA mengutuk aksi mogok tersebut"
-    },
-    {
-     "t": "Houthis Fire Ballistic Missile At Riyadh December 8",
-     "src": "https://houseofsaud.com/",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaW5qWk5ieHYxNDJndzNrS21tS1NKd09VRDF2akFEMUZ5LXRHWVRoanNfYjR0NG0wX1BTX0hNbVVRdTU3YWFrcl9yV0hwRGxQUS1kY3ktX3JzblQycEl4RG9EYVBLZk9VV0p2czhTTkdRTFB6Yl8xMGdTRDBibFZyTFVn?oc=5",
-     "t_id": "Rudal Balistik Houthi Tembakkan ke Riyadh 8 Desember"
     }
    ],
-   "title_id": "Timur Tengah terbaru: Empat orang terluka dalam serangan drone Houthi terhadap fasilitas gas di Arab Saudi"
+   "title_id": "Arab Saudi menghancurkan situs peluncuran rudal balistik Houthi di Saada"
   },
   {
    "id": "indonesia-202612071402-eab5",
@@ -107,7 +107,7 @@
     {
      "t": "Polri Tangkap 14 Penyebar Hoaks Pemicu Kerusuhan di Malang dan Papua",
      "src": "Radar Jogja",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOa0EtVjdKNGJlR2d3NlVPOWdYLTRwR0xIdm9pQnJ2ejI5U3p3Rmd5d3ByZVdPQlNKek4zZVNwNnJuSl9kOUlneWN4R2FrVzl1YVNRWENhejN1NHJ6VVRjWk5TWUJHU1dpQ0ZkcDZlbFNVUERDVUpDcU5tbkVaOENtSzBhU3pTTVE3bXhpZGY5aHpHdjhjTFFoMkU5VzdsQmJtNGRBX2tnUVNld2tVTVhvVWNSckJEck9Zb1NEUNIBwgFBVV95cUxPMy1GOHRObzhFTmJYQUxtekV6Y1FBcVlSY2hQcUNhYWhVbk1lbEt3X2x4RFotRUdqOUdKWElBdXkwaHFUU2hCWVcxSDFJWERhTGJtNFgwb2lWY01sRmVTdEx4emtlXzNCMDBsMXhJTElSSlhZZkgwNng3OEQ5VEZQZ25TNTgzSW0zYmpMZ0Fzb0dTS01RWXRrSzh3ZkNXUldaYnpFWGwwTVRCQllvOF95Z2lWa005Unc3MDNRV0FjaEhkZw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMy1GOHRObzhFTmJYQUxtekV6Y1FBcVlSY2hQcUNhYWhVbk1lbEt3X2x4RFotRUdqOUdKWElBdXkwaHFUU2hCWVcxSDFJWERhTGJtNFgwb2lWY01sRmVTdEx4emtlXzNCMDBsMXhJTElSSlhZZkgwNng3OEQ5VEZQZ25TNTgzSW0zYmpMZ0Fzb0dTS01RWXRrSzh3ZkNXUldaYnpFWGwwTVRCQllvOF95Z2lWa005Unc3MDNRV0FjaEhkZ9IBwgFBVV95cUxPMy1GOHRObzhFTmJYQUxtekV6Y1FBcVlSY2hQcUNhYWhVbk1lbEt3X2x4RFotRUdqOUdKWElBdXkwaHFUU2hCWVcxSDFJWERhTGJtNFgwb2lWY01sRmVTdEx4emtlXzNCMDBsMXhJTElSSlhZZkgwNng3OEQ5VEZQZ25TNTgzSW0zYmpMZ0Fzb0dTS01RWXRrSzh3ZkNXUldaYnpFWGwwTVRCQllvOF95Z2lWa005Unc3MDNRV0FjaEhkZw?oc=5"
     },
     {
      "t": "Polri Pamer Wajah 8 Tersangka Penyebar Hoaks Kerusuhan Papua-Kendari dan Perannya",
@@ -238,8 +238,8 @@
    "src": "Al Jazeera",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZHA2RTdONVRIakxvWmtnQmZGXzRmLWFsVlFtZEZTSkp6OWtaRnplLTgyeWtFa1B5QXItVFlqNG9qOXdIMmo2QnRsYXdpQmRuZ0s5bWxpRTJhWVBJcFZGU3ljWkxtNnFLdlJKZl8wTlM1Wk8zTzdFalBkbjRqVFEtTlpZTUxXSlp3a2l2cDNLdk7SAZYBQVVfeXFMUExCS0dGQUlidkEtNDE3R2ZtSkJyUTRnaWxuOXJVRXN6RWhtdkdlTnpoX2pqM25oeGpkT0wtTEJDc1pmX0k0Smd3NVI0S2VOQ2NBLTZEcFRVaEhRcjlRd2ZGODhxd1Zad0tvbFoyRUktWF9TRFNPeU1UMHJvejlpSXpsclJ5enBQMlVMc1hVLVZlTHJ0bjN3?oc=5",
    "sources": 3,
-   "recent6h": 1,
-   "score": 3.5,
+   "recent6h": 0,
+   "score": 3.0,
    "level": "sedang",
    "first": "2026-12-07T16:47:04Z",
    "last": "2026-12-08T13:45:22Z",
@@ -259,6 +259,31 @@
     }
    ],
    "title_id": "Wabah Mpox diumumkan di Toronto: Apa yang kita ketahui"
+  },
+  {
+   "id": "transportasi-202612080654-595f",
+   "cat": "transportasi",
+   "label": "Gangguan penerbangan & transportasi",
+   "lang": "en",
+   "title": "FAA’s AI Air Traffic Control Rollout Faces Congressional Scrutiny",
+   "src": "Travel Radar",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQem4wTUtGRjMtb0tjQmh2VThhRENBWnlxM2ZSOGRBNTF2eWFuZUZrVHpOX1Z2LWQzQWE5azU5dVRYSTB4d2xRVFZ0N0VSUHM0UHRSNXBuSV85ckFsbE5BWFJPRXZfc2d4UkZ1UXFScFRHZmtUZGdteHlZYVZ2X1dJeVYxWDZFdm4wWlpSeFl0Q1VhLWVE?oc=5",
+   "sources": 2,
+   "recent6h": 1,
+   "score": 2.5,
+   "level": "kecil",
+   "first": "2026-12-08T06:54:13Z",
+   "last": "2026-12-08T17:27:53Z",
+   "assets": "Saham maskapai & pariwisata, minyak",
+   "more": [
+    {
+     "t": "FAA Outage Renews Scrutiny of Aging Air Traffic Systems as AI Moves Into Cockpits and Control Towers",
+     "src": "Avi-Go",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9IWEt2cWEyMmFmQU1JZ2pDSlY5TVhQb3JsTWs1QTI4Wk9OYm1DTTY4eFltOXNsclpKX0NPNzJUYXBpcExqaUFSQjlLd19KNG5qdGJnWm45T2xnMUxLdTlJaFFBTEw0UTROQ3pVSFVVTFhybEk?oc=5",
+     "t_id": "Pemadaman FAA Memperbarui Pengawasan Sistem Lalu Lintas Udara yang Menua seiring AI Berpindah ke Kokpit dan Menara Kontrol"
+    }
+   ],
+   "title_id": "Peluncuran Kontrol Lalu Lintas Udara AI FAA Menghadapi Pengawasan Kongres"
   },
   {
    "id": "siber-202612072227-bb7c",
@@ -376,11 +401,6 @@
    "last": "2026-12-08T10:34:00Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
-    {
-     "t": "Cerita Perantau Minang Diselamatkan oleh Warga Papua saat Kerusuhan",
-     "src": "Langgam.id",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS1d4UWp0UkFUazg2UURjTG0yRlp1X2JSVDJ0V0dMdVRBV2hqOFFBYkNjMllVSUE3NEJQNEVGNktkNlNoUkNwb1g5b01JTWpkZE9mNlAzSmoycElnakoxd0k2Zk5YVVNHZFllMXo2YklwdC1XVlFaNXRGalh0cXlhVVoyV01xV3BOdnhqODJRUzU?oc=5"
-    },
     {
      "t": "Pemprov Sumbar Kucurkan Bantuan Rp100 Juta untuk Perantau Minang Terdampak Kerusuhan di Papua",
      "src": "Kongkrit.com",
