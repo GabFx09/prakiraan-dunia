@@ -1,14 +1,23 @@
 {
- "updatedAt": "2026-12-08T08:38:43Z",
+ "updatedAt": "2026-12-08T08:53:18Z",
  "source": "Google News RSS",
  "items": [
   {
+   "topic": "ai-teknologi",
+   "lang": "en",
+   "t": "Market Movers blog: US markets fall as Nvidia dives another 7% after reporting delay",
+   "src": "Investment Week",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mZHNUUnlOeExDV2hSRjhxWEs0blpwaGhqUzIzQ054d1JaTnNIcGZWbkhtTDVwZFdwUXM5ekRkX2Z5UFJEWW5uMGtRSzVnd2NwZDFRUWZnYm9JWHFlTUptZzJGSHdKOS1oTEJxOUk0bFRWdw?oc=5",
+   "time": "2026-12-08T08:12:12Z",
+   "t_id": "Blog Penggerak Pasar: Pasar AS jatuh karena Nvidia turun 7% lagi setelah penundaan pelaporan"
+  },
+  {
    "topic": "indonesia",
    "lang": "id",
-   "t": "Inflasi Indonesia 2026 Melandai Berkat Pasokan Pangan dan Stabilitas Harga",
+   "t": "Pasokan Pangan Menekan Proyeksi Inflasi Indonesia 2026",
    "src": "شبكة تواصل الإخبارية",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEcjJINVRiM2pTN3VmZ1lHNlNmRkZDOGN5dUJreDhUbkQwMUxNSE92LVB5ZzQ4aWFManRFMmpDdnViQ2YwUDViMFdYTVFNUWxnRzM0?oc=5",
-   "time": "2026-12-08T08:17:55Z"
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oTnRmSUdFN2NkZDFza1VBeGFEdFFVVzd3QnhMd28zNFF3SGo1aWNzWXpfTC1ldXlYSnJEN0pUZXFrS1ZGakdzbFR4c1FVdVBCUWc4?oc=5",
+   "time": "2026-12-08T08:09:42Z"
   },
   {
    "topic": "indonesia",
@@ -17,15 +26,6 @@
    "src": "infotoday.id",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5TW40UHNGQ243WGRpcF80TktpSzN1T1Y5SEcyd2duQV9Xbm1aU1dQemtxOFJ0a2JXb3N3TGtPTk5PTlhWQUk0VzNfaGRHUzd6aGpIWm4zanpscndGdkwxNDM0bE1DXzJvelJNZzNkQQ?oc=5",
    "time": "2026-12-08T08:08:03Z"
-  },
-  {
-   "topic": "kripto",
-   "lang": "en",
-   "t": "BTC price range on Dec 8, 2026 at 4am EST Crypto Prediction Market",
-   "src": "Robinhood",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSS1RdnFTOFozRDF5bTM2dmI0NzBFaTdCelF2WDZtMWVUNEplaGJmRDZ2VVctOHlxeTdDQlZ4Wlh3OUJPMlViMEJQSjh0LU1aaHpYMzNrWEF4ckVpejBhMWt5VTk1bGthMF9hNUh4LXFnVTc1T01odTV0RVVJTkJsb3Npb1laekcwR0VtME11N3dTRzBtcVRPSkYzcmw2WmRiWklnQ21wMk9XeUx3WGQtOW5XTm4?oc=5",
-   "time": "2026-12-08T08:04:12Z",
-   "t_id": "Kisaran harga BTC pada 8 Des 2026 pukul 4 pagi EST Pasar Prediksi Kripto"
   },
   {
    "topic": "geopolitik",
@@ -45,15 +45,6 @@
    "time": "2026-12-08T07:58:11Z"
   },
   {
-   "topic": "geopolitik",
-   "lang": "en",
-   "t": "Another Non-Compliant Oil Tanker Catches Fire East of the Strait of Hormuz",
-   "src": "WANA News Agency",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd3NuMUpQRzRNNExxUjFaWUVRQkZHMndfa3JWSkl2Qm95bzh5blJMdy1xYUxYVUtTdjdOZFNITEM0OHVQMlRPWVR4RjloQjNLZ3VTTHNIRDhxYkI5RGhVWnlwYmZHNkRpQlpzUlFqVGN4WUxEeGU0b0NoeWpZNkltWmVzdV9MQ1J0QTRac2JhcEloak5BaU91cGNR?oc=5",
-   "time": "2026-12-08T07:57:10Z",
-   "t_id": "Kapal Tanker Minyak Lain yang Tidak Patuh Terbakar di Timur Selat Hormuz"
-  },
-  {
    "topic": "indonesia",
    "lang": "id",
    "t": "Inflasi 2026 Diprediksi Lebih Rendah dari 2025, Apa Saja Penentunya?",
@@ -69,6 +60,15 @@
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc=5",
    "time": "2026-12-08T07:33:34Z",
    "t_id": "Minyak terus mengalami penurunan karena kekhawatiran akan surplus melebihi risiko pengiriman Hormuz"
+  },
+  {
+   "topic": "geopolitik",
+   "lang": "en",
+   "t": "Oil Futures Rise as Middle East Tensions Persist",
+   "src": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa1pWR1E0d2gxc0RKc3F3SlhDd1Znd1NvX255emVDYkNaY2NVdzBrSDI4ZEN0aGZLRlZKanN3ZEVrT3RWbGZ5b0hqVnJGVHRZbU5FdWVDZ0VScmN1LUJESGNhV2xmbHNoek5FMHVPbDMzR2tMRFpERERLOVRHMzJDYTF2TFM2X2RBeDVqQnNQS0xRbWJBZzcyRGtYLUZUS3NHLXVTbjU0czA1MEU3YW9HeFIyZ3pXdVpDaTVYNWV3TQ?oc=5",
+   "time": "2026-12-08T07:24:43Z",
+   "t_id": "Minyak Berjangka Naik Seiring Berlanjutnya Ketegangan di Timur Tengah"
   },
   {
    "topic": "china",
@@ -90,10 +90,10 @@
   {
    "topic": "china",
    "lang": "en",
-   "t": "China's trade surplus is on track for a record year as November exports soar",
-   "src": "Newsday",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ObHpGcjhWZVRmNG9waVB3NU1uUl83ODFha18ycmQtVjNkODBqSWFvTEJTdGVXVUdndjM2YVhyckVKM1R2YXh3M0VWdG05M3YzLUdabk5PN2dfenBDS0VLc2dBMDNIR2pySG95RWNjQlllWlhtd3FXMDAzVEJQdw?oc=5",
-   "time": "2026-12-08T06:30:37Z",
+   "t": "China’s trade surplus is on track for a record year as November exports soar",
+   "src": "RiverBender.com",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JN0VvaHJmLVlPUDRLbGt0eHRVOUFvbkNxdzFqRE9ESFFBeGd5bktBM1pUTzFGWFdiS2pxWG1PMVFTaDVQQ1JPN0JiY1NyQWtxTFdHbm9LOWFJdVBDdjRhWXgxSVVrY0lx?oc=5",
+   "time": "2026-12-08T06:30:13Z",
    "t_id": "Surplus perdagangan Tiongkok berada di jalur yang tepat untuk mencapai rekor tahun ini seiring dengan melonjaknya ekspor pada bulan November"
   },
   {
@@ -130,15 +130,6 @@
    "src": "Nanovest",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZFY1V2hSQ2c0dE9VSE1uNWFUdmpnd0gwZE41bmV2LUxfclZjOVNBWGdiZVZFVjhrTUg3Yk5NaEpsNy0xa3N3Y0UtbEhUUHMtZWVLeFdkREdLejJlOHdITTBsNTFicHRzbFJKMXhudmhHcTVwUkhKa1dLU2k5aWpBcWxPMy0tVTE1a0hlYWpXalBBUXI3WmxFVGx0VVk?oc=5",
    "time": "2026-12-08T06:17:14Z"
-  },
-  {
-   "topic": "kripto",
-   "lang": "en",
-   "t": "Bitcoin Price (BTC - USD) price chart",
-   "src": "Business Insider",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHQWRxTlBFa2I4ek8tWVkzZGN4bFk0TDBuVEQ4VG83clNuWkJkVFBCaFMwTUhlRDZPMEZxamtkNzhGc2t2d1BvZWszaUhmNjV0MVJCenhLaFBMcElUUUtpR1phWFQ?oc=5",
-   "time": "2026-12-08T06:12:07Z",
-   "t_id": "Grafik harga Harga Bitcoin (BTC - USD)."
   },
   {
    "topic": "saham-as",
@@ -204,9 +195,9 @@
    "topic": "china",
    "lang": "en",
    "t": "China's trade surplus hits record $1.16 trillion as AI demand powers exports",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
-   "time": "2026-12-08T05:19:05Z",
+   "src": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTXNrZnpBdG50RXVNMnpzODI1RGJQVVFNYWw0TVZlWkxrclF5OGZPV1g3QTlSZmt5a0xhaGFHQUZiVV83M0dqcjlLYVBYbXZlOFFka2tiZXdjZWNHWGgxcTNxdzhyWDlVZHpsSUlKTXZzSUVJc0hJOVgxWENaeE9QeHAtV0tfVHVMYjNiQXdqT3VmYVU?oc=5",
+   "time": "2026-12-08T05:18:00Z",
    "t_id": "Surplus perdagangan Tiongkok mencapai rekor $1,16 triliun karena permintaan AI mendorong ekspor"
   },
   {
@@ -216,15 +207,6 @@
    "src": "Pasardana",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcWp6Ukl6R3NkWFBEbXQ4Z1VRdm5rZWZ2a3FwaldFck4yaGlpUkI1TUM5ODJ5eHRPS1VSQ1E4cWhBWGYxdUdMNXZIOEJkQU9LazBKUVNUN3JndVFIMW1BRWVTQ0pBZW03SHlLdC1YVzUyZGN4bzBNU2VUSG5vRzhOVVBiTi1rVnZMQ1E?oc=5",
    "time": "2026-12-08T05:16:00Z"
-  },
-  {
-   "topic": "china",
-   "lang": "en",
-   "t": "China's trade surplus hits record $1.16 trillion as exports stay strong",
-   "src": "Business Standard",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNU05XQzVaNi12bXFZMTl0QTVqaWFNS0R0Q1pPX1FzdGNoTVFyUHNtLXlQc184NVhqaG15Tnc5ZlY4Rm8yRDdjNXR4cllxSDUzNklBWkRyWC14NzUwX2ktbEpsSHVURzNBV20ycEpMYkFLTk5lRk9hQ0lWMGx6anUzTUhGeEZDSURmdEJydERSZ1dyRWpEeWU4S0phYThldjA3Q2FYaHVoVWdqV1RyT1NKZUVrRUhaRURvSHluS0huRlJkcjNsdlNNTm5XampqcHVT0gHWAUFVX3lxTE13YlJVaGpfbHV2U2p2Mm9zU1dPeWtlNm5YbjVuTEdBSUlfeU40c0hfRTFqZlpTeU1YYXVQbzVYU1VyUUF2dmtPSjU1NTB5UUZBRjlkOU5tczlXQ0tJdUZhaXJWRFFHcjNvT3pVcUQ4dy1KQUZ0N0stTHFRa3Byd0hjSlktODRKX0lLN0Jmc2VBZGQtandhLVE5SEtnTUJmMy05VFJtX2pXYnplRkQ2ZzlQblMycWtoclVwaTdHZWFSOXN3dE9xbEFxaUVNVUVxSEV6YW9OY2c?oc=5",
-   "time": "2026-12-08T05:08:08Z",
-   "t_id": "Surplus perdagangan Tiongkok mencapai rekor $1,16 triliun karena ekspor tetap kuat"
   },
   {
    "topic": "indonesia",
@@ -270,10 +252,10 @@
   {
    "topic": "indonesia",
    "lang": "id",
-   "t": "Rupiah di Rekor Terlemah: Lindung Nilai Syariah Masih Sebatas Fatwa",
-   "src": "Gaza Media",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTlAzanVPUkF2SmpsX0phREZOcERGeWwxRVoydEljR1B5UVZXQndXWDRkcjI1SHpSRWxWOTlpeW00WElyZklHTS1Xdk9zdTZSV3NWdktYMlFIa3hwR0ltTlpFZndjeGhjXzFOSVM0OHRpNzNEdGJCaGpySjVuUzItaUxsTldzWEc3emMyRmFsYjBkdmc?oc=5",
-   "time": "2026-12-08T03:09:47Z"
+   "t": "Ketum Gapki Ungkap Pelemahan Rupiah Justru Bebani Biaya Pupuk Kebun Sawit hingga 40 Persen, Cadangan Devisa BI Naik Jadi US$147,9 Miliar",
+   "src": "Sawit Indonesia",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNR3BsT1o2VmxkS2ZYVlFhbUxRLTBkZjlZLUFNaHJneWhaRmNfSVc1VEF3SUQ2b2RFbzExZHFOd3FxYnBsVEtHLUo5TUg3VVhtdkZzdlNjUWxfS1ltaHR5a1k1WkNTQjJxNllzYmVjUmZmbk5aSmgyQy14NnAxbkY5TnZ0WkpGR3RtSmhlYnFSd1lVVWtBNWVvUFV3bS0tN0dkV3RxajN4RURzcmV1S2plalhUSnZyeGVGUkx2TEZ2SWtkME50YjFJT0NjS1RRaWdTOHp3aUM1SkVzRWxSVnZyb0txTk4xRGpfSXlueDh3bXRyVDZN?oc=5",
+   "time": "2026-12-08T04:01:16Z"
   },
   {
    "topic": "china",
@@ -287,18 +269,18 @@
   {
    "topic": "indonesia",
    "lang": "id",
-   "t": "Rupiah Dibuka Menguat ke Rp18.350/US$ Pagi Ini",
-   "src": "CNBC Indonesia",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUVhvakdyRVBrNktVZHVZX3lhdHRHUXJfS05ieFQ5aUl6dFhYczI4amU3c0RTUDhFY0RuWFlsNG16NjgtSFYzVjJvUDdtUU1nSXBKVDZpZ2VEaUY0bXZoaDh1VS1tTFpaRUhYNTZrY203OUpuSzRoQ0MxdzhTVW9XMW5VN2llSlRXdy1tY2JSMzZBaktOWkZ0MTRJOXBYMjBVVWlxbEdMNVQyLTTSAbABQVVfeXFMUDlDSTFiZXJDakJqRTBOcDlfazgtNklVUl9KSDFXWWlVT2hKRXJ1bWZiSXZuTEk2NklBSVJhSXhOTmhrbkRrSGNUaHNpcnBtbDRqSjN6aXJ0V1R2V3FYMlVlajRVMVlRR3ZqYXg4eVBQMzV1eDQ4REZKNi1kVHpZMXFaZ0UyMVJONUE1NUxPWmdZSjVVR2JaNjVMY2FUdENJU2JfMXZpRzYxOEk0OGxSa3U?oc=5",
-   "time": "2026-12-08T02:08:46Z"
+   "t": "IHSG Mengawali Perdagangan di Zona Hijau, Investor Cermati Sentimen Global",
+   "src": "TopBusiness.id",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZnl2Qmlib3FlWVgwdGVxNHdITjVjN0RBdWNyNFBHS3RMU3lBS2VmTzY2MHF2Wk9kTDVOOUp0QjR3eW5kVlVZWVd2U3JfZzVRVURRV1g0c2ZVTDRBTFlQOVBBRmZFYU1scWU4SWN2NnlqY25WNVlZYzVESDkwa1NmY2Fqb19xZHU3dVR1eXRXdEwtX2dEelc1dS1UbVR1SDdnRXROYzBHaG5OdFY5Y2xtQXl3?oc=5",
+   "time": "2026-12-08T02:24:00Z"
   },
   {
    "topic": "indonesia",
    "lang": "id",
-   "t": "IHSG Dibayangi Tekanan Jelang Keputusan Suku Bunga The Fed",
-   "src": "TVRI News",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWmRIUVAxd01WVFI0ZEpiUjBKSE1FZk5YMklhX3dCdHFNX2hPbFZvRGFhT09ldVpYNlhITXFhZjh5bmplQk1rOW9iREJnRnZsX25OcW51RV9FSnpoNEZCTU5nQVFtUXJVNnNCcHBRbU5aOC1kQXNPYVhUU3E4X3ZTNnF4X0RzZjVZc0MyNmF4ZmV6YUlkNmE2Ymc4dlc4TXo0VnhRTg?oc=5",
-   "time": "2026-12-08T01:49:22Z"
+   "t": "Rupiah Dibuka Menguat ke Rp18.350/US$ Pagi Ini",
+   "src": "CNBC Indonesia",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUVhvakdyRVBrNktVZHVZX3lhdHRHUXJfS05ieFQ5aUl6dFhYczI4amU3c0RTUDhFY0RuWFlsNG16NjgtSFYzVjJvUDdtUU1nSXBKVDZpZ2VEaUY0bXZoaDh1VS1tTFpaRUhYNTZrY203OUpuSzRoQ0MxdzhTVW9XMW5VN2llSlRXdy1tY2JSMzZBaktOWkZ0MTRJOXBYMjBVVWlxbEdMNVQyLTTSAbABQVVfeXFMUDlDSTFiZXJDakJqRTBOcDlfazgtNklVUl9KSDFXWWlVT2hKRXJ1bWZiSXZuTEk2NklBSVJhSXhOTmhrbkRrSGNUaHNpcnBtbDRqSjN6aXJ0V1R2V3FYMlVlajRVMVlRR3ZqYXg4eVBQMzV1eDQ4REZKNi1kVHpZMXFaZ0UyMVJONUE1NUxPWmdZSjVVR2JaNjVMY2FUdENJU2JfMXZpRzYxOEk0OGxSa3U?oc=5",
+   "time": "2026-12-08T02:08:46Z"
   },
   {
    "topic": "saham-as",
@@ -327,6 +309,15 @@
    "time": "2026-12-08T01:04:16Z"
   },
   {
+   "topic": "kripto",
+   "lang": "en",
+   "t": "Why Bitcoin’s Price Is Crashing and What It Means for Crypto",
+   "src": "Bitcoin News",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWlBU1VKLUdnMG5pNHNZMHFtQ3UtVmNhTThNWXg3WE5Hcnp1QVg5Q09WMUtaY2ZfdWVCWk43Z01WcTgxRTBSaWFPRV9hQ1gyeUd0TFJ0cjJkaTV4VThmOFZCcHVrcWhjNWFNZ2NHemctYzRJemQ3Q1RIRHBqbEItQzJ2S3hyUHFNZHVVb0hlZDVQbG1CNC1UcGNTQmhTcXZGMTBldk13?oc=5",
+   "time": "2026-12-08T01:00:00Z",
+   "t_id": "Mengapa Harga Bitcoin Jatuh dan Apa Artinya bagi Kripto"
+  },
+  {
    "topic": "china",
    "lang": "en",
    "t": "China pledges to modernise factories as US trade truce nears expiry",
@@ -343,6 +334,15 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IOXdBT1hjRlJNdGxZRnRndm51RGNwZ1ViOHhKaXpFM09nejJGM0VPbVpIMWd2S3pqd0FheTgzQnBYdW95SXoxYmlwWHdrb2NGUVdsYktpMGdaT3VWaFJUN3VnSXZqamxWVVJqS3lFY3BqYVRzUnc?oc=5",
    "time": "2026-12-08T00:35:00Z",
    "t_id": "Badai Kontrol Internal Nvidia Memicu Penjualan AI; Saham Taiwan Tergelincir Di Bawah 40.000 karena Institusi Mengincar Dua Variabel Utama"
+  },
+  {
+   "topic": "china",
+   "lang": "en",
+   "t": "A Third of Everything Is Now Made in China. It’s a Huge Problem for Everyone Else.",
+   "src": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZjBqeE1uLXJVeDBJZmJmWDQ3M2NGZGtWeTNaLWpBcFpMWmI1RmtKMDc3MXlWS0d4bTF2c1FuNmpZcUcwNzBfUU9HU3hIUzJUcURFNHJFWVhYc2tCN0YxbWVvOVlROXM4QjBDS3V0ZVhuTW5YazAzaTBxSXVwdk5fd1RR?oc=5",
+   "time": "2026-12-08T00:24:53Z",
+   "t_id": "Sepertiga Semuanya Sekarang Dibuat di Tiongkok. Ini adalah Masalah Besar bagi Semua Orang."
   },
   {
    "topic": "ai-teknologi",
@@ -458,6 +458,15 @@
    "t_id": "Nvidia dan saham AI lainnya menyeret Wall Street lebih rendah karena Tesla anjlok 10%"
   },
   {
+   "topic": "kripto",
+   "lang": "en",
+   "t": "Current price of Bitcoin for December 7, 2026",
+   "src": "Fortune",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KX2tJSEN3NnNOVkVzd3RBRjRSQVFzVGZudXRYV2dqNFFwMzVtOE1IWUloUkxGb0NnNHFCRy1jNHpBRGFkQnhmR3RuemdqYzZtNEotRC1qS0x3czdaZG5McVVobGVoUlk?oc=5",
+   "time": "2026-12-07T21:33:59Z",
+   "t_id": "Harga Bitcoin saat ini untuk 7 Desember 2026"
+  },
+  {
    "topic": "ai-teknologi",
    "lang": "en",
    "t": "Cerebras Sinks 6%, Nvidia Down 6% as AI Chip Selloff Deepens Ahead of Fed",
@@ -510,15 +519,6 @@
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbU1CQnVEcmdvTWdqNjlSSFc1WXZ0U1p6ZkhJTDdPSDJoZmpuRnVpNmxfUmhrbGItY1Q5YjBJRk41TlVYajhHQnVyOGl5RS1Nc0ItQjQtdnVLSDF5Mkl3MnBMTU1uREVpU2VOenFwZjVETWFIbDBvMmJEenpZRk1ERFNJOWhvM1hjV2hiczlBUGNLNnQ0MHhUSnlqaHlfSGhVQkFz?oc=5",
    "time": "2026-12-07T21:04:00Z",
    "t_id": "Harga Emas Hari Ini 07 Desember 2026"
-  },
-  {
-   "topic": "saham-as",
-   "lang": "en",
-   "t": "S&P 500 Index",
-   "src": "Business Insider",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3bTNBb2c1OGQzbFROZUQ3aTN1aVIzbzdWOGdIUEhrbWVmWUtQajNGZUJldnJhWXlkOVR4SHFob2ZSNlVrQnhpZy1OeDVGV3A0SXdPaHU3U1o5bEhobF94Tk40X0pZUQ?oc=5",
-   "time": "2026-12-07T21:03:28Z",
-   "t_id": "Indeks S&P 500"
   }
  ],
  "errors": []
