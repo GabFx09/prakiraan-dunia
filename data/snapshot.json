@@ -185,17 +185,6 @@
   ],
   "history": [
     {
-      "t": "2026-11-15T15:58:00Z",
-      "risk": 79,
-      "btc": 64695.39,
-      "gold": 3886.3,
-      "brent": 95.84,
-      "spx": 7561.67,
-      "ihsg": 5344.406,
-      "usdidr": 18190.0,
-      "ust10": 5.154
-    },
-    {
       "t": "2026-11-15T19:00:00Z",
       "risk": 79,
       "btc": 64612.19,
@@ -2031,6 +2020,17 @@
       "ihsg": 5352.618,
       "usdidr": 18375.0,
       "ust10": 5.004
+    },
+    {
+      "t": "2026-12-08T12:57:54Z",
+      "risk": 82,
+      "btc": 47712.36,
+      "gold": 3795.7,
+      "brent": 90.65,
+      "spx": 7222.54,
+      "ihsg": 5352.618,
+      "usdidr": 18375.0,
+      "ust10": 5.004
     }
   ],
   "horizons": [
@@ -2477,6 +2477,22 @@
   },
   "news": [
     {
+      "t": "Rupiah sempat menyentuh Rp18.400 per dolar AS; Gubernur BI sebut rupiah undervalued dan terus dijaga",
+      "src": "InvestorTrust",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVGUwalNWMDlPQjEyeWtSR0JHNnhacnlacmh1SFpEWlYtcVRjajhCeHZiLVpTZFBmS2VSLVU4UHE1REpZSExkbjlHcmpkaFZlUGd2YW5LRnpVRG1JbmY0NkUzMjZHZkUyWVpyZ29aWVQtOTZWRFFoYUloWXQzcWh4V1JTSzNDQzFzVWhwWXNvUVlLVFg0cnUtTEVn?oc=5",
+      "time": "2026-12-08T12:31:00Z",
+      "impact": "turun",
+      "assets": "Rupiah, IHSG, SBN"
+    },
+    {
+      "t": "IRGC Iran mengklaim kapal tanker minyak menabrak ranjau laut di Selat Hormuz",
+      "src": "Quantum Commodity Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSUFvb2w1Qm1iYV8zZEVPSDQ2YXJGWUVxWW1iS042ME9WSEZHVmRVcTllTjQyLXUtc0NPaE54ZU85U0RiSnF0NkdVU0hKbjY2OVVyRTAwbUtKcDhkZEM5OFVJNFR3MjRDeENqc0V3N1dPOC1kRndrS3ViNTlka2prYzlCeEk1eFNqbzBacDd1ZmtTWExSdFE5NWdjY2stMzZBdzlZ?oc=5",
+      "time": "2026-12-08T12:44:07Z",
+      "impact": "naik",
+      "assets": "Minyak, emas, rupiah"
+    },
+    {
       "t": "Surplus dagang China capai rekor $1,16 triliun didorong ekspor permintaan AI",
       "src": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
@@ -2555,22 +2571,6 @@
       "time": "2026-12-07T02:47:00Z",
       "impact": "naik",
       "assets": "Minyak Brent, emas, rupiah"
-    },
-    {
-      "t": "Cadangan devisa Indonesia naik menjadi US$147,9 miliar",
-      "src": "detikFinance",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ2EyY0VidmViSjlKWFhILWpEY2NKNDZaa2V6UVFYRXZLS29Sa21GYmhrLUduYmhYOE50X1NNTWhFdTBHczlLOEJYZkZjMXRCNU9qT1p2WktjQk1PNHRvajZ1cWh2bmU2VWhNWmFWWm9OeFZCSm83SnpPTl9NOURXVUsteVEzaDRYN3BORmcyeFNkU1Y1eXJGc3Q2Q2fSAaIBQVVfeXFMUDAxN3MzNEVVajJmdTZ3ck54RWRRS1FfTklYQnJ1RnV5UzM4T1VlUE0xanNxMnRPTDZPeV9VSEF5OWVnR25taXBoNlBLUUk3cWxUUmlNNmdxaFI5cE9FcmpsT2JVcjEyVVZHYlJOaVoyX05VR2FSU0JPU1plX281RExmMXh4WGVrMzJPbWExXzdEbmxqNmZKQnI0Q2FIdldCSHdB?oc=5",
-      "time": "2026-12-07T03:34:54Z",
-      "impact": "turun",
-      "assets": "Rupiah, IHSG, SBN"
-    },
-    {
-      "t": "AS menyatakan F-16 yang jatuh dekat Hormuz pada 4 Des tertembak pesawat AS sendiri, bukan oleh Iran; investigasi berlangsung",
-      "src": "The Japan Times",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbmtLYkp1UGk0c3VpS0pXQmV3ZWFZc20ta0k5c1pPM1JfU3J0Z3ExeHlWLVVNNjdPT21ycmpSbGNxRk8ycV9qZFVqTS0ydC1hTWhZZEtwQ2ZEOG5XV1BEVWpreFVvSk1kRTNIUzJHRHFka3RlMmhzaElRUVNFMkZZQUJyTDVHUQ?oc=5",
-      "time": "2026-12-06T22:49:00Z",
-      "impact": "netral",
-      "assets": "Minyak Brent, emas, rupiah"
     }
   ],
   "readings": [
@@ -2595,24 +2595,24 @@
     },
     {
       "c": "pos",
-      "d": "+0,12% hari ini",
+      "d": "+0,85% hari ini",
       "h": "brent",
       "k": "Minyak Brent",
-      "v": "$90,00"
+      "v": "$90,65"
     },
     {
       "c": "neu",
-      "d": "+0,52% hari ini",
+      "d": "+0,29% hari ini",
       "h": "gold",
       "k": "Emas / oz",
-      "v": "$3.804"
+      "v": "$3.796"
     },
     {
       "c": "neu",
-      "d": "+0,38% hari ini",
+      "d": "+0,65% hari ini",
       "h": "btc",
       "k": "Bitcoin",
-      "v": "$47.586"
+      "v": "$47.712"
     },
     {
       "c": "neu",
@@ -2646,7 +2646,7 @@
   "regimeTitle": "Bunga AS tinggi, saham AI dan kripto tertekan, Hormuz rapuh",
   "risk": 82,
   "riskNote": "Risiko tinggi: Fed diperkirakan naik, Hormuz buntu, rupiah tertekan, saham AI rapuh; inflasi RI turun dan cadev naik sedikit menenangkan.",
-  "updatedAt": "2026-12-08T09:58:00Z",
+  "updatedAt": "2026-12-08T12:57:54Z",
   "cycles": [
     {
       "id": "ekonomi",
@@ -2937,7 +2937,7 @@
     {
       "k": "Geopolitik",
       "v": 79,
-      "note": "Hormuz rapuh; F-16 jatuh (friendly fire)"
+      "note": "Hormuz rapuh; klaim tanker kena ranjau"
     },
     {
       "k": "Inflasi & suku bunga",
@@ -2957,18 +2957,18 @@
     {
       "k": "Indonesia",
       "v": 78,
-      "note": "Rupiah ~18.324; IHSG turun 4 hari"
+      "note": "Rupiah tembus ~18.400; IHSG turun 5 hari"
     }
   ],
   "alerts": [],
   "brief": {
     "date": "2026-12-08",
     "points": [
-      "Wall Street turun Senin (S&P 500 -1,0%) karena kekhawatiran pertumbuhan AI; Nvidia dan Tesla tertekan menjelang keputusan Fed 9 Des (kenaikan 25 bps diperkirakan).",
-      "Iran menyebut tiga-empat tanker terkena ranjau di Selat Hormuz; Brent bertahan ~$90 karena kekhawatiran surplus pasokan.",
-      "Rupiah ~Rp18.375 per dolar; IHSG ditutup 5.352,6 (-0,10%), melemah empat hari beruntun. Survei konsumen BI ikut menggerakkan rupiah.",
-      "Emas ~$3.804 menunggu keputusan Fed, Bitcoin ~$47.600, yield UST10 ~5,0%. Surplus dagang China rekor $1,16 triliun.",
-      "Pantau: Fed 9 Des (WIB 10 Des dini hari), CPI AS 10 Des, RDG BI 15-16 Des, kabar Hormuz."
+      "Keputusan Fed 9 Des (WIB 10 Des dini hari) jadi sorotan utama; kenaikan 25 bps diperkirakan, disusul data CPI AS.",
+      "Rupiah sempat menyentuh Rp18.400 per dolar; Gubernur BI menyebut rupiah undervalued dan berjanji terus menjaga stabilitas. Kini ~Rp18.375.",
+      "Iran mengklaim sebuah tanker menabrak ranjau di Selat Hormuz; Brent ~$90,7 karena risiko pengiriman mengimbangi kekhawatiran surplus pasokan.",
+      "Wall Street turun (S&P 500 -1,0%) dipicu aksi jual saham AI; IHSG turun lima hari beruntun, Bitcoin ~$47.700, emas ~$3.796, UST10 ~5,0%.",
+      "Pantau: Fed 9 Des, CPI AS 10 Des, RDG BI 15-16 Des, kabar Hormuz."
     ]
   },
   "calendar": [
