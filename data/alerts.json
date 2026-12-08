@@ -1,7 +1,17 @@
 {
- "updatedAt": "2026-12-08T13:23:00Z",
+ "updatedAt": "2026-12-08T13:52:21Z",
  "channel": "Prakiraan Dunia",
  "items": [
+  {
+   "id": "ev-kesehatan-202612071633-55de",
+   "time": "2026-12-08T13:52:21Z",
+   "orig": "Commentary assesses 2026 Bundibugyo virus outbreak amid lack of licensed countermeasures",
+   "level": "penting",
+   "kind": "peristiwa",
+   "title": "🌍 Kesehatan: Komentar menilai wabah virus Bundibugyo tahun 2026 di tengah kurangnya tindakan penanggulangan yang berlisensi",
+   "body": "Diberitakan 6 media (Bioengineer.org). Biasanya berdampak ke: Saham farmasi, maskapai, pasar luas. Judul asli: Commentary assesses 2026 Bundibugyo virus outbreak amid lack of licensed countermeasures. Berita lain: Nigeria Menyatakan Wabah Ebola Berakhir Setelah 42 Hari Tanpa Infeksi Baru (LEADERSHIP Newspapers); Nigeria mengumumkan berakhirnya wabah Ebola setelah periode 42 hari (UkrMedia News)",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSllveEZuWW5UOUlfUkQ2R2VrcGtETFM1MHJQQUZlUTEzR2pIUmFRVHF2YmRKTXp0RFNUbFhmTFpydmxFM05TcWRLWHRYZjZvaTVXTFliSldBeW1ZZFFKSk1mSGVMZWRqdjZoVXQxeEYwa2JaQnBoQmFka1o4eVpxN2c5N1lPRWxLc3RhdkJyYlVpUmVudEppU3NseDh5cUxGOFNyUUVmY1Nsd3A5V2dFMjFobw?oc=5"
+  },
   {
    "id": "ev-perang-202612071757-a1c5",
    "time": "2026-12-08T13:23:00Z",
@@ -590,16 +600,6 @@
    "title": "Emas anjlok 4,0% dalam sehari",
    "body": "Harga terakhir 3.539. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
    "url": "https://gabfx09.github.io/prakiraan-dunia/#gold"
-  },
-  {
-   "id": "px-usdidr-20261121-up",
-   "time": "2026-11-21T00:14:42Z",
-   "level": "kritis",
-   "kind": "harga",
-   "key": "usdidr",
-   "title": "Rupiah melemah tajam: USD/IDR 18.158 (+3,20%)",
-   "body": "Harga terakhir 18.158. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
-   "url": "https://gabfx09.github.io/prakiraan-dunia/#usdidr"
   }
  ],
  "sent": [
@@ -620,6 +620,7 @@
   "ev-kerusuhan-202611271222-6e69",
   "ev-kesehatan-202612041820-a9fa",
   "ev-kesehatan-202612071223-3d6f",
+  "ev-kesehatan-202612071633-55de",
   "ev-perang-202611201236-71a4",
   "ev-perang-202611280313-98c2",
   "ev-perang-202611290359-51cf",
@@ -661,7 +662,6 @@
   "px-spx-20261123-down",
   "px-spx-20261123-up",
   "px-spx-20261124-up",
-  "px-usdidr-20261121-up",
   "px-usdidr-20261207-up"
  ]
 }
