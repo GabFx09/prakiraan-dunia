@@ -1,25 +1,7 @@
 {
- "updatedAt": "2026-12-08T15:49:08Z",
+ "updatedAt": "2026-12-08T16:03:50Z",
  "source": "Google News RSS",
  "items": [
-  {
-   "topic": "bank-sentral",
-   "lang": "en",
-   "t": "Fed meeting live updates: Federal Reserve meets for final interest rate decision of 2026, with dot plot in focus",
-   "src": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOWmprM3FmUUFqdGJ4ZXZLUjlucl90N0NvNzR4SXV0UEhudU9ILVVUNTRYa3lQbVk1ZXpuS0hESGxvYW9GelhOeGhXcEdWS1R0bzhvUm9Bdkx3T0VUXzV6dWV0THdyOXdveUQ5UUozRmM4M3l5MEpyVXNCbGpLMUtxd3oyalp6MWxvMy0wUEkzcU8zbDFsR1hJalhfTkxSZlFnMHZRMDREcXVNY1B6d1hKd0ctYkl4bThKVDUtSVl1UU9zdF9vSzg2LVBCblllakRPNkZISE55alhxblhSa3pNRWUtRXJna2pzTUVhWnVrQXNjQXZGUU80?oc=5",
-   "time": "2026-12-08T15:35:11Z",
-   "t_id": "Pembaruan langsung pertemuan Fed: Federal Reserve bertemu untuk menentukan keputusan akhir suku bunga pada tahun 2026, dengan titik plot sebagai fokus"
-  },
-  {
-   "topic": "saham-as",
-   "lang": "en",
-   "t": "S&P 500 Index",
-   "src": "Business Insider",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3bTNBb2c1OGQzbFROZUQ3aTN1aVIzbzdWOGdIUEhrbWVmWUtQajNGZUJldnJhWXlkOVR4SHFob2ZSNlVrQnhpZy1OeDVGV3A0SXdPaHU3U1o5bEhobF94Tk40X0pZUQ?oc=5",
-   "time": "2026-12-08T15:17:45Z",
-   "t_id": "Indeks S&P 500"
-  },
   {
    "topic": "indonesia",
    "lang": "id",
@@ -29,6 +11,15 @@
    "time": "2026-12-08T15:10:00Z"
   },
   {
+   "topic": "kripto",
+   "lang": "en",
+   "t": "Bitcoin’s Descent Is Now Longest on Record as AI Fears Linger",
+   "src": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTklFQWx4MS1ySzZhUldvM2RBNGFwT0FMeDNXeDFmYURoeW9NZE5FWmhlUlEzaHYtOUtDa29aM1JKUVFPM09BRlZGVnU4RTVxdzVVNmM4RHhuV0EtVURKaUtLeUcySlExekR4VzlFcVFrZ0MxdFVUVlVuV3dsVUhJTXQ2andweGRiUDgzcHR3R0RIN1piSWxPQ0NPMDI1d0w5NkptSHA3X2s5UWdnc3duVzVR?oc=5",
+   "time": "2026-12-08T15:06:04Z",
+   "t_id": "Penurunan Bitcoin Kini Terpanjang dalam Rekor karena Kekhawatiran AI Berlama-lama"
+  },
+  {
    "topic": "geopolitik",
    "lang": "en",
    "t": "Tanker attacks risk holding up oil trade shuttles in Gulf",
@@ -36,6 +27,15 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEMkdtdUdnUVBlZnplc243cWZTNGhCc0p6UWpMRktKY040X3JHLXgwQy1nU2JtdzZDQnF6RjRmZDIxSDhqRjFua29qNXJGMF9vaVBHd1AxdW5sR1hXRDB4S1NtN0Q4eVByUjg0?oc=5",
    "time": "2026-12-08T15:04:13Z",
    "t_id": "Serangan kapal tanker berisiko menghambat angkutan perdagangan minyak di Teluk"
+  },
+  {
+   "topic": "saham-as",
+   "lang": "en",
+   "t": "Wall St opens higher after AI-led drop",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1FneVpBMk4tTDlmeVlqeWFZRkZfMFBlMnBmUFZlQkZ6cXFpQzRldDBweGVrWVlkYnF6UDA1bHJFbGdWSENkZTFyeDNrVFlqVUlfQXNYMmZwY0ZlVWtFNTYzWHpYUFo3Yy1BYkNJQ1ZpeVNXVVFuVTZXdEc3eWZ3WjV5X0xqRlZuM0FLMlNZMTZqSzVHRGFZR0Ywaw?oc=5",
+   "time": "2026-12-08T14:50:13Z",
+   "t_id": "Wall St dibuka lebih tinggi setelah penurunan yang disebabkan oleh AI"
   },
   {
    "topic": "kripto",
@@ -53,15 +53,6 @@
    "src": "CNN Indonesia",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTkdPSEdWYWxKZHlLYW9qdTdDQlZrOUYxQXhfTmdlb3NURlBfblZqdFdBLXVweWlnZjNxbFVxclRwcmxpdUZkcC1YVE5ldlNRa2VxdDdCZl9FUjYydWxRUHVYTjNRbFdTSFhEV1FEUkh5c1pEZlNCUWNQUElVVDJsRkN1U2s0YmNLUW1YeXhkcU9mRzU2dU9YLWIxTjlhcXg5ZDNRVjYyYkpKQk5GMnNMZE1UTUpOU09yczRKYjFuOUtoMWlz0gHKAUFVX3lxTE9abExUaGJVTnVxUGJkVjJUdlBkVUxXRnVrTWoyV2g5dWQ4S2t2eU5MT3JOYlBBTWxCSzFPa21mT1ZxX1hzblRNWUpQVU12dUctNTh5V0daSkUzTU1POGxKa0piVjRfb19CZHhHaEZaM2Vja1F1SDFnV2FyM3oyUHVfWC1Ld2Fqd25mRnNkNFdFQVNIOXJxbGFKOHF6TEx4R3Ewd2JJREhXZEpQVzE0TTlwckhoV3VEcVlHVFBaNmw1aF9iUktBTkJoYmc?oc=5",
    "time": "2026-12-08T14:19:46Z"
-  },
-  {
-   "topic": "emas",
-   "lang": "en",
-   "t": "Gold Prices Today: What Investors Need to Know About Gold’s Latest Move",
-   "src": "24/7 Wall St.",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaThfdEs1a1M4ZGpYak4zWXkycEdZS080M1JPZ1lvdHkyeDRRejF4WTJxVUFZUzFvZFNmYTBMXzNVT0lGTmpucEdoWDV1NS1fUjlENUFVNGxuS1hrRUh0Z1BVWU9maU9TNUlpbk9Bblp0eVNnU3JZeW90UVd6TFd1dWhDQlJvVzlLVVhuNXgyVFFhYlZ1Mk9GOFQ4bVRZbXJlNXlxOUdrczlsTzZwRTVvWmhQcw?oc=5",
-   "time": "2026-12-08T14:18:00Z",
-   "t_id": "Harga Emas Hari Ini: Yang Perlu Diketahui Investor Tentang Pergerakan Terbaru Emas"
   },
   {
    "topic": "geopolitik",
@@ -127,13 +118,13 @@
    "t_id": "Harga minyak naik karena risiko pengiriman Hormuz melebihi kekhawatiran berlebih"
   },
   {
-   "topic": "china",
+   "topic": "saham-as",
    "lang": "en",
-   "t": "China's trade surplus is on track for a record year as November exports soar",
-   "src": "Naharnet",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZVZhWU1QZkNIUlNid3BNVlRxMUNhelMzUFBGTVVvdEtjWnpibGtEWlJLWWVJcURncklvUmlEZy1sVFVQNWZoUlJvOFBGN1B2YTFWUlA0Z2JSX1lWVGdlakVraDdCeHhBNm51VnRlLURuRUxycU1ZYktMTFBsSFY0S0tYNzVuUjI1YUlmajBxM2JxMmxWT0ZsekNHeG1hUFZJc0E4OUFLUEpkWGplVE1ENVQweGdQdjB0?oc=5",
-   "time": "2026-12-08T13:53:48Z",
-   "t_id": "Surplus perdagangan Tiongkok berada di jalur yang tepat untuk mencapai rekor tahun ini seiring dengan melonjaknya ekspor pada bulan November"
+   "t": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off",
+   "src": "Boston Herald",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wY05qdEFQLVdqUTc5dlFGMkxKdm9FTE5EOXg1dWlyTlhRQkJTUkJVeG13ZDdNdVc1Qzh4YmFyd0UyYjdEMU43SVhheE1NbW9MeWpuYnFYcnQ2SU9GcWV0SE9Ga3BWUzU3ZjZ4dEJ6Yw?oc=5",
+   "time": "2026-12-08T13:56:47Z",
+   "t_id": "Wall Street mengikuti kenaikan pasar global pada Selasa pagi setelah aksi jual AI selama dua hari"
   },
   {
    "topic": "indonesia",
@@ -169,15 +160,6 @@
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9STFlvdmtqcDlPdW83YktHSzZOWE1iWGwtMUtqY0pwS19lUHBFVXVqVWtUckMtMWM5WnBSRkJpUG9kOFlLa0xNV0lVVmRRdklwV0k5ZmJVRnp1Z2NOWGZHR2M5T3IxRno1QnFZYjB5SllqbC1hVW05VmFtdEE?oc=5",
    "time": "2026-12-08T13:00:08Z",
    "t_id": "Saham berjangka naik karena Wall Street mencoba bangkit dari kerugian dua hari berturut-turut"
-  },
-  {
-   "topic": "kripto",
-   "lang": "en",
-   "t": "Bitcoin’s Descent Is Now Longest on Record as AI Fears Linger",
-   "src": "Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTklFQWx4MS1ySzZhUldvM2RBNGFwT0FMeDNXeDFmYURoeW9NZE5FWmhlUlEzaHYtOUtDa29aM1JKUVFPM09BRlZGVnU4RTVxdzVVNmM4RHhuV0EtVURKaUtLeUcySlExekR4VzlFcVFrZ0MxdFVUVlVuV3dsVUhJTXQ2andweGRiUDgzcHR3R0RIN1piSWxPQ0NPMDI1d0w5NkptSHA3X2s5UWdnc3duVzVR?oc=5",
-   "time": "2026-12-08T12:55:53Z",
-   "t_id": "Penurunan Bitcoin Kini Terpanjang dalam Rekor karena Kekhawatiran AI Berlama-lama"
   },
   {
    "topic": "ai-teknologi",
@@ -222,6 +204,24 @@
    "src": "InvestorTrust",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVGUwalNWMDlPQjEyeWtSR0JHNnhacnlacmh1SFpEWlYtcVRjajhCeHZiLVpTZFBmS2VSLVU4UHE1REpZSExkbjlHcmpkaFZlUGd2YW5LRnpVRG1JbmY0NkUzMjZHZkUyWVpyZ29aWVQtOTZWRFFoYUloWXQzcWh4V1JTSzNDQzFzVWhwWXNvUVlLVFg0cnUtTEVn?oc=5",
    "time": "2026-12-08T12:31:00Z"
+  },
+  {
+   "topic": "bank-sentral",
+   "lang": "en",
+   "t": "Gold Steadies as Focus Turns to Federal Reserve’s Path for Rates",
+   "src": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdjBpQWk2QUphMUdqWTRIQVNUSExIRXQ1VXJFSy1fMXRIeTZsODZDMjA2V001b1ctdzk2U3FWYXE4X3phV3pjcXoyTExHUjQ5SE1XWmFQWExRMXhJak5QWnpvOV9WYlR4UkF6bF9Tc253cjUzbXhXRlhFRE9weV9EOWZScDUxQ2JqRWdjRlJsdlpTWkxlU1BIUHdwMjhLYnFsM3VnSHVOOHptZ0JKZERyaGlvYXZPZw?oc=5",
+   "time": "2026-12-08T12:29:55Z",
+   "t_id": "Emas Stabil seiring Fokus Beralih ke Jalur Suku Bunga Federal Reserve"
+  },
+  {
+   "topic": "emas",
+   "lang": "en",
+   "t": "Gold Rate Today in India, 08 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
+   "src": "Kotak Neo",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS1doakpSUWg2blRCZGtNeWp5UXFadUo5cVZtTzd5bzBsdHNnUHlsTG9KVEN5UGVMaENmNVNDSGxrVmVLaHgtYWRPeEE?oc=5",
+   "time": "2026-12-08T12:24:58Z",
+   "t_id": "Harga Emas Hari Ini di India, 08 Des 2026 - Harga Emas 18K, 22K & 24K Langsung"
   },
   {
    "topic": "ai-teknologi",
@@ -270,6 +270,14 @@
   {
    "topic": "indonesia",
    "lang": "id",
+   "t": "Perdagangan Saham AS 23 Jam, Bagaimana Dampaknya Bagi IHSG dan Investor RI?",
+   "src": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80YnFLbTdCVzZiSU9pNWc4WmdPUFZ2QURmM3V1SUdhNWFTQ3VvcmJaSkVXR0J4aUdaejgtNk1IZ1VjblpFTVZHS1B6eDkyV1ZSR0s4RjNFZmgzMDlRTmZLcHlpYXRGdw?oc=5",
+   "time": "2026-12-08T11:27:09Z"
+  },
+  {
+   "topic": "indonesia",
+   "lang": "id",
    "t": "IHSG Turun 5 Hari Beruntun Hingga Selasa (8/12), Ada Net Buy Asing di Saham-Saham Ini",
    "src": "Pusat Data Kontan",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaEhGVjlDdDdJcUhweGxPVkRGUGVsb01FUHAtWXpWeVFaNGYwQ1I5aHNBM19FR1kzWnJ6bG1jQ0hPZVNBRUFvTjdKVndzZ05ZTlY5dEE3MXdpeDZvVWVzeG4yZzQwWEx1NDc5NTVUQVJRZE1XZEx0WVNpNmNWSUJzQmRacjQyMW85ak9xNV96UXY5VldhaHRUaFljWS1lTDFPRzk0b3E1anROTWZUTzFxNF9ZMTR1Y0Jj?oc=5",
@@ -303,15 +311,6 @@
    "t_id": "Strategi menghasilkan lebih dari $20 miliar di bawah air dalam bitcoin: Chart of the Day"
   },
   {
-   "topic": "kripto",
-   "lang": "en",
-   "t": "Bitcoin's price keeps falling as crypto loses its swagger. Here's how it can find its footing.",
-   "src": "Business Insider",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUExMUWRLdmtvVG82TzlHTjJZT2E4NVE2MnlJbnVFY1NVOXhWRm9uT25WWUxYR0dyYUU2WFdTQWV2THN3dURXYmVVR3BSd0R3a1RxU2VDbzE5YXFZVXhyMFpwa2FQMUFsaUkzdGpyakV5LU9FNlg3MExsSUlBY09JbVJtWVhTdUlwLVBTYWRaMGwzQ00wR2R6MTJBOXdZdzNaWmwzU29BSjVOdzhrd1JqNjd3?oc=5",
-   "time": "2026-12-08T10:50:00Z",
-   "t_id": "Harga Bitcoin terus turun karena kripto kehilangan keangkuhannya. Inilah cara mereka menemukan pijakannya."
-  },
-  {
    "topic": "indonesia",
    "lang": "id",
    "t": "IHSG ditutup melemah di tengah pasar cermati sentimen global-domestik",
@@ -335,14 +334,6 @@
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVXVOQzRFR1N4UDN2QmdLaTJfUEpTaW5iQ09PMlVaMnhWaGpwLWQzMml2TWREQjNsNE9LQ1VENmR4Mlh4ODJvZHBJYm9FMUNmSm92NW1md2tvSjhrQk5aN2VFb3hIckw1TXBOVDRSVTFoaUxBRGY4VzZpNS1zNzhhZldrOVFUd2RLczZB?oc=5",
    "time": "2026-12-08T10:30:00Z",
    "t_id": "The Fed Akan Menaikkan Suku Bunga. Pertanyaan Yang Lebih Besar Adalah Berapa Banyak Lagi."
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "Wall Street Buka Perdagangan 23 Jam, Analis: Persaingan Likuiditas IHSG Kian Ketat",
-   "src": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jVW12WGxMeXdyMzBHa1EtMFY5d2tmRmN5VFlNaHhmRXlhR0NWem5tOEVlMTlXVTFOckhlR1lHXzBmWVdZRDdSVjljbXJTSWVQdGVvOS1UaUowaDVvNmhXV0FHR0piQQ?oc=5",
-   "time": "2026-12-08T10:28:20Z"
   },
   {
    "topic": "ai-teknologi",
@@ -411,6 +402,15 @@
    "src": "Kabar Timur",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeWlva01iMl84VHRqY3dkNzRPR3VicDNWZWJWb0FhdEFWenZfUmhYMnY4UlZuMjZlQUNvcmJBbzNjc3VCMVhaTkJwZVBrdnRwbmxfNGQ1YVN5SFhia3lybVpuTWZVbDJXcExXYS1BQ3NPMDd5cDhOS2pkTGtValpwSjlaQU82Q3BfblNnTFVvNG52QzJicjBMMGVjc2RXZkVpWWx3V3d5a3huaUHSAbABQVVfeXFMTm1Bc3VjV2JfajZVemxRZmNFam5Qd2E2QzhVakRvYTlXZ2tuVnZwM3NpeDZzQlFLcE80QWMyY0xxNDJ6MktscGVIYllpdTBqWW5VS2FfZk9tQVBOeDhERnk4dzVjTDVLc0pvOUVhRDlScmIyaUdDRmNuRHdhLUlKbjJSYVU4cnFJMzF3SkNVVWxwUDV2eURjLXRBbnVYcnlKWklpanFkV3pob19rckIxMlI?oc=5",
    "time": "2026-12-08T08:59:11Z"
+  },
+  {
+   "topic": "china",
+   "lang": "en",
+   "t": "November exports drive China's trade surplus toward new record | Daily Sabah",
+   "src": "Daily Sabah",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ29rTElkVXdIdzJjV3lfZ2tWMWZ0cnlnWm9vWFd4MTlTZkpYUTFLaWlrU01LUVpmVG5HdEJkOVk3NzcwYm1LdXdQNmd1b0o3SVFDUXAycmswVnpwUERwM3FIa0taUTRUZk5nOUZvUl9iVTZld1ZvWFZUU0dISVJES211X2huQ3RPdHgzeDIwTDVaLUlNN0M5aTRGU1FIbXdHeUs0WGZCbHHSAa4BQVVfeXFMTXFweldtMEQ0QnZJOVcxZDU2TFplbkFJRHhzdmZFbm1iT2h2MDFqUU4zTVRuVlNTNExwTzVJMFJYVDdBWTNNckZCNDc1Z3lfU0JVVkxpb1VXak16MEtrMWtTSjlWdFRNYVFBeUtOa1hRT3BqZnZtcG1vSlg0TVJwX05LazIycjNVcEwxa1BWVmtMVzZNamV5bVBzdGNGNmtCWVh3R296ZEplQ01zbmRR?oc=5",
+   "time": "2026-12-08T08:40:00Z",
+   "t_id": "Ekspor bulan November mendorong surplus perdagangan Tiongkok menuju rekor baru | Sabah Harian"
   },
   {
    "topic": "indonesia",
@@ -506,15 +506,6 @@
    "t_id": "Surplus perdagangan Tiongkok mencapai rekor $1,16 triliun karena permintaan AI mendorong ekspor"
   },
   {
-   "topic": "saham-as",
-   "lang": "en",
-   "t": "Wall Street Follows Global Markets Higher Early Tuesday After Two-Day AI Sell-Off",
-   "src": "U.S. News & World Report",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZk9Ma1Q2eFppYnpIbEduX3AtT0x6WDUxOHp5c3lZZnRCYTloN1c2eVFRZ2llSV9RUmd5X25IRWdUNTRpYkJoN3RRREg3b3BBVjBXdGdKbTJCVEFpdWR1bWN2UUhZRGIzSWF6X3BhOVREdzVjVmppYW41NVE4cGZkR3hPSFkyMmItajF1UU82NndtQmYtMzhhTXdVVGRJZGtTMlZ1ek5UdUhZbUhyeEdOT2ZWVmxQc0NLelhCR2tPT2FGQzg?oc=5",
-   "time": "2026-12-08T05:10:00Z",
-   "t_id": "Wall Street Mengikuti Kenaikan Pasar Global Selasa Pagi Setelah Aksi Jual AI Selama Dua Hari"
-  },
-  {
    "topic": "bank-sentral",
    "lang": "en",
    "t": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
@@ -522,6 +513,15 @@
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXR2YUp5QlBSUElXcVZGb3hTM3lHUlFuSXdfUFhOMlg5LTNpVkFQTEhCMHJ2MFBvYTM0Q2VLUmxfNVlMY2hUQ0hFclpiSXNHejFqTU04YmU5cXBEMXFDY2tHV0RqX3hXc0NHQ19rMThUUXFmUUZiUmlGMVZfN2xGaUdId0ZXZ3JZeEVhYmhyR05UZ0xfMGc?oc=5",
    "time": "2026-12-08T05:01:00Z",
    "t_id": "Kenaikan suku bunga The Fed diantisipasi dengan inflasi yang masih tetap tinggi"
+  },
+  {
+   "topic": "geopolitik",
+   "lang": "en",
+   "t": "Oil tankers on fire after striking mines in the Strait of Hormuz",
+   "src": "The Brussels Times",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVZ0Zm8yRUVYOXNRZ3pXLVMtWnZtWDZmNVlkOUJyVVlmOUhUdnBTR2FMS2Mtc0l2dnMwMXpXQXV2MVN2dTlNekNHQkVKcllsY3c1MmRyb1I2aENlLURGSjBfS0NZYW85X3hCN3p2Z01fRk5KVENBaV8tU0x5bnpUNVhhVzBSRGRDTWVGNnFBLUNfemZ4bHVxSk0zNTJTRV96SDFvNg?oc=5",
+   "time": "2026-12-08T04:30:00Z",
+   "t_id": "Kapal tanker minyak terbakar setelah menabrak ranjau di Selat Hormuz"
   }
  ],
  "errors": []
