@@ -185,17 +185,6 @@
   ],
   "history": [
     {
-      "t": "2026-11-15T10:00:00Z",
-      "risk": 79,
-      "btc": 65441.61,
-      "gold": 3886.3,
-      "brent": 95.84,
-      "spx": 7561.67,
-      "ihsg": 5344.406,
-      "usdidr": 18190.0,
-      "ust10": 5.154
-    },
-    {
       "t": "2026-11-15T13:00:00Z",
       "risk": 79,
       "btc": 65456.45,
@@ -2031,6 +2020,17 @@
       "ihsg": 5382.491,
       "usdidr": 18324.0,
       "ust10": 5.004
+    },
+    {
+      "t": "2026-12-08T06:58:00Z",
+      "risk": 82,
+      "btc": 47600.78,
+      "gold": 3807.2,
+      "brent": 89.71,
+      "spx": 7222.54,
+      "ihsg": 5359.926,
+      "usdidr": 18375.0,
+      "ust10": 5.004
     }
   ],
   "horizons": [
@@ -2477,6 +2477,14 @@
   },
   "news": [
     {
+      "t": "Surplus dagang China capai rekor $1,16 triliun didorong ekspor permintaan AI",
+      "src": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
+      "time": "2026-12-08T05:19:05Z",
+      "impact": "netral",
+      "assets": "Yuan, komoditas, IHSG"
+    },
+    {
       "t": "Wall Street anjlok karena kekhawatiran pertumbuhan AI; Tesla turun ~10% dan Nvidia tertekan jelang keputusan Fed",
       "src": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE?oc=5",
@@ -2563,14 +2571,6 @@
       "time": "2026-12-06T22:49:00Z",
       "impact": "netral",
       "assets": "Minyak Brent, emas, rupiah"
-    },
-    {
-      "t": "Iran menyebut sebuah kapal tanker minyak meledak setelah menabrak ranjau laut di timur Selat Hormuz",
-      "src": "Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWjQyVktlcUwtMVZ3T3FSYjVzTXhQY3l3VjhFTXZ0Q0hZeXduN211dGhMTGl2d3JDcnZpMTVOdWZOdG9vVG5lLXIxZF9QbDZ5MEFBWlRHalVKLVBGUUY3aFJNX0NkekhFLTYtVmpUQTIzdmllWjl2Ml85a0ZwR2VtU1dwSTNsRDFEUncyaGtZRDc1NDUzSkNFZFBOdW02dklBTW9DR2lVTFcxSlBRRkg4V2JGck5nTDVUUkh4RA?oc=5",
-      "time": "2026-12-06T21:39:34Z",
-      "impact": "naik",
-      "assets": "Minyak Brent, emas, rupiah"
     }
   ],
   "readings": [
@@ -2595,24 +2595,24 @@
     },
     {
       "c": "pos",
-      "d": "-0,49% hari ini",
+      "d": "-0,20% hari ini",
       "h": "brent",
       "k": "Minyak Brent",
-      "v": "$89,45"
+      "v": "$89,71"
     },
     {
       "c": "neu",
-      "d": "+0,72% hari ini",
+      "d": "+0,59% hari ini",
       "h": "gold",
       "k": "Emas / oz",
-      "v": "$3.812"
+      "v": "$3.807"
     },
     {
       "c": "neu",
-      "d": "+1,13% hari ini",
+      "d": "+2,57% hari ini",
       "h": "btc",
       "k": "Bitcoin",
-      "v": "$46.933"
+      "v": "$47.601"
     },
     {
       "c": "neu",
@@ -2623,17 +2623,17 @@
     },
     {
       "c": "neu",
-      "d": "+0,46% hari ini",
+      "d": "+0,04% hari ini",
       "h": "ihsg",
       "k": "IHSG",
-      "v": "5.382"
+      "v": "5.360"
     },
     {
       "c": "neu",
-      "d": "-0,30% hari ini",
+      "d": "-0,02% hari ini",
       "h": "usdidr",
       "k": "USD/IDR",
-      "v": "18.324"
+      "v": "18.375"
     },
     {
       "c": "neu",
@@ -2646,7 +2646,7 @@
   "regimeTitle": "Bunga AS tinggi, saham AI dan kripto tertekan, Hormuz rapuh",
   "risk": 82,
   "riskNote": "Risiko tinggi: Fed diperkirakan naik, Hormuz buntu, rupiah tertekan, saham AI rapuh; inflasi RI turun dan cadev naik sedikit menenangkan.",
-  "updatedAt": "2026-12-08T03:57:53Z",
+  "updatedAt": "2026-12-08T06:58:00Z",
   "cycles": [
     {
       "id": "ekonomi",
@@ -2964,10 +2964,10 @@
   "brief": {
     "date": "2026-12-08",
     "points": [
-      "Wall Street turun pada Senin: Nasdaq -1,5%, Nvidia dan Tesla (-10%) memimpin aksi jual saham AI menjelang keputusan Fed 9 Des (kenaikan 25 bps diperkirakan).",
-      "Iran menyebut tiga-empat tanker menabrak ranjau dan terbakar di Selat Hormuz; AS dan Iran masih buntu. Brent ~$89,5 meski risiko pasokan tinggi.",
-      "Rupiah ~Rp18.324 per dolar, IHSG dibuka menguat tipis di sekitar 5.380 setelah turun beberapa hari; inflasi November 3,01% dan cadev US$147,9 miliar sedikit menenangkan.",
-      "Emas ~$3.812, Bitcoin ~$46.900, yield UST10 ~5,0%.",
+      "Wall Street turun Senin (S&P 500 -1,0%) karena kekhawatiran pertumbuhan AI; Nvidia dan Tesla tertekan menjelang keputusan Fed 9 Des (kenaikan 25 bps diperkirakan).",
+      "Iran menyebut tiga-empat tanker terkena ranjau di Selat Hormuz, tetapi Brent justru turun tipis ke ~$89,7 karena kekhawatiran surplus pasokan.",
+      "Rupiah ~Rp18.375 per dolar; IHSG ~5.360 setelah turun empat hari. Gubernur BI menilai rupiah masih undervalue.",
+      "Emas ~$3.807, Bitcoin ~$47.600 (rebound), yield UST10 ~5,0%. Surplus dagang China rekor $1,16 triliun.",
       "Pantau: Fed 9 Des (WIB 10 Des dini hari), CPI AS 10 Des, RDG BI 15-16 Des, kabar Hormuz."
     ]
   },
