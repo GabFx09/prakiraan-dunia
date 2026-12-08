@@ -1,7 +1,23 @@
 {
- "updatedAt": "2026-12-08T08:53:18Z",
+ "updatedAt": "2026-12-08T09:08:10Z",
  "source": "Google News RSS",
  "items": [
+  {
+   "topic": "indonesia",
+   "lang": "id",
+   "t": "IHSG Ditutup Melemah 0,10% ke Level 5.352,62",
+   "src": "CNBC Indonesia",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQM1ZzNzlDVUhGblAwbXdqUmlvcnBINS1rci1ZVFNxN1laWExFaER3SGFJNEdtcnl3aUp3dlpwZ1dmXy1BTXlBcGkxeFRCOXRVX05LM2ctOGtDejRxaHJwWHBnMnBVbEhJR3otNlBZeWlRVXN4SUJrZUxOOVFqNG0zQUxoRkdKVDVRM2hfa093X0NvRTVzMnFQbzJ4dV84NWtubzdIadIBqgFBVV95cUxPX2NxRzFrOTdfVEV5NEpIM2VtTXdmLS1QYUlrUHhDY01WUlYxTmdhS0M3MnoyRll2c0JYNkdMckQyYXVtdW9DUkxPeGJCNFdkNU1fRHZycVR0MWRFNjJUZHZBREE1Y0t2RmNPdGhDYVRCdFJNRGlnRUpCNThlNDFjLTFuOHRqVHFyY0p5U01DVFM2eS1MWHhQazNyZTI3bi1DdnpPVU1NUUNBdw?oc=5",
+   "time": "2026-12-08T09:03:11Z"
+  },
+  {
+   "topic": "emas",
+   "lang": "en",
+   "t": "Gold steady ahead of Fed rate call, US inflation data",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5",
+   "time": "2026-12-08T08:40:10Z"
+  },
   {
    "topic": "ai-teknologi",
    "lang": "en",
@@ -45,6 +61,15 @@
    "time": "2026-12-08T07:58:11Z"
   },
   {
+   "topic": "geopolitik",
+   "lang": "en",
+   "t": "Another Non-Compliant Oil Tanker Catches Fire East of the Strait of Hormuz",
+   "src": "WANA News Agency",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd3NuMUpQRzRNNExxUjFaWUVRQkZHMndfa3JWSkl2Qm95bzh5blJMdy1xYUxYVUtTdjdOZFNITEM0OHVQMlRPWVR4RjloQjNLZ3VTTHNIRDhxYkI5RGhVWnlwYmZHNkRpQlpzUlFqVGN4WUxEeGU0b0NoeWpZNkltWmVzdV9MQ1J0QTRac2JhcEloak5BaU91cGNR?oc=5",
+   "time": "2026-12-08T07:57:10Z",
+   "t_id": "Kapal Tanker Minyak Lain yang Tidak Patuh Terbakar di Timur Selat Hormuz"
+  },
+  {
    "topic": "indonesia",
    "lang": "id",
    "t": "Inflasi 2026 Diprediksi Lebih Rendah dari 2025, Apa Saja Penentunya?",
@@ -62,15 +87,6 @@
    "t_id": "Minyak terus mengalami penurunan karena kekhawatiran akan surplus melebihi risiko pengiriman Hormuz"
   },
   {
-   "topic": "geopolitik",
-   "lang": "en",
-   "t": "Oil Futures Rise as Middle East Tensions Persist",
-   "src": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa1pWR1E0d2gxc0RKc3F3SlhDd1Znd1NvX255emVDYkNaY2NVdzBrSDI4ZEN0aGZLRlZKanN3ZEVrT3RWbGZ5b0hqVnJGVHRZbU5FdWVDZ0VScmN1LUJESGNhV2xmbHNoek5FMHVPbDMzR2tMRFpERERLOVRHMzJDYTF2TFM2X2RBeDVqQnNQS0xRbWJBZzcyRGtYLUZUS3NHLXVTbjU0czA1MEU3YW9HeFIyZ3pXdVpDaTVYNWV3TQ?oc=5",
-   "time": "2026-12-08T07:24:43Z",
-   "t_id": "Minyak Berjangka Naik Seiring Berlanjutnya Ketegangan di Timur Tengah"
-  },
-  {
    "topic": "china",
    "lang": "en",
    "t": "Is the US Finally Retreating From Southeast Asia?",
@@ -86,15 +102,6 @@
    "src": "Ajaib",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYUs2bE1GQ3JhWkF0amFJT0Vnelo0TEM2NER3RnNFN3JqbVVuME9yWVVVTXpyS3FjNmpjREd5RExPdkk2RjVDOEt3S1VWRUtGYzFDbDJCYzNyOW14S0lxWi1rNTdIaWFVN19UZERsRUJoeExpaXNFTEFBRDdocEFvRkFabTBaQ0JaTjdINU9OOWNRLUdHSnlua3J5NlhFdw?oc=5",
    "time": "2026-12-08T06:37:40Z"
-  },
-  {
-   "topic": "china",
-   "lang": "en",
-   "t": "China’s trade surplus is on track for a record year as November exports soar",
-   "src": "RiverBender.com",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JN0VvaHJmLVlPUDRLbGt0eHRVOUFvbkNxdzFqRE9ESFFBeGd5bktBM1pUTzFGWFdiS2pxWG1PMVFTaDVQQ1JPN0JiY1NyQWtxTFdHbm9LOWFJdVBDdjRhWXgxSVVrY0lx?oc=5",
-   "time": "2026-12-08T06:30:13Z",
-   "t_id": "Surplus perdagangan Tiongkok berada di jalur yang tepat untuk mencapai rekor tahun ini seiring dengan melonjaknya ekspor pada bulan November"
   },
   {
    "topic": "geopolitik",
@@ -115,21 +122,21 @@
    "t_id": "Harga Emas Hari Ini di India, 08 Des 2026 - Harga Emas 18K, 22K & 24K Langsung"
   },
   {
-   "topic": "bank-sentral",
-   "lang": "en",
-   "t": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
-   "src": "The Boston Globe",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRk1Bd3paSlo3N2NGVmQ5NnVqNWNnUUhVSzdvSDZMazUwUnpoaXJscGxETVZsV0pTd3ZFMUZlTUJ6a1BOTEJiOE1uVkJaaXM5SXk5SEkxb1pzMVRzU3NHcWtjTXNNby11Wm1wZjZZOGtzSTZuc2lER2NDZmhaRnBZS0s1MTdNdw?oc=5",
-   "time": "2026-12-08T06:18:51Z",
-   "t_id": "Kenaikan suku bunga The Fed diantisipasi dengan inflasi yang masih tetap tinggi"
-  },
-  {
    "topic": "indonesia",
    "lang": "id",
    "t": "Inflasi Indonesia Melandai, Pemerintah Antisipasi Lonjakan Harga Nataru",
    "src": "Nanovest",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZFY1V2hSQ2c0dE9VSE1uNWFUdmpnd0gwZE41bmV2LUxfclZjOVNBWGdiZVZFVjhrTUg3Yk5NaEpsNy0xa3N3Y0UtbEhUUHMtZWVLeFdkREdLejJlOHdITTBsNTFicHRzbFJKMXhudmhHcTVwUkhKa1dLU2k5aWpBcWxPMy0tVTE1a0hlYWpXalBBUXI3WmxFVGx0VVk?oc=5",
    "time": "2026-12-08T06:17:14Z"
+  },
+  {
+   "topic": "kripto",
+   "lang": "en",
+   "t": "Bitcoin Price (BTC - USD) price chart",
+   "src": "Business Insider",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHQWRxTlBFa2I4ek8tWVkzZGN4bFk0TDBuVEQ4VG83clNuWkJkVFBCaFMwTUhlRDZPMEZxamtkNzhGc2t2d1BvZWszaUhmNjV0MVJCenhLaFBMcElUUUtpR1phWFQ?oc=5",
+   "time": "2026-12-08T06:12:07Z",
+   "t_id": "Grafik harga Harga Bitcoin (BTC - USD)."
   },
   {
    "topic": "saham-as",
@@ -183,13 +190,12 @@
    "time": "2026-12-08T05:44:00Z"
   },
   {
-   "topic": "emas",
+   "topic": "china",
    "lang": "en",
-   "t": "Gold subdued as markets await Fed decision",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5",
-   "time": "2026-12-08T05:35:34Z",
-   "t_id": "Emas melemah karena pasar menunggu keputusan Fed"
+   "t": "China’s trade surplus hits record $1.16 trillion as exports stay strong",
+   "src": "101 WIXX",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbk9WbTNvdF95N3BRM0t3QmJ1YWFpZGYxLVI2Y3RFUnJyWFVIV20yczB6cXFvTWxKaTg1WDgzbWZlb2hXZ2xOR2taa2VnMmE1Slhxb2RZaG11MUI5bUlFWUF6MUtzbXVvY3Zienp1R3dwN0xkNTB2cy1XamtKeEtmMWcxVXpiSGMyenY2YU9HNWUxZ0daWVBpN2ZSaFBBYkU5?oc=5",
+   "time": "2026-12-08T05:30:54Z"
   },
   {
    "topic": "china",
@@ -269,14 +275,6 @@
   {
    "topic": "indonesia",
    "lang": "id",
-   "t": "IHSG Mengawali Perdagangan di Zona Hijau, Investor Cermati Sentimen Global",
-   "src": "TopBusiness.id",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZnl2Qmlib3FlWVgwdGVxNHdITjVjN0RBdWNyNFBHS3RMU3lBS2VmTzY2MHF2Wk9kTDVOOUp0QjR3eW5kVlVZWVd2U3JfZzVRVURRV1g0c2ZVTDRBTFlQOVBBRmZFYU1scWU4SWN2NnlqY25WNVlZYzVESDkwa1NmY2Fqb19xZHU3dVR1eXRXdEwtX2dEelc1dS1UbVR1SDdnRXROYzBHaG5OdFY5Y2xtQXl3?oc=5",
-   "time": "2026-12-08T02:24:00Z"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
    "t": "Rupiah Dibuka Menguat ke Rp18.350/US$ Pagi Ini",
    "src": "CNBC Indonesia",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUVhvakdyRVBrNktVZHVZX3lhdHRHUXJfS05ieFQ5aUl6dFhYczI4amU3c0RTUDhFY0RuWFlsNG16NjgtSFYzVjJvUDdtUU1nSXBKVDZpZ2VEaUY0bXZoaDh1VS1tTFpaRUhYNTZrY203OUpuSzRoQ0MxdzhTVW9XMW5VN2llSlRXdy1tY2JSMzZBaktOWkZ0MTRJOXBYMjBVVWlxbEdMNVQyLTTSAbABQVVfeXFMUDlDSTFiZXJDakJqRTBOcDlfazgtNklVUl9KSDFXWWlVT2hKRXJ1bWZiSXZuTEk2NklBSVJhSXhOTmhrbkRrSGNUaHNpcnBtbDRqSjN6aXJ0V1R2V3FYMlVlajRVMVlRR3ZqYXg4eVBQMzV1eDQ4REZKNi1kVHpZMXFaZ0UyMVJONUE1NUxPWmdZSjVVR2JaNjVMY2FUdENJU2JfMXZpRzYxOEk0OGxSa3U?oc=5",
@@ -320,6 +318,15 @@
   {
    "topic": "china",
    "lang": "en",
+   "t": "A Third of Everything Is Now Made in China. It’s a Huge Problem for Everyone Else.",
+   "src": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZjBqeE1uLXJVeDBJZmJmWDQ3M2NGZGtWeTNaLWpBcFpMWmI1RmtKMDc3MXlWS0d4bTF2c1FuNmpZcUcwNzBfUU9HU3hIUzJUcURFNHJFWVhYc2tCN0YxbWVvOVlROXM4QjBDS3V0ZVhuTW5YazAzaTBxSXVwdk5fd1RR?oc=5",
+   "time": "2026-12-08T00:54:10Z",
+   "t_id": "Sepertiga Semuanya Sekarang Dibuat di Tiongkok. Ini adalah Masalah Besar bagi Semua Orang."
+  },
+  {
+   "topic": "china",
+   "lang": "en",
    "t": "China pledges to modernise factories as US trade truce nears expiry",
    "src": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa0lKak12X2hGSHRFenNLb3BJN0dIMjZvOGlDN0VZcF8xRm9QSUM4bE9nNDVtZHBhUW1XZVVuWTJILXlVSkhma18zN2V5X3NfQW5BR01fYVBKa0Q4Q1liNjMzNi1XYnoxcVFrR2JlQkpjX21haUQzOUFpampxZnFKREY0WXBmbWVZX2pMYnRSMmxoWWdOY3lUSDNhWQ?oc=5",
@@ -334,15 +341,6 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IOXdBT1hjRlJNdGxZRnRndm51RGNwZ1ViOHhKaXpFM09nejJGM0VPbVpIMWd2S3pqd0FheTgzQnBYdW95SXoxYmlwWHdrb2NGUVdsYktpMGdaT3VWaFJUN3VnSXZqamxWVVJqS3lFY3BqYVRzUnc?oc=5",
    "time": "2026-12-08T00:35:00Z",
    "t_id": "Badai Kontrol Internal Nvidia Memicu Penjualan AI; Saham Taiwan Tergelincir Di Bawah 40.000 karena Institusi Mengincar Dua Variabel Utama"
-  },
-  {
-   "topic": "china",
-   "lang": "en",
-   "t": "A Third of Everything Is Now Made in China. It’s a Huge Problem for Everyone Else.",
-   "src": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZjBqeE1uLXJVeDBJZmJmWDQ3M2NGZGtWeTNaLWpBcFpMWmI1RmtKMDc3MXlWS0d4bTF2c1FuNmpZcUcwNzBfUU9HU3hIUzJUcURFNHJFWVhYc2tCN0YxbWVvOVlROXM4QjBDS3V0ZVhuTW5YazAzaTBxSXVwdk5fd1RR?oc=5",
-   "time": "2026-12-08T00:24:53Z",
-   "t_id": "Sepertiga Semuanya Sekarang Dibuat di Tiongkok. Ini adalah Masalah Besar bagi Semua Orang."
   },
   {
    "topic": "ai-teknologi",
