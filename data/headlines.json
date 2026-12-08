@@ -1,16 +1,7 @@
 {
- "updatedAt": "2026-12-08T21:35:10Z",
+ "updatedAt": "2026-12-08T21:49:46Z",
  "source": "Google News RSS",
  "items": [
-  {
-   "topic": "china",
-   "lang": "en",
-   "t": "A Third of Everything Is Now Made in China. It’s a Huge Problem for Everyone Else.",
-   "src": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZjBqeE1uLXJVeDBJZmJmWDQ3M2NGZGtWeTNaLWpBcFpMWmI1RmtKMDc3MXlWS0d4bTF2c1FuNmpZcUcwNzBfUU9HU3hIUzJUcURFNHJFWVhYc2tCN0YxbWVvOVlROXM4QjBDS3V0ZVhuTW5YazAzaTBxSXVwdk5fd1RR?oc=5",
-   "time": "2026-12-08T21:31:21Z",
-   "t_id": "Sepertiga Semuanya Sekarang Dibuat di Tiongkok. Ini adalah Masalah Besar bagi Semua Orang."
-  },
   {
    "topic": "saham-as",
    "lang": "en",
@@ -57,6 +48,15 @@
    "t_id": "Harga emas bisa kesulitan selama 3-6 bulan lagi karena pengetatan Fed membebani permintaan – Fokus Logam"
   },
   {
+   "topic": "saham-as",
+   "lang": "en",
+   "t": "Wall Street indexes advance as tech rebounds, investors await Fed decision",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1FneVpBMk4tTDlmeVlqeWFZRkZfMFBlMnBmUFZlQkZ6cXFpQzRldDBweGVrWVlkYnF6UDA1bHJFbGdWSENkZTFyeDNrVFlqVUlfQXNYMmZwY0ZlVWtFNTYzWHpYUFo3Yy1BYkNJQ1ZpeVNXVVFuVTZXdEc3eWZ3WjV5X0xqRlZuM0FLMlNZMTZqSzVHRGFZR0Ywaw?oc=5",
+   "time": "2026-12-08T21:01:40Z",
+   "t_id": "Indeks Wall Street menguat seiring rebound teknologi, investor menunggu keputusan Fed"
+  },
+  {
    "topic": "bank-sentral",
    "lang": "en",
    "t": "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision",
@@ -69,9 +69,9 @@
    "topic": "saham-as",
    "lang": "en",
    "t": "Wall Street indexes gain as tech rebounds, investors await Fed decision",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1FneVpBMk4tTDlmeVlqeWFZRkZfMFBlMnBmUFZlQkZ6cXFpQzRldDBweGVrWVlkYnF6UDA1bHJFbGdWSENkZTFyeDNrVFlqVUlfQXNYMmZwY0ZlVWtFNTYzWHpYUFo3Yy1BYkNJQ1ZpeVNXVVFuVTZXdEc3eWZ3WjV5X0xqRlZuM0FLMlNZMTZqSzVHRGFZR0Ywaw?oc=5",
-   "time": "2026-12-08T20:05:38Z",
+   "src": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVEVkYzdKdE5oVm8xTldsTG04aGFQUGJLY3ZNY2dfaGpsdTloQi1TUzFxeUM0V21WaVNlQ1NQX2RuaEVMZG1DVEh3RHR6V0dUaUtteFJSZ0dNUEpsdHBvd3l6N2h2eWJ4aldSRUFNUllvSG5MLWdMOXdLMFNVSlh4cDI1by1ReTVCVlk2aGpOa1dzZw?oc=5",
+   "time": "2026-12-08T20:05:11Z",
    "t_id": "Indeks Wall Street menguat seiring rebound teknologi, investor menunggu keputusan Fed"
   },
   {
@@ -217,15 +217,6 @@
    "t_id": "Apa yang diharapkan dari pertemuan Fed minggu ini"
   },
   {
-   "topic": "ai-teknologi",
-   "lang": "en",
-   "t": "Stock Market Today: Nasdaq and S&P 500 Rise as Nvidia Rebounds Ahead of Fed Decision",
-   "src": "FinanceFeeds",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ3cyVzRkTmJ0MzRhakVROEJkOHliR1c2Z2xJMGFJTHE2XzMwWmh1ZTVHcy1CUXR4NndqMlZ1eVdpeEV6NFN1OHRNM2NScWFPOXRXdjZBSFM3Tnl4c0h5TnNVZEsyRFJLNFFiR0VKbFpCTElZRmJoRUR2czAzVldwdk5CRDVTb3VxUUhWNnlMVFFyeXlLR2hnZmZpaE9XUkJrakJEYmpleGlvYmls?oc=5",
-   "time": "2026-12-08T16:56:01Z",
-   "t_id": "Pasar Saham Hari Ini: Nasdaq dan S&P 500 Naik karena Nvidia Rebound Jelang Keputusan Fed"
-  },
-  {
    "topic": "bank-sentral",
    "lang": "en",
    "t": "The Fed is expected to raise interest rates on Wednesday. How many more hikes could follow in 2027?",
@@ -252,6 +243,14 @@
    "t_id": "Stok Chip AI: Nvidia, AMD, dan Broadcom Mencoba Pemulihan Setelah Penjualan"
   },
   {
+   "topic": "indonesia",
+   "lang": "id",
+   "t": "Gubernur BI Sebut Rupiah Keok Imbas Sentimen Pasar",
+   "src": "Tirto.id",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2QmViRzhscFdOR3N2NEt3VkwzcWVaNUtGS2ZsMmV6a3Zqb3BvQWVoZllqMVlzNHAtaXZWU2tEdVZ2S0Nqd0d1QzY0X3B3RlVGT2dkTThFTllNdzhiV2d6ZWUtWC1BQTlzbHJBM1d3RmxkWjBJRVpDTXYxR0k?oc=5",
+   "time": "2026-12-08T15:10:00Z"
+  },
+  {
    "topic": "kripto",
    "lang": "en",
    "t": "Bitcoin’s Descent Is Now Longest on Record as AI Fears Linger",
@@ -268,14 +267,6 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEMkdtdUdnUVBlZnplc243cWZTNGhCc0p6UWpMRktKY040X3JHLXgwQy1nU2JtdzZDQnF6RjRmZDIxSDhqRjFua29qNXJGMF9vaVBHd1AxdW5sR1hXRDB4S1NtN0Q4eVByUjg0?oc=5",
    "time": "2026-12-08T15:04:13Z",
    "t_id": "Serangan kapal tanker berisiko menghambat angkutan perdagangan minyak di Teluk"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "Dolar Tembus Rp18.400, Gubernur BI Sebut Rupiah di Bawah Nilai Wajar",
-   "src": "VOI.ID",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV19salh3RTMwZ0hRc1FmNWtnNDhDOW9wbFRKTXJUZ2pkLTEzT1FBQWN3MEhrazVGanItQzR5Vkp0WkxTdUhuZXRUQnpRb29HM2FPUVUzVUVzc0h1SGtnaGF2ZTU3VmJaZzlxQkFMdEpoZE91ay1vRzUwNHp0cXZWNjZ1b0ItT28yTGlwYmo2bU5tZGRva1JxR2E3S1hCQQ?oc=5",
-   "time": "2026-12-08T15:00:00Z"
   },
   {
    "topic": "ai-teknologi",
@@ -340,12 +331,13 @@
    "t_id": "Harga Bitcoin saat ini untuk 8 Desember 2026"
   },
   {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "BI Sebut Rupiah Masih Undervalued",
-   "src": "Liputan6.com",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSXhxa3A2cFRjWThHcFVRbTVJb0Nac2k2UEpRY1JfZkpkZi14T2dpQ2ZoenFIT3VuanNHNXhzc1JHbXBodXlpNUx5V180SzJ0Skd0UG1jT0lQUkJOMzFwdTB4Y2Voel9ybzUteGx0aWtjbENnWG5wOUllV0NjRzNielg4MVXSAXpBVV95cUxQSWdGX2FzV2tiMDNRZzJEbnFLbi1UeTZocTRDd0dJTlVEZVlHSHFoNTVQMUNnWkZBZVVLSXB0UlA2Mm1Rc2FRclFUdWRyLVJYaC1oLXUtMUxDYzNMVkdBdnhjWW93cF9NTC1pbVc2SjRycFFpMTB6djFRZw?oc=5",
-   "time": "2026-12-08T13:36:55Z"
+   "topic": "china",
+   "lang": "en",
+   "t": "A Third of Everything Is Now Made in China. It’s a Huge Problem for Everyone Else.",
+   "src": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZjBqeE1uLXJVeDBJZmJmWDQ3M2NGZGtWeTNaLWpBcFpMWmI1RmtKMDc3MXlWS0d4bTF2c1FuNmpZcUcwNzBfUU9HU3hIUzJUcURFNHJFWVhYc2tCN0YxbWVvOVlROXM4QjBDS3V0ZVhuTW5YazAzaTBxSXVwdk5fd1RR?oc=5",
+   "time": "2026-12-08T13:31:21Z",
+   "t_id": "Sepertiga Semuanya Sekarang Dibuat di Tiongkok. Ini adalah Masalah Besar bagi Semua Orang."
   },
   {
    "topic": "saham-as",
@@ -364,6 +356,14 @@
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVXVOQzRFR1N4UDN2QmdLaTJfUEpTaW5iQ09PMlVaMnhWaGpwLWQzMml2TWREQjNsNE9LQ1VENmR4Mlh4ODJvZHBJYm9FMUNmSm92NW1md2tvSjhrQk5aN2VFb3hIckw1TXBOVDRSVTFoaUxBRGY4VzZpNS1zNzhhZldrOVFUd2RLczZB?oc=5",
    "time": "2026-12-08T12:59:21Z",
    "t_id": "The Fed Akan Menaikkan Suku Bunga. Pertanyaan Yang Lebih Besar Adalah Berapa Banyak Lagi."
+  },
+  {
+   "topic": "indonesia",
+   "lang": "id",
+   "t": "Rupiah Sempat Sentuh Rp 18.400, Gubernur BI: Itu Undervalue",
+   "src": "InvestorTrust",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVGUwalNWMDlPQjEyeWtSR0JHNnhacnlacmh1SFpEWlYtcVRjajhCeHZiLVpTZFBmS2VSLVU4UHE1REpZSExkbjlHcmpkaFZlUGd2YW5LRnpVRG1JbmY0NkUzMjZHZkUyWVpyZ29aWVQtOTZWRFFoYUloWXQzcWh4V1JTSzNDQzFzVWhwWXNvUVlLVFg0cnUtTEVn?oc=5",
+   "time": "2026-12-08T12:31:00Z"
   },
   {
    "topic": "ai-teknologi",
@@ -386,10 +386,10 @@
   {
    "topic": "indonesia",
    "lang": "id",
-   "t": "Gubernur BI: Fundamental Ekonomi RI Masih Baik Untuk Menopang Pelemahan Rupiah",
-   "src": "kontan.co.id",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWWNtMlhLd2NHYkVLaWlMYXFCZjZ0V2lULUpQbWpyY2JneHotTl9oV1B0czM5ZHNsZHFzTVkwaU9IS2JsWDNLa1Fyb0hKckhFVGNpY1VlajBuU1FtNXpoRmNsdGo3Y2dSYjJPb3pSUWFqSWpGeTM4WGZwRG5hVTFVSS1MbkVCdFFscHdzcTVpVy01UFJFRmJLdUE3SDZSc2xBVWJjVGZacmlHN2htaE5XMUVn0gGrAUFVX3lxTE9yNkJ1Y3FobEF0a1IwdXJOU1FaVkRvSXprMjduUFUyX2hyc09CXzZhZTB3RGFDVFV4WnA1cGJ0bkstazdvUVVuUkVfQUplaHlZNDI5RjZMN2QwTllrZ05iX1h4d2pWV2JwMi0tVmR2TUVPWmUtYzNQYnBHb2YtNThEUm5lX2tFQ0plVkhVT09OV2MtT2szdl9qLUlNQnAtODVNVGgyRnU3Qmo5aw?oc=5",
-   "time": "2026-12-08T12:05:07Z"
+   "t": "Rupiah Sentuh Rp 18.400 per Dolar AS, Gubernur BI Tegaskan Terus Jaga Rupiah - kumparan.com",
+   "src": "kumparan",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcXJLaHZyc3BuVHhNOHBaNkI2bHVBaXFvU0xFQk9DNF8tNzlrSWhrbXZRNjlHeldOWUs0T1FpZXZUQkdjTi04Q0pQRk5qVkhENFBRU2twb3RpMi1oWllfMk1udU9mVHJmbUhHVTgzQklaUHhzQ0dsejY0NGVuTmJkUWxxR0dyblQ1dXJRdjI0cVpsUi0wbXVuc1k2VXU3OFMyVklCUmtDbjNrSEdtRlA0NHhESlJIOUxvMHJaZDBKQkPSAcgBQVVfeXFMTmNXZVh4NnpYVVBTQ1I5WWRFbXNIYzRJUEF1SkktMXEzQkFaNDA1RFE2b0dJTmg4UzBrbmJPSEVDeG5JbFFKX3hJeUJ2V2lZbGJ6aURjWVdlSGlSdG1fbk1LQWpocWpvei1EMnVUbHI3WktKZTZhTU1nT0tZX1R5LUJobFBtRzdfekx3RzVmSTlJaEEtSF93c25wTkVTbUJlMGdZOWlyUzhwb3I3UlF5YmJzT0dJZUtRcHdmTUNvdUVFRkwwVWJmb3A?oc=5",
+   "time": "2026-12-08T12:04:00Z"
   },
   {
    "topic": "ai-teknologi",
@@ -442,6 +442,15 @@
    "src": "ANTARA News",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPN0N2V1RMUy1qb0s2LUx0N2d5VDFhYS1Yd2tOdUZ3S05PVENLZmNmY1VUZlJMWjRwc1pCZ09zM2xMRXNCbzlkbzhJTWluZHVoUDlOQlFfYjdoekFnXzM4TUNBVGNpbWlxQXhYRkJTZTNxaVNVUXIzTVFnN1RJNlNESXM2aHhNRG5UTW9HUlAyazZ5aTdfVGM0cEVNME42UURtWC1DLTZRd9IBqgFBVV95cUxPNVRUbjBNNmZWSlFJSmdkeFFtOC1fSFUwVkE2RHBKb3RjVlZSdEdBVG1BXzJEalNQbTlKWFVVTF95UDNJNTU4dmFXbnU0MGZ2aWNwUHJOeFhPdVJnaktpMHNVbU8yTWlwcUVfVnltX3JQSlEwdTRBdl9ROG1INUxmYVVFOEZnZWZ6ejRCYjRqVUxENVd4TDNsQ0lqMXd5c1VmRGlyR1E3UER3UQ?oc=5",
    "time": "2026-12-08T10:56:53Z"
+  },
+  {
+   "topic": "kripto",
+   "lang": "en",
+   "t": "Bitcoin's price keeps falling as crypto loses its swagger. Here's how it can find its footing.",
+   "src": "Business Insider",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUExMUWRLdmtvVG82TzlHTjJZT2E4NVE2MnlJbnVFY1NVOXhWRm9uT25WWUxYR0dyYUU2WFdTQWV2THN3dURXYmVVR3BSd0R3a1RxU2VDbzE5YXFZVXhyMFpwa2FQMUFsaUkzdGpyakV5LU9FNlg3MExsSUlBY09JbVJtWVhTdUlwLVBTYWRaMGwzQ00wR2R6MTJBOXdZdzNaWmwzU29BSjVOdzhrd1JqNjd3?oc=5",
+   "time": "2026-12-08T10:50:00Z",
+   "t_id": "Harga Bitcoin terus turun karena kripto kehilangan keangkuhannya. Inilah cara mereka menemukan pijakannya."
   },
   {
    "topic": "indonesia",
@@ -516,14 +525,6 @@
    "src": "Kabar Timur",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeWlva01iMl84VHRqY3dkNzRPR3VicDNWZWJWb0FhdEFWenZfUmhYMnY4UlZuMjZlQUNvcmJBbzNjc3VCMVhaTkJwZVBrdnRwbmxfNGQ1YVN5SFhia3lybVpuTWZVbDJXcExXYS1BQ3NPMDd5cDhOS2pkTGtValpwSjlaQU82Q3BfblNnTFVvNG52QzJicjBMMGVjc2RXZkVpWWx3V3d5a3huaUHSAbABQVVfeXFMTm1Bc3VjV2JfajZVemxRZmNFam5Qd2E2QzhVakRvYTlXZ2tuVnZwM3NpeDZzQlFLcE80QWMyY0xxNDJ6MktscGVIYllpdTBqWW5VS2FfZk9tQVBOeDhERnk4dzVjTDVLc0pvOUVhRDlScmIyaUdDRmNuRHdhLUlKbjJSYVU4cnFJMzF3SkNVVWxwUDV2eURjLXRBbnVYcnlKWklpanFkV3pob19rckIxMlI?oc=5",
    "time": "2026-12-08T08:59:11Z"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "Inflasi Indonesia 2026 Melandai Berkat Pasokan Pangan dan Stabilitas Harga",
-   "src": "شبكة تواصل الإخبارية",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEcjJINVRiM2pTN3VmZ1lHNlNmRkZDOGN5dUJreDhUbkQwMUxNSE92LVB5ZzQ4aWFManRFMmpDdnViQ2YwUDViMFdYTVFNUWxnRzM0?oc=5",
-   "time": "2026-12-08T08:17:55Z"
   }
  ],
  "errors": []
