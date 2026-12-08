@@ -1,7 +1,17 @@
 {
- "updatedAt": "2026-12-07T17:19:25Z",
+ "updatedAt": "2026-12-08T05:58:17Z",
  "channel": "Prakiraan Dunia",
  "items": [
+  {
+   "id": "ev-kesehatan-202612071223-3d6f",
+   "time": "2026-12-08T05:58:17Z",
+   "orig": "2026 Ebola outbreak in Central Africa",
+   "level": "penting",
+   "kind": "peristiwa",
+   "title": "🌍 Kesehatan: Wabah Ebola 2026 di Afrika Tengah",
+   "body": "Diberitakan 6 media (Britannica). Biasanya berdampak ke: Saham farmasi, maskapai, pasar luas. Judul asli: 2026 Ebola outbreak in Central Africa. Berita lain: Wabah penyakit virus Ebola Bundibugyo: Republik Demokratik Kongo | Kenya | Laporan Situasi Eksternal Mingguan Nigeria 29, Data per 29 November 2026 (ReliefWeb); Nigeria Menyatakan Wabah Ebola Berakhir Setelah 42 Hari (The Whistler Newspaper)",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81eFIxVFlfNlk5SFdGZDRyN0JjQ2RWVlB0Y2Q0VkJIaTUyWjV5TXVNbmUxRnJycVFSZ1VwMGl4SkhkS0FXT0ZWbkNSeTQxLVlSYTZvT29FWmFyeGhuRzd6WWhMbmJTMEJZZHE3elgwUkdFb0hGdEppdlFn?oc=5"
+  },
   {
    "id": "ev-siber-202612070250-c5dc",
    "time": "2026-12-07T17:19:25Z",
@@ -589,16 +599,6 @@
    "title": "Wall Street masuk koreksi: S&P 500 -3,7%, Nvidia anjlok 12% di tengah laporan SEC",
    "body": "S&P 500 dan Dow ditutup >10% di bawah puncak, Nasdaq ~-5%. Nvidia jatuh ~12% setelah laporan SEC memeriksa akuntansinya. IHSG, rupiah dan Bitcoin rentan tertekan Senin.",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY0VmbDFSZy1pMm1jZlE3SG1PMDdjcHdmZnp3WWFQbTBSSHBndDktSEhpRFB4MkRYZUhTQXFhNm9YY0pwNlczMkxtOF9ZMVA2R1VHN2k1MmE3VkN6d292amFiX1JKUUxVcmN4NmxFTGYwbkhlakpkeTZ4eE5yRkxxTTlubE9PUU1jWmtrZVF6RjhiMWhhYmp2Q29Ucy1aMm13T0F0WTMwSGRBZWdQV3pyRjlZRm9pUEVnV0EzQQ?oc=5"
-  },
-  {
-   "id": "px-spx-20261120-down",
-   "time": "2026-11-20T20:09:00Z",
-   "level": "penting",
-   "kind": "harga",
-   "key": "spx",
-   "title": "S&P 500 anjlok 3,2% dalam sehari",
-   "body": "Harga terakhir 6.943. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
-   "url": "https://gabfx09.github.io/prakiraan-dunia/#spx"
   }
  ],
  "sent": [
@@ -618,6 +618,7 @@
   "ev-indonesia-202612050647-f92d",
   "ev-kerusuhan-202611271222-6e69",
   "ev-kesehatan-202612041820-a9fa",
+  "ev-kesehatan-202612071223-3d6f",
   "ev-perang-202611201236-71a4",
   "ev-perang-202611280313-98c2",
   "ev-perang-202611290359-51cf",
@@ -654,7 +655,6 @@
   "px-gold-20261203-up",
   "px-gold-20261204-down",
   "px-ihsg-20261124-up",
-  "px-spx-20261120-down",
   "px-spx-20261121-down",
   "px-spx-20261122-down",
   "px-spx-20261123-down",
