@@ -1,7 +1,17 @@
 {
- "updatedAt": "2026-12-09T03:30:03Z",
+ "updatedAt": "2026-12-09T05:30:36Z",
  "channel": "Prakiraan Dunia",
  "items": [
+  {
+   "id": "ev-siber-202612090258-a53d",
+   "time": "2026-12-09T05:30:36Z",
+   "orig": "Cloudflare Denies Widespread Outage as Apple Services Briefly Falter, NET Stock Slides 4%",
+   "level": "penting",
+   "kind": "peristiwa",
+   "title": "🌍 Siber/gangguan sistem: Cloudflare Menyangkal Pemadaman Meluas karena Layanan Apple Terputus Sebentar, Saham NET Turun 4%",
+   "body": "Diberitakan 6 media (BigGo Finance). Biasanya berdampak ke: Saham teknologi & perusahaan terdampak. Judul asli: Cloudflare Denies Widespread Outage as Apple Services Briefly Falter, NET Stock Slides 4%. Berita lain: Laporan pemadaman Cloudflare melonjak karena layanan Apple gagal dan stok NET turun (Beinsure); Layanan Apple turun lagi: Apa yang menyebabkan pemadaman terbaru dan kapan akan diperbaiki? (Firstpost)",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BOEtKSlBSaEhCSFA0ZTJpcXp1THlGa1M5dlZUd0wxcUR5ZUd3S1NqRHh6dVR3eFpwNFVBNExIbUNFZGRDbTYtMkR5Sk40N2JsbjJOZWdGcUhLV0hTZngyS2JVTnQ1Z3R0bUlfeDBockxtTmM0OGc?oc=5"
+  },
   {
    "id": "ev-kesehatan-202612080817-df79",
    "time": "2026-12-09T03:30:03Z",
@@ -590,16 +600,6 @@
    "title": "Bitcoin anjlok 7,9% dalam sehari",
    "body": "Harga terakhir 57.022. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
    "url": "https://gabfx09.github.io/prakiraan-dunia/#btc"
-  },
-  {
-   "id": "px-spx-20261121-down",
-   "time": "2026-11-21T00:14:42Z",
-   "level": "penting",
-   "kind": "harga",
-   "key": "spx",
-   "title": "S&P 500 anjlok 3,7% dalam sehari",
-   "body": "Harga terakhir 6.910. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
-   "url": "https://gabfx09.github.io/prakiraan-dunia/#spx"
   }
  ],
  "sent": [
@@ -631,6 +631,7 @@
   "ev-siber-202611221953-b54c",
   "ev-siber-202611222123-81e9",
   "ev-siber-202612070250-c5dc",
+  "ev-siber-202612090258-a53d",
   "ev-transportasi-202611221057-4a3a",
   "ev-transportasi-202612011027-8301",
   "news-2026112311-nvidia-huang-kembali",
@@ -657,7 +658,6 @@
   "px-gold-20261203-up",
   "px-gold-20261204-down",
   "px-ihsg-20261124-up",
-  "px-spx-20261121-down",
   "px-spx-20261122-down",
   "px-spx-20261123-down",
   "px-spx-20261123-up",
