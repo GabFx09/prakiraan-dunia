@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T23:10:10Z",
+ "updatedAt": "2026-12-09T23:11:16Z",
  "source": "Yahoo Finance (data dapat tertunda hingga 15 menit)",
  "quotes": {
   "spx": {
@@ -1051,10 +1051,10 @@
    "ok": true
   },
   "gold": {
-   "price": 3857.7,
+   "price": 3853.1,
    "prev": 3797.1001,
-   "chg": 1.6,
-   "time": "2026-12-09T23:00:08Z",
+   "chg": 1.47,
+   "time": "2026-12-09T23:00:46Z",
    "series": [
     [
      "2026-06-09",
@@ -1566,7 +1566,7 @@
     ],
     [
      "2026-12-09",
-     3857.7
+     3853.1001
     ]
    ],
    "currency": "USD",
@@ -1575,10 +1575,10 @@
    "ok": true
   },
   "brent": {
-   "price": 88.03,
+   "price": 87.99,
    "prev": 90.75,
-   "chg": -3.0,
-   "time": "2026-12-09T23:00:06Z",
+   "chg": -3.04,
+   "time": "2026-12-09T23:00:28Z",
    "series": [
     [
      "2026-06-09",
@@ -2090,7 +2090,7 @@
     ],
     [
      "2026-12-09",
-     88.03
+     87.99
     ]
    ],
    "currency": "USD",
@@ -3111,10 +3111,10 @@
    "ok": true
   },
   "btc": {
-   "price": 50299.03,
+   "price": 50265.18,
    "prev": 47297.5195,
-   "chg": 6.35,
-   "time": "2026-12-09T23:10:05Z",
+   "chg": 6.27,
+   "time": "2026-12-09T23:11:09Z",
    "series": [
     [
      "2026-08-02",
@@ -3634,7 +3634,7 @@
     ],
     [
      "2026-12-09",
-     50299.0312
+     50265.1797
     ]
    ],
    "currency": "USD",
@@ -8897,7 +8897,7 @@
    "name": "Emas Antam 1 gram (harga beli)",
    "src": "emasantam.id",
    "url": "https://emasantam.id/harga-emas-antam-harian/",
-   "fetchedAt": "2026-12-09T23:10:12Z"
+   "fetchedAt": "2026-12-09T23:11:18Z"
   }
  }
 }
