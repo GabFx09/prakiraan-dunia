@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T17:44:00Z",
+ "updatedAt": "2026-12-09T17:58:46Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -10,9 +10,9 @@
    "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
    "src": "Al Jazeera",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX2NKeURHOTlsU0dXOEFCOUV3NlpudXlqNzAzSmM3Vk1vYS04U1N3Nkt6enNRZzhIaDctSUFIR0dUVk5OR0RzWWhGeE9qb1lyeHhjWXlXWXh3RktraWNnNGpsN3RhTUdQVnJOYnJTVzMyQ1FZTXQ5Y05BZjZyYnFTdS1RVmJtLVZuUXhERjlkTklla1RPVnhXZkdCNWNrSmZOX2pnREdB0gGrAUFVX3lxTFBiTGJYeXF3M2VZWFRCOFlwNzdGVDBheDdWQm5FVkh1djJldk16alI1c3BBNmNwUnMtR1c1dy1hb3JzUVNwbVctRWR4LXRPOTNLbVBpZXVxeWI0S1dTTHZlb3JJVFlUU1ZESnc1azhjdDZSOVVzN2lRN3FOaVRrcVBabmJYOHJJR0xLUTZxLXZwWktyWTFPaVhBTUJsVm1mU2VOOV9oWGhLblM1NA?oc=5",
-   "sources": 13,
+   "sources": 12,
    "recent6h": 0,
-   "score": 13.0,
+   "score": 12.0,
    "level": "besar",
    "first": "2026-12-09T00:06:52Z",
    "last": "2026-12-09T07:37:08Z",
@@ -50,60 +50,17 @@
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
    "lang": "id",
-   "title": "Berkaca dari Kerusuhan Papua, Evi Yandri Ingatkan Siswa SMKN 1 Padang Bahaya Sebar Hoaks",
-   "src": "ValoraNews.com",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWGwtMFhaZHRwYWtNRGRzd3NGXzNKeG1IU2dZRUxWRG5BQzNiVWNwdWZKQzBnWWpwNHc2TzJONUloZHZQdXFBU3lTQ1VoRnVXeURSekp3V0ItZzd0eWlnZDU0YlprUkNQRms4QlRmMW1CdnAtb3NTMXlnWVFaT1ljSlIxbWxTcUFRS19ONlBVck91WmlSZVR0ZVhVQnc0bl9yZWJuNEZoQkF0czBPMmZSSnBpVEMtUFcyYTE5clBxQ09ZTmlnZ2c?oc=5",
-   "sources": 11,
-   "recent6h": 2,
-   "score": 12.0,
-   "level": "besar",
-   "first": "2026-12-08T22:30:00Z",
-   "last": "2026-12-09T13:17:00Z",
-   "assets": "IHSG, rupiah, SBN",
-   "more": [
-    {
-     "t": "KPAI Sebut Pengungsi Anak Terdampak Kerusuhan di Papua Masuk Kategori Anak Dalam Situasi Darurat",
-     "src": "Tribunnews.com",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcTd3VTFLbWZNLW9kNTkzQ1hicGlKS3UxdXh3MzZ2LUhZT19RV0dQcVhpR2ltUEQ0YXJ6WF83S3ZqVnZNdGhULXVXZVMyWFFuV2ItcGgwN3E0ekUwM1h4Nk1KU3dPakNNZ3NzVzlTQUJvSXpMbmN3OG01NTJjeXJtc3RSY3hMNE9TbFR3c3hSdi01LUxnU0Jnai1OOTFQVmhCc29KZTNqdjVlQWg3UVY4QXpsWkNUVExXSXlPbzNMYXBzc2tJUlJBWmZmZHhUUXVPSWxscHZtMA?oc=5"
-    },
-    {
-     "t": "Belajar dari Kerusuhan Papua, Evi Yandri Ajak Pelajar Sumbar Bijak Bermedia Sosial",
-     "src": "BentengSumbar.com",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLTNzSE5Ma0t0eW1hT180SFdYdFE5RUxPc2RBWGcyLVVleG53b3c1c2xwTkFBZUYxdFBjSW1FT0xfV05BaDRiQkdQc1dvR182Z3h2NGdWNnoyM3c2bW1fbTJsQmdCWVV3ZlRXVUd0SksxaC03dl95YW1GV243Um80MV9VSktDcTN0d0E?oc=5"
-    },
-    {
-     "t": "Bahaya Jempol Tidak Bisa Dijaga, Dampak Seperti Kerusuhan di Papua",
-     "src": "MerahPutih",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVnBueTlGSllKVTI0NTIxQlB2MDY0djBFUEJnUUgwZlRsaXBUR3RoWV9sNm9lZ0FvUUdzcVBLZVNnR09EVk9xNTA3LXVtQmJjU2Fab0pBeHEtQ0NrUGhKTWNaTlhfaXlTZmoxa2RIbGNFTWNsdlN1NjdLdDRGUTBxWUZKdExVQjdoVnlmM2o3cC1jUlBaWlUxTXBaRTlTc0VyaFhvedIBowFBVV95cUxQUG9TQXpIVktvWngtZnZoZGc3Sk9xZnl4dVQyU2pDSWRmZ0VjUG5xWXBQeTNNSDNCZlc1NWhDWVJQbjgwZE5sNkJiMUJicXc3UlFRRnNrR1B0TkgtUENaLUxZeXJHeGtxby1kTUZYX0NGcHZZTERWOWlkelNUSWxLWFg0V2p1dGhrRDM4bkdTcTd6NEV2RnZYYXZ4LWRqd25VdGhB?oc=5"
-    },
-    {
-     "t": "Dampak Kerusuhan di Tanah Papua, Sebanyak 12.400 Warga Masih Mengungsi",
-     "src": "Berita Nasional - Media Pencerah Bangsa",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGlIRTN1ZmNWSVBXbm8waEFkZTFlZ0tLcldWSFNxWTJNNWVTUlhsNzd5RmFpcDlTMUJLdmJrOENUc0w0WTVTRkRWQmJ6TzVJbENpbnJMVDBvRmljanJqekVZeV92VXNoTWpoYUt4WV82cndaaUc0SnVKdjFJeEhPS1k5R2FPSEF6YW1CcUJJYXVhVmd2T2hJQXR0ajVaUVlxUm9KUTBBWl80Z2pSdWc?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "indonesia-202612082230-cd5f",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
    "title": "Guru Eksodus Akibat Kerusuhan, Komisi X Minta Pemerintah Tetapkan Papua Darurat Pendidikan",
    "src": "SINATA.ID",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV2ZVbWZJS25nQ0dXQ1UwUkFBNE1fdlBtRGJ3RWlKMVFYQkcxSjY1aUtnU0tnYnR6U2FCRV83bVJPNlo4UVZQbXhzSWpYTVpUemdiMnplTXBRakVXOXhWQWZ4N3p2ekJqYVJfVl81OWp4NGQzVUhCblRMaTFrLVdyVWVGNmEzUTJPd1FSeHJrdGM1VGY0cDhCQmdndUQ4djlwdnNhRUFuY3dpVFk?oc=5",
-   "sources": 9,
-   "recent6h": 2,
-   "score": 10.0,
+   "sources": 8,
+   "recent6h": 1,
+   "score": 8.5,
    "level": "besar",
    "first": "2026-12-08T22:30:00Z",
    "last": "2026-12-09T14:48:00Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
-    {
-     "t": "Kapolri Tegaskan Kondisi Kendari dan Papua Mulai Kondusif Usai Kerusuhan Akibat Hoaks",
-     "src": "tvOneNews",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUFNpWTBlcXBvQmh0TF90RmFQckpsWkxvUGt1dFNqcjd0bjRPYUU0REJEcHJyX2Z0WU5mZ2xrem83aU5JN24zMk5Kbmd6WGtpTEt4d01IZ1hxRTdhUmx4WUhVdTNMbWY1bmR1QWxodW51ZF9HaUl2WS1vUUl4bVNva0ZyRVlRTHp1VUxkT1pVa1hMSjNLQkZVdkE0Q3NLZU5DTC1fTHE2cmlaZ9IBrwFBVV95cUxObW8zRENUR2dfTFBJYXY4Tm1PQmk1eFNJR21BM2tUUGdVU0hUaExJOG5VNnVadkhRMkJtaF9UQWdNSkZ5cU9ERnphSGJ0dGJjTFJrOGdvWWxGRkJZVk9iT1JrWTJkYlRvODVRRldERDFMR0F6UjJHSGs1ZzFrdnlDT1NGLW9OR3ZSbnRCQ2E3ai15b0V0MXl5UzFfczRiZFVaNEctakJSd3M1Q1V0dlNJ?oc=5"
-    },
     {
      "t": "Pendidikan Papua Terancam! Guru Eksodus akibat Kerusuhan, Komisi X DPR Usulkan Status Darurat Pendidikan - Melintas",
      "src": "Melintas",
@@ -118,6 +75,11 @@
      "t": "Guru Eksodus akibat Kerusuhan, Lalu Hadrian Desak Pemerintah Tetapkan Status Darurat Pendidikan di Papua",
      "src": "pantau.com",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRWRTdzJtOERHc08yUEdNcjEwZDY0dUt6aEo1TmdMT210bm43UFR0Vm56S05EUDBTa3hkQU1uNFpfSmIxNmJZSW9WVFBRRml0QUlwRzFGSjNzS3pEMEZrYS1BNERlSGFoVGZwU3ZOY183ZVAxb09Rc2puQjVxU2VKTkJaQUlNRWIzWnpJUG91a1JzenNmbWVqbnJxN0lJUzFnaGhZN0JScTR5QkxMVkxPMHZ2M1RCLU5Ic3BabFF2VVZvWUtrZUZxYmdnYUlQbFF0TzZXSWVnZHI2QQ?oc=5"
+    },
+    {
+     "t": "Waka Komisi X Usulkan Status Darurat Pendidikan di Papua, Pemerintah Harus Jamin Keselamatan Guru",
+     "src": "FPKB DPR RI",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORzNQV0p3YW9kaGNadERSMXNfeVA0ZnhOM2hack0xRllUVkdSUExZeWlCNmxlbzJtUlAxMW5SbVQyc1JqY0tFbnNaYmNHbFE2VUI4YWphcHdfRE9LNmpWbktzd1NyNC16aTA2WWU5bzJOaW1XdmhYQ3hxOE1FMWpzZTJHTjlHelhsakg5U0JuaG9KblU0S0g5NHpRaVY3X1E5a1JqZllXVW9jaWp1VjZpU1VCT3NEdWx1bk0zNzl5czZ5UHhJT0c3cmQtWWtDa0U?oc=5"
     }
    ]
   },
@@ -163,6 +125,77 @@
     }
    ],
    "title_id": "Pabrik makanan ringan Mondelez di Ukraina kembali terkena serangan rudal"
+  },
+  {
+   "id": "indonesia-202612082230-1abc",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "KPAI Sebut Pengungsi Anak Terdampak Kerusuhan di Papua Masuk Kategori Anak Dalam Situasi Darurat",
+   "src": "Tribunnews.com",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcTd3VTFLbWZNLW9kNTkzQ1hicGlKS3UxdXh3MzZ2LUhZT19RV0dQcVhpR2ltUEQ0YXJ6WF83S3ZqVnZNdGhULXVXZVMyWFFuV2ItcGgwN3E0ekUwM1h4Nk1KU3dPakNNZ3NzVzlTQUJvSXpMbmN3OG01NTJjeXJtc3RSY3hMNE9TbFR3c3hSdi01LUxnU0Jnai1OOTFQVmhCc29KZTNqdjVlQWg3UVY4QXpsWkNUVExXSXlPbzNMYXBzc2tJUlJBWmZmZHhUUXVPSWxscHZtMA?oc=5",
+   "sources": 5,
+   "recent6h": 1,
+   "score": 5.5,
+   "level": "sedang",
+   "first": "2026-12-08T22:30:00Z",
+   "last": "2026-12-09T12:46:00Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Kapal Perang Disiapkan Evakuasi Pengungsi Kerusuhan di Papua",
+     "src": "Merdeka",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQkVZeV85Tlg5TGtDNjFIUFFYcWRRUEpocTB3VHB2Vk1Sa2tLTGprNHI3dVhremlLSXIwOFJPZ3loYUc5VUpfbHF1bEFQazhFMFFWQ1RvTXBTazAyNWhFZnNkcmVwdEFWbkoyNFVIelAzNE5wanBObWJ0c2xqYjcycXFCVkY2enI5bFFDOURqNjMwTFJCb1UzNEk5Q25uQnpLSHR4NU15aFIweVk?oc=5"
+    },
+    {
+     "t": "Syahganda dan Rocky Gerung Kunjungi Pengungsi Kerusuhan Papua: Harap Jadi Terakhir",
+     "src": "TribunWow.com",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWWVXSDk1dFVxN3pBR096MXpmZXpFSTh1TnhHUm1vTXhQY0FHQkZKUzNaZUpkSHR0Z0tnYWhTS1NDN3RfTHk3S0UtTkNWQzU4clEtdEo1S3ZxbUlHYUhIUWtFZDZnMkxwNkJOMzlDdm9VWVF6RkVZcThUMC1nWHNGRnJpdmZKV05aM01GUXBMcjhLYzBHUGtDUHJBeDc1N1ZUeWRNaktMdjVHWXlxNzdOeWRSSFlnd2c2OHpmTg?oc=5"
+    },
+    {
+     "t": "Atas Perintah Prabowo, Syahganda-Rocky Gerung Kunjungi Pengungsi Terdampak Kerusuhan Papua",
+     "src": "Tribun Video",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYWdpeFV4Rks1OUNGRzB4TFl0bWVfQl85UmxwOVJjZlpGNXZ1ZXluenQ3U3Fucmx3bEd6WGpOMXZMTV96aFpzSEVWZzJjYU1rdFN2YjdzbFRVRVBGdnN4RkdSNFNSdkhOczhoT2pEOHVDVF91QXNNRmdUQkFVdHNka25XSlhodHdUcUpCc2NfQTBqX09ZYy1UXzU2R0RvNHROay1TUE5pdk1Da2VLYXl0UGJwdE91S2NuMElIcnkwbUhvb1VSdUhJc0lR?oc=5"
+    },
+    {
+     "t": "600 Perantau Minang Terdampak Kerusuhan di Papua, Pemprov Sumbar Salurkan Rp100 Juta",
+     "src": "ValoraNews.com",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLVdtTk8xSnQwTE1SSFd6U0NwTlBYUHBnS2FTNS1xc0xnNXNYS3pDWXROZUNaeTM2eThFVFRhZUY2aVBBalZCMG9rZXJ1Zk5oWU41Y2tOWkw3TmY2UnZYcEk5RFk2RTQ0SkZyOGxOU0JaVjUxaG85RVhteFJZc21la08xc0szaFJrNDZUYkN0alAwc0JSOGZmWWhwSjF4Y3dJU1BRU2QzMVpJMWF3bEVJVkxRMHdXS3NTdjFyRkNVa18?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "indonesia-202612082230-cd5f",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Berkaca dari Kerusuhan Papua, Evi Yandri Ingatkan Siswa SMKN 1 Padang Bahaya Sebar Hoaks",
+   "src": "ValoraNews.com",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWGwtMFhaZHRwYWtNRGRzd3NGXzNKeG1IU2dZRUxWRG5BQzNiVWNwdWZKQzBnWWpwNHc2TzJONUloZHZQdXFBU3lTQ1VoRnVXeURSekp3V0ItZzd0eWlnZDU0YlprUkNQRms4QlRmMW1CdnAtb3NTMXlnWVFaT1ljSlIxbWxTcUFRS19ONlBVck91WmlSZVR0ZVhVQnc0bl9yZWJuNEZoQkF0czBPMmZSSnBpVEMtUFcyYTE5clBxQ09ZTmlnZ2c?oc=5",
+   "sources": 4,
+   "recent6h": 2,
+   "score": 5.0,
+   "level": "sedang",
+   "first": "2026-12-08T22:30:00Z",
+   "last": "2026-12-09T13:17:00Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Kapolri Tegaskan Kondisi Kendari dan Papua Mulai Kondusif Usai Kerusuhan Akibat Hoaks",
+     "src": "tvOneNews",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUFNpWTBlcXBvQmh0TF90RmFQckpsWkxvUGt1dFNqcjd0bjRPYUU0REJEcHJyX2Z0WU5mZ2xrem83aU5JN24zMk5Kbmd6WGtpTEt4d01IZ1hxRTdhUmx4WUhVdTNMbWY1bmR1QWxodW51ZF9HaUl2WS1vUUl4bVNva0ZyRVlRTHp1VUxkT1pVa1hMSjNLQkZVdkE0Q3NLZU5DTC1fTHE2cmlaZ9IBrwFBVV95cUxObW8zRENUR2dfTFBJYXY4Tm1PQmk1eFNJR21BM2tUUGdVU0hUaExJOG5VNnVadkhRMkJtaF9UQWdNSkZ5cU9ERnphSGJ0dGJjTFJrOGdvWWxGRkJZVk9iT1JrWTJkYlRvODVRRldERDFMR0F6UjJHSGs1ZzFrdnlDT1NGLW9OR3ZSbnRCQ2E3ai15b0V0MXl5UzFfczRiZFVaNEctakJSd3M1Q1V0dlNJ?oc=5"
+    },
+    {
+     "t": "Hoaks Maut Kendari Picu Kerusuhan Massal di Papua",
+     "src": "zonamerahnews",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSDVOd2kzUVcyVGE3YzNJampvTE5mcUNnVTBYNHdqcTVydmRZZ2lMWTRkbk1rVTVpY3NGOE9STk5HUkxMNlZ3Vk93VWZhSE1EWEIza0RKNmQyY3l3emFBdHZtUEt2TzFhNndyZFNiTFR1TXpDa1lzUmZJUThKWjFUd2NVX3dWT1FLQ3NFVU05Y184TjZv?oc=5"
+    },
+    {
+     "t": "Polri Komitmen Jaga Stabilitas dan Tuntaskan Proses Penegakan Hukum Kerusuhan Kendari dan Papua",
+     "src": "Tribratanews",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObDBtUUVKbGRiM3ZfX1lJNWM0X2F2ZHBrcTJ2VXNXOWxIcDEyX3VSWHQ3a0lsbUU3aTRRVlhaVnFIRlRwYWl0bHpkNnhreXhKM1FoTzZjbi1DWFlNbzc3eS12VWdnM3ZlNnNYTkl6emRpcFN2SGhjUHV0RUhHOXdJSXhlSy1HeF9FMEctNVRzQVFqWE9pcTdrYnBfQXRaUVRsdUN4TVBOT0liYjZlYkN6YldUcEkzZlhDVC1hY3A0aDVBdm13Y2h2S0hVMDdPTXE3bGc?oc=5"
+    }
+   ]
   },
   {
    "id": "kesehatan-202612081140-9a70",
@@ -292,6 +325,34 @@
    "title_id": "Akankah $12,5 Miliar Lebih Banyak Untuk FAA Memperbaiki Gangguan Penerbangan di Amerika?"
   },
   {
+   "id": "indonesia-202612090622-3048",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Bahaya Jempol Tidak Bisa Dijaga, Dampak Seperti Kerusuhan di Papua",
+   "src": "MerahPutih",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVnBueTlGSllKVTI0NTIxQlB2MDY0djBFUEJnUUgwZlRsaXBUR3RoWV9sNm9lZ0FvUUdzcVBLZVNnR09EVk9xNTA3LXVtQmJjU2Fab0pBeHEtQ0NrUGhKTWNaTlhfaXlTZmoxa2RIbGNFTWNsdlN1NjdLdDRGUTBxWUZKdExVQjdoVnlmM2o3cC1jUlBaWlUxTXBaRTlTc0VyaFhvedIBowFBVV95cUxQUG9TQXpIVktvWngtZnZoZGc3Sk9xZnl4dVQyU2pDSWRmZ0VjUG5xWXBQeTNNSDNCZlc1NWhDWVJQbjgwZE5sNkJiMUJicXc3UlFRRnNrR1B0TkgtUENaLUxZeXJHeGtxby1kTUZYX0NGcHZZTERWOWlkelNUSWxLWFg0V2p1dGhrRDM4bkdTcTd6NEV2RnZYYXZ4LWRqd25VdGhB?oc=5",
+   "sources": 3,
+   "recent6h": 0,
+   "score": 3.0,
+   "level": "sedang",
+   "first": "2026-12-09T06:22:42Z",
+   "last": "2026-12-09T10:04:06Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Dampak Kerusuhan di Tanah Papua, Sebanyak 12.400 Warga Masih Mengungsi",
+     "src": "Berita Nasional - Media Pencerah Bangsa",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGlIRTN1ZmNWSVBXbm8waEFkZTFlZ0tLcldWSFNxWTJNNWVTUlhsNzd5RmFpcDlTMUJLdmJrOENUc0w0WTVTRkRWQmJ6TzVJbENpbnJMVDBvRmljanJqekVZeV92VXNoTWpoYUt4WV82cndaaUc0SnVKdjFJeEhPS1k5R2FPSEF6YW1CcUJJYXVhVmd2T2hJQXR0ajVaUVlxUm9KUTBBWl80Z2pSdWc?oc=5"
+    },
+    {
+     "t": "Anggota DPRP Papua Soroti Maskapai Naikkan Harga Tiket di Tengah Arus Pengungsian Dampak Kerusuhan",
+     "src": "seputarpapua.com",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOXhxTTdaam1SOWN0WkI5LThIT1g2cjdJUXE5RTZiQ3BLVHB6aTgyUFR1eVhjLThxdVRwcWZiWlp4OENwazJVaGt1NTNaeWRDRnY1ak5jYzZQVkxBSkM0SWdOUmxQUzI1TDBHNHFxOEZ3MzRRd0twZ29hOFRBNDJRNUxHTjdRQm5seHpTS2hFa3hvWUpoZ2dpSXh6OVhONzI0M21DSmlEMEw5dzB4SHpodDcydWhSWFpFaVFIT3RRWkFYSVBKUXBuRGRnVEZ5QQ?oc=5"
+    }
+   ]
+  },
+  {
    "id": "kesehatan-202612081819-8364",
    "cat": "kesehatan",
    "label": "Wabah & darurat kesehatan",
@@ -315,6 +376,31 @@
     }
    ],
    "title_id": "Wabah flu burung terkonfirmasi pada kawanan unggas komersial Cavan"
+  },
+  {
+   "id": "perang-202612090855-b571",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
+   "lang": "en",
+   "title": "Estonian defense minister warns no European country could withstand Russian drone and missile strikes for more than a week",
+   "src": "Meduza",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZEhBTy1KS01TZmZfOWEtVnpfZFNBSjc3ckdwWVhqZXAxX1VtcGpjQzRyZEtsaW0wazNpMkRRQ0NPOGdGcTg4UUFPNXBWajRWd3J6eWlrWDBTYmhTVlRoUFpsNnNXSWdxOUFxYmV3WHBWb3VUOEtCY2x6cjNfbndVNUgxWG1LY29jdHRaUFpwcHdWQ0VqaWdmTkc3RndhdFFmMGtZUnJQRTNGbGFSeE5OWW9SelNNRzVZc3gzRENOYktBWE1VYVUxb1F4aDhadG43LXR1c3A3NHhKaFVMaWxtTmtpcVd4NVBmaWlGTE10NEw3R19l0gH6AUFVX3lxTE1FOVA4dW1HSE9rS2ZIaEFITzgybExGV3Z1bmlncTY1ZFFGVExFeS1KbHU1TF9md3dXaDM4Wk5PSTk5UzNPb19jX1h5LXFnMG9wTmhaX2QxNGhDcENPOHMxS3ZNRHZnN2QyM21iX2VqMnlOQVRQMmVMM2I4ZFp1Ni1YbWpJSkNYbVhoOWNuTGs0Yk1aV1hlZk9fQUl2N3Q3ZnRqMUJWSUNncHltSUY3d0J0YU84aVBQYkc4Y0NDWEpmbEp4S09VM1YzVFRDUmYzZXMtX2lYb2lLQzlwdDVOa1V3SEJyczdpdF84enN3OGtab0RGcWloaV8zQ0E?oc=5",
+   "sources": 2,
+   "recent6h": 1,
+   "score": 2.5,
+   "level": "kecil",
+   "first": "2026-12-09T08:55:23Z",
+   "last": "2026-12-09T15:52:00Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "more": [
+    {
+     "t": "Nato countries can withstand Russian air strikes for just a week—Estonia warns",
+     "src": "Ajker Patrika",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sWGctQlBLaGd0MVRPcUlmcV83M21JZUcxMEdhZy1JNWhZZjNPOXR0QWlZNnJLWjl6b1hEYkw0OXRKQWZ6SFBWS3JVd3hTRzhQbzRIdVFOQTloVFVpQkxQczMzcGFuNXc4RUYwcVBIWQ?oc=5",
+     "t_id": "Negara-negara NATO hanya mampu menahan serangan udara Rusia selama seminggu—Estonia memperingatkan"
+    }
+   ],
+   "title_id": "Menteri Pertahanan Estonia memperingatkan tidak ada negara Eropa yang dapat menahan serangan drone dan rudal Rusia selama lebih dari seminggu"
   },
   {
    "id": "transportasi-202612091024-406f",
