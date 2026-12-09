@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T20:43:32Z",
+ "updatedAt": "2026-12-09T20:58:19Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -97,8 +97,8 @@
    "src": "PELITA KARAWANG",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTlRBeURaNk9velMwQUN5RXpuSGROTWxZNHQ3RUxaMUxLS044MFJVRXdsTktpcnAwRXpmekp4STVGVEFiSXQtNmFLSlhkMVJkV2pBazNILVBORlJDcEwzT0tSWlEwZnQxR2puMkgtYXdNRDltX1Q2SEpHbW5JU1lTWW9HUG9hUQ?oc=5",
    "sources": 9,
-   "recent6h": 3,
-   "score": 10.5,
+   "recent6h": 2,
+   "score": 10.0,
    "level": "besar",
    "first": "2026-12-08T22:30:00Z",
    "last": "2026-12-09T17:45:00Z",
@@ -212,17 +212,22 @@
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
    "lang": "id",
-   "title": "Kapolri Tegaskan Kondisi Kendari dan Papua Mulai Kondusif Usai Kerusuhan Akibat Hoaks",
-   "src": "tvOneNews",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUFNpWTBlcXBvQmh0TF90RmFQckpsWkxvUGt1dFNqcjd0bjRPYUU0REJEcHJyX2Z0WU5mZ2xrem83aU5JN24zMk5Kbmd6WGtpTEt4d01IZ1hxRTdhUmx4WUhVdTNMbWY1bmR1QWxodW51ZF9HaUl2WS1vUUl4bVNva0ZyRVlRTHp1VUxkT1pVa1hMSjNLQkZVdkE0Q3NLZU5DTC1fTHE2cmlaZ9IBrwFBVV95cUxObW8zRENUR2dfTFBJYXY4Tm1PQmk1eFNJR21BM2tUUGdVU0hUaExJOG5VNnVadkhRMkJtaF9UQWdNSkZ5cU9ERnphSGJ0dGJjTFJrOGdvWWxGRkJZVk9iT1JrWTJkYlRvODVRRldERDFMR0F6UjJHSGs1ZzFrdnlDT1NGLW9OR3ZSbnRCQ2E3ai15b0V0MXl5UzFfczRiZFVaNEctakJSd3M1Q1V0dlNJ?oc=5",
-   "sources": 3,
+   "title": "Berkaca dari Kerusuhan Papua, Evi Yandri Ingatkan Siswa SMKN 1 Padang Bahaya Sebar Hoaks",
+   "src": "ValoraNews.com",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWGwtMFhaZHRwYWtNRGRzd3NGXzNKeG1IU2dZRUxWRG5BQzNiVWNwdWZKQzBnWWpwNHc2TzJONUloZHZQdXFBU3lTQ1VoRnVXeURSekp3V0ItZzd0eWlnZDU0YlprUkNQRms4QlRmMW1CdnAtb3NTMXlnWVFaT1ljSlIxbWxTcUFRS19ONlBVck91WmlSZVR0ZVhVQnc0bl9yZWJuNEZoQkF0czBPMmZSSnBpVEMtUFcyYTE5clBxQ09ZTmlnZ2c?oc=5",
+   "sources": 4,
    "recent6h": 0,
-   "score": 3.0,
+   "score": 4.0,
    "level": "sedang",
    "first": "2026-12-08T22:30:00Z",
-   "last": "2026-12-09T13:10:00Z",
+   "last": "2026-12-09T13:17:00Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
+    {
+     "t": "Kapolri Tegaskan Kondisi Kendari dan Papua Mulai Kondusif Usai Kerusuhan Akibat Hoaks",
+     "src": "tvOneNews",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUFNpWTBlcXBvQmh0TF90RmFQckpsWkxvUGt1dFNqcjd0bjRPYUU0REJEcHJyX2Z0WU5mZ2xrem83aU5JN24zMk5Kbmd6WGtpTEt4d01IZ1hxRTdhUmx4WUhVdTNMbWY1bmR1QWxodW51ZF9HaUl2WS1vUUl4bVNva0ZyRVlRTHp1VUxkT1pVa1hMSjNLQkZVdkE0Q3NLZU5DTC1fTHE2cmlaZ9IBrwFBVV95cUxObW8zRENUR2dfTFBJYXY4Tm1PQmk1eFNJR21BM2tUUGdVU0hUaExJOG5VNnVadkhRMkJtaF9UQWdNSkZ5cU9ERnphSGJ0dGJjTFJrOGdvWWxGRkJZVk9iT1JrWTJkYlRvODVRRldERDFMR0F6UjJHSGs1ZzFrdnlDT1NGLW9OR3ZSbnRCQ2E3ai15b0V0MXl5UzFfczRiZFVaNEctakJSd3M1Q1V0dlNJ?oc=5"
+    },
     {
      "t": "Hoaks Maut Kendari Picu Kerusuhan Massal di Papua",
      "src": "zonamerahnews",
@@ -414,29 +419,6 @@
     }
    ],
    "title_id": "Akankah $12,5 Miliar Lebih Banyak Untuk FAA Memperbaiki Gangguan Penerbangan di Amerika?"
-  },
-  {
-   "id": "indonesia-202612090928-6425",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
-   "title": "Belajar dari Kerusuhan Papua, Evi Yandri Ajak Pelajar Sumbar Bijak Bermedia Sosial",
-   "src": "BentengSumbar.com",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLTNzSE5Ma0t0eW1hT180SFdYdFE5RUxPc2RBWGcyLVVleG53b3c1c2xwTkFBZUYxdFBjSW1FT0xfV05BaDRiQkdQc1dvR182Z3h2NGdWNnoyM3c2bW1fbTJsQmdCWVV3ZlRXVUd0SksxaC03dl95YW1GV243Um80MV9VSktDcTN0d0E?oc=5",
-   "sources": 2,
-   "recent6h": 0,
-   "score": 2.0,
-   "level": "kecil",
-   "first": "2026-12-09T09:28:56Z",
-   "last": "2026-12-09T10:28:45Z",
-   "assets": "IHSG, rupiah, SBN",
-   "more": [
-    {
-     "t": "Belajar dari Kerusuhan Papua, Evi Yandri Ajak Pelajar Sumbar Bijak Bermedia Sosial",
-     "src": "Dutametro.com",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPelZLejVjLVhsaHc5RFFhOE5OUlRjbUladm5FZ2VHTjBoOVByLUVVWHN2LU9NeWtaOHUxRkNKUnk0QkpNeVdxNlJ1NTg1NzdxYnM2c01qUlg0N09naG1vOExPY25WS3dha29pN0dMYkFmbGhCdnR3OUZOVU5GNVZSVGxsTkRMdGRHb1U4a19nQ2VUTUxNLVk1UTZDcXM4MFJXOE5NZjR2QjJxTkEyT0NrYUtUVmNQdmJKaDdQU1A0aVplZ0lIcU8xWXRSZTE?oc=5"
-    }
-   ]
   },
   {
    "id": "indonesia-202612090957-3048",
