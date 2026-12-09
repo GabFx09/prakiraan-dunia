@@ -185,17 +185,6 @@
   ],
   "history": [
     {
-      "t": "2026-11-16T10:05:00Z",
-      "risk": 80,
-      "btc": 64296.42,
-      "gold": 3860.5,
-      "brent": 92.25,
-      "spx": 7561.67,
-      "ihsg": 5320.981,
-      "usdidr": 18250.0,
-      "ust10": 5.154
-    },
-    {
       "t": "2026-11-16T13:05:00Z",
       "risk": 80,
       "btc": 64064.38,
@@ -2031,6 +2020,17 @@
       "ihsg": 5262.599,
       "usdidr": 18375.0,
       "ust10": 5.004
+    },
+    {
+      "t": "2026-12-09T12:57:35Z",
+      "risk": 82,
+      "btc": 49567.72,
+      "gold": 3801.0,
+      "brent": 88.5,
+      "spx": 7257.08,
+      "ihsg": 5262.599,
+      "usdidr": 18375.0,
+      "ust10": 5.004
     }
   ],
   "horizons": [
@@ -2477,6 +2477,30 @@
   },
   "news": [
     {
+      "t": "Wall Street menguat saat saham teknologi rebound jelang keputusan Fed",
+      "src": "سانا",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5iaUxsRWtORHBPOVMtWnVWNlRrOUxJUGxvNmtyMFFiLVVRLUIzcGlYN2piZkJpMWIyLWtXNzA2N1NTNWc3ZXdZb1VDZG4?oc=5",
+      "time": "2026-12-09T12:09:57Z",
+      "impact": "naik",
+      "assets": "S&P 500, Bitcoin"
+    },
+    {
+      "t": "Bank Mandiri memperkirakan BI-Rate naik ke 6,25% pada 2027",
+      "src": "Kompas.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVVowR1pjQnZxSGctSmx3NVRZbGF4cXR1aHRZamNzMzB0ZWVjWHpPM2hmaGV4RkFIbUM3c2ZzX25jNFRUQ0xfMDlTYUpDSFNITFhXc2oyS1hHZTZhVmMwSFFkMnZUelAwYVFSajN4WGlnOTNVUVRNYVVkYVFzNEplRXduN3VGZUdyaUUwX3dYbnI1SGt2NzlYN2dYNHlSOWJvbUtfZ3RKYWpRcnZVTk0wRw?oc=5",
+      "time": "2026-12-09T12:00:00Z",
+      "impact": "naik",
+      "assets": "Rupiah, SBN, perbankan"
+    },
+    {
+      "t": "Brent bertahan sekitar $90 di tengah stok AS naik dan risiko Hormuz",
+      "src": "Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5KTU1OdEdibVJscmdtUmpHYzhpdnhpVmtYVWVScXFlSWdyYlQ3d21iZXkwMzJkVW9WTUNOOXdTRUlvM0hUUjhRWWVOWnE4Uzc3dDZFanBqOThVTnVNZmhPVm4zNV9fQi1pX1lNOXZSZ3Rzbl9iTVgtY3hmRVg?oc=5",
+      "time": "2026-12-09T10:22:09Z",
+      "impact": "netral",
+      "assets": "Minyak, rupiah"
+    },
+    {
       "t": "IHSG ditutup di zona merah, turun lima hari beruntun",
       "src": "TopBusiness.id",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNnNzYUt3U1l1VDRVY2tSbHlTQThYZ0ViT3ZiMnl2dG0za05pS1VSY254RU9EOGg5UmZxUm82YmNTUURBYkZpOUdWUVN0VDdUSzZtcjdMaG00VE9BcTJDYVZkeHU4cTktcm9LWGZncTEtRENGcUQ5eW1RcjRXVVhlNW5TejdOYWhObGU0RjY2THhpenUzakE?oc=5",
@@ -2547,30 +2571,6 @@
       "time": "2026-12-08T22:15:00Z",
       "impact": "turun",
       "assets": "IHSG, rupiah"
-    },
-    {
-      "t": "Wall Street menguat saat saham teknologi rebound, investor menunggu keputusan Fed",
-      "src": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1FneVpBMk4tTDlmeVlqeWFZRkZfMFBlMnBmUFZlQkZ6cXFpQzRldDBweGVrWVlkYnF6UDA1bHJFbGdWSENkZTFyeDNrVFlqVUlfQXNYMmZwY0ZlVWtFNTYzWHpYUFo3Yy1BYkNJQ1ZpeVNXVVFuVTZXdEc3eWZ3WjV5X0xqRlZuM0FLMlNZMTZqSzVHRGFZR0Ywaw?oc=5",
-      "time": "2026-12-08T21:01:40Z",
-      "impact": "naik",
-      "assets": "Saham AS, Nasdaq, Bitcoin"
-    },
-    {
-      "t": "Harga minyak bertahan dekat level terendah dua pekan di tengah kekhawatiran ekonomi",
-      "src": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc=5",
-      "time": "2026-12-08T18:00:38Z",
-      "impact": "turun",
-      "assets": "Brent, inflasi, rupiah"
-    },
-    {
-      "t": "Presiden Prabowo memanggil Gubernur BI soal pelemahan rupiah dan meminta nilai tukar terus dikawal",
-      "src": "20detik",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQU0pOWm55bXZuYVZpZHpzYjRpQVBFVnVZRHNDcjJiV0Jka1JTSDBDMDVRNmZsVkg3VzlxaWtVOG5FTmhRNHVPQXZQTTNjTk5GM0ZXa0tmbExELUdYd3lwMUk1U18wQWNxU29xTFgzUkRGWVNCc0FacW9WT3hvczdLV0xHcHd0c2E4THlaZkUzMzU0cXB3Yl90MUlLNUw4ak1yTTNPZXVabUEtcjE0TEJTODJ4dXM4d200dkNzbTBNUnJUXzFHR3JqeGlmOHQ?oc=5",
-      "time": "2026-12-08T17:56:14Z",
-      "impact": "netral",
-      "assets": "Rupiah, SBN, IHSG"
     }
   ],
   "readings": [
@@ -2595,24 +2595,24 @@
     },
     {
       "c": "neu",
-      "d": "-0,46% hari ini",
+      "d": "-2,48% hari ini",
       "h": "brent",
       "k": "Minyak Brent",
-      "v": "$90,33"
+      "v": "$88,50"
     },
     {
       "c": "neu",
-      "d": "+0,21% hari ini",
+      "d": "+0,10% hari ini",
       "h": "gold",
       "k": "Emas / oz",
-      "v": "$3.805"
+      "v": "$3.801"
     },
     {
       "c": "neu",
-      "d": "+1,78% hari ini",
+      "d": "+4,80% hari ini",
       "h": "btc",
       "k": "Bitcoin",
-      "v": "$48.138"
+      "v": "$49.568"
     },
     {
       "c": "neu",
@@ -2646,7 +2646,7 @@
   "regimeTitle": "Bunga AS tinggi, saham AI dan kripto tertekan, Hormuz rapuh",
   "risk": 82,
   "riskNote": "Risiko tinggi: Fed diperkirakan naik 9 Des, tekanan politik ke Fed, Hormuz memanas, IHSG anjlok lagi.",
-  "updatedAt": "2026-12-09T09:57:33Z",
+  "updatedAt": "2026-12-09T12:57:35Z",
   "cycles": [
     {
       "id": "ekonomi",
@@ -2964,11 +2964,11 @@
   "brief": {
     "date": "2026-12-09",
     "points": [
-      "Keputusan Fed (9 Des waktu AS, dini hari 10 Des WIB) jadi sorotan; kenaikan 25 bps masih jadi perkiraan utama, sementara Trump dilaporkan mengirim email ke anggota dewan Fed agar bunga turun.",
-      "IHSG turun lagi ~1,7% ke ~5.263 (lima hari melemah); rupiah ~Rp18.375 per dolar, BI menilai rupiah sudah undervalued.",
-      "Bitcoin ~$48.100 setelah anjlok awal Desember; emas ~$3.805 dan Brent ~$90 menunggu Fed, risiko Hormuz dan Houthi–Saudi tetap ada.",
-      "Bank Indonesia disebut berpeluang menaikkan BI-Rate lagi pada 2027 dan memperkirakan tekanan inflasi naik pada Januari.",
-      "Pantau: hasil Fed, CPI AS 10 Des, RDG BI 15-16 Des, kabar Hormuz dan Timur Tengah."
+      "Keputusan Fed (dini hari 10 Des WIB) masih jadi sorotan; kenaikan 25 bps jadi perkiraan utama, sementara Trump menekan Fed lewat pesan agar bunga turun.",
+      "IHSG ditutup turun 1,68% ke 5.263, enam hari beruntun melemah; rupiah ~Rp18.375 per dolar, BI menegaskan strategi stabilisasi.",
+      "Wall Street menguat tipis saat saham teknologi rebound; Bitcoin ~$49.600 (+4,8%), emas ~$3.801, Brent turun ke ~$88,5.",
+      "Bank Mandiri memperkirakan BI-Rate bisa naik 25 bps lagi pada 2027; risiko Hormuz dan serangan Houthi ke Arab Saudi tetap ada.",
+      "Pantau: hasil Fed, CPI AS 10 Des malam WIB, RDG BI 15-16 Des, kabar Hormuz dan Timur Tengah."
     ]
   },
   "calendar": [
