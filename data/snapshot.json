@@ -185,17 +185,6 @@
   ],
   "history": [
     {
-      "t": "2026-11-16T13:05:00Z",
-      "risk": 80,
-      "btc": 64064.38,
-      "gold": 3871.7,
-      "brent": 94.83,
-      "spx": 7561.67,
-      "ihsg": 5320.981,
-      "usdidr": 18250.0,
-      "ust10": 5.154
-    },
-    {
       "t": "2026-11-16T16:00:00Z",
       "risk": 80,
       "spx": 7490.28,
@@ -2031,6 +2020,17 @@
       "ihsg": 5262.599,
       "usdidr": 18375.0,
       "ust10": 5.004
+    },
+    {
+      "t": "2026-12-09T18:59:00Z",
+      "risk": 82,
+      "btc": 50733.6,
+      "gold": 3804.5,
+      "brent": 87.83,
+      "spx": 7243.93,
+      "ihsg": 5262.599,
+      "usdidr": 18288.0,
+      "ust10": 4.975
     }
   ],
   "horizons": [
@@ -2477,12 +2477,44 @@
   },
   "news": [
     {
-      "t": "Wall Street menguat saat saham teknologi rebound jelang keputusan Fed",
-      "src": "سانا",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5iaUxsRWtORHBPOVMtWnVWNlRrOUxJUGxvNmtyMFFiLVVRLUIzcGlYN2piZkJpMWIyLWtXNzA2N1NTNWc3ZXdZb1VDZG4?oc=5",
-      "time": "2026-12-09T12:09:57Z",
+      "t": "Bitcoin tembus $50.000 saat analis menilai kenaikan bunga Fed sebagai kekeliruan",
+      "src": "CoinDesk",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcmxOelBnTVlrV1o4eXFZY0szWDNXNWpITlR6dUFFVkZnVmsya3paNDlqbDJFWU9McUVWM3N4b1A1dDRZclVqZlRTVHBsSTI1OVQ3cGl5dnRfMXl0cTdFNDYtbnlLQ19CYmZ2Q3FGa1pGclFPYzJoYzNPZTI3elZQdmRKVnh1Ym1vanQtbzRlUWVpbTdzNlRTMkhGZUM1WnpnRmdsQTg1V1FXN1JjRkJiSFBmTQ?oc=5",
+      "time": "2026-12-09T15:16:03Z",
       "impact": "naik",
-      "assets": "S&P 500, Bitcoin"
+      "assets": "Bitcoin"
+    },
+    {
+      "t": "Fed diperkirakan menaikkan bunga dan merilis proyeksi baru; Trump kirim surat agar bunga diturunkan",
+      "src": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+      "time": "2026-12-09T16:59:44Z",
+      "impact": "turun",
+      "assets": "Saham, obligasi, rupiah"
+    },
+    {
+      "t": "Iran: dua tanker terbakar setelah ledakan di timur Selat Hormuz",
+      "src": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY1VUc1QzM2NzcE1EcGtiVVNBTWFQTWIzZVZGMG9hTzhEV29JQlpNNS04bzNFTTNrNUpVXzZ5Q2k1WEhXVUhpWkREMFprOWZ0ODZZNXJOaVUtamxIYko2enB5bXZrTlhMWTVNMHdiRVdWdVRzRXFtX0xMZXdNMzhZOWVmOUY2WURxQ1JCMnlfajZsT0ptMWs1WVlBWmFzSndFR1JvLS15YUhDTGgxa2NrRzJzR1JZT3hs?oc=5",
+      "time": "2026-12-09T16:02:21Z",
+      "impact": "naik",
+      "assets": "Minyak, rupiah"
+    },
+    {
+      "t": "Emas menguat tipis saat dolar rehat dan investor menunggu keputusan Fed",
+      "src": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5",
+      "time": "2026-12-09T16:52:13Z",
+      "impact": "naik",
+      "assets": "Emas"
+    },
+    {
+      "t": "S&P 500 melemah jelang Fed meski Nvidia rebound",
+      "src": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVg1NDdHUlE5TlFVZ3VmbFIySHQycGUwN2ZEdlRrNEVjZEpmNUhqbFRWeUlCQWZMU3RCNC1uM0IxdTVGNzF5X1dybGJNNWhiVURDODdSMzVDbHQtSHRjczF3WG5pdkVDUGV4cUJRa05ONllLZDB3RVNOdHpSLTdLelEtN3ZyMFQ2cV84Z1VIWHo5U0JT?oc=5",
+      "time": "2026-12-09T17:10:09Z",
+      "impact": "netral",
+      "assets": "Saham AS, saham teknologi"
     },
     {
       "t": "Bank Mandiri memperkirakan BI-Rate naik ke 6,25% pada 2027",
@@ -2539,44 +2571,12 @@
       "time": "2026-12-09T02:30:34Z",
       "impact": "turun",
       "assets": "Rupiah, SBN"
-    },
-    {
-      "t": "ADB menaikkan proyeksi ekonomi Indonesia menjadi 5,4% pada 2026 dan 2027",
-      "src": "kontan.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZXV4TFYtZzlISFNnY2xvNkR6dFIxdjQ4czI2VkNuTGVSUldSTnhQa3AxWU9PLVdCMjF6YUx3aHptbk9jTTRpVV9iV2RYc0dHTC1ZbFo4XzZ0dGc0U3JwMmRpMUhUUGRPeEx3OXFrQW42RkdJejNQRnNocTFyQ1d2Nkl6V2tqZTVuMHc5ZlhpLVJtR1JiUE9UcnFsd2N2U3laNUHSAZsBQVVfeXFMT1J3X1ZIQVdlYmZKRUdEQUhfUE53dFptNU1tMUxjNl8yNXBqZGpvVWNfbGRRQ09NNVBCbVQzdlRxaGl3X1dBYi16cVdnQXRDVzczSFB2LTFVQW52RlItdlR5ckhLeWhYOXA4U2x6dHhYMFJxZmQ1Y2c3SkprcGR5WXVmaEI5VUs3a0RKZmR2Nkt1SlhhclZlckJVMXM?oc=5",
-      "time": "2026-12-09T01:19:10Z",
-      "impact": "naik",
-      "assets": "IHSG, rupiah"
-    },
-    {
-      "t": "Bitcoin turun setelah peringatan enkripsi dari NSA",
-      "src": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUHRrLXR5M1pYVG1FNkFKZ3VZMmFzU2tzLUV5cjI1UkhQREd4Sldfd0VTbDhFTnFWTFdhenBIQ255YlNPQWd3c1RNaFExV1JHRHpEUVVjTTJhRWVYWUFzOUVaVm5vbkJwVzItVDJ6R2xpMmV4WnpiWDlZaU5HV2RvZWZrdXZBalJEZ3Zqa19rQ19XQTNDMkVXZnBreGpyMDhRaVE?oc=5",
-      "time": "2026-12-09T00:04:30Z",
-      "impact": "turun",
-      "assets": "Bitcoin, kripto"
-    },
-    {
-      "t": "Kenaikan cadangan devisa dinilai belum cukup membalikkan pelemahan rupiah",
-      "src": "Kompas.id",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5RVXZrbWJnYkNVa1RtM291b1lMVDVDcWtTSzZSampKY1FHTEo5clFMX1RqV2VjVFV6NXU0M05lYld4OGdPV085NTcySjVuX1k4SUZBamNkSWk3bjBOcnFXa1hocUl1N01yTzdBa3RnRXZuMHBiV2dFOWdKbUQ?oc=5",
-      "time": "2026-12-08T23:31:09Z",
-      "impact": "turun",
-      "assets": "Rupiah, SBN, IHSG"
-    },
-    {
-      "t": "IHSG ditutup turun tipis 0,1% ke 5.352; net buy asing terendah awal Desember",
-      "src": "SWA.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPU19yRW9hY3JPb01QTnc3Rnh2NnlqU3J5MkJEb2psTzBaMUtoQjRZclBZdzV2ZjBRNkJKRGFuQkp5RVhDMEE4TDJ3Y09zNGs4YV9ZRFNlNjRWaWZ3cFRVUm9tTXhvM0FJQlhsQmpKa3dKWUQ2SHZRQ1N3RDVVYVZrNDJfU2FhS2pSalJSU0pvZDQtbDVpWWpRMlpiSUI2S3p2MVVrZVlwOTY3S1JWMDdaSktfWjM3S3JqbGc?oc=5",
-      "time": "2026-12-08T22:15:00Z",
-      "impact": "turun",
-      "assets": "IHSG, rupiah"
     }
   ],
   "readings": [
     {
       "c": "neg",
-      "d": "Hampir pasti naik 25 bps pada 9 Des",
+      "d": "Naik 25 bps hampir pasti, keputusan 10 Des",
       "k": "Suku bunga Fed",
       "v": "3,75–4,00%"
     },
@@ -2588,38 +2588,38 @@
     },
     {
       "c": "neu",
-      "d": "+0,00% hari ini",
+      "d": "-0,58% hari ini",
       "h": "ust10",
       "k": "Obligasi AS 10 thn",
-      "v": "5,00%"
+      "v": "4,97%"
     },
     {
       "c": "neu",
-      "d": "-2,48% hari ini",
+      "d": "-3,22% hari ini",
       "h": "brent",
       "k": "Minyak Brent",
-      "v": "$88,50"
+      "v": "$87,83"
     },
     {
       "c": "neu",
-      "d": "+0,10% hari ini",
+      "d": "+0,19% hari ini",
       "h": "gold",
       "k": "Emas / oz",
-      "v": "$3.801"
+      "v": "$3.804"
     },
     {
       "c": "neu",
-      "d": "+4,80% hari ini",
+      "d": "+7,26% hari ini",
       "h": "btc",
       "k": "Bitcoin",
-      "v": "$49.568"
+      "v": "$50.734"
     },
     {
       "c": "neu",
-      "d": "+0,48% hari ini",
+      "d": "-0,18% hari ini",
       "h": "spx",
       "k": "S&P 500",
-      "v": "7.257"
+      "v": "7.244"
     },
     {
       "c": "neu",
@@ -2630,10 +2630,10 @@
     },
     {
       "c": "neu",
-      "d": "-0,03% hari ini",
+      "d": "-0,51% hari ini",
       "h": "usdidr",
       "k": "USD/IDR",
-      "v": "18.375"
+      "v": "18.288"
     },
     {
       "c": "neu",
@@ -2642,11 +2642,11 @@
       "v": "6,00%"
     }
   ],
-  "regimeText": "Fed hampir pasti menaikkan bunga meski pasar kerja AS melemah, sementara aksi jual saham AI dan kripto yang tajam memperburuk selera risiko global. Hormuz dan rupiah tetap menjadi sumber risiko utama.",
+  "regimeText": "Fed hampir pasti menaikkan bunga meski pasar kerja AS melemah, sementara pasar saham AI dan kripto baru mulai stabil setelah jual tajam. Hormuz dan rupiah tetap menjadi sumber risiko utama.",
   "regimeTitle": "Bunga AS tinggi, saham AI dan kripto tertekan, Hormuz rapuh",
   "risk": 82,
-  "riskNote": "Risiko tinggi: Fed diperkirakan naik 9 Des, tekanan politik ke Fed, Hormuz memanas, IHSG anjlok lagi.",
-  "updatedAt": "2026-12-09T12:57:35Z",
+  "riskNote": "Risiko tinggi: Fed diperkirakan naik 10 Des WIB, Hormuz memanas, IHSG melemah beruntun.",
+  "updatedAt": "2026-12-09T18:59:00Z",
   "cycles": [
     {
       "id": "ekonomi",
@@ -2957,18 +2957,18 @@
     {
       "k": "Indonesia",
       "v": 80,
-      "note": "Rupiah ~18.385; IHSG anjlok 1,4%"
+      "note": "Rupiah ~18.290; IHSG turun 6 hari"
     }
   ],
   "alerts": [],
   "brief": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "points": [
-      "Keputusan Fed (dini hari 10 Des WIB) masih jadi sorotan; kenaikan 25 bps jadi perkiraan utama, sementara Trump menekan Fed lewat pesan agar bunga turun.",
-      "IHSG ditutup turun 1,68% ke 5.263, enam hari beruntun melemah; rupiah ~Rp18.375 per dolar, BI menegaskan strategi stabilisasi.",
-      "Wall Street menguat tipis saat saham teknologi rebound; Bitcoin ~$49.600 (+4,8%), emas ~$3.801, Brent turun ke ~$88,5.",
-      "Bank Mandiri memperkirakan BI-Rate bisa naik 25 bps lagi pada 2027; risiko Hormuz dan serangan Houthi ke Arab Saudi tetap ada.",
-      "Pantau: hasil Fed, CPI AS 10 Des malam WIB, RDG BI 15-16 Des, kabar Hormuz dan Timur Tengah."
+      "Keputusan Fed keluar sekitar pukul 02:00 WIB (10 Des); kenaikan bunga 25 bps jadi perkiraan utama dan pasar menunggu proyeksi terbaru para pejabat Fed.",
+      "Dua hingga empat tanker dilaporkan terbakar akibat ranjau di timur Selat Hormuz; Brent turun ke ~$87,8 (-3,2%) karena harapan perundingan, tetapi risiko pasokan tetap tinggi.",
+      "Bitcoin naik ke ~$50.700 (+7%) setelah jatuh dalam, emas ~$3.805, S&P 500 ~7.244 nyaris datar; IHSG ditutup 5.263 (-1,68%), rupiah ~Rp18.288 per dolar.",
+      "Kerusuhan di Papua masih berlangsung dengan ribuan pengungsi; kabar ini lebih berdampak sosial ketimbang pasar.",
+      "Pantau: hasil Fed, CPI AS malam 10 Des WIB, RDG BI 15-16 Des, dan kabar Hormuz."
     ]
   },
   "calendar": [
