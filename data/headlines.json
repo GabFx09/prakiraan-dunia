@@ -1,7 +1,16 @@
 {
- "updatedAt": "2026-12-09T20:58:01Z",
+ "updatedAt": "2026-12-09T21:12:41Z",
  "source": "Google News RSS",
  "items": [
+  {
+   "topic": "saham-as",
+   "lang": "en",
+   "t": "HSBC Sees Major Stock Market Shift Heading Into 2027",
+   "src": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOHBGZFRuckFZeTFUa0JFYTZOUXNIZEg0VkpaN09pOEpXODVicE8yUGttN3Bya1lDWjB1NHR1UzFEVFpfa0hTVGpYNTE0UkU5ZjRJOFliY1JqX0xZU3pyU0pUWFB4RGRRcDZadHNIdTViNGdqdkFBLWlQUDZVcDByY05zaXdTR1ZjQ1pXajQ5d3NCbGVyX1JOVnFNVWlUQUVMVjVKRnlyb1M4TkxpbHRSUVVn?oc=5",
+   "time": "2026-12-09T20:42:04Z",
+   "t_id": "HSBC Melihat Pergeseran Besar Pasar Saham Menuju 2027"
+  },
   {
    "topic": "bank-sentral",
    "lang": "en",
@@ -30,6 +39,15 @@
    "t_id": "Federal Reserve menaikkan suku bunga utama, memberi sinyal akan adanya kenaikan lebih lanjut, meskipun ada tekanan dari Trump"
   },
   {
+   "topic": "bank-sentral",
+   "lang": "en",
+   "t": "Fed raises rates by quarter percentage point, sees multiple hikes next year",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+   "time": "2026-12-09T19:59:28Z",
+   "t_id": "Fed menaikkan suku bunga sebesar seperempat poin persentase, dan memperkirakan akan ada beberapa kenaikan pada tahun depan"
+  },
+  {
    "topic": "emas",
    "lang": "en",
    "t": "Gold Price Forecast: Gold Rebounds as Treasury Yields Ease",
@@ -46,6 +64,15 @@
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemRqUWpIMHhHVjNBVVJ0QVViRm5qWEJKWnBCWDZGNWdNRGhHVnQ2Snp2T2hpS3ZTLWoyVS03eUNjZGM2YnV6V05lcm1icm5RZ1ZnT2hBUXVkU0tDZ1VYTVYxekFzV1N1LXZ3MU5GZnBwbU5pdnVqcVhUVXUxS1ZucjlxVFpkLXpJSzktei1Ha1pZUF9PN0prc19IOWJGVmt4QnJuU1NlY0NyOXNtQWZCSlVnNTjSAboBQVVfeXFMTmlqX2NPWnU3TlNWOUU0MlkzR2FmUzZ4eGo2VDFJSXljSnRvTFhlSnJQUUl4aVdEdjM1NEtyclVFa1dCZS1YTXFGcTNpWDZnYmFjRl9wc3Y5bU1fejNPcGpIZGhudDhTY3RGRlBEdU1ZcWRYeWh3Q2toUUNCQ0ZrM2FLRjJWcFl0a0FOUUJyN1hWM2pTcGFNUEQ5b0hXLXNFcHNUdF9LZHFuTnNqYk5NOGJoTWpmY050Tlln?oc=5",
    "time": "2026-12-09T19:34:07Z",
    "t_id": "Federal Reserve menaikkan suku bunga lagi, dengan 2 kenaikan lagi diperkirakan terjadi pada tahun 2027"
+  },
+  {
+   "topic": "kripto",
+   "lang": "en",
+   "t": "Donald Trump’s Bitcoin Problem",
+   "src": "Mother Jones",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcmtGSk5tSktlNHcwLVRLSFpUOGI3Qk1iM0VqdmRWVmFIQzNhWlJyRGRqQkM3X1ltRGRYdzluSFkxREc4eXprbVpMNWpLS2FmeFppTkxJbnJtdWhaRFBrMHdKRTNoZmdYems5YzQtcTBqWUYwMDFWajQ1NjM0WHh0ZQ?oc=5",
+   "time": "2026-12-09T19:33:52Z",
+   "t_id": "Masalah Bitcoin Donald Trump"
   },
   {
    "topic": "geopolitik",
@@ -124,7 +151,7 @@
    "t": "Oil Little Changed Amid Gulf Shipping Risks and Rising Stocks",
    "src": "WSJ",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNajlraEpYRHhyNTZ0Q2g1cXRPNDVsRWJaczdjUDVXeC1aX0JXTjZTNDFnamZhbll1ODdZdm11emhDMnJJT0lIX19BYXZZNVo3dE5zM0R1TG94VVRiRnZybWVPbjFxTjM0NjRYSDI1VzZ2X2tCa3pEdE5jY3BJS2RsaXVmeVFEM1NfNFRGMnNacVdqLU1DcDBJVjQzUHdJWTJ2aFJpVXAtWi12MzRyLUs4?oc=5",
-   "time": "2026-12-09T18:02:17Z",
+   "time": "2026-12-09T17:59:00Z",
    "t_id": "Minyak Sedikit Berubah Di Tengah Risiko Pengiriman Teluk dan Meningkatnya Persediaan"
   },
   {
@@ -280,6 +307,14 @@
    "t_id": "Harga Bitcoin Menggoda $50,000 Menjelang Keputusan Fed"
   },
   {
+   "topic": "indonesia",
+   "lang": "id",
+   "t": "Ciputra Life Sebut BI Rate yang Relatif Tinggi Dapat Jadi Peluang dalam Berinvestasi",
+   "src": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wZHhmb0pnLWxqNzRtY1R2VVFrUEk1clZKWm50TmlPSzFveDA1M2JwbDdxVTZuOUJQdVFvaXRCTEpXeVZ2eF9hYjJCNk9HYThpdmhPUEhVRWxLeV9sZ3cxRnBJbGxaQQ?oc=5",
+   "time": "2026-12-09T14:08:58Z"
+  },
+  {
    "topic": "emas",
    "lang": "en",
    "t": "Current price of gold as of December 9, 2026",
@@ -305,15 +340,6 @@
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbzhTSGtmSVJVWGE2LXBKMk5GOFZVNk5wZ09IVFFYeHhOTjktR0hQSUh3NzF5dlgyQm8tTG5GaWc4LUxLd0RGRk5DWXZjeTA4d3hkaHl1NDVOQnJwdnhYVGtacFNjdHkycVJLOEtXRDBMejRxb2dPZUZJMU5mVzNsUFkzMC1aUkN1SW1oaWJXcFUyRUh6Mk5nSjFmRFhOeHdaRWdoRHVwMUNNdFdDRGMxXzBSdXktSHc5NFo1NUlB0gG-AUFVX3lxTFBvOFNIa2ZJUlVYYTYtcEoyTkY4VlU2TnBnT0hUUVh4eE5OOS1HSFBJSHc3MXl2WDJCby1MbkZpZzgtTEt3REZGTkNZdmN5MDh3eGRoeXU0NU5CcnB2eFhUa1pwU2N0eTJxUks4S1dEMEx6NHFvZ09lRkkxTmZXM2xQWTMwLVpSQ3VJbWhpYldwVTJFSHoyTmdKMWZEWE54d1pFZ2hEdXAxQ010V0NEYzFfMFJ1eS1Idzk0WjU1SUE?oc=5",
    "time": "2026-12-09T13:49:31Z",
    "t_id": "Iran mengatakan kapal tanker minyak terbakar setelah menabrak tambang di Selat Hormuz"
-  },
-  {
-   "topic": "kripto",
-   "lang": "en",
-   "t": "Standard Chartered's Geoff Kendrick on cutting his year-end bitcoin price target to $60,000",
-   "src": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUFdETmJOZ3RLaVdHS3FDZ2U5c3VwWjV3cDVkSnYteHBCREVDWkhyaW5DYUI1V1hFc0JpTmM4eHA1Q3RpZWZUcEt0bkRyRldGQm5hb0twb25kWE1Nd0ZHUHBmb0RyQldHa2I4dzJsbUh3amRPYU1nWHR3TXZhaGhRdFhUeDk5ZjQ3RUZWNWt3bm1lWm16R29oQUJKcUowZ0JPU2NCaE1fQ1AwM0M3azh0N0F1ZGZGSGR0TURJbWJULUxpTnFpcW5HNGt4VQ?oc=5",
-   "time": "2026-12-09T13:25:00Z",
-   "t_id": "Geoff Kendrick dari Standard Chartered akan memangkas target harga bitcoin akhir tahun menjadi $60,000"
   },
   {
    "topic": "china",
@@ -374,6 +400,14 @@
    "src": "Validnews",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVVVYcFUya0tfc3M3NUUxWkZwNUhlRFJIOU9LbnduekJQM3FYMllXeEtGZVhOX3o5YXEtUEU5VUk1TFpDWDYta2RscGdzWmRfSk9YM0dpZUJteWI5S29JaDRIRXhieWtOQTd4QXluakFMdjlzaWRzMTFTU2lZcHpsX1FaRlc4anFhcmdlbm9JWTlmdHdWWjZHdTRRMlloaVRGNXJJaWFLcGRhTFlvb0lwRmJNZHNseTg3?oc=5",
    "time": "2026-12-09T11:43:12Z"
+  },
+  {
+   "topic": "indonesia",
+   "lang": "id",
+   "t": "Pasar Menanti Keputusan The Fed, IHSG Dibayangi Tekanan Koreksi",
+   "src": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9yelR2bDA4TUJhbGFfWmQteGx6RVR2U3ZoVEVNUEFvVDdfOWwyY1dMeW9mQ3hXaWRrX19RTFdrWjFLdno2U2l3aWlPbnl5R2t0bVp5VjRkcGd5d2swQXVYUWw3VEo3QQ?oc=5",
+   "time": "2026-12-09T11:39:04Z"
   },
   {
    "topic": "indonesia",
@@ -444,34 +478,10 @@
   {
    "topic": "indonesia",
    "lang": "id",
-   "t": "IHSG Turun 6 Hari Beruntun, Sentuh Kisaran 5.260 (Rabu, 9 Desember 2026)",
-   "src": "Databoks",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTmkwN1l4WER5dF8xUHZiekZvYzNMR1dpazFsUUZpZzAwamViNzhZbjlkUXRncjVXVTBLbUlkSDB3d0JSdXd4aXVuNU1FaWtzazZYdnc0ZzhCMXY1eEpEUjRRR0xDWEFNcUY4UWxiekNNMWNkSzA4N2kxYTk1N2RpbV9wcjFuWTl5QWpZVlNPM1lrb2xnMVNLWFFhNlc0dmltTUVxZl8zRTZFTnVCZzhCcXQwTHFDUjFYZDJjZTRYblB6QXFxc1lJOQ?oc=5",
-   "time": "2026-12-09T09:43:17Z"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
    "t": "Ditutup di Level 5.262, IHSG Rabu Melemah -1,68 Persen",
    "src": "Pasardana",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcU1CNGJMSnJZTFFWd2xlNklTdzRTb2JuOXNqTVk2S1NWSTN4T0w1YlJpX05Oc09vaUo0Sjl3VXA4a2hMa3FqM3FGdXRoTGdldXBiT2JRNW8ycFIxZDlDMDFNZUxHOE13czBrRi1OTTY3dl9Bd2FXMWh4RjUyR3dIZnQ3VENOSGtiV2hKUm5mZHV2dw?oc=5",
    "time": "2026-12-09T09:34:00Z"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "Bank Indonesia Berpeluang Naikkan BI-Rate 25 bps Pada 2027",
-   "src": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0RXVFZFM2SmVveEF2NHhSTTRldnFsM0dmb3ZaWS1fd0xBaFNHc19lcXlEcmc4V2pHMmhiQUkwM2pGOEFGcVUzZTFRZmp1RW8wcVhpYUVSQURSS3pnWE1QWEVYU2ZlUQ?oc=5",
-   "time": "2026-12-09T09:06:52Z"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "USD/IDR: Rupiah Menguat Empat Sesi ke Rp18.365 Jelang Keputusan Suku Bunga The Fed",
-   "src": "www.fxstreet-id.com",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOFJ4YXl6dy1sNVlxUlA0RUdOemplS0NoQ2Q2UWdVMnFsRFpyTFBHdkJvUmtfN2pLTHlod2ZybGRHVkM4MzZlM2lFdVVpQkRGdFVTdTFDbHNDUUFGS243dE9rVEZxOEIyenZ0YzlhOXR0Q3oyczJLcGpSNGdub2FnaTR3dFBaM0ptWmtWNkZVRWp4VXE4SEhvQnFWSExQcEVLclF4NklNc0VFZXh2b0JuYVZkOC1rSkc4VklPZTdPQmZ1YUlo?oc=5",
-   "time": "2026-12-09T08:30:51Z"
   },
   {
    "topic": "indonesia",
@@ -512,14 +522,6 @@
    "src": "Republika.id",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lYU1Wd2RLel82NWdrcWw2YzhFSlNtUEh1aWh6cGVCYnFvbkhBellFVE9JZFZreGEtaGN6ME5tMm1naWlkZEN3X2dzMF9zWUk4ZEpMTGhSaVF1amFDVlJRUlNPb0YzMGZfM3BWXzlOaw?oc=5",
    "time": "2026-12-09T06:55:00Z"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "IHSG Hari Ini (9 Desember 2026): Turun Lima Hari Beruntun, Asing Mulai Kembali Net Buy Jelang The Fed",
-   "src": "Ajaib",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xMUxyengxQjV2c1d6ak1xemo5WjE1YW5pMFBpOUNrUnF2cmlvMkRoUGtnOC1sNWtmc2NzS0M3UmRtQW03OW9oSEpsb2tZRHAwYUdYbDhfXzBUZVlneDFOQ3MtOURlM2pEYm0zZS1iSkc?oc=5",
-   "time": "2026-12-09T06:51:51Z"
   }
  ],
  "errors": []
