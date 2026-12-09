@@ -1,7 +1,17 @@
 {
- "updatedAt": "2026-12-09T08:26:38Z",
+ "updatedAt": "2026-12-09T15:31:58Z",
  "channel": "Prakiraan Dunia",
  "items": [
+  {
+   "id": "px-btc-20261209-up",
+   "time": "2026-12-09T15:31:58Z",
+   "level": "penting",
+   "kind": "harga",
+   "key": "btc",
+   "title": "Bitcoin melonjak 7,3% dalam sehari",
+   "body": "Harga terakhir 50.739. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
+   "url": "https://gabfx09.github.io/prakiraan-dunia/#btc"
+  },
   {
    "id": "ev-indonesia-202612080817-063e",
    "time": "2026-12-09T08:26:38Z",
@@ -590,16 +600,6 @@
    "title": "🌍 Indonesia: I.League Desak PSSI Hukum Berat PSS Sleman Usai Kerusuhan",
    "body": "Diberitakan 16 media (bsinews.id). Biasanya berdampak ke: IHSG, rupiah, SBN. Berita lain: I.League Desak PSSI Hukum Berat PSS Sleman Usai Kerusuhan (cwibc.co.id); Kerusuhan Usai Arema FC Hajar PSS Sleman 3-0, I.League: Memalukan dan Tak Bisa Dibiarkan (Sumbawanews)",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tcXdxRHltNGtpMnJnSVRzaV96UFFCMW9oa1VwMFVzUHNZS1BQdHh4Y0M1X0RIY1UwV0pQUFdXVmNKNWthbWJEbThJaWJoZnJGVTE2RnFqQ0FTcGJnX0h3Tl9aMGwwNDVo?oc=5"
-  },
-  {
-   "id": "ev-perang-202611201236-71a4",
-   "time": "2026-11-21T11:45:41Z",
-   "orig": "Missile attack on Zelenskiy's hometown kills two",
-   "level": "kritis",
-   "kind": "peristiwa",
-   "title": "🌍 Perang/militer: Missile attack on Zelenskiy's hometown kills two",
-   "body": "Diberitakan 33 media (https://aapnews.aap.com.au/). Biasanya berdampak ke: Minyak, emas, dolar AS, saham pertahanan. Berita lain: Ballistic missile attack on Zelenskyy's hometown in central Ukraine kills 2 and wounds scores (Stuff); LIVE: Russia launches deadly missile barrage on Ukraine (Latest news from Azerbaijan)",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTEYyZlpILS1YTU1lX0FxY2FCcXZqQ1BJRnI0dTRfdnFyWHZ0QmUwOEl4YlU5OTZlOElKaklsOG44UjZ6Y2xRdXRWak1KdDhGQmlIa3k3M1hyT1VvMms1aGtMRS03VGZDN0dNMHppZDQtWUxaNVFENk4yenBxV3lDVEp2YkxKUEU?oc=5"
   }
  ],
  "sent": [
@@ -623,7 +623,6 @@
   "ev-kesehatan-202612071223-3d6f",
   "ev-kesehatan-202612071633-55de",
   "ev-kesehatan-202612080817-df79",
-  "ev-perang-202611201236-71a4",
   "ev-perang-202611280313-98c2",
   "ev-perang-202611290359-51cf",
   "ev-perang-202612010512-ceae",
@@ -648,6 +647,7 @@
   "px-btc-20261204-down",
   "px-btc-20261205-down",
   "px-btc-20261206-down",
+  "px-btc-20261209-up",
   "px-gold-20261122-down",
   "px-gold-20261123-up",
   "px-gold-20261124-up",
