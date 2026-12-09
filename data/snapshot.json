@@ -185,17 +185,6 @@
  ],
  "history": [
   {
-   "t": "2026-11-15T21:58:00Z",
-   "risk": 79,
-   "btc": 64983.71,
-   "gold": 3886.3,
-   "brent": 95.84,
-   "spx": 7561.67,
-   "ihsg": 5344.406,
-   "usdidr": 18149.0,
-   "ust10": 5.154
-  },
-  {
    "t": "2026-11-16T00:58:00Z",
    "risk": 79,
    "btc": 64960.95,
@@ -2031,6 +2020,17 @@
    "ihsg": 5352.618,
    "usdidr": 18311.0,
    "ust10": 5.004
+  },
+  {
+   "t": "2026-12-09T00:58:00Z",
+   "risk": 81,
+   "btc": 47557.27,
+   "gold": 3793.3,
+   "brent": 90.6,
+   "spx": 7257.08,
+   "ihsg": 5352.618,
+   "usdidr": 18311.0,
+   "ust10": 5.004
   }
  ],
  "horizons": [
@@ -2477,6 +2477,22 @@
  },
  "news": [
   {
+   "t": "Kenaikan cadangan devisa dinilai belum cukup membalikkan pelemahan rupiah",
+   "src": "Kompas.id",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5RVXZrbWJnYkNVa1RtM291b1lMVDVDcWtTSzZSampKY1FHTEo5clFMX1RqV2VjVFV6NXU0M05lYld4OGdPV085NTcySjVuX1k4SUZBamNkSWk3bjBOcnFXa1hocUl1N01yTzdBa3RnRXZuMHBiV2dFOWdKbUQ?oc=5",
+   "time": "2026-12-08T23:31:09Z",
+   "impact": "turun",
+   "assets": "Rupiah, SBN, IHSG"
+  },
+  {
+   "t": "IHSG ditutup turun tipis 0,1% ke 5.352; net buy asing terendah awal Desember",
+   "src": "SWA.co.id",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPU19yRW9hY3JPb01QTnc3Rnh2NnlqU3J5MkJEb2psTzBaMUtoQjRZclBZdzV2ZjBRNkJKRGFuQkp5RVhDMEE4TDJ3Y09zNGs4YV9ZRFNlNjRWaWZ3cFRVUm9tTXhvM0FJQlhsQmpKa3dKWUQ2SHZRQ1N3RDVVYVZrNDJfU2FhS2pSalJSU0pvZDQtbDVpWWpRMlpiSUI2S3p2MVVrZVlwOTY3S1JWMDdaSktfWjM3S3JqbGc?oc=5",
+   "time": "2026-12-08T22:15:00Z",
+   "impact": "turun",
+   "assets": "IHSG, rupiah"
+  },
+  {
    "t": "Wall Street menguat saat saham teknologi rebound, investor menunggu keputusan Fed",
    "src": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1FneVpBMk4tTDlmeVlqeWFZRkZfMFBlMnBmUFZlQkZ6cXFpQzRldDBweGVrWVlkYnF6UDA1bHJFbGdWSENkZTFyeDNrVFlqVUlfQXNYMmZwY0ZlVWtFNTYzWHpYUFo3Yy1BYkNJQ1ZpeVNXVVFuVTZXdEc3eWZ3WjV5X0xqRlZuM0FLMlNZMTZqSzVHRGFZR0Ywaw?oc=5",
@@ -2555,22 +2571,6 @@
    "time": "2026-12-07T17:38:21Z",
    "impact": "turun",
    "assets": "S&P 500, Nasdaq, Bitcoin"
-  },
-  {
-   "t": "Angkatan Laut Iran laporkan tanker terbakar di timur Selat Hormuz",
-   "src": "WANA News Agency",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRzVvUzVIampSUFVyZzNuV0E0eXdzNVloanlRNWY0eFc3ZzZncGc1RFRjT1lRdUxVLVphM2tKZWJQSjlXcHZhbUZQLXRieHFIaVhjZkZsMkI5UU1PU2pWSXQwMXJmRDNRN3FFUUlBTmJSNG9pMTdhTlRsUnpvcG9RY2s5b2tleTRlSldzXw?oc=5",
-   "time": "2026-12-07T15:48:48Z",
-   "impact": "naik",
-   "assets": "Minyak Brent, emas, rupiah"
-  },
-  {
-   "t": "Inflasi Indonesia November turun ke 3,01%; cadangan devisa naik ke US$147,9 miliar",
-   "src": "CNBC Indonesia",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeHgyaFRkbk5IbUwtM1laVzZ5bkw2dEdIM1gzcmtLY2VjWFBBZXV3bkZBSlY0RzlyVVdqM3ZObU1uTFF5YkVSWmZ4WDlwMnV6R1RtcTc3SGF0SmpqWmdlZFZEekptTFhmQU5sNUFkbVI0SUdDT3hzdEo3UDIyc1h1S05fQ1Nrak1Ic3ZzS09VdjdMMENLeDhPNmNwZVE3ejVhQVQ2Z1ZmQko5VVRWZnAyQ3pONW52TGEwM0s5UVkycXlfSTjSAcgBQVVfeXFMUEZONnpGYXR6WmtkZzJ1MnhzODMxZHhLZVJkRjhfNHpqb2xoZ0lJUV84MUxkZFNLakpfNGRIeDl6cmJIa2EzMnM4WEZOb2E3REVGZzljSG1lckhmX2NuczR2XzJ1dmg1RmpxMnpyOEhMNzVaNGE0WmVxVjg3bTlrWGJCWnJmVHZzdGtyLU13T3NUU2JqcnFhQkV6VlNCX0EtajU2WmJCVFpaSXhfZjQwdGZJSVl0aEE4dmJ2UWNsRk9KZi1ISmlHaEk?oc=5",
-   "time": "2026-12-07T14:32:49Z",
-   "impact": "netral",
-   "assets": "Rupiah, SBN, IHSG"
   }
  ],
  "readings": [
@@ -2595,24 +2595,24 @@
   },
   {
    "c": "neu",
-   "d": "+0,98% hari ini",
+   "d": "+0,79% hari ini",
    "h": "brent",
    "k": "Minyak Brent",
-   "v": "$90,77"
+   "v": "$90,60"
   },
   {
    "c": "neu",
-   "d": "-0,13% hari ini",
+   "d": "+0,22% hari ini",
    "h": "gold",
    "k": "Emas / oz",
-   "v": "$3.780"
+   "v": "$3.793"
   },
   {
    "c": "neu",
-   "d": "+0,10% hari ini",
+   "d": "+0,32% hari ini",
    "h": "btc",
    "k": "Bitcoin",
-   "v": "$47.452"
+   "v": "$47.557"
   },
   {
    "c": "neu",
@@ -2645,8 +2645,8 @@
  "regimeText": "Fed hampir pasti menaikkan bunga meski pasar kerja AS melemah, sementara aksi jual saham AI dan kripto yang tajam memperburuk selera risiko global. Hormuz dan rupiah tetap menjadi sumber risiko utama.",
  "regimeTitle": "Bunga AS tinggi, saham AI dan kripto tertekan, Hormuz rapuh",
  "risk": 81,
- "riskNote": "Risiko tinggi: Fed diperkirakan naik 9 Des, Hormuz rapuh, saham AI baru rebound; rupiah menguat tipis dari 18.400.",
- "updatedAt": "2026-12-08T22:05:00Z",
+ "riskNote": "Risiko tinggi: Fed diperkirakan naik 9 Des, Hormuz dan Timur Tengah memanas, IHSG melemah lima hari.",
+ "updatedAt": "2026-12-09T00:58:00Z",
  "cycles": [
   {
    "id": "ekonomi",
@@ -2964,11 +2964,11 @@
  "brief": {
   "date": "2026-12-09",
   "points": [
-   "Keputusan Fed (9 Des waktu AS, sekitar dini hari 10 Des WIB) jadi sorotan utama; kenaikan 25 bps diperkirakan, disusul CPI AS 10 Des.",
-   "Wall Street rebound dari aksi jual saham AI (S&P 500 ~7.257, +0,5%), tetapi pasar menunggu Fed; Bitcoin ~$47.500, emas ~$3.780.",
-   "Rupiah menguat tipis ke ~Rp18.311 per dolar setelah sempat menyentuh Rp18.400; Presiden memanggil Gubernur BI soal pelemahan rupiah.",
-   "Iran melaporkan tanker kena ranjau di Selat Hormuz; Brent ~$90,8, dekat level terendah dua pekan karena kekhawatiran pertumbuhan.",
-   "Pantau: Fed, CPI AS 10 Des, RDG BI 15-16 Des, kabar Hormuz."
+   "Keputusan Fed (9 Des waktu AS, dini hari 10 Des WIB) jadi sorotan; kenaikan 25 bps ke 4,00–4,25% diperkirakan hampir pasti, pasar menanti proyeksi 2027.",
+   "Wall Street menguat saat saham teknologi rebound (S&P 500 ~7.257); Bitcoin ~$47.557, emas ~$3.793.",
+   "Rupiah ~Rp18.311 per dolar; IHSG turun lima hari beruntun ke 5.352 dengan aliran asing menipis.",
+   "Brent ~$90,6; Iran klaim tanker kena ranjau di Hormuz, sementara gencatan Houthi–Saudi dilaporkan runtuh.",
+   "Pantau: hasil Fed, CPI AS 10 Des, RDG BI 15-16 Des, kabar Hormuz dan Timur Tengah."
   ]
  },
  "calendar": [
@@ -3110,11 +3110,11 @@
   },
   {
    "t": "Kerusuhan di Papua: polisi sebut 62 warga tewas, ~11 ribu mengungsi",
-   "what": "Kerusuhan di Jayapura dan Sorong berlanjut; Polri melaporkan 62 korban jiwa dan sekitar 11 ribu orang mengungsi. Laporan terbaru menyebut situasi mulai mereda, sementara pengungsi menanti kepulangan.",
+   "what": "Kerusuhan di Jayapura dan Sorong berlanjut; Polri melaporkan 62 korban jiwa dan sekitar 11 ribu orang mengungsi. Laporan terbaru menyebut situasi mulai mereda, sementara pengungsi menanti kepulangan. Gubernur Papua Barat Daya menetapkan status darurat pascakerusuhan.",
    "impact": "Dampak pasar langsung kecil, tetapi risiko politik domestik bisa menambah kehati-hatian investor asing pada aset Indonesia.",
    "assets": "IHSG, rupiah",
    "sev": "sedang",
-   "status": "mereda",
+   "status": "berlangsung",
    "cat": "indonesia",
    "time": "2026-12-02T04:32:26Z",
    "src": "CNBC Indonesia",
@@ -3145,16 +3145,16 @@
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY19GMnFDWXFnUC03MGZjbkJlcEJMQll2X3Y4a1pLREZ1ZGFfTldFaFFINWFoSFFhRHJXLVA1LW14YU5xSW5oRXI3aEYtME54eGRfVGVvLWhtbEZKMmhhQVFIcnVfdmdrbUp4MXNsMWwtcmdnUkNlM3NhYlBzSklmMlhJUkNNSmVrbDl5azU0LUJ3d0szUWVaRtIBlwFBVV95cUxNVVU4c0Q4MGFOTGR3bllfMm5zZXNlN3B1SFpVcTRTd3NuWW95bXFpMVFLUDBDeW4wVURvTGtKd3VmZWEyTmp0MldobTlXNHFlLXdkLWoxZ3FpNDdEOEt1cE1aSTVXZGUwOUNSdGdHcE5EVk1jR192TWNZUC1VRHJYR1UwT1ZLNkp0aW1JOFBRVGNWbnVHc2Rz?oc=5"
   },
   {
-   "t": "Puing rudal Houthi hantam menara di Riyadh; empat orang terluka",
-   "what": "Puing dari rudal Houthi yang dicegat jatuh ke sebuah menara di Riyadh, Arab Saudi, dan melukai empat orang.",
+   "t": "Houthi–Saudi: serangan balasan meluas, gencatan dilaporkan runtuh",
+   "what": "Houthi mengklaim ratusan serangan dalam 24 jam dan puing rudal dilaporkan menghantam menara di Riyadh; Arab Saudi menyerang balik dan gencatan dilaporkan runtuh (sebagian klaim belum terkonfirmasi).",
    "impact": "Memperpanjang premi risiko Timur Tengah; mendukung harga minyak dan emas serta menekan rupiah.",
    "assets": "Minyak, emas, rupiah",
-   "sev": "sedang",
+   "sev": "tinggi",
    "status": "berlangsung",
    "cat": "perang",
-   "time": "2026-12-03T01:18:13Z",
-   "src": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORy1nUXVuY3FRenVkclFPampWUFdqY096dXNkTUtORGthR2EtV1lOZl90WWNRQnVKSS1ZYUNFVkhtTjRyYVdnbVl2LW9HVnI5cnZlVzJzZUM2MEN0WDlldTQ0SVhxZjVpXzNKRXg1clFTQWRDbEVGVlp6WXowQVBzV3lLYXoxZ1FpbjJYZVBLeFFMZnE0bDdreENFVjNodkdJNWZuc3A3M3E4TEx6MzJIV0x0Yk7SAboBQVVfeXFMTjNQTWlLY21iNkFjaVpLZk8zSnRYS2p2cXAyUUJ3QzVNaVhXejhmMzl6VllUWlhjNWxWVEEtUFdNSENqWXlVOFNqMnFmQ3lmQ2lRY2J3TDMwM0FlelBBdDhNU2x3Z1Y3X2dURzRKOXZacjNlVEd1SmJpQWtkcEpydWxNMGxtcHVwazJ6MVE5SzQ1bGU1WDRQcFhrQTNmb1N3TTdKTHVQalM5S25IcFBHamxldXdLSlFCLTdR?oc=5"
+   "time": "2026-12-08T15:51:00Z",
+   "src": "Latin Times",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fSk1ETGlLMDdGaTRWd2RzUXlUTy1yMkZUcDJkX2J4Zk1NejFsbjlwWmlVenlyQmZBcUVxZlZfZENZRDlVaVRIXzZRRkRtaktGaFc4TDZEUGZzMllmT2ZIUy1sMFZnSVhMUFdDYnV4cG9JTG4yVkpZU2VxQQ?oc=5"
   },
   {
    "t": "Iran perluas serangan di Selat Hormuz ke kapal tunda",
