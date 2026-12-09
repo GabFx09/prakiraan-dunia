@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T14:02:57Z",
+ "updatedAt": "2026-12-09T14:17:36Z",
  "source": "Yahoo Finance (data dapat tertunda hingga 15 menit)",
  "quotes": {
   "spx": {
@@ -1051,10 +1051,10 @@
    "ok": true
   },
   "gold": {
-   "price": 3802.0,
+   "price": 3804.3,
    "prev": 3797.1001,
-   "chg": 0.13,
-   "time": "2026-12-09T13:52:54Z",
+   "chg": 0.19,
+   "time": "2026-12-09T14:07:33Z",
    "series": [
     [
      "2026-06-09",
@@ -1566,7 +1566,7 @@
     ],
     [
      "2026-12-09",
-     3802.0
+     3804.3
     ]
    ],
    "currency": "USD",
@@ -1575,10 +1575,10 @@
    "ok": true
   },
   "brent": {
-   "price": 88.7,
+   "price": 88.81,
    "prev": 90.75,
-   "chg": -2.26,
-   "time": "2026-12-09T13:52:10Z",
+   "chg": -2.14,
+   "time": "2026-12-09T14:07:09Z",
    "series": [
     [
      "2026-06-09",
@@ -2090,7 +2090,7 @@
     ],
     [
      "2026-12-09",
-     88.7
+     88.81
     ]
    ],
    "currency": "USD",
@@ -2587,10 +2587,10 @@
    "ok": true
   },
   "ust10": {
-   "price": 4.973,
+   "price": 4.979,
    "prev": 5.004,
-   "chg": -0.62,
-   "time": "2026-12-09T13:47:45Z",
+   "chg": -0.5,
+   "time": "2026-12-09T14:02:25Z",
    "series": [
     [
      "2026-06-09",
@@ -3102,7 +3102,7 @@
     ],
     [
      "2026-12-09",
-     4.973
+     4.979
     ]
    ],
    "currency": "USD",
@@ -3111,10 +3111,10 @@
    "ok": true
   },
   "btc": {
-   "price": 49700.19,
+   "price": 49433.58,
    "prev": 47297.5195,
-   "chg": 5.08,
-   "time": "2026-12-09T14:02:51Z",
+   "chg": 4.52,
+   "time": "2026-12-09T14:17:32Z",
    "series": [
     [
      "2026-08-02",
@@ -3634,7 +3634,7 @@
     ],
     [
      "2026-12-09",
-     49700.1914
+     49433.5781
     ]
    ],
    "currency": "USD",
@@ -8885,5 +8885,19 @@
    "ok": true
   }
  },
- "errors": []
+ "errors": [],
+ "local": {
+  "antam": {
+   "price": 2510000,
+   "prev": 2525000,
+   "chg": -0.59,
+   "date": "9 Desember 2026",
+   "prevDate": "8 Desember 2026",
+   "ok": true,
+   "name": "Emas Antam 1 gram (harga beli)",
+   "src": "emasantam.id",
+   "url": "https://emasantam.id/harga-emas-antam-harian/",
+   "fetchedAt": "2026-12-09T14:17:39Z"
+  }
+ }
 }
