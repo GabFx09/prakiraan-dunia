@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T08:14:13Z",
+ "updatedAt": "2026-12-10T08:28:53Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -11,8 +11,8 @@
    "src": "tvbangsa.id",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZm5JcEJKOHBvM2xnMFMxWk5tallzY0dScS01TUMxT1R3VmwxbFdDQU9qM0RlQ2VobzZhc0tFbFRlSXhna0NhSzJoODhNY0pJMEViWXliVlVDd1AxTU5wcjgwQlNucl9VWVJKQk5LbHlWcFN4bGFCcmEtT0JURE1kTVJKUmFHejNQandiM3F5eUpIbjZWNzM4aA?oc=5",
    "sources": 14,
-   "recent6h": 5,
-   "score": 16.5,
+   "recent6h": 4,
+   "score": 16.0,
    "level": "besar",
    "first": "2026-12-09T08:47:25Z",
    "last": "2026-12-10T07:42:10Z",
@@ -45,17 +45,23 @@
    "cat": "kesehatan",
    "label": "Wabah & darurat kesehatan",
    "lang": "en",
-   "title": "Nipah Outbreak: How A Traditional Palm Drink Triggered A Virus Alert In Telangana",
-   "src": "NDTV",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaFlJQ1kyaDBxZEs1Y210Tmxnc1lxbllpWXRnVHo4d3lXbGZKc1VRMXhxa1FHYklETHp5N20yRlRiTGxOU0RPOHo3SzFudWhCLU00YlpEbEtuM0RVYV8zNUp2eWhIRGhVVEtXdF9zZWIwREF4b290Q19tVjkwRVdrRFBLOUNhWTQybC1tYTBrRTgzUDdRUU1KMW9QVEJaeHlGYU9XQnZGLWRkYzNELXhUc1BwWnFjcS1z?oc=5",
-   "sources": 6,
+   "title": "Nipah virus outbreak in India kills five, nearly 700 quarantined",
+   "src": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdEJ3VXFLUElXanN2QU85U051Z2hXWk1ReFFIaEprVUNSYkhoRVZvanczTklIQjYzbVM3eUl2SVo0ajNvSlZQbXdWZUN0Qjg2dFpfOVlpV3NDaVFnWUJydTM3NDlqMm1mcGZsSV9jX0N5ajBpczdwMFpCbUNBd1RrOVU5SnVJNDZKQ2VhSHk3ZEdiYVB4cUhCNXk4a1hWUdIBowFBVV95cUxPYVlLWEpnZXZOX0xKUnlhSHJ0QWg5MmR6cnNKcU1jUDlySFE0a0dNYUM2VGF4SzN4dXc0Uk1mTmhxMjBZZ1VINWhyc3JBOUNhYk5mZHV0QjRSU3preXBINzR4Q09ySVFsZkwzUmJjblVhcE1aZWJocjZTN09wdHpsdGsyaVVNeTJfTlRNNEs1Y256TnVNdXdUWnZRdWp4WDJ0Sm40?oc=5",
+   "sources": 8,
    "recent6h": 2,
-   "score": 7.0,
+   "score": 9.0,
    "level": "besar",
    "first": "2026-12-09T08:19:00Z",
    "last": "2026-12-10T06:16:45Z",
    "assets": "Saham farmasi, maskapai, pasar luas",
    "more": [
+    {
+     "t": "Nipah Outbreak: How A Traditional Palm Drink Triggered A Virus Alert In Telangana",
+     "src": "NDTV",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaFlJQ1kyaDBxZEs1Y210Tmxnc1lxbllpWXRnVHo4d3lXbGZKc1VRMXhxa1FHYklETHp5N20yRlRiTGxOU0RPOHo3SzFudWhCLU00YlpEbEtuM0RVYV8zNUp2eWhIRGhVVEtXdF9zZWIwREF4b290Q19tVjkwRVdrRFBLOUNhWTQybC1tYTBrRTgzUDdRUU1KMW9QVEJaeHlGYU9XQnZGLWRkYzNELXhUc1BwWnFjcS1z?oc=5",
+     "t_id": "Wabah Nipah: Bagaimana Minuman Palem Tradisional Memicu Peringatan Virus di Telangana"
+    },
     {
      "t": "Telangana Nipah outbreak claims five lives, nearly 700 under surveillance",
      "src": "The News Minute",
@@ -69,19 +75,13 @@
      "t_id": "Negara-negara bagian selatan dalam keadaan siaga tinggi karena wabah Nipah merenggut 4 nyawa di Telangana"
     },
     {
-     "t": "Telangana Nipah outbreak | Death toll rises to 7; 500 quarantined; panic in Jagtial district",
-     "src": "The Federal",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUXFqa1BhR3hsVEw0cXB0anlhalJNT2JPTXdMazF2UGFjblpzdnJSc1NHNmVHOWRpRUR4bmhlWEJTOEZ2WW1CbDlWa1EzNEMyMkxnblhLcEJwY2xSWGhZeENqc0hlc2YzRTNoMDZvU2JkVVVmeUl6eHNlQW9xaEtmYV82NnB2V010ZG1fV3ZBcFl5ZGN1a2FiNExVUHhRRXE1YUoxZ3lTOGFfY3RJbHM5SzV5MXRkWVQ5SXZHSF8zM0tYQ0lFbHVQMWd0VG10ZlRwdXhpMUd2QjBDWDExWUtLRkpKSnI?oc=5",
-     "t_id": "Wabah Telangana Nipah | Jumlah korban tewas meningkat menjadi 7; 500 dikarantina; kepanikan di distrik Jagtial"
-    },
-    {
-     "t": "Nipah virus outbreak in Telangana: 2 confirmed deaths, 3 suspected; Andhra Pradesh on alert",
-     "src": "News9live",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWmw3dVcxT0REVXpnQl8zTER5ekdQZlhZaEpEejhsZXdrRUZiV0loODhJRDVIdFUwdHBWTEQzRXhDaXU5cXM1dTYxbWxScU5aTVRrLU1Rd0NZMVRkejNmd1dORURLRHJYNmUxVUlrNlIwQmRCLXhXVzFvSHBYNm0ycllfYTdXSUNKUVJnNnpXZGNHeWE0eUxoNEVyMUdpX2tMSUFUaTJMUFJGUU5qbDQtSHQ3VnbSAboBQVVfeXFMTWFYMjZSd185RXVXenRFakc2TWRURkFzdUVBYmhlZWxRM2Fic1pZWDZtc1pjUVgzalhJcFBBOFlmZFRkbTl4Y0xNMmNxVzEwNzF3YlFTMDJhYlN5YW5ORjZ6UnlZampaZjZnYnEzWWJ4RGJmc0RCQ00zWWVoT0hDbDZIOEpOYi15YUN4UFhKOXlsay01bjAtcE9yc21ac3Q4MjNIR0JfSUhGOHFsNW81VkN5VWFDeUNWTHNB?oc=5",
-     "t_id": "Wabah virus Nipah di Telangana: 2 kematian terkonfirmasi, 3 dugaan; Andhra Pradesh waspada"
+     "t": "Nipah outbreak: Khelo India moved out of Karimnagar as toll rises",
+     "src": "The Indian Express",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWnF0V0tYOFJqc3Y4c1Njc0FzTDFzUUl6T3doT0V5MzBZLXBUOGxWR216OTgzWExUN1BLTXZiLThWdW1fZF9JTTFuVUVNdGUtLVNVTmxjcExCdkZkcWRYTlRXLXVVbVVrckJneExHcmRFSzcwRC1mSDdHcWxXUFI1aW15Sm1QZlhkaUNvTTNvMVZkOFhaRkVQemhQa1AwQWM5NlVYRHd6VG5CYWVmb3ZQckVHUGNiWDZTek52M211elNVbzA2NnBoUVVVZFpKUnR1TWJrTGVlY2w2NVo2TWtfVll30gHoAUFVX3lxTE84V2dBS0RzVmZvYzlmTFJ1QUVPUGl5d195bGowM2tnRHVzbDJid2stblJxSlpwTVhGT0JkSkczb2RRNUNybEtpVzk0Z1FYS2dfdXpxbWhpS3NZQXE1UmEwRnlxYm15U3Bzai1FZ09EMnlCTW1NUmt6V1VVcmlRUU0yZGIxWkN4SUctYXM1RUhJbHBIWUIyX2J3M0lDMHV1ZWtMQ3V4bmhjdWFSd2xuTmlEMUVzUjZGUkRPbU9ZSTZBaG5WbjN4eV9mZkE4Z0h2SUppbWFOU3h5S2RWakU0WXVFTy1mbExKVjM?oc=5",
+     "t_id": "Wabah Nipah: Khelo India pindah dari Karimnagar karena jumlah korban meningkat"
     }
    ],
-   "title_id": "Wabah Nipah: Bagaimana Minuman Palem Tradisional Memicu Peringatan Virus di Telangana"
+   "title_id": "Wabah virus Nipah di India menewaskan lima orang dan hampir 700 orang dikarantina"
   },
   {
    "id": "perang-202612090700-eb55",
@@ -127,35 +127,40 @@
    "title_id": "Monitor Perang Rudal: Serangan terhadap Taganrog menewaskan delapan orang saat drone Rusia menghantam pusat perbelanjaan Chernihiv"
   },
   {
-   "id": "indonesia-202612092303-2888",
+   "id": "indonesia-202612090847-8351",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
    "lang": "id",
-   "title": "Gelar Aksi Darurat Pelanggaran HAM, BEM SI Geruduk Istana Negara Bawa 11 Tuntutan",
-   "src": "TribunWow.com",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNG1CbTZPVGo3aFc2ekNGUldVV19VT19RU3R0dXBZMy1iMkQ2TXZDSzAxVFljd3ZlVFQ3ekpEUW5jaFNIX0YyRjRHN0VuZnc4U2JvSWtlQ2I2UV9lX1VadmE4aGRxU2NFbWdraUk4RGw3SlRvV0dHV29jeVozbFpXQmxMV3lwZHpKWXVhdzd1aHNBRjNiRHNscDdOdzFWOWoydXhFckoxVkYzZ2lWdTlFX2gzUTNVT2gzOGpZ?oc=5",
-   "sources": 4,
-   "recent6h": 3,
-   "score": 5.5,
+   "title": "Usai Kerusuhan Papua, Kapolri Ingatkan Warga: Gara-Gara Jempol, Kita Bisa Pecah - Info Indonesia",
+   "src": "Info Indonesia",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObU1adWtsWWxna3BLRHJUVHBTcEVjTVo4NHJMQ1VvRE5iaHNNQnRYazVoRkNFZldBaFdEWlhMRnJwX2VKNEJRYzdGT0dUbGhIOGM4eFl4SnJOWUJDMXpINjZzb3lSUW5lZ2NMeFhrRktpNUM0QXlIMHh0Q1lBS3NjUXd3MnRyU1VOZlhNQU9fTk05NzIzSWN0RDVFQ0xyX28ySW51RVJfWGZ1ZVRYbHZPUG1ocEZJLUFxVmRwTV9EeVI0SEdsMGVzeG9ia9IB0AFBVV95cUxNR1Q3akdYZmNkRElJbFo4NmxNVXdqQzFkS2NJR2hxV2MtdEwzZmFYZEUxZHllV0czVVhZQlh4S2pVeWQzY0NTdW82TGJnX3RnbHRBMDRqY21ZRzhWREFyR0lxMzd0UUcxSlJtMFVyZFozQk5wWHh0b2JVSmFad2VCeFdyRFRucmg4Y0I1eEFfRG12VGpaQzJtMGJDUUpLNDBaaUZKRVVLWEdhYlZqWTM2SDhuLUU5Ymx0d2tZSE5rVFFrckFOcTdJMW1ZQzFpaDYt?oc=5",
+   "sources": 5,
+   "recent6h": 2,
+   "score": 6.0,
    "level": "sedang",
-   "first": "2026-12-09T23:03:24Z",
-   "last": "2026-12-10T05:25:07Z",
+   "first": "2026-12-09T08:47:25Z",
+   "last": "2026-12-10T06:27:37Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
     {
-     "t": "11 Tuntutan Demo BEM SI Hari Ini, 10 Desember 2026: dari Isu HAM hingga Pendidikan!",
-     "src": "Akurat.co",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLVVoOEp0Zko1UHloWjBvbmNXVzZES3J5cWpYXzZJUFI4bFlZckxEVkJObWdsOWFSbzZRcUFkT2wyRUtJSXFrdlQ4VktSVDRsWW9yeGRZMXZjLTRraHU0bnQxRlQ3TFdlaGZ2SHA4SlR1emQ3WWc3U0hPQ3FxVGlDODF4NEtPc01xMTdaVG5NTEJoOEE4YzMyOUtQdDE3MFdia1pVRTBDYlBjb3pVWEhjN180Zk1Ob2xl?oc=5"
+     "t": "Soroti Kerusuhan Papua Dipicu Hoaks, Sosiolog Ungkap Akar Trauma Kolektif hingga Solusi Mitigasi",
+     "src": "Jawa Pos",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVFNIeTZPczEwUVY3bkhSUk1NbXhYVXhOM3Fwdy1wT0twakpjak1LM1ZfZEdjcWl2SXVjV1VaYXA1X2w1YTVvNDU4NkE3RFJHMTFBZERtanpZZW05V296WVJxQXhzeDJGRmtmbkRqdk92UkswOG0wVmg1a2g3VjY3UkJGQ2lmYlN0QjMyUlVzT0VYc0NTSXVKUTNPOWg0aGtqOU9NWjB3T3owQnYwOWdDWS0xTmgwWV9WR2tYN0RPWG9GV2RlNFZXOWFKZm9VQXlfd3Ixc213?oc=5"
     },
     {
-     "t": "Demo Hari Ini 10 Desember 2026 di Jakarta Pusat, 6.653 Personel Gabungan Dikerahkan di Lima Titik",
-     "src": "tvOneNews",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONU1ZSklleGdtT0tGZkozanplMWo1QjZOWFBYRGMxQllWNkVDckpFckpPNnFfUDlkM0U3WWUyV2hrcmV0RmdIYm5ScWNOWDE1N21uTDBIc29pSlg1T0dfNkVDTGVyY0s2VUR5M2RXZ25CNGpNTnRfNjBDUE9JLTM0cjkxTzhUTTltbUFOYTdqa3VxQ1RTWS1pYU1uMzV3ams2TDFEZG9hQnJuVlljcEVMMmdSSVQ4VE10bnVHUTUxWE1qTVRydFdGQ1NhMDhZZFFC0gHWAUFVX3lxTE9qckZ1OVpLaHR5ZkJGMUx1b1ltNEx2Rm9jX3NkdTMzY3NocUlrekRzUy1pWkdGNTlySUNrMC1WdWdSRkxqTnlUYWE5X2l1SWF4ZjctMk5DOEJwd25vZE9SYkVCMExGVk1nZ215ZURaa3JuSGVZOGt2ajVnMmVrQXc4bHlOcHA3QkdYVW4xY2wxX0lPczRtSEhoSTRTV3kxRG5GNXQySm9sRW8xOV9ZX0Q1WWlfMFBnSDRWNVI0bEpOZE56cGZNNjBqdExQaDQzeUNxeW5VUHc?oc=5"
+     "t": "Kapolri Ingatkan Warga Papua Waspadai Hoaks Pemicu Kerusuhan",
+     "src": "Warta Pontianak",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRENoeTZ5c0VGTU91QVdwT2dfOTd6Q1d2YmdyVHdBV2UwSFl6Z2NweExqX2hYUTE5aTZiWkVpUUhmNXMxaGZjMXJUd3p2VWpvZjk4Z1FkRktPMEpib2hZd2Vjb1VOcVhDUng4R2lzUTBTNFlDM2VMRzBlcnhzUFNwRUZWVk9wdF9mSEJpS0RhN2RGZS0wemF5bWxKQXBlbXNscWdqWmk1WmpFakVvZTVsQ1RNcWE0TlV1cjdYWHhNd2xZWnlK?oc=5"
     },
     {
-     "t": "11 Tuntutan Demo Mahasiswa Hari Ini 10 Desember 2026 di Istana Negara",
-     "src": "BeritaSatu.com",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNXQzS1dKeG5ESHBsTFNveWQwZnY1OEhnRENNV3J0OG1nRGYxdzVsN0Z5WTQyQzlTZjFqVHNLSWFKRVZUbjFzTHFPQXpVYkVnNHk3Z3ZFTnJ2V3dxWDRrQlQ0c2VLUlhHS0t0YUJ5R3ppcFlQaDdPSTAwb250ZUEwS21zX2NPU1BKcDUtSnhjZmdoNVAxVWI4Wk51RTJ0SEU2SWdpUHV6QzEyZHRTMXdpMEJiUQ?oc=5"
+     "t": "Berkaca dari Kerusuhan Papua, Evi Yandri Ingatkan Siswa SMKN 1 Padang Bahaya Sebar Hoaks",
+     "src": "ValoraNews.com",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWGwtMFhaZHRwYWtNRGRzd3NGXzNKeG1IU2dZRUxWRG5BQzNiVWNwdWZKQzBnWWpwNHc2TzJONUloZHZQdXFBU3lTQ1VoRnVXeURSekp3V0ItZzd0eWlnZDU0YlprUkNQRms4QlRmMW1CdnAtb3NTMXlnWVFaT1ljSlIxbWxTcUFRS19ONlBVck91WmlSZVR0ZVhVQnc0bl9yZWJuNEZoQkF0czBPMmZSSnBpVEMtUFcyYTE5clBxQ09ZTmlnZ2c?oc=5"
+    },
+    {
+     "t": "Bahaya Jempol Tidak Bisa Dijaga, Dampak Seperti Kerusuhan di Papua",
+     "src": "MerahPutih",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVnBueTlGSllKVTI0NTIxQlB2MDY0djBFUEJnUUgwZlRsaXBUR3RoWV9sNm9lZ0FvUUdzcVBLZVNnR09EVk9xNTA3LXVtQmJjU2Fab0pBeHEtQ0NrUGhKTWNaTlhfaXlTZmoxa2RIbGNFTWNsdlN1NjdLdDRGUTBxWUZKdExVQjdoVnlmM2o3cC1jUlBaWlUxTXBaRTlTc0VyaFhvedIBowFBVV95cUxQUG9TQXpIVktvWngtZnZoZGc3Sk9xZnl4dVQyU2pDSWRmZ0VjUG5xWXBQeTNNSDNCZlc1NWhDWVJQbjgwZE5sNkJiMUJicXc3UlFRRnNrR1B0TkgtUENaLUxZeXJHeGtxby1kTUZYX0NGcHZZTERWOWlkelNUSWxLWFg0V2p1dGhrRDM4bkdTcTd6NEV2RnZYYXZ4LWRqd25VdGhB?oc=5"
     }
    ]
   },
@@ -203,74 +208,55 @@
    "title_id": "Serangan rudal Houthi merusak menara Pusat Kerajaan Riyadh setelah peringatan evakuasi"
   },
   {
-   "id": "indonesia-202612091004-a14d",
+   "id": "indonesia-202612092303-2888",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
    "lang": "id",
-   "title": "Soroti Kerusuhan Papua Dipicu Hoaks, Sosiolog Ungkap Akar Trauma Kolektif hingga Solusi Mitigasi",
-   "src": "Jawa Pos",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVFNIeTZPczEwUVY3bkhSUk1NbXhYVXhOM3Fwdy1wT0twakpjak1LM1ZfZEdjcWl2SXVjV1VaYXA1X2w1YTVvNDU4NkE3RFJHMTFBZERtanpZZW05V296WVJxQXhzeDJGRmtmbkRqdk92UkswOG0wVmg1a2g3VjY3UkJGQ2lmYlN0QjMyUlVzT0VYc0NTSXVKUTNPOWg0aGtqOU9NWjB3T3owQnYwOWdDWS0xTmgwWV9WR2tYN0RPWG9GV2RlNFZXOWFKZm9VQXlfd3Ixc213?oc=5",
-   "sources": 4,
-   "recent6h": 1,
-   "score": 4.5,
+   "title": "Gelar Aksi Darurat Pelanggaran HAM, BEM SI Geruduk Istana Negara Bawa 11 Tuntutan",
+   "src": "TribunWow.com",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNG1CbTZPVGo3aFc2ekNGUldVV19VT19RU3R0dXBZMy1iMkQ2TXZDSzAxVFljd3ZlVFQ3ekpEUW5jaFNIX0YyRjRHN0VuZnc4U2JvSWtlQ2I2UV9lX1VadmE4aGRxU2NFbWdraUk4RGw3SlRvV0dHV29jeVozbFpXQmxMV3lwZHpKWXVhdzd1aHNBRjNiRHNscDdOdzFWOWoydXhFckoxVkYzZ2lWdTlFX2gzUTNVT2gzOGpZ?oc=5",
+   "sources": 3,
+   "recent6h": 2,
+   "score": 4.0,
    "level": "sedang",
-   "first": "2026-12-09T08:47:25Z",
-   "last": "2026-12-10T05:53:09Z",
+   "first": "2026-12-09T23:03:24Z",
+   "last": "2026-12-10T05:25:07Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
     {
-     "t": "Kapolri Ingatkan Warga Papua Waspadai Hoaks Pemicu Kerusuhan",
-     "src": "Warta Pontianak",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRENoeTZ5c0VGTU91QVdwT2dfOTd6Q1d2YmdyVHdBV2UwSFl6Z2NweExqX2hYUTE5aTZiWkVpUUhmNXMxaGZjMXJUd3p2VWpvZjk4Z1FkRktPMEpib2hZd2Vjb1VOcVhDUng4R2lzUTBTNFlDM2VMRzBlcnhzUFNwRUZWVk9wdF9mSEJpS0RhN2RGZS0wemF5bWxKQXBlbXNscWdqWmk1WmpFakVvZTVsQ1RNcWE0TlV1cjdYWHhNd2xZWnlK?oc=5"
+     "t": "Darurat Pelanggaran HAM di Balik Demo 14 Wilayah Indonesia",
+     "src": "Harapan Rakyat",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLWlnSWRYRUNGeE9pQ19MVGhoYlMyb0JUS20yR1EtdDY2MDByRUpoM1BMZG1QVGJCaDRBVnRJNENadm4yRjdHdkN2MVdTd3V1dmlaTEF1UXZUZVBZZW1YdE9KeTVWVXdIcExuWUpLZi1OU00wWEhGVDlkbF9aaWpUbUNNZVg3ZWF0MzFFX0lfUm45QQ?oc=5"
     },
     {
-     "t": "Berkaca dari Kerusuhan Papua, Evi Yandri Ingatkan Siswa SMKN 1 Padang Bahaya Sebar Hoaks",
-     "src": "ValoraNews.com",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWGwtMFhaZHRwYWtNRGRzd3NGXzNKeG1IU2dZRUxWRG5BQzNiVWNwdWZKQzBnWWpwNHc2TzJONUloZHZQdXFBU3lTQ1VoRnVXeURSekp3V0ItZzd0eWlnZDU0YlprUkNQRms4QlRmMW1CdnAtb3NTMXlnWVFaT1ljSlIxbWxTcUFRS19ONlBVck91WmlSZVR0ZVhVQnc0bl9yZWJuNEZoQkF0czBPMmZSSnBpVEMtUFcyYTE5clBxQ09ZTmlnZ2c?oc=5"
-    },
-    {
-     "t": "Bahaya Jempol Tidak Bisa Dijaga, Dampak Seperti Kerusuhan di Papua",
-     "src": "MerahPutih",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVnBueTlGSllKVTI0NTIxQlB2MDY0djBFUEJnUUgwZlRsaXBUR3RoWV9sNm9lZ0FvUUdzcVBLZVNnR09EVk9xNTA3LXVtQmJjU2Fab0pBeHEtQ0NrUGhKTWNaTlhfaXlTZmoxa2RIbGNFTWNsdlN1NjdLdDRGUTBxWUZKdExVQjdoVnlmM2o3cC1jUlBaWlUxTXBaRTlTc0VyaFhvedIBowFBVV95cUxQUG9TQXpIVktvWngtZnZoZGc3Sk9xZnl4dVQyU2pDSWRmZ0VjUG5xWXBQeTNNSDNCZlc1NWhDWVJQbjgwZE5sNkJiMUJicXc3UlFRRnNrR1B0TkgtUENaLUxZeXJHeGtxby1kTUZYX0NGcHZZTERWOWlkelNUSWxLWFg0V2p1dGhrRDM4bkdTcTd6NEV2RnZYYXZ4LWRqd25VdGhB?oc=5"
+     "t": "Indonesia Darurat Pelanggaran HAM, Mahasiswa Demo di 14 Wilayah Hari Ini",
+     "src": "VOI.ID",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT2MydVFmYU5RbHctRU9udndlSTkwRGUyYUhWemZiU3NBbzBjTWlKYlpUZGRGMUlPNnRBSWFJX2FfYzdodjlnRktiOXNmUXhYV2g2TzRyaHJrZG51WGtLZDBkd2UtWnI1WEM1NEdqUjBIekJUczYwdXJTNW1qaGJUVVJGaXZ3WURDNXRqdjRuRm1tZ19kQTByTFVZN0g5Sm5hRUE?oc=5"
     }
    ]
   },
   {
-   "id": "kesehatan-202612090819-3f4e",
-   "cat": "kesehatan",
-   "label": "Wabah & darurat kesehatan",
-   "lang": "en",
-   "title": "Nipah virus outbreak in India kills five, nearly 700 quarantined",
-   "src": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdEJ3VXFLUElXanN2QU85U051Z2hXWk1ReFFIaEprVUNSYkhoRVZvanczTklIQjYzbVM3eUl2SVo0ajNvSlZQbXdWZUN0Qjg2dFpfOVlpV3NDaVFnWUJydTM3NDlqMm1mcGZsSV9jX0N5ajBpczdwMFpCbUNBd1RrOVU5SnVJNDZKQ2VhSHk3ZEdiYVB4cUhCNXk4a1hWUdIBowFBVV95cUxPYVlLWEpnZXZOX0xKUnlhSHJ0QWg5MmR6cnNKcU1jUDlySFE0a0dNYUM2VGF4SzN4dXc0Uk1mTmhxMjBZZ1VINWhyc3JBOUNhYk5mZHV0QjRSU3preXBINzR4Q09ySVFsZkwzUmJjblVhcE1aZWJocjZTN09wdHpsdGsyaVVNeTJfTlRNNEs1Y256TnVNdXdUWnZRdWp4WDJ0Sm40?oc=5",
-   "sources": 3,
-   "recent6h": 0,
+   "id": "indonesia-202612100347-2888",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "11 Tuntutan Demo BEM SI Hari Ini, 10 Desember 2026: dari Isu HAM hingga Pendidikan!",
+   "src": "Akurat.co",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLVVoOEp0Zko1UHloWjBvbmNXVzZES3J5cWpYXzZJUFI4bFlZckxEVkJObWdsOWFSbzZRcUFkT2wyRUtJSXFrdlQ4VktSVDRsWW9yeGRZMXZjLTRraHU0bnQxRlQ3TFdlaGZ2SHA4SlR1emQ3WWc3U0hPQ3FxVGlDODF4NEtPc01xMTdaVG5NTEJoOEE4YzMyOUtQdDE3MFdia1pVRTBDYlBjb3pVWEhjN180Zk1Ob2xl?oc=5",
+   "sources": 2,
+   "recent6h": 2,
    "score": 3.0,
-   "level": "sedang",
-   "first": "2026-12-09T08:19:00Z",
-   "last": "2026-12-09T19:52:42Z",
-   "assets": "Saham farmasi, maskapai, pasar luas",
+   "level": "kecil",
+   "first": "2026-12-10T03:47:49Z",
+   "last": "2026-12-10T05:14:20Z",
+   "assets": "IHSG, rupiah, SBN",
    "more": [
     {
-     "t": "Nipah outbreak: Khelo India moved out of Karimnagar as toll rises",
-     "src": "The Indian Express",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWnF0V0tYOFJqc3Y4c1Njc0FzTDFzUUl6T3doT0V5MzBZLXBUOGxWR216OTgzWExUN1BLTXZiLThWdW1fZF9JTTFuVUVNdGUtLVNVTmxjcExCdkZkcWRYTlRXLXVVbVVrckJneExHcmRFSzcwRC1mSDdHcWxXUFI1aW15Sm1QZlhkaUNvTTNvMVZkOFhaRkVQemhQa1AwQWM5NlVYRHd6VG5CYWVmb3ZQckVHUGNiWDZTek52M211elNVbzA2NnBoUVVVZFpKUnR1TWJrTGVlY2w2NVo2TWtfVll30gHoAUFVX3lxTE84V2dBS0RzVmZvYzlmTFJ1QUVPUGl5d195bGowM2tnRHVzbDJid2stblJxSlpwTVhGT0JkSkczb2RRNUNybEtpVzk0Z1FYS2dfdXpxbWhpS3NZQXE1UmEwRnlxYm15U3Bzai1FZ09EMnlCTW1NUmt6V1VVcmlRUU0yZGIxWkN4SUctYXM1RUhJbHBIWUIyX2J3M0lDMHV1ZWtMQ3V4bmhjdWFSd2xuTmlEMUVzUjZGUkRPbU9ZSTZBaG5WbjN4eV9mZkE4Z0h2SUppbWFOU3h5S2RWakU0WXVFTy1mbExKVjM?oc=5",
-     "t_id": "Wabah Nipah: Khelo India pindah dari Karimnagar karena jumlah korban meningkat"
-    },
-    {
-     "t": "Nipah beyond Kerala and Bengal: What Telangana outbreak tells us about India's vulnerability",
-     "src": "India Today",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOVQ0VUtrMEo3VjY4RVMyVG5hRTdUOTV1ak5oMG9pR0VSQThmaERxQzJXZHZwZjdhTU5ONnBRbmlZWVd5MTYzQnRCNVBaSWRIcmZwaTJaVGlXMFZYeFg4dnlRVGsyUUhOOUd4RDk5SDRwYjhhbFY5S1NmWklka1dqdzBoNzVkd2x6YjIyWWloU3pLNkl3QzJSVWtsQVBCS19tMjBod0VJbGdQQkdKLWVzWGd1WWdERXk5d2lhTkplMmhmbWJrVTdr0gHMAUFVX3lxTE1VckRlbnpvYTEwa29FODJRZkk1cldIMktXRnRvdlJQaDZYNFlZdm56UmFQM0FqM3JRcG9QY2UxMm1qNF9FaXZTeFY5UlVYRzJ0Rm5WOEdDdDNoMFVFSng0Zk8wSloydlhyaWNRVEZENTR1dktzWXpKWWg1aktxczlLbmlTdHZLNTR3dkI2MHVWbVhLakVXSlZnZUtvRGE0cXV0V3VxS0dVWG9lYV9XalUtN3FjT0RhQWpWMEl6UkFiTUJZMTlPVk1OVzB6YQ?oc=5",
-     "t_id": "Nipah di luar Kerala dan Bengal: Apa yang disampaikan oleh wabah Telangana tentang kerentanan India"
-    },
-    {
-     "t": "India quarantines over 400 people after Nipah outbreak deaths",
-     "src": "Al Jazeera",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSnk5ekFVX0FqaXNkR2FEN0lUcHdHVV9EYi1pTUF2SGNnM2RKRDFZQlM1TV81N2dCdFdYb3NtampqdGVsWDNtRnh2cU1Rb1BCclVLZnkxbVNqWWZuOEI5U0d5RTZRajhHU0VEOFUyS19QbC1NcFhEdXd5YjhOWE45WVRXX1p6WE5QeXliSGJtOU9NX2VHaTFtaWJPWTNyeDJaTEo0adIBqgFBVV95cUxOQXhBV3RaemdYODN0a19fakZUbHM0TW45aHNwN2RRMWRQdDZOZ2dER2tZUF9faDd6OWlnV0pVV0VqUEV0MDJnckQtSGtZd1g5b1I0LW1VNU1scEs3azNaUGYyV2ZsMVZvM1N4MmZhLTVhYW1GcUZRdlFUblpCYVV3WUFLZFpnV3pZV1dMS2VCeTg2MG94Zm1Jb1d5MjR2V0VEV3FTN2VZR2lodw?oc=5",
-     "t_id": "India mengkarantina lebih dari 400 orang setelah kematian akibat wabah Nipah"
+     "t": "Demo Hari Ini 10 Desember 2026 di Jakarta Pusat, 6.653 Personel Gabungan Dikerahkan di Lima Titik",
+     "src": "tvOneNews",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONU1ZSklleGdtT0tGZkozanplMWo1QjZOWFBYRGMxQllWNkVDckpFckpPNnFfUDlkM0U3WWUyV2hrcmV0RmdIYm5ScWNOWDE1N21uTDBIc29pSlg1T0dfNkVDTGVyY0s2VUR5M2RXZ25CNGpNTnRfNjBDUE9JLTM0cjkxTzhUTTltbUFOYTdqa3VxQ1RTWS1pYU1uMzV3ams2TDFEZG9hQnJuVlljcEVMMmdSSVQ4VE10bnVHUTUxWE1qTVRydFdGQ1NhMDhZZFFC0gHWAUFVX3lxTE9qckZ1OVpLaHR5ZkJGMUx1b1ltNEx2Rm9jX3NkdTMzY3NocUlrekRzUy1pWkdGNTlySUNrMC1WdWdSRkxqTnlUYWE5X2l1SWF4ZjctMk5DOEJwd25vZE9SYkVCMExGVk1nZ215ZURaa3JuSGVZOGt2ajVnMmVrQXc4bHlOcHA3QkdYVW4xY2wxX0lPczRtSEhoSTRTV3kxRG5GNXQySm9sRW8xOV9ZX0Q1WWlfMFBnSDRWNVI0bEpOZE56cGZNNjBqdExQaDQzeUNxeW5VUHc?oc=5"
     }
-   ],
-   "title_id": "Wabah virus Nipah di India menewaskan lima orang dan hampir 700 orang dikarantina"
+   ]
   },
   {
    "id": "indonesia-202612091514-5a31",
@@ -292,29 +278,6 @@
      "t": "Syaharuddin Alrif Jamin Pendidikan Anak Perantau Sidrap yang Meninggal dalam Kerusuhan Wamena",
      "src": "Tribun-timur.com",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOX0EyUl96VUxhY3B1aU9rMk9lN3Q4NlZMREV4cHo1X0d2NUJBbjEwQTNxS0VnZDd2TUtfeGYwSXdKVHFtWjVrZGd1VndBaXI5Z0haak9hTWpnZF81RmxJcG5qUlpiNVhRSjNiZ19wTXpPcUVudGZBd2xXVzU4TlZLQTFTQUU3aXJkTnZRemdyd3A4Q0Fsb0UyZXNFZGhydW5NZ2dla29NcDlKRkFTaG0tU3Jvdjc0R0dsVXpnWkhKMVBDVXg5OFJFanRwQTQ4N2gyTlFIMDIxQQ?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "indonesia-202612092303-2888",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
-   "title": "Darurat Pelanggaran HAM di Balik Demo 14 Wilayah Indonesia",
-   "src": "Harapan Rakyat",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLWlnSWRYRUNGeE9pQ19MVGhoYlMyb0JUS20yR1EtdDY2MDByRUpoM1BMZG1QVGJCaDRBVnRJNENadm4yRjdHdkN2MVdTd3V1dmlaTEF1UXZUZVBZZW1YdE9KeTVWVXdIcExuWUpLZi1OU00wWEhGVDlkbF9aaWpUbUNNZVg3ZWF0MzFFX0lfUm45QQ?oc=5",
-   "sources": 2,
-   "recent6h": 1,
-   "score": 2.5,
-   "level": "kecil",
-   "first": "2026-12-09T23:03:24Z",
-   "last": "2026-12-10T03:04:20Z",
-   "assets": "IHSG, rupiah, SBN",
-   "more": [
-    {
-     "t": "Indonesia Darurat Pelanggaran HAM, Mahasiswa Demo di 14 Wilayah Hari Ini",
-     "src": "VOI.ID",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT2MydVFmYU5RbHctRU9udndlSTkwRGUyYUhWemZiU3NBbzBjTWlKYlpUZGRGMUlPNnRBSWFJX2FfYzdodjlnRktiOXNmUXhYV2g2TzRyaHJrZG51WGtLZDBkd2UtWnI1WEM1NEdqUjBIekJUczYwdXJTNW1qaGJUVVJGaXZ3WURDNXRqdjRuRm1tZ19kQTByTFVZN0g5Sm5hRUE?oc=5"
     }
    ]
   },
@@ -461,29 +424,6 @@
     }
    ],
    "title_id": "Akankah $12,5 Miliar Lebih Banyak Untuk FAA Memperbaiki Gangguan Penerbangan di Amerika?"
-  },
-  {
-   "id": "indonesia-202612090928-6425",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
-   "title": "Belajar dari Kerusuhan Papua, Evi Yandri Ajak Pelajar Sumbar Bijak Bermedia Sosial",
-   "src": "BentengSumbar.com",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLTNzSE5Ma0t0eW1hT180SFdYdFE5RUxPc2RBWGcyLVVleG53b3c1c2xwTkFBZUYxdFBjSW1FT0xfV05BaDRiQkdQc1dvR182Z3h2NGdWNnoyM3c2bW1fbTJsQmdCWVV3ZlRXVUd0SksxaC03dl95YW1GV243Um80MV9VSktDcTN0d0E?oc=5",
-   "sources": 2,
-   "recent6h": 0,
-   "score": 2.0,
-   "level": "kecil",
-   "first": "2026-12-09T09:28:56Z",
-   "last": "2026-12-09T10:28:45Z",
-   "assets": "IHSG, rupiah, SBN",
-   "more": [
-    {
-     "t": "Belajar dari Kerusuhan Papua, Evi Yandri Ajak Pelajar Sumbar Bijak Bermedia Sosial",
-     "src": "Dutametro.com",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPelZLejVjLVhsaHc5RFFhOE5OUlRjbUladm5FZ2VHTjBoOVByLUVVWHN2LU9NeWtaOHUxRkNKUnk0QkpNeVdxNlJ1NTg1NzdxYnM2c01qUlg0N09naG1vOExPY25WS3dha29pN0dMYkFmbGhCdnR3OUZOVU5GNVZSVGxsTkRMdGRHb1U4a19nQ2VUTUxNLVk1UTZDcXM4MFJXOE5NZjR2QjJxTkEyT0NrYUtUVmNQdmJKaDdQU1A0aVplZ0lIcU8xWXRSZTE?oc=5"
-    }
-   ]
   }
  ],
  "errors": []
