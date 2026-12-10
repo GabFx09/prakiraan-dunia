@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T20:37:23Z",
+ "updatedAt": "2026-12-10T20:52:07Z",
  "source": "Google News RSS",
  "items": [
   {
@@ -10,15 +10,6 @@
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbC1NOTExaVZhMVNGbnNyVFVmTVNwa2ZxR3lSQmg0dm03ZE9GMjJ0OXBNRHc3bnprdWlYT2l1OUFrN2dGb01aWFdqT1NGamlLcm41YnVQbS0tdW1sMDdxRm00dFUwN21PNExncnkyOW4tN0Q0TWxPUERFTUdiYVh4SFI3V25nY3lFRmlvUWhQU3hfMzZfWDJpYlJaZjNHZXB4WFV3UG1kNTFMYXdvdXRUbw?oc=5",
    "time": "2026-12-10T20:14:57Z",
    "t_id": "Dow anjlok 1.452 poin karena aksi jual AI semakin dalam dan kekhawatiran terhadap suku bunga meningkat"
-  },
-  {
-   "topic": "saham-as",
-   "lang": "en",
-   "t": "The S&P 500 sinks 2.5%, and the Dow drops 1,300 in a wipeout on Wall Street as inflation stays high",
-   "src": "Idaho State Journal",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRDk3b1ktREE5blFIZTJnRmw2QzBrSHlVMGYyMWdiM05zd09zX1FQLW9UV2g4SnYzQWQ1S2dka29FMmllbWJoZlpOWHFuMnNydnZHR2lHR3AwQW8xdjBxa1Vva2l3OUJCYkR1TkNLcmFzUHhXZXRpa3ZwQXlWMHFTcGpEYnNGWFF5NTBscmNnU0xDcWRtME1OZU5ndlFoWHNDcU1OSnpfODlXMFh2cUZIMnVCcXpRU2djZml2ck1UdlQ3REpYWDZ0ZXJkQWFnaXZ3SURwdg?oc=5",
-   "time": "2026-12-10T20:09:27Z",
-   "t_id": "S&P 500 merosot 2,5%, dan Dow anjlok 1.300 di Wall Street karena inflasi tetap tinggi"
   },
   {
    "topic": "saham-as",
@@ -77,6 +68,15 @@
   {
    "topic": "saham-as",
    "lang": "en",
+   "t": "The S&P 500 tumbles 2%, and the Dow drops 1,300 points in a near wipeout on Wall Street",
+   "src": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYktIUm56NkhtckVsbk5fRUZqSHo1d1dXMjZ0dUxSdDMzNkJZNGdqU2xYRjV0dlRWMW5OVS1CcjVwT2E1Z0hyWkdyOHRTNVJQWUJkdGw4WTI5ZFhZbzQ1dDVqU19lazgwSjl6VmljbEFrN0tJUW0zeUtKdDB6aG5lelFoSFNvb0tZWUtQS2szOHZYZw?oc=5",
+   "time": "2026-12-10T19:04:00Z",
+   "t_id": "S&P 500 anjlok 2%, dan Dow turun 1.300 poin hampir musnah di Wall Street"
+  },
+  {
+   "topic": "saham-as",
+   "lang": "en",
    "t": "Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low",
    "src": "Yahoo Finance",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckNmRHB3c2p3YzNfdHg4Q2NWUVRXZml6MHg4dFRTMGxXYi1FQ1NNeHhWY2VLamx0ZUFua0lDalNjZGJuSFZKM1QzMXpXb2NXVWlxcktBRENrQl92N3RtQUVjM01kcGpKNF81Y0ozYUZ5d1RkRzRZRmo0cDN6TVFianNzRGZpRHJaeDRlbkNjcDJZSFRpb0o0Tzhwc0dsQTdJejkxbnJFYnNiRHJaQkNTUGphbnJVNkVjVmwtRDZfVXoySWI4Y2JjSkJjNFhTSjRtR2pjNXp5SVlsOHpM?oc=5",
@@ -111,6 +111,15 @@
    "t_id": "Aksi jual pasar saham menghapus $1 triliun dari Wall Street karena Nvidia merosot dan Anthropic melonjak"
   },
   {
+   "topic": "kripto",
+   "lang": "en",
+   "t": "Bitcoin Tumbles Below $50,000 as the Fed Squashes the Crypto Rally",
+   "src": "Barron's",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSjVkUkNWNWMwMk9PSzRNSjRJZGVkanVNbmNCSHRxTk0wSVJKZ0t4azc3ckRrNlJPaGtZYnJHN0FReVBhT3JxdmRRVjhoWTJwbTRIZzgyUFZuQ3FabUUydUxkNlc5SUo5NU8zcVA1dWNuN1FmYzVWZXNMMlNGVTU3SlJRMmM3bGQxN2s0enE3YUNtZVE?oc=5",
+   "time": "2026-12-10T17:29:00Z",
+   "t_id": "Bitcoin Jatuh Di Bawah $50,000 saat The Fed Menghentikan Reli Crypto"
+  },
+  {
    "topic": "geopolitik",
    "lang": "en",
    "t": "CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist",
@@ -118,6 +127,15 @@
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU1tdWFDbEwyc2R5ZEFYN3Y4Q3czZEZKX2ZMWUZWUjVDaHljOVZXY1dTX1h1LXFMSlNJcGtad1VURWhBaHFPWm5nNmY5YzJDX1B1RU1ISDFKWEs1US1TNkptS3lIYXVyWUZsdUM4OTFzRk8zOU1abWE5M3IwV0dtX2VqWlhBUW5mbERvOVVoU2EyR25PQk5qbk9PNXBfbmZ3NTFlR1hXVVZNUQ?oc=5",
    "time": "2026-12-10T17:22:23Z",
    "t_id": "DIPEtakan: Perdagangan Minyak Melalui Selat Hormuz Berdasarkan Negara – Visual Capitalist"
+  },
+  {
+   "topic": "ai-teknologi",
+   "lang": "en",
+   "t": "Stocks Recover as Chipmakers Rally and Bond Yields Fall",
+   "src": "Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX3NsdEZNSWpIUXlFOWM2M2EwTS11WDJlTzhQclBOZW5hVlNwTzlRamhhZ3laSGpVanI0YXh0OWVPQjM5NGNBQTJUc1ZjeUEzd3R1SXBkMFdPNDJ0TExuXzZ6eUY4d3ZnU1dMa2VQcHVSTTN3VGQ2Ry1RalJueG5yMzFSc0phRl9CRnNFOQ?oc=5",
+   "time": "2026-12-10T17:20:00Z",
+   "t_id": "Saham Pulih seiring Relinya Produsen Chip dan Penurunan Imbal Hasil Obligasi"
   },
   {
    "topic": "geopolitik",
@@ -173,15 +191,6 @@
    "t_id": "Apa arti kenaikan suku bunga The Fed bagi kartu kredit, hipotek, dan tabungan"
   },
   {
-   "topic": "ai-teknologi",
-   "lang": "en",
-   "t": "Applied Optoelectronics Sinks 14% in a Week in the AI Selloff. Its Hyperscaler Deals Are Take-or-Pay. Time to Buy?",
-   "src": "TIKR.com",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOcWltMkJkbjBrN0pUVEQxR0FTTEVZUEI2T3R5bUMtSEFxUFQ3Mm5aWkdmd3NrOG84emJ1OHNWTW42M0VPN09LRFcwUktrNW9XbTdZV2g5VE5UVFh3VkRiS1daTHMxeU50ZkRTSk5RLW9VV0p2MUtlYXptYUJoZGFqWEtPNmNGeTQ5MnFWOEJpblQ0UWNlZkJRWjhONVR4YzgtdjVZRThSYks5MERuUnlIZVZsaGNESlRuMnV5a2ZUUnY2Y2NaSXo0eE55VlNoOGZWa0xFTGxYaUNEWGlBN3lRTGs3dW5vWlk3X1Q5cU9jMUZQN0Y0aEZiRzMyWlB3WGNtUjBieG5ybVI?oc=5",
-   "time": "2026-12-10T16:31:54Z",
-   "t_id": "Optoelektronik Terapan Turun 14% dalam Seminggu dalam Aksi Jual AI. Penawaran Hyperscalernya adalah Ambil-atau-Bayar. Saatnya Membeli?"
-  },
-  {
    "topic": "indonesia",
    "lang": "id",
    "t": "Gubernur BI Ungkap Penyebab Dolar AS Tembus Rp 18.400 ke Prabowo",
@@ -198,13 +207,13 @@
    "time": "2026-12-10T16:18:06Z"
   },
   {
-   "topic": "kripto",
+   "topic": "china",
    "lang": "en",
-   "t": "Bitcoin price slips below $48K as selling pressure returns",
-   "src": "Crypto News",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc0ZkcklEUV9GUjg5SUFtdGg4aHctb0xhNHJJb1RadnVvckhKUVNOZzlaUGY1alhxX21iTEVIVlM4LUdGMDBvZXlrVTM1Q3ZBN1I1SmhKZWVwa0JaQUs1SDdnOFJ6RnhVNlpRTjlXNi1CV0VQM19VNllBbU9lRHBSaEJIX0I?oc=5",
-   "time": "2026-12-10T16:07:00Z",
-   "t_id": "Harga Bitcoin turun di bawah $48K karena tekanan jual kembali"
+   "t": "Trump says the US will extend China trade truce",
+   "src": "Business Day",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRG5BYjZjbEhOcGlLYUJVT1JGWVFEQTY3eDJXWTV3YjYzbko5amo5Uk5GSmRNR3RTa3RGVWtOcUtxWm84ZDNpMThsbnFNV3RzUzdwMXM2TUtHZlVndlNRcGlsdjByWkdRV21peDdjZHo4bTFhc29EUlpqeUtMdVNiS0swZEVjRkNPVVdZLXpfS2lmUVpwQTdBQXdhNmgyeXk5RHRUY3FYdw?oc=5",
+   "time": "2026-12-10T16:06:40Z",
+   "t_id": "Trump mengatakan AS akan memperpanjang gencatan senjata perdagangan dengan Tiongkok"
   },
   {
    "topic": "bank-sentral",
@@ -250,6 +259,14 @@
    "time": "2026-12-10T15:02:47Z"
   },
   {
+   "topic": "indonesia",
+   "lang": "id",
+   "t": "IHSG Menguat 0,95 Persen ke Level 5.312 pada Penutupan",
+   "src": "cwibc.co.id",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1BbmNwUUU0SndDQ3JqSGdacmZCWDA1T3Z2YWZWb2QxaldaR0hkMC15T3RQd01QTzF4OGk0QVZFRDR6T3dKSGRNcDlORWRkR1JUQ2Z5bHhmYWJOTjdKT0EtRlNncERMRE1YZ2E2d2N5UUhTQ3RvVXZhMjFlUWQ?oc=5",
+   "time": "2026-12-10T15:00:03Z"
+  },
+  {
    "topic": "geopolitik",
    "lang": "en",
    "t": "More Tankers Are Refraining From Crossing The Hormuz Strait as Attacks Persist. Oil Prices Are Climbing.",
@@ -292,6 +309,15 @@
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObHVwV290VFN0enFyTzhzTWFEbWowbW5CVUw3ZXJKTkFuNEtvc1pTMXdGeG5CSC1RLVlMUlJ6R215TlQ5M055NDIwMGU1dl85YlpxamtjSGQzeU9LTlR1aDd1RlFrd3hsamV3TlFIdDIzSzJ6am9SWDFWbjBRX1otZzVCaFU0V2h3eGxETzhvNkJLUVlzWG5HTF83OXZiSkUybTVlYVlrTHdpQlVyazY2RTV1X19nWlE?oc=5",
    "time": "2026-12-10T14:12:28Z",
    "t_id": "Kisaran harga BTC pada 10 Des 2026 pukul 10 pagi EST Pasar Prediksi Kripto"
+  },
+  {
+   "topic": "geopolitik",
+   "lang": "en",
+   "t": "Iran is losing the Strait of Hormuz: oil blackmail on the brakes did not work",
+   "src": "EADaily",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOWhZbFZrNXoySy1rMExaVmsxb2pvUDVjc01naWxyTm9xTmRvRE9jZGF5QUtaYUNWRjZfV00tRkpYSGhzLWlJUW1xWmFjS1NBbkVTQ1I4MThDaUF4TFRDZEtMRGs3R0ZubzFRcklibVExT2JPZThrdzNJWGlKc3c4NkNqUjlmeGRpckthVjZlRGlnUlRzWWNNUmM2OUQxTi1XNjhKZF9hUWYwdGtVTU5TV2VrdDRUZ9IBugFBVV95cUxNWUJnbzVaV1lzdFphOWtXWllpSEhzWk94d3lrSERUYlpVeXV5Q2V6VzVvNldnT0wzOHotLUVXNDI1dEFLS0dDOXdBS21qN3VDWHo0dlpWcUpXaV9IVDVxZDM1TnRpSEY5VGJiS2V2UzIyc0swUGFjeGxTMFBRcHFoaFg0ZWFWVTNjOXRTZVZicmNTRkU4N0hjUFJndkNXanlPRkgtUzJPaHFYWmNoc2VOdFpDelROT3Z5bEE?oc=5",
+   "time": "2026-12-10T14:08:00Z",
+   "t_id": "Iran kehilangan Selat Hormuz: pemerasan minyak tidak berhasil"
   },
   {
    "topic": "emas",
@@ -394,10 +420,10 @@
   {
    "topic": "indonesia",
    "lang": "id",
-   "t": "IHSG Menguat ke Posisi 5.312 Hari Ini (10/12) Setelah Turun 6 Hari Beruntun",
-   "src": "Pusat Data Kontan",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSE1tZEhUVUlyMVBEcE50RDRhSUJtakw4NkVjWFVUNTBEWWM2Y1pDdS1uY3FKNUdqOGxpTE5NN2VYbjBpeDg1OGsybGNSTmxsMkd3MUFaem1IOWN3RkpQYTRVMnVCMWhDRkw1R3Z2SzVXaUkzbHNzaGdjLXNHeUEzTC1rRG5MSlVpeF9yb2lWWHU5VEpiV29UNWpCcVpPaFpxb2xXenVRYkdLZTg?oc=5",
-   "time": "2026-12-10T11:27:22Z"
+   "t": "Net Sell Berlanjut Rp 261,85 Miliar Saat IHSG Turun, Berikut Daftar Lima Saham Ini",
+   "src": "InvestorTrust",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSlVkNXozN3BPZTVFbmZGTWZIemM4TUtQNnNMTzBRenBWQkRtOXFTX2R1M0VMVUdKYkJJbHhRRFo5QWhKOUJiMEd1aWw3N0FYWm9ub2JJOTBrbFdQTHVjMllaYUEzdHoxM21Ca1BsbWp5R2VkaExlWjVKZFhETWFWX1pqV3RLdk1TSXRRNHVDbWFTUi1keWZudUp5cE9FMjRBMWR5aDJ4Y1BiSnRXM3NwNmk1aXdkcnFWNTdvdQ?oc=5",
+   "time": "2026-12-10T11:40:00Z"
   },
   {
    "topic": "indonesia",
@@ -500,31 +526,6 @@
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWU04ZWE5TjlXVFdwTWVDUEFZUnJlMlVSVXY0ZWc0NE5ud3pPMDllRFpnZkpDRXVEdGVyaXNrbVNtMi03YkhNVzBfay05UmpBckRBQlB5MlBYRUFwR055ZWNmZThOMzhabWFsUmdBVkYxV04zQkNsLTNCbmFEalc5WlFVdHBRQWtENVh2OE0tQ2hOaWZlRU1YeS0tSkdpQzVTMk56dGdtRVplS2ZCRUJncE43Rng3NW5QaTRYeEQ3aG55cWVjUHc?oc=5",
    "time": "2026-12-10T07:01:21Z",
    "t_id": "Perekonomian Tiongkok tumbuh 11 kali lipat seiring melonjaknya perdagangan dan penurunan tarif 25 tahun setelah masuknya WTO"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "The Fed Kerek Suku Bunga, Rupiah Terancam! BI Kini Dihadapkan Pilihan Sulit",
-   "src": "Pasardana",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUDhtMm52QnpwRWRfTHVyQjgtTzJ1OWd3bGx6RlRyQWNZTlZvVVUzR1NOOGNjdFhBZk1vY1NseklYY0lGMFEtbkc5TVd2SjRtdUpsNkp5TFZhU0tkc3BNUjNONWIxM2RrRVphMjFzazVrdVZjblJTdXJqS1NpdWduX3ZvVklsUFlkSnBGVi1nZEo0QjlOWWNnVEt1ZktlTmtQcTZkd1h6NFRFdDE4c1NZ?oc=5",
-   "time": "2026-12-10T05:55:00Z"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "Rupiah Diramal Terpuruk ke Rp19.600, BI Rate Tembus 6,5%! Mirae Asset Ungkap 8 Saham Pilihan di 2027",
-   "src": "Pasardana",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaVo2Z0t0T3FsZjRENFd0NVVzUWtKcTFrX2NzR29ITHZpczBFaVhZY3pWYk1NcklUNi03dkFSWkJ4Y2Jrd1VMX3FaU0tpYkZjMlFja0xtUTNGOFNIeFpHaXFtVDR3X0Y3S3R4aTdPRldVXzhBRXFtMHhfTkJsVTdCc09pTjNhTF9zdzZPc0x4alF3VnZZdXFVcVYySFBXaWJVZXQ2a25sZzFNOXdoalpMT3RONmdpSzRXb09WRVVkODMzUzlEc1VjRjI3b05JRWc?oc=5",
-   "time": "2026-12-10T05:36:00Z"
-  },
-  {
-   "topic": "emas",
-   "lang": "en",
-   "t": "Gold is heading for its worst year since 2013 with market looking for a bottom",
-   "src": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjQ3hNd0E5cEFGckUtNzQyOGNiaWFtRjZIa3VYMDJicnZuZ3V4eWxPV29JZmtteHBUcVJpblg3cENaWDBqXzhfQWstLVVEOEh2OTE2Z183RlRFVVo5RjlqLTBXNWFtNnZkUmgwYtIBckFVX3lxTE9Fa0FmakdWVGg2THB1YlBHN0ZkeUpJeXlCVlN1Wk9Ra0QtYmNhNDk3UjZMTFhMa0tRaVMwNHJVQklOQ0RqOUE1R2ZfLThfdzZLQXdING40Q3g1T1BVQTRha2JqcjlXVzBnN2VJamExdVlKUQ?oc=5",
-   "time": "2026-12-10T05:27:47Z",
-   "t_id": "Emas sedang menuju tahun terburuknya sejak 2013 dengan pasar mencari titik terendah"
   }
  ],
  "errors": []

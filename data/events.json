@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T20:37:38Z",
+ "updatedAt": "2026-12-10T20:52:23Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -31,10 +31,10 @@
      "t_id": "Rusia melancarkan serangan rudal balistik ke Ukraina: ledakan mengguncang Dnipro, fasilitas infrastruktur menghantam Kyiv"
     },
     {
-     "t": "Russian ballistic missiles rock Kyiv, infrastructure facility reportedly hit, at least 3 injured",
+     "t": "Russian ballistic missiles rock Kyiv, key infrastructure reportedly hit, at least 3 injured",
      "src": "The Kyiv Independent",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVW9ZdndZUXIxX2taUVVpdl9Jek83Qjg5NUJkX0E1eGZuaVlYMXpxSkhCb1N1SE5ZcWlMSnJDZVlCYWVHOWNCYVA5R3JqNzFfNWNvNWhrUUJ3OW1RcUUzSDhsNWtKZnY1RHFGRkNuYWFjTV9LWnA5dlNvRGlsWDZZMXB0YXJCYTVKMXhzTVVPMEJ0OFdpVjRDU2hPZG5ibXQwY1F0UzdlTQ?oc=5",
-     "t_id": "Rudal balistik Rusia mengguncang Kyiv, fasilitas infrastruktur dilaporkan terkena, sedikitnya 3 orang terluka"
+     "t_id": "Rudal balistik Rusia mengguncang Kyiv, infrastruktur utama dilaporkan terkena, setidaknya 3 orang terluka"
     },
     {
      "t": "Kyiv comes under Russian ballistic missile attack, says mayor",
@@ -54,8 +54,8 @@
    "src": "gebrak.id",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRV9DallrakdFb2dua3NzRWV5LUEyUjFZelcxb0F0Y1Z4OXdDRnVnZ1pmOVNxU0V4eHZQX2hrUWNGN25JdUVlT2N6ei1xemhuQm4xUzBwZGRTU1RvV3k3NFlxbjRGU3poUkN4X1JuQVlOSFAwWHQ2QVdLVVBablFUb0xGOVJOWWNWVVl6RzFtQU5HMmlfc0xyNEpWT3g3czhNN1Z0V2F3Yw?oc=5",
    "sources": 8,
-   "recent6h": 3,
-   "score": 9.5,
+   "recent6h": 2,
+   "score": 9.0,
    "level": "besar",
    "first": "2026-12-10T00:40:00Z",
    "last": "2026-12-10T19:43:40Z",
@@ -427,32 +427,7 @@
    "title_id": "Taliban dan Pakistan saling melancarkan serangan udara menyusul serangan militan di barat daya Pakistan"
   },
   {
-   "id": "perang-202612100959-f536",
-   "cat": "perang",
-   "label": "Perang & serangan militer",
-   "lang": "en",
-   "title": "Iran war turns Dubai into a ghost city",
-   "src": "DW.com",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1laTdZT0xaRTNBR2tSSklTaHdpa0xxMWtxNkNlNzVCN2I0SVYwWlczcV9jcXRFSElpTnBIN1VKQUt5dF9mVmRQWTlmaDdKM0w4Y1RtbGp6VG16MkczMm1HaGJNUW9QNGVINUhISVNQNHFXYU9JZnhMa1k5dw?oc=5",
-   "sources": 2,
-   "recent6h": 0,
-   "score": 2.0,
-   "level": "kecil",
-   "first": "2026-12-10T09:59:13Z",
-   "last": "2026-12-10T13:29:04Z",
-   "assets": "Minyak, emas, dolar AS, saham pertahanan",
-   "more": [
-    {
-     "t": "How many people have been killed in the US-Israeli war on Iran?",
-     "src": "DD News",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMUZ6MUpQX1d3VEpvYjUwWWlJZ2RmNEY2WTk3YldIRVpVRFBqcVdodzhjZzd4QjdUQmlWR1VDRnUyQ0VGLTd4Qk1vMHBpZzZYNldWTFdZdWprb3hVQkMxSnRNTWQ3MVNSU2t5NXlLUWlIOTlPQTFabkRhTnp5UkxtQjdFT09WVGhjdnZMMzdobG5sZw?oc=5",
-     "t_id": "Berapa banyak orang yang tewas dalam perang AS-Israel melawan Iran?"
-    }
-   ],
-   "title_id": "Perang Iran mengubah Dubai menjadi kota hantu"
-  },
-  {
-   "id": "kesehatan-202612091550-11d0",
+   "id": "kesehatan-202612100506-4bbc",
    "cat": "kesehatan",
    "label": "Wabah & darurat kesehatan",
    "lang": "en",
@@ -463,7 +438,7 @@
    "recent6h": 0,
    "score": 2.0,
    "level": "kecil",
-   "first": "2026-12-09T15:50:09Z",
+   "first": "2026-12-10T04:39:05Z",
    "last": "2026-12-10T12:57:20Z",
    "assets": "Saham farmasi, maskapai, pasar luas",
    "more": [
