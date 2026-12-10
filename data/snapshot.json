@@ -185,17 +185,6 @@
  ],
  "history": [
   {
-   "t": "2026-11-17T01:10:00Z",
-   "risk": 80,
-   "btc": 64549.33,
-   "gold": 3860.2,
-   "brent": 92.04,
-   "spx": 7416.59,
-   "ihsg": 5320.981,
-   "usdidr": 18126.0,
-   "ust10": 5.121
-  },
-  {
    "t": "2026-11-17T04:00:00Z",
    "risk": 80,
    "btc": 64940.19,
@@ -2031,6 +2020,17 @@
    "ihsg": 5276.448,
    "usdidr": 18380.0,
    "ust10": 4.937
+  },
+  {
+   "t": "2026-12-10T06:58:02Z",
+   "risk": 77,
+   "btc": 48744.91,
+   "gold": 3799.4,
+   "brent": 87.96,
+   "spx": 7258.07,
+   "ihsg": 5288.192,
+   "usdidr": 18382.0,
+   "ust10": 4.937
   }
  ],
  "horizons": [
@@ -2595,24 +2595,24 @@
   },
   {
    "c": "neu",
-   "d": "-2,25% hari ini",
+   "d": "-1,94% hari ini",
    "h": "brent",
    "k": "Minyak Brent",
-   "v": "$87,68"
+   "v": "$87,96"
   },
   {
    "c": "neu",
-   "d": "+0,14% hari ini",
+   "d": "-0,06% hari ini",
    "h": "gold",
    "k": "Emas / oz",
-   "v": "$3.807"
+   "v": "$3.799"
   },
   {
    "c": "neu",
-   "d": "+3,36% hari ini",
+   "d": "+3,06% hari ini",
    "h": "btc",
    "k": "Bitcoin",
-   "v": "$48.887"
+   "v": "$48.745"
   },
   {
    "c": "neu",
@@ -2623,17 +2623,17 @@
   },
   {
    "c": "neu",
-   "d": "+0,26% hari ini",
+   "d": "+0,49% hari ini",
    "h": "ihsg",
    "k": "IHSG",
-   "v": "5.276"
+   "v": "5.288"
   },
   {
    "c": "neu",
-   "d": "+0,01% hari ini",
+   "d": "+0,02% hari ini",
    "h": "usdidr",
    "k": "USD/IDR",
-   "v": "18.380"
+   "v": "18.382"
   },
   {
    "c": "neu",
@@ -2643,10 +2643,10 @@
   }
  ],
  "regimeText": "The Fed menaikkan bunga ke 4,00–4,25% dan memberi sinyal kenaikan lanjutan pada 2027, tetapi pasar bereaksi tenang dan imbal hasil turun. Hormuz dan rupiah tetap menjadi sumber risiko utama.",
- "regimeTitle": "Bunga AS naik lagi, saham AI dan kripto mulai stabil, Hormuz rapuh",
- "risk": 78,
- "riskNote": "Risiko tinggi, sedikit turun: Fed sudah terjawab dan imbal hasil turun, tetapi Hormuz, Houthi–Saudi, dan rupiah masih rawan.",
- "updatedAt": "2026-12-10T03:58:00Z",
+ "regimeTitle": "Bunga AS naik lagi, pasar tenang; Hormuz dan rupiah jadi sorotan",
+ "risk": 77,
+ "riskNote": "Risiko tinggi, nyaris tak berubah: Fed sudah terjawab, tetapi CPI AS malam ini, Hormuz, Houthi–Saudi, dan rupiah masih rawan.",
+ "updatedAt": "2026-12-10T06:58:02Z",
  "cycles": [
   {
    "id": "ekonomi",
@@ -2931,45 +2931,37 @@
   },
   {
    "k": "Inflasi & suku bunga",
-   "v": 84,
+   "v": 83,
    "note": "Fed naik ke 4,25%; 2 kenaikan lagi 2027"
   },
   {
    "k": "Valuasi saham",
-   "v": 87,
+   "v": 86,
    "note": "Teknologi rebound, tapi rapuh pascajual"
   },
   {
    "k": "Likuiditas & dolar",
    "v": 75,
-   "note": "UST10 turun ke ~4,94%; dolar melemah"
+   "note": "UST10 ~4,94%; dolar melemah"
   },
   {
    "k": "Indonesia",
    "v": 80,
-   "note": "Rupiah ~18.380; IHSG rebound tipis"
+   "note": "Rupiah ~18.380; BI mungkin naikkan bunga"
   }
  ],
  "alerts": [],
  "brief": {
   "date": "2026-12-10",
   "points": [
-   "Fed menaikkan bunga ke 4,00–4,25% dan memberi sinyal kenaikan lanjutan pada 2027; S&P 500 nyaris datar di ~7.258, imbal hasil AS 10 tahun ~4,94%.",
-   "Emas ~$3.807, Brent turun ke ~$87,68, Bitcoin ~$48.887.",
-   "IHSG ~5.276 (+0,26% pagi ini setelah turun lima hari beruntun) dan rupiah ~Rp18.380 per dolar.",
-   "Geopolitik tetap panas: Hormuz rapuh, serangan Houthi ke Arab Saudi, dan serangan Ukraina–Rusia berlanjut.",
+   "Fed menaikkan bunga ke 4,00–4,25% dan menandai dua kenaikan lagi pada 2027; S&P 500 nyaris datar di ~7.258, imbal hasil AS 10 tahun ~4,94%.",
+   "Rupiah ~Rp18.382 per dolar masih tertekan sikap hawkish The Fed; IHSG ~5.288 (+0,49%). Sebagian analis menilai BI bisa menaikkan bunga lagi pada RDG 15–16 Desember.",
+   "Brent ~$87,96 (-1,9%), emas ~$3.799, Bitcoin ~$48.745 (+3%).",
+   "Geopolitik tetap panas: Hormuz rapuh (AS dorong kapal tetap melintas), serangan Houthi ke Arab Saudi, serangan Ukraina–Rusia berlanjut.",
    "Pantau: CPI AS malam ini (20:30 WIB) dan RDG BI 15–16 Desember."
   ]
  },
  "calendar": [
-  {
-   "d": "2026-12-10",
-   "time": "02:00",
-   "t": "Keputusan suku bunga Fed (FOMC 8–9 Desember) dan proyeksi ekonomi",
-   "c": "AS",
-   "imp": "tinggi",
-   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-  },
   {
    "d": "2026-12-10",
    "time": "20:30",
@@ -3027,6 +3019,18 @@
  ],
  "events": [
   {
+   "t": "Wabah Nipah di India: lima tewas, hampir 700 orang dikarantina",
+   "what": "Wabah virus Nipah di Telangana, India, menewaskan lima orang dan sekitar 700 orang dikarantina, menurut laporan media.",
+   "impact": "Dampak pasar kecil sejauh ini; hanya menjadi risiko jika menyebar lintas negara dan mengganggu perjalanan atau perdagangan.",
+   "assets": "Saham kesehatan, selera risiko",
+   "sev": "rendah",
+   "status": "berlangsung",
+   "cat": "kesehatan",
+   "time": "2026-12-09T08:47:00Z",
+   "src": "Berita media",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdEJ3VXFLUElXanN2QU85U051Z2hXWk1ReFFIaEprVUNSYkhoRVZvanczTklIQjYzbVM3eUl2SVo0ajNvSlZQbXdWZUN0Qjg2dFpfOVlpV3NDaVFnWUJydTM3NDlqMm1mcGZsSV9jX0N5ajBpczdwMFpCbUNBd1RrOVU5SnVJNDZKQ2VhSHk3ZEdiYVB4cUhCNXk4a1hWUdIBowFBVV95cUxPYVlLWEpnZXZOX0xKUnlhSHJ0QWg5MmR6cnNKcU1jUDlySFE0a0dNYUM2VGF4SzN4dXc0Uk1mTmhxMjBZZ1VINWhyc3JBOUNhYk5mZHV0QjRSU3preXBINzR4Q09ySVFsZkwzUmJjblVhcE1aZWJocjZTN09wdHpsdGsyaVVNeTJfTlRNNEs1Y256TnVNdXdUWnZRdWp4WDJ0Sm40?oc=5"
+  },
+  {
    "t": "Serangan rudal dan drone Ukraina di Taganrog, Rusia: 8 tewas, 78 luka",
    "what": "Serangan rudal dan drone Ukraina ke kota Taganrog di Rusia selatan menewaskan delapan orang dan melukai 78 lainnya, menurut laporan media.",
    "impact": "Menjaga premi risiko geopolitik; dampak langsung ke pasar Indonesia kecil, minyak dan emas bisa sedikit terdorong.",
@@ -3068,7 +3072,7 @@
    "impact": "Selera risiko global melemah; aset kripto dan saham teknologi paling tertekan, dampak langsung ke IHSG relatif terbatas.",
    "assets": "Bitcoin, kripto, saham teknologi",
    "sev": "tinggi",
-   "status": "berlangsung",
+   "status": "mereda",
    "cat": "siber",
    "time": "2026-12-03T09:00:00Z",
    "src": "CNBC",
@@ -3157,18 +3161,6 @@
    "time": "2026-12-01T18:55:00Z",
    "src": "Modern Ghana",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY19GMnFDWXFnUC03MGZjbkJlcEJMQll2X3Y4a1pLREZ1ZGFfTldFaFFINWFoSFFhRHJXLVA1LW14YU5xSW5oRXI3aEYtME54eGRfVGVvLWhtbEZKMmhhQVFIcnVfdmdrbUp4MXNsMWwtcmdnUkNlM3NhYlBzSklmMlhJUkNNSmVrbDl5azU0LUJ3d0szUWVaRtIBlwFBVV95cUxNVVU4c0Q4MGFOTGR3bllfMm5zZXNlN3B1SFpVcTRTd3NuWW95bXFpMVFLUDBDeW4wVURvTGtKd3VmZWEyTmp0MldobTlXNHFlLXdkLWoxZ3FpNDdEOEt1cE1aSTVXZGUwOUNSdGdHcE5EVk1jR192TWNZUC1VRHJYR1UwT1ZLNkp0aW1JOFBRVGNWbnVHc2Rz?oc=5"
-  },
-  {
-   "t": "Houthi–Saudi: serangan balasan meluas, gencatan dilaporkan runtuh",
-   "what": "Houthi mengklaim ratusan serangan dalam 24 jam dan puing rudal dilaporkan menghantam menara di Riyadh; Arab Saudi menyerang balik dan gencatan dilaporkan runtuh (sebagian klaim belum terkonfirmasi).",
-   "impact": "Memperpanjang premi risiko Timur Tengah; mendukung harga minyak dan emas serta menekan rupiah.",
-   "assets": "Minyak, emas, rupiah",
-   "sev": "tinggi",
-   "status": "berlangsung",
-   "cat": "perang",
-   "time": "2026-12-08T15:51:00Z",
-   "src": "Latin Times",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fSk1ETGlLMDdGaTRWd2RzUXlUTy1yMkZUcDJkX2J4Zk1NejFsbjlwWmlVenlyQmZBcUVxZlZfZENZRDlVaVRIXzZRRkRtaktGaFc4TDZEUGZzMllmT2ZIUy1sMFZnSVhMUFdDYnV4cG9JTG4yVkpZU2VxQQ?oc=5"
   }
  ]
 }
