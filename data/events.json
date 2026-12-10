@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T00:10:15Z",
+ "updatedAt": "2026-12-10T00:24:56Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -54,8 +54,8 @@
    "src": "BNO News",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLXNCQTRFNVJXQ0lVay14RGJwcEJyWUtmdkVZX25SdDV6ODdoLW1GeTlwODVCckxJUC02RVRvNkNHUlVfWks5WUNaMTlWNWZaMTdQbmNIRzRZeHJEaXRnY3ZnNUZVOVprU1dYRklOTDR1ZFgxZXFlQVZWVlREaUtzWnlCNnVEODNPa0pPWUdFZXJETU5IVGRKOHVDMVI3TGQ2Mnp0dmpER19tTkEyTmJ6Q0RPanRZRkl5YTZV?oc=5",
    "sources": 10,
-   "recent6h": 4,
-   "score": 12.0,
+   "recent6h": 3,
+   "score": 11.5,
    "level": "besar",
    "first": "2026-12-08T23:00:05Z",
    "last": "2026-12-09T22:55:28Z",
@@ -89,7 +89,7 @@
    "title_id": "8 tewas, puluhan terluka dalam serangan rudal dan drone Ukraina di Rusia selatan"
   },
   {
-   "id": "indonesia-202612082230-cd5f",
+   "id": "indonesia-202612090107-6da6",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
    "lang": "id",
@@ -100,7 +100,7 @@
    "recent6h": 0,
    "score": 9.0,
    "level": "besar",
-   "first": "2026-12-08T22:30:00Z",
+   "first": "2026-12-09T01:07:32Z",
    "last": "2026-12-09T17:45:00Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
@@ -123,6 +123,44 @@
      "t": "Pendidikan Papua Terancam! Guru Eksodus akibat Kerusuhan, Komisi X DPR Usulkan Status Darurat Pendidikan - Melintas",
      "src": "Melintas",
      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQd2JlWElJTUNOQjFTcWdZLXJxNXpnNUwyTXowbl8wYy1jbUlTQjFJMHd2SDlvVTNuWVZMNGxLdjlMVHJJSko0R2V1Zi02R3JYTmdFenEwMkkzaVhvMlluSVB2WDd2UTcyVVVGeEE0ZVFUYjdEVUZNeTdzOWhsY09BWVNuWDBpSTdMdXMtdzVCR1lxQU9sYlZfT19BRlJwN2g2VXF2cWc2bjlWaVVVZUhJai1ZaGc1anNiWHViRkNFS2JobXhhc0I5V3RzNWVxelIza09hdEdKU3BEWVo3VGfSAd4BQVVfeXFMUHdiZVhJSU1DTkIxU3FnWS1ycTV6ZzVMMk16MG5fMGMtY21JU0IxSTB3dkg5b1UzbllWTDRsS3Y5TFRySUpKNEdldWYtNkdyWE5nRXpxMDJJM2lYbzJZbklQdlg3dlE3MlVVRnhBNGVRVGI3RFVGTXk3czlobGNPQVlTblgwaUk3THVzLXc1QkdZcUFPbGJWX09fQUZScDdoNlVxdnFnNm45VmlVVWVISWotWWhnNWpzYlh1YkZDRUtiaG14YXNCOVd0czVlcXpSM2tPYXRHSlNwRFlaN1Rn?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "indonesia-202612082230-cd5f",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Kapolri Ingatkan Warga Papua Waspadai Hoaks Pemicu Kerusuhan",
+   "src": "Warta Pontianak",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRENoeTZ5c0VGTU91QVdwT2dfOTd6Q1d2YmdyVHdBV2UwSFl6Z2NweExqX2hYUTE5aTZiWkVpUUhmNXMxaGZjMXJUd3p2VWpvZjk4Z1FkRktPMEpib2hZd2Vjb1VOcVhDUng4R2lzUTBTNFlDM2VMRzBlcnhzUFNwRUZWVk9wdF9mSEJpS0RhN2RGZS0wemF5bWxKQXBlbXNscWdqWmk1WmpFakVvZTVsQ1RNcWE0TlV1cjdYWHhNd2xZWnlK?oc=5",
+   "sources": 5,
+   "recent6h": 1,
+   "score": 5.5,
+   "level": "sedang",
+   "first": "2026-12-08T22:30:00Z",
+   "last": "2026-12-10T00:00:00Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Berkaca dari Kerusuhan Papua, Evi Yandri Ingatkan Siswa SMKN 1 Padang Bahaya Sebar Hoaks",
+     "src": "ValoraNews.com",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWGwtMFhaZHRwYWtNRGRzd3NGXzNKeG1IU2dZRUxWRG5BQzNiVWNwdWZKQzBnWWpwNHc2TzJONUloZHZQdXFBU3lTQ1VoRnVXeURSekp3V0ItZzd0eWlnZDU0YlprUkNQRms4QlRmMW1CdnAtb3NTMXlnWVFaT1ljSlIxbWxTcUFRS19ONlBVck91WmlSZVR0ZVhVQnc0bl9yZWJuNEZoQkF0czBPMmZSSnBpVEMtUFcyYTE5clBxQ09ZTmlnZ2c?oc=5"
+    },
+    {
+     "t": "Kapolri Tegaskan Kondisi Kendari dan Papua Mulai Kondusif Usai Kerusuhan Akibat Hoaks",
+     "src": "tvOneNews",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUFNpWTBlcXBvQmh0TF90RmFQckpsWkxvUGt1dFNqcjd0bjRPYUU0REJEcHJyX2Z0WU5mZ2xrem83aU5JN24zMk5Kbmd6WGtpTEt4d01IZ1hxRTdhUmx4WUhVdTNMbWY1bmR1QWxodW51ZF9HaUl2WS1vUUl4bVNva0ZyRVlRTHp1VUxkT1pVa1hMSjNLQkZVdkE0Q3NLZU5DTC1fTHE2cmlaZ9IBrwFBVV95cUxObW8zRENUR2dfTFBJYXY4Tm1PQmk1eFNJR21BM2tUUGdVU0hUaExJOG5VNnVadkhRMkJtaF9UQWdNSkZ5cU9ERnphSGJ0dGJjTFJrOGdvWWxGRkJZVk9iT1JrWTJkYlRvODVRRldERDFMR0F6UjJHSGs1ZzFrdnlDT1NGLW9OR3ZSbnRCQ2E3ai15b0V0MXl5UzFfczRiZFVaNEctakJSd3M1Q1V0dlNJ?oc=5"
+    },
+    {
+     "t": "Hoaks Maut Kendari Picu Kerusuhan Massal di Papua",
+     "src": "zonamerahnews",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSDVOd2kzUVcyVGE3YzNJampvTE5mcUNnVTBYNHdqcTVydmRZZ2lMWTRkbk1rVTVpY3NGOE9STk5HUkxMNlZ3Vk93VWZhSE1EWEIza0RKNmQyY3l3emFBdHZtUEt2TzFhNndyZFNiTFR1TXpDa1lzUmZJUThKWjFUd2NVX3dWT1FLQ3NFVU05Y184TjZv?oc=5"
+    },
+    {
+     "t": "Tragedi Berdarah Kendari Picu Kerusuhan Maut di Papua",
+     "src": "zonamerahnews",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVnM5QXhmeUZTcFQ4R29Dc2pmMmsxejZnRGxTYzYzdHhfUk9WZHg0ckN6YUFhNm45eGFPM3RNeFUyM08yd19YTGxDcy12bmhpTUxfWU03eGM3d3JhcmhFeWNtbVU2d0pGcWt2dXM0RUhMY2ZwSnpHamhjWkhPOFdaR2RJMFI4bmpicFdhdHNMVUNrZFIwbmJRb09B?oc=5"
     }
    ]
   },
@@ -203,7 +241,7 @@
    ]
   },
   {
-   "id": "indonesia-202612082230-cd5f",
+   "id": "indonesia-202612090106-3c76",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
    "lang": "id",
@@ -214,7 +252,7 @@
    "recent6h": 2,
    "score": 4.0,
    "level": "sedang",
-   "first": "2026-12-08T22:30:00Z",
+   "first": "2026-12-09T01:06:12Z",
    "last": "2026-12-10T00:00:00Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
@@ -227,44 +265,6 @@
      "t": "61 Warga Selayar di Jayapura Minta Dipulangkan Usai Kerusuhan Papua - Ruang Harian",
      "src": "Ruang Harian",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNjEwWWN5UTYyaDJhNnFnRlYxY0xTSGJyX2JKOEdQRFRyTnpZZVh0NG9BbVA3RHpieWZuMXNKdHE5alpnSTFKTUVMNVZHV0RablpfUUxGYW1MTC0yNXowLVRkZFh2aDN6WkstdndFT3NVa1E5Q1RQXzJ4U2x1Z2RVbm1INTRIU2hJWEdlRUVCWWw1cGM0OW1aVnFmTWtwWkhMYXNkR0V1dWFmQXVEMUNtdkZlTzAxOTDSAbwBQVVfeXFMUGRzTnZmWjhGOE1La2dmY3NOdHNzMDJkVFRRdkZKTktMaTdkUnFiQUNsMU9QeHM5RGZ4UnpuV1c0UmFpdE12S0ZQX0tlVzZoWDVWVXN6bWwxdnNvTDc1aGVhZnl5ekdVUUVackFlajRfM293MmVqMXNOVDZhQTkyc0RmRjJUaDVxdGpKcXZDNXFBRWhqMVVXWVA4U3o0am0zTHF2MVRwT2RXN3FBalNxaEJxQThWV2JNYlpmZDc?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "indonesia-202612082230-cd5f",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
-   "title": "Berkaca dari Kerusuhan Papua, Evi Yandri Ingatkan Siswa SMKN 1 Padang Bahaya Sebar Hoaks",
-   "src": "ValoraNews.com",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWGwtMFhaZHRwYWtNRGRzd3NGXzNKeG1IU2dZRUxWRG5BQzNiVWNwdWZKQzBnWWpwNHc2TzJONUloZHZQdXFBU3lTQ1VoRnVXeURSekp3V0ItZzd0eWlnZDU0YlprUkNQRms4QlRmMW1CdnAtb3NTMXlnWVFaT1ljSlIxbWxTcUFRS19ONlBVck91WmlSZVR0ZVhVQnc0bl9yZWJuNEZoQkF0czBPMmZSSnBpVEMtUFcyYTE5clBxQ09ZTmlnZ2c?oc=5",
-   "sources": 4,
-   "recent6h": 0,
-   "score": 4.0,
-   "level": "sedang",
-   "first": "2026-12-08T22:30:00Z",
-   "last": "2026-12-09T13:17:00Z",
-   "assets": "IHSG, rupiah, SBN",
-   "more": [
-    {
-     "t": "Kapolri Tegaskan Kondisi Kendari dan Papua Mulai Kondusif Usai Kerusuhan Akibat Hoaks",
-     "src": "tvOneNews",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUFNpWTBlcXBvQmh0TF90RmFQckpsWkxvUGt1dFNqcjd0bjRPYUU0REJEcHJyX2Z0WU5mZ2xrem83aU5JN24zMk5Kbmd6WGtpTEt4d01IZ1hxRTdhUmx4WUhVdTNMbWY1bmR1QWxodW51ZF9HaUl2WS1vUUl4bVNva0ZyRVlRTHp1VUxkT1pVa1hMSjNLQkZVdkE0Q3NLZU5DTC1fTHE2cmlaZ9IBrwFBVV95cUxObW8zRENUR2dfTFBJYXY4Tm1PQmk1eFNJR21BM2tUUGdVU0hUaExJOG5VNnVadkhRMkJtaF9UQWdNSkZ5cU9ERnphSGJ0dGJjTFJrOGdvWWxGRkJZVk9iT1JrWTJkYlRvODVRRldERDFMR0F6UjJHSGs1ZzFrdnlDT1NGLW9OR3ZSbnRCQ2E3ai15b0V0MXl5UzFfczRiZFVaNEctakJSd3M1Q1V0dlNJ?oc=5"
-    },
-    {
-     "t": "Hoaks Maut Kendari Picu Kerusuhan Massal di Papua",
-     "src": "zonamerahnews",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSDVOd2kzUVcyVGE3YzNJampvTE5mcUNnVTBYNHdqcTVydmRZZ2lMWTRkbk1rVTVpY3NGOE9STk5HUkxMNlZ3Vk93VWZhSE1EWEIza0RKNmQyY3l3emFBdHZtUEt2TzFhNndyZFNiTFR1TXpDa1lzUmZJUThKWjFUd2NVX3dWT1FLQ3NFVU05Y184TjZv?oc=5"
-    },
-    {
-     "t": "Tragedi Berdarah Kendari Picu Kerusuhan Maut di Papua",
-     "src": "zonamerahnews",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVnM5QXhmeUZTcFQ4R29Dc2pmMmsxejZnRGxTYzYzdHhfUk9WZHg0ckN6YUFhNm45eGFPM3RNeFUyM08yd19YTGxDcy12bmhpTUxfWU03eGM3d3JhcmhFeWNtbVU2d0pGcWt2dXM0RUhMY2ZwSnpHamhjWkhPOFdaR2RJMFI4bmpicFdhdHNMVUNrZFIwbmJRb09B?oc=5"
-    },
-    {
-     "t": "Polri Komitmen Jaga Stabilitas dan Tuntaskan Proses Penegakan Hukum Kerusuhan Kendari dan Papua",
-     "src": "Tribratanews",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObDBtUUVKbGRiM3ZfX1lJNWM0X2F2ZHBrcTJ2VXNXOWxIcDEyX3VSWHQ3a0lsbUU3aTRRVlhaVnFIRlRwYWl0bHpkNnhreXhKM1FoTzZjbi1DWFlNbzc3eS12VWdnM3ZlNnNYTkl6emRpcFN2SGhjUHV0RUhHOXdJSXhlSy1HeF9FMEctNVRzQVFqWE9pcTdrYnBfQXRaUVRsdUN4TVBOT0liYjZlYkN6YldUcEkzZlhDVC1hY3A0aDVBdm13Y2h2S0hVMDdPTXE3bGc?oc=5"
     }
    ]
   },
@@ -345,14 +345,14 @@
    "recent6h": 1,
    "score": 2.5,
    "level": "kecil",
-   "first": "2026-12-09T13:39:59Z",
+   "first": "2026-12-09T13:35:56Z",
    "last": "2026-12-09T21:25:56Z",
    "assets": "Saham teknologi & perusahaan terdampak",
    "more": [
     {
      "t": "Cyberattack halts big four bank's customers from access",
-     "src": "Wellington Times",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcEpGYjA0RHlKVlFadWZGeXZCZHpvV015UEdMZWI2T2l6MGQ3eEp6REJ1ZUhzZGdDaFAyYl9oRlZjUFo2c2duNENjOTFhZE83d3hwTFpkMmZqRGVHTjNZa3RNM3BnQlV1T3ZZanA3VnZUaEEzT3BWSUNKa2Ixa3V4Q1Z0X0MtQS1RbmtmSVRiWXNXQzZWMkN4Y29fVmhxa3dKeUZXVVAwVQ?oc=5",
+     "src": "https://aapnews.aap.com.au/",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQekFsX1lsNGN3RVktYzlibGZnWUZqT0lzUDFxenFMVjJRSXVSTEdGelhwcDJqaHJ2Skh0UUdHWGc3ekFiMHVUZWp2Z2NDMjcxMzJwRkVjZEMtVkIwZ0hYLUkxSHZMZkVtcXhibjd2bDRuR2F1b2RMdXI2Wk95Z2plcDI0MU5wdTNwWlFSOXNB?oc=5",
      "t_id": "Serangan siber menghentikan akses nasabah bank empat besar"
     }
    ],
@@ -455,6 +455,29 @@
     }
    ],
    "title_id": "Akankah $12,5 Miliar Lebih Banyak Untuk FAA Memperbaiki Gangguan Penerbangan di Amerika?"
+  },
+  {
+   "id": "indonesia-202612090847-6425",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Belajar dari Kerusuhan Papua, Evi Yandri Ajak Pelajar Sumbar Bijak Bermedia Sosial",
+   "src": "BentengSumbar.com",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLTNzSE5Ma0t0eW1hT180SFdYdFE5RUxPc2RBWGcyLVVleG53b3c1c2xwTkFBZUYxdFBjSW1FT0xfV05BaDRiQkdQc1dvR182Z3h2NGdWNnoyM3c2bW1fbTJsQmdCWVV3ZlRXVUd0SksxaC03dl95YW1GV243Um80MV9VSktDcTN0d0E?oc=5",
+   "sources": 2,
+   "recent6h": 0,
+   "score": 2.0,
+   "level": "kecil",
+   "first": "2026-12-09T08:47:25Z",
+   "last": "2026-12-09T10:28:45Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Belajar dari Kerusuhan Papua, Wakil Ketua DPRD Sumbar Evi Yandri Ingatkan Pelajar Bijak Bermedia Sosial",
+     "src": "Sakato.co.id",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQajUzMXdmZUFnaDR3UHM3WnYwT0VZb3p5cnZaSzZIRldtckZYNkZ3b3VuTnphbjIxYlppSDYwdDAxa0lrcGE5OUxzcWhhNGRWcEJVbmN0VnVxeXdOV0poYWMwNWZ1all5MTY1ZVpFM3RmUlVVUTRhZy1aRVRQZWxuNTZ5dU9idjRRdVF4aGo2VkZ2Tml0czhTbDlaNWhWTXNUdnFjUjF3NkVicnVqZEk1UWxycld4V1JHMzZsd0ZvNm5Sdw?oc=5"
+    }
+   ]
   },
   {
    "id": "perang-202612090250-7360",
