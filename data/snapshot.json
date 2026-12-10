@@ -185,17 +185,6 @@
  ],
  "history": [
   {
-   "t": "2026-11-16T19:05:00Z",
-   "risk": 80,
-   "btc": 64914.6,
-   "gold": 3851.4,
-   "brent": 92.63,
-   "spx": 7426.73,
-   "ihsg": 5320.981,
-   "usdidr": 18126.0,
-   "ust10": 5.121
-  },
-  {
    "t": "2026-11-16T21:58:00Z",
    "risk": 80,
    "btc": 65327.66,
@@ -2031,6 +2020,17 @@
    "ihsg": 5262.599,
    "usdidr": 18288.0,
    "ust10": 4.937
+  },
+  {
+   "t": "2026-12-10T00:58:00Z",
+   "risk": 79,
+   "btc": 49805.8,
+   "gold": 3840.1,
+   "brent": 88.15,
+   "spx": 7258.07,
+   "ihsg": 5262.599,
+   "usdidr": 18288.0,
+   "ust10": 4.937
   }
  ],
  "horizons": [
@@ -2087,28 +2087,28 @@
    "targets": [
     {
      "key": "ihsg",
-     "low": 5137,
-     "high": 5698
+     "low": 5006,
+     "high": 5532
     },
     {
      "key": "usdidr",
-     "low": 17797,
-     "high": 19023
+     "low": 17607,
+     "high": 18996
     },
     {
      "key": "gold",
-     "low": 3527,
-     "high": 4058
+     "low": 3511,
+     "high": 4034
     },
     {
      "key": "btc",
-     "low": 38900,
-     "high": 49829
+     "low": 41000,
+     "high": 58000
     },
     {
      "key": "spx",
-     "low": 6878,
-     "high": 7742
+     "low": 6803,
+     "high": 7657
     }
    ]
   },
@@ -2164,28 +2164,28 @@
    "targets": [
     {
      "key": "brent",
-     "low": 74,
-     "high": 112
+     "low": 72,
+     "high": 108
     },
     {
      "key": "gold",
-     "low": 3351,
-     "high": 4272
+     "low": 3337,
+     "high": 4244
     },
     {
      "key": "usdidr",
-     "low": 17369,
-     "high": 19493
+     "low": 17124,
+     "high": 19531
     },
     {
      "key": "ihsg",
-     "low": 4946,
-     "high": 5919
+     "low": 4827,
+     "high": 5738
     },
     {
      "key": "spx",
-     "low": 6586,
-     "high": 8085
+     "low": 6515,
+     "high": 7995
     }
    ]
   },
@@ -2595,24 +2595,24 @@
   },
   {
    "c": "neu",
-   "d": "-2,74% hari ini",
+   "d": "-2,87% hari ini",
    "h": "brent",
    "k": "Minyak Brent",
-   "v": "$88,26"
+   "v": "$88,15"
   },
   {
    "c": "neu",
-   "d": "+1,86% hari ini",
+   "d": "+1,13% hari ini",
    "h": "gold",
    "k": "Emas / oz",
-   "v": "$3.868"
+   "v": "$3.840"
   },
   {
    "c": "neu",
-   "d": "+5,51% hari ini",
+   "d": "+5,30% hari ini",
    "h": "btc",
    "k": "Bitcoin",
-   "v": "$49.902"
+   "v": "$49.806"
   },
   {
    "c": "neu",
@@ -2630,7 +2630,7 @@
   },
   {
    "c": "neu",
-   "d": "-0,51% hari ini",
+   "d": "-0,50% hari ini",
    "h": "usdidr",
    "k": "USD/IDR",
    "v": "18.288"
@@ -2644,9 +2644,9 @@
  ],
  "regimeText": "The Fed menaikkan bunga ke 4,00–4,25% dan memberi sinyal kenaikan lanjutan pada 2027, tetapi pasar bereaksi tenang dan imbal hasil turun. Hormuz dan rupiah tetap menjadi sumber risiko utama.",
  "regimeTitle": "Bunga AS naik lagi, saham AI dan kripto mulai stabil, Hormuz rapuh",
- "risk": 80,
- "riskNote": "Risiko tinggi tetapi sedikit turun: ketidakpastian Fed sudah terjawab, Hormuz dan rupiah masih rawan.",
- "updatedAt": "2026-12-09T22:05:00Z",
+ "risk": 79,
+ "riskNote": "Risiko tinggi, sedikit turun: keputusan Fed sudah terjawab dan imbal hasil turun, tetapi Hormuz dan rupiah masih rawan.",
+ "updatedAt": "2026-12-10T00:58:00Z",
  "cycles": [
   {
    "id": "ekonomi",
@@ -2883,16 +2883,6 @@
  ],
  "milestones": [
   {
-   "d": "2026-11-30",
-   "t": "Perubahan indeks MSCI berlaku (8 saham Indonesia keluar)",
-   "c": "ihsg"
-  },
-  {
-   "d": "2026-12-09",
-   "t": "Rapat Fed, perkiraan kenaikan bunga 25 bps",
-   "c": "bunga"
-  },
-  {
    "d": "2026-12-31",
    "t": "Perkiraan dasar bear market Bitcoin menurut pola historis",
    "c": "btc"
@@ -2951,24 +2941,24 @@
   },
   {
    "k": "Likuiditas & dolar",
-   "v": 77,
-   "note": "UST10 ~5,0%; dolar masih kuat"
+   "v": 75,
+   "note": "UST10 turun ke ~4,94%; dolar melemah"
   },
   {
    "k": "Indonesia",
    "v": 80,
-   "note": "Rupiah ~18.290; IHSG turun 6 hari"
+   "note": "Rupiah ~18.290; IHSG -1,68%"
   }
  ],
  "alerts": [],
  "brief": {
   "date": "2026-12-10",
   "points": [
-   "The Fed menaikkan bunga 25 bps ke 4,00–4,25% (suara bulat 12-0) dan memberi sinyal dua kenaikan lagi pada 2027; S&P 500 nyaris datar di ~7.258.",
-   "Imbal hasil AS 10 tahun turun ke ~4,94% dan emas naik ~1,9% ke ~$3.868; Bitcoin ~$49.900 (+5,5%) setelah sempat melewati $50.000.",
-   "Brent ~$88 (-2,7%) walau tanker dilaporkan terbakar akibat ranjau di timur Selat Hormuz; risiko pasokan tetap tinggi.",
-   "IHSG ditutup 5.263 (-1,68%) dan rupiah ~Rp18.288 per dolar; pasar menanti RDG BI 15-16 Desember.",
-   "Pantau: CPI AS malam ini (20:30 WIB), RDG BI, kabar Hormuz."
+   "Fed menaikkan bunga 25 bps ke 4,00–4,25% dan memberi sinyal dua kenaikan lagi pada 2027; S&P 500 nyaris datar di ~7.258.",
+   "Imbal hasil AS 10 tahun turun ke ~4,94%, emas naik ke ~$3.840, Brent turun ke ~$88; Bitcoin ~$49.800 setelah sempat melewati $50.000.",
+   "IHSG ditutup 5.263 (-1,68%) dan rupiah ~Rp18.288 per dolar; analis menilai IHSG masih rentan koreksi.",
+   "Hormuz masih rapuh (tanker terkena ranjau) dan serangan Houthi–Saudi memanas; risiko geopolitik tetap tinggi.",
+   "Pantau: CPI AS malam ini (20:30 WIB) dan RDG BI 15–16 Desember."
   ]
  },
  "calendar": [
