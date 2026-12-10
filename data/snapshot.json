@@ -185,17 +185,6 @@
  ],
  "history": [
   {
-   "t": "2026-11-17T07:00:00Z",
-   "risk": 80,
-   "btc": 64475.59,
-   "gold": 3877.0,
-   "brent": 91.92,
-   "spx": 7416.59,
-   "ihsg": 5299.769,
-   "usdidr": 18248.0,
-   "ust10": 5.121
-  },
-  {
    "t": "2026-11-17T09:58:21Z",
    "risk": 80,
    "btc": 64335.6,
@@ -2031,6 +2020,17 @@
    "ihsg": 5312.355,
    "usdidr": 18365.0,
    "ust10": 4.937
+  },
+  {
+   "t": "2026-12-10T12:57:26Z",
+   "risk": 77,
+   "btc": 48235.45,
+   "gold": 3803.0,
+   "brent": 90.26,
+   "spx": 7258.07,
+   "ihsg": 5312.355,
+   "usdidr": 18365.0,
+   "ust10": 4.937
   }
  ],
  "horizons": [
@@ -2595,24 +2595,24 @@
   },
   {
    "c": "neu",
-   "d": "+0,25% hari ini",
+   "d": "+0,62% hari ini",
    "h": "brent",
    "k": "Minyak Brent",
-   "v": "$89,92"
+   "v": "$90,26"
   },
   {
    "c": "neu",
-   "d": "-0,42% hari ini",
+   "d": "+0,03% hari ini",
    "h": "gold",
    "k": "Emas / oz",
-   "v": "$3.786"
+   "v": "$3.803"
   },
   {
    "c": "neg",
-   "d": "-5,40% hari ini",
+   "d": "-4,33% hari ini",
    "h": "btc",
    "k": "Bitcoin",
-   "v": "$47.698"
+   "v": "$48.235"
   },
   {
    "c": "neu",
@@ -2645,8 +2645,8 @@
  "regimeText": "The Fed menaikkan bunga ke 4,00–4,25% dan memberi sinyal kenaikan lanjutan pada 2027, tetapi pasar bereaksi tenang dan imbal hasil turun. Hormuz dan rupiah tetap menjadi sumber risiko utama.",
  "regimeTitle": "Bunga AS naik lagi, pasar tenang; Hormuz dan rupiah jadi sorotan",
  "risk": 77,
- "riskNote": "Risiko tinggi, nyaris tak berubah: CPI AS malam ini, Hormuz, Houthi–Saudi, dan rupiah masih rawan, sementara IHSG sempat rebound.",
- "updatedAt": "2026-12-10T10:00:00Z",
+ "riskNote": "Risiko tinggi, stabil: CPI AS malam ini, Hormuz, Houthi–Saudi, dan rupiah masih rawan; IHSG rebound tipis.",
+ "updatedAt": "2026-12-10T12:57:26Z",
  "cycles": [
   {
    "id": "ekonomi",
@@ -2947,17 +2947,17 @@
   {
    "k": "Indonesia",
    "v": 80,
-   "note": "Rupiah ~18.365; IHSG rebound, BI mungkin naik"
+   "note": "Rupiah ~18.365; IHSG rebound; Papua rusuh"
   }
  ],
  "alerts": [],
  "brief": {
   "date": "2026-12-10",
   "points": [
-   "Fed menaikkan bunga ke 4,00–4,25% dan menandai kenaikan lanjutan; pasar tenang: S&P 500 datar ~7.258, imbal hasil UST 10 tahun turun ke ~4,94%.",
-   "IHSG menguat 0,95% ke 5.312 setelah turun lima hari beruntun; rupiah ~Rp18.365 per dolar, BI dinilai berpeluang menaikkan bunga di RDG 15–16 Desember.",
-   "Bitcoin turun ~5% ke ~$47.700 menjelang data CPI AS; emas ~$3.786 tertekan sikap hawkish Fed; Brent ~$90.",
-   "Hormuz tetap rapuh: Iran menyebut dua tanker meledak, sejumlah kapal tanker enggan mengambil muatan; serangan Houthi ke Arab Saudi berlanjut.",
+   "Fed menaikkan bunga ke 4,00–4,25% dan menandai kenaikan lanjutan; Wall Street tenang dan S&P 500 datar di ~7.258, imbal hasil UST 10 tahun turun ke ~4,94%.",
+   "IHSG menguat 0,95% ke 5.312 setelah enam sesi turun; rupiah ~Rp18.365 per dolar. Ekonom memperkirakan BI-Rate bisa naik hingga 6,75% sampai 2027 (RDG 15–16 Desember).",
+   "Bitcoin turun ~4% ke ~$48.200 menjelang data CPI AS; emas ~$3.803 tertahan sikap hawkish Fed; Brent ~$90.",
+   "Hormuz tetap rapuh dan serangan Houthi ke Arab Saudi berlanjut; kerusuhan Papua masih jadi sorotan dalam negeri.",
    "Pantau: CPI AS malam ini (20:30 WIB) dan RDG BI 15–16 Desember."
   ]
  },
@@ -3019,6 +3019,18 @@
  ],
  "events": [
   {
+   "t": "Mahasiswa demo Hari HAM di Jakarta, desak Menteri HAM dicopot",
+   "what": "Mahasiswa menggelar aksi di Jakarta pada Hari HAM dan menuntut Menteri HAM Natalius Pigai dicopot, menurut laporan media.",
+   "impact": "Dampak pasar kecil sejauh ini; hanya relevan jika demo meluas dan menambah ketidakpastian politik.",
+   "assets": "IHSG, rupiah",
+   "sev": "rendah",
+   "status": "berlangsung",
+   "cat": "indonesia",
+   "time": "2026-12-10T00:40:00Z",
+   "src": "Tribun Video",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVU1rMkVVcHBGLXNXRXo3dEZnZXpWNEJKRlMyMUZQSDBrbVM0d1ZYcDhmNVJqUkktSHRQWkR3M1dkNmhwSWVmbDMxV3VnNzRHdmtpT1o3Z2NiREtpQkJNOTJOMk5ST1RuN0cyN1gtSGRLYUgyTmhWd3p0YWc1ODdzcHQ1MW53RlVNbGZqU1RHQ2VLOUdGbXZEdU45cmZPY3FtMjhSMXRHZmkwYjZIRzVidlI1NV9mbjNNalBnS0NfVVEzbWJGU0E?oc=5"
+  },
+  {
    "t": "Wabah Nipah di India: lima tewas, hampir 700 orang dikarantina",
    "what": "Wabah virus Nipah di Telangana, India, menewaskan lima orang dan sekitar 700 orang dikarantina, menurut laporan media.",
    "impact": "Dampak pasar kecil sejauh ini; hanya menjadi risiko jika menyebar lintas negara dan mengganggu perjalanan atau perdagangan.",
@@ -3029,6 +3041,18 @@
    "time": "2026-12-09T08:47:00Z",
    "src": "Berita media",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdEJ3VXFLUElXanN2QU85U051Z2hXWk1ReFFIaEprVUNSYkhoRVZvanczTklIQjYzbVM3eUl2SVo0ajNvSlZQbXdWZUN0Qjg2dFpfOVlpV3NDaVFnWUJydTM3NDlqMm1mcGZsSV9jX0N5ajBpczdwMFpCbUNBd1RrOVU5SnVJNDZKQ2VhSHk3ZEdiYVB4cUhCNXk4a1hWUdIBowFBVV95cUxPYVlLWEpnZXZOX0xKUnlhSHJ0QWg5MmR6cnNKcU1jUDlySFE0a0dNYUM2VGF4SzN4dXc0Uk1mTmhxMjBZZ1VINWhyc3JBOUNhYk5mZHV0QjRSU3preXBINzR4Q09ySVFsZkwzUmJjblVhcE1aZWJocjZTN09wdHpsdGsyaVVNeTJfTlRNNEs1Y256TnVNdXdUWnZRdWp4WDJ0Sm40?oc=5"
+  },
+  {
+   "t": "Pakistan serang Afghanistan setelah serangan ke proyek tambang; Kabul balas",
+   "what": "Pakistan melancarkan serangan udara ke Afghanistan setelah serangan pada proyek pertambangan, dan Afghanistan dilaporkan membalas ke fasilitas di Balochistan dengan klaim 24 tewas (belum terverifikasi independen).",
+   "impact": "Dampak langsung ke pasar Indonesia kecil; menambah premi risiko geopolitik kawasan.",
+   "assets": "Dolar AS, emas",
+   "sev": "rendah",
+   "status": "berlangsung",
+   "cat": "perang",
+   "time": "2026-12-09T00:33:27Z",
+   "src": "Eurasia Review",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQekpnRW9IODRBN0lBZTJBb3h0dmVfeFdqLVJGaU9GallmRm5vb0FicjFMaHpuZXJDVm15RHFVaUhkb2hnR3hoQ3ZiWkZTVnY5YVRsY2VqYWdqVW9MZVhHUFZYb3poRHNfYno1MjZmaFZkalFsUkZ4Q1l5N2pwaGtSRmp0QW10WV92QXZlWGxrRFBXSXRSUF96RXJGVEJKNnJndE9jZU1WbnlUbkpSbmtUeDJOMjU?oc=5"
   },
   {
    "t": "Serangan rudal dan drone Ukraina di Taganrog, Rusia: 8 tewas, 78 luka",
@@ -3043,6 +3067,18 @@
    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNM2pZYXNudjdPYmdvSnRpdHpDVmpvZUQ0N0llM3M0cnQ2WHZ2aE5yOTdENXY4WndCNE9aNkt4NjFNVVRFUy1rYk5idnpjaWtYVE16SktsdkliVndtN3lLR3FJcFRUUWp3MmtfUm5ISlk1VHVrdUdDaHlyMHN6MjJ6WUdETlRSNHJuN3FQLWtvZXB3QzFwNzlGMzV1NDlUUEpTZXhiaU5wcnJZSEVOMFZITTZDUmc0V0RWXzk3dHVrekV0VHRYLUpQenVIb0Y1OW1raWZhOGM3UHJuYTFvSDV0ZnUybU4wMkJQVl9TcGZKbXl6dGdVamYzZFEzOXEwd1pXM2RQMUJvdURjUQ?oc=5"
   },
   {
+   "t": "Serangan siber di Asia hentikan pabrik baterai LG Energy di seluruh dunia",
+   "what": "Serangan siber menghentikan pabrik baterai LG Energy Solution di seluruh dunia; produksi mulai dilanjutkan di 10 dari 15 pabrik dan sisanya bertahap.",
+   "impact": "Dampak pasar kecil; bisa mengganggu rantai pasok baterai kendaraan listrik dan saham terkait.",
+   "assets": "Saham baterai, rantai pasok EV",
+   "sev": "rendah",
+   "status": "berlangsung",
+   "cat": "siber",
+   "time": "2026-12-07T07:41:00Z",
+   "src": "Berita utama",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeFR5eWNoVEl6M3NQX3I3czk0cTFoalFYaWtTLXN2SkZNcVp6cTQ1WGUyeF9sSjlGNy1YR0pZZXJ5Q1lGR2c0eGRHR1J2bWNPa1gtby1RTWlhT294aDlyTW5mMXpITmsxYkNaMmRmSFJvTWtIM1BfM0RyenR5bjJfcw?oc=5"
+  },
+  {
    "t": "Iran sebut empat tanker terkena ranjau dan terbakar di Selat Hormuz",
    "what": "Iran menyebut empat tanker menabrak ranjau dan terbakar di timur Selat Hormuz, sementara perundingan AS-Iran buntu dan blokade berlanjut.",
    "impact": "Risiko pasokan minyak naik dan bisa menekan rupiah lewat harga energi, meski Brent turun karena stok AS naik.",
@@ -3053,6 +3089,18 @@
    "time": "2026-12-05T18:59:49Z",
    "src": "Anadolu Ajansı",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVGVHTkFsZDEzcGI4S2xNUG5IYzR3dW11blZPZGNkRHNUUWl3Mk42X010RHZXVTgyQmxsWFo1eFB5TVoyT1N4Ty10SWhLYktjR3IzVzJkc0prbUd1ODgyc1h2TGVWQVl2N0Q5SDdmNEFQR1NZNVhZLVdGSGZZeEZyOGo0WnlLaTF1YWFZZUtvUDh6TGtSN1N5VlNUdk5SeTlvelVCQzdlMkYtcDE4bW5GZl9ZMVNWbnRpay1ET0VZNjNfOWMxSXNST3d3?oc=5"
+  },
+  {
+   "t": "Rusia hantam Kyiv lima hari berturut-turut; sedikitnya empat tewas",
+   "what": "Serangan rudal Rusia ke Ukraina kembali menewaskan sedikitnya empat orang, dan Kyiv dilaporkan diserang rudal hari kelima berturut-turut, menurut laporan media.",
+   "impact": "Menjaga premi risiko geopolitik; dampak langsung ke pasar Indonesia kecil, energi dan emas bisa terdorong.",
+   "assets": "Minyak, emas, dolar AS",
+   "sev": "sedang",
+   "status": "berlangsung",
+   "cat": "perang",
+   "time": "2026-12-04T21:42:33Z",
+   "src": "Il Sole 24 ORE",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdHR0STU0V3VCQzlhcnN0WlRROUR5S1lpZEd2TGIwLU9VdzJveU9pV1pnQTVLYXYzN3Y0TXE0M0o2M1FENUs3Q0dTU0l4MHNNdjZzQ1Z5a1lRdVZfYlFabTFxdGtNOTZZMUY2UnBTS2lvRUc3WUlQSWxWN21YdHRBcU0ya3B2RGRPTEVleUctZmVhX0VXZU9Va1k2UjdZd1lhRGdxVHhUU0g4SDNnUFJWbmNsa0d5UQ?oc=5"
   },
   {
    "t": "Nvidia anjlok hampir 8%, saham AI diguncang kekhawatiran pendapatan OpenAI",
@@ -3079,30 +3127,6 @@
    "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
   },
   {
-   "t": "Pakistan serang Afghanistan setelah serangan ke proyek tambang; Kabul balas",
-   "what": "Pakistan melancarkan serangan udara ke Afghanistan setelah serangan pada proyek pertambangan, dan Afghanistan dilaporkan membalas ke fasilitas di Balochistan dengan klaim 24 tewas (belum terverifikasi independen).",
-   "impact": "Dampak langsung ke pasar Indonesia kecil; menambah premi risiko geopolitik kawasan.",
-   "assets": "Dolar AS, emas",
-   "sev": "rendah",
-   "status": "berlangsung",
-   "cat": "perang",
-   "time": "2026-12-09T00:33:27Z",
-   "src": "Eurasia Review",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQekpnRW9IODRBN0lBZTJBb3h0dmVfeFdqLVJGaU9GallmRm5vb0FicjFMaHpuZXJDVm15RHFVaUhkb2hnR3hoQ3ZiWkZTVnY5YVRsY2VqYWdqVW9MZVhHUFZYb3poRHNfYno1MjZmaFZkalFsUkZ4Q1l5N2pwaGtSRmp0QW10WV92QXZlWGxrRFBXSXRSUF96RXJGVEJKNnJndE9jZU1WbnlUbkpSbmtUeDJOMjU?oc=5"
-  },
-  {
-   "t": "Rusia hantam Kyiv lima hari berturut-turut; sedikitnya empat tewas",
-   "what": "Serangan rudal Rusia ke Ukraina kembali menewaskan sedikitnya empat orang, dan Kyiv dilaporkan diserang rudal hari kelima berturut-turut, menurut laporan media.",
-   "impact": "Menjaga premi risiko geopolitik; dampak langsung ke pasar Indonesia kecil, energi dan emas bisa terdorong.",
-   "assets": "Minyak, emas, dolar AS",
-   "sev": "sedang",
-   "status": "berlangsung",
-   "cat": "perang",
-   "time": "2026-12-04T21:42:33Z",
-   "src": "Il Sole 24 ORE",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdHR0STU0V3VCQzlhcnN0WlRROUR5S1lpZEd2TGIwLU9VdzJveU9pV1pnQTVLYXYzN3Y0TXE0M0o2M1FENUs3Q0dTU0l4MHNNdjZzQ1Z5a1lRdVZfYlFabTFxdGtNOTZZMUY2UnBTS2lvRUc3WUlQSWxWN21YdHRBcU0ya3B2RGRPTEVleUctZmVhX0VXZU9Va1k2UjdZd1lhRGdxVHhUU0g4SDNnUFJWbmNsa0d5UQ?oc=5"
-  },
-  {
    "t": "Gangguan Delta dan penghentian penerbangan FAA di AS",
    "what": "Gangguan sistem Delta membuat penerbangan tertahan; Menteri Transportasi AS dilaporkan memberi keterangan di Kongres soal penghentian penerbangan FAA.",
    "impact": "Dampak pasar kecil; saham maskapai AS bisa tertekan sesaat.",
@@ -3113,30 +3137,6 @@
    "time": "2026-12-03T07:57:00Z",
    "src": "Berita utama",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdW9Zd3ZWdy1fTkRzamNsV3RQaDgtaTQ2M3B1b3ZtRG96aWM5anFBV3ZCZzlVaDVPaHF0dlNuNjY3V2xrTXU0d3NYZU40TGpmN0wwTTN0Z1JBREJzM0MtRWxLam0yVC1MNWtOc3dFa0dYNDNIdk5aZmJ4Z2JFTkVTUUlGU2l5RUdWdFVMcVM1ODFOVm90U283Y2oxb29feHVVZDBV?oc=5"
-  },
-  {
-   "t": "Serangan siber di Asia hentikan pabrik baterai LG Energy di seluruh dunia",
-   "what": "Serangan siber menghentikan pabrik baterai LG Energy Solution di seluruh dunia; produksi mulai dilanjutkan di 10 dari 15 pabrik dan sisanya bertahap.",
-   "impact": "Dampak pasar kecil; bisa mengganggu rantai pasok baterai kendaraan listrik dan saham terkait.",
-   "assets": "Saham baterai, rantai pasok EV",
-   "sev": "rendah",
-   "status": "berlangsung",
-   "cat": "siber",
-   "time": "2026-12-07T07:41:00Z",
-   "src": "Berita utama",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeFR5eWNoVEl6M3NQX3I3czk0cTFoalFYaWtTLXN2SkZNcVp6cTQ1WGUyeF9sSjlGNy1YR0pZZXJ5Q1lGR2c0eGRHR1J2bWNPa1gtby1RTWlhT294aDlyTW5mMXpITmsxYkNaMmRmSFJvTWtIM1BfM0RyenR5bjJfcw?oc=5"
-  },
-  {
-   "t": "Kerusuhan di Papua: polisi sebut 62 warga tewas, ~11 ribu mengungsi",
-   "what": "Kerusuhan di Jayapura dan Sorong berlanjut; Polri melaporkan 62 korban jiwa dan sekitar 11 ribu orang mengungsi. Laporan terbaru menyebut situasi mulai mereda, sementara pengungsi menanti kepulangan. Gubernur Papua Barat Daya menetapkan status darurat pascakerusuhan.",
-   "impact": "Dampak pasar langsung kecil, tetapi risiko politik domestik bisa menambah kehati-hatian investor asing pada aset Indonesia.",
-   "assets": "IHSG, rupiah",
-   "sev": "sedang",
-   "status": "berlangsung",
-   "cat": "indonesia",
-   "time": "2026-12-02T04:32:26Z",
-   "src": "CNBC Indonesia",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcGY1X2hnSFpyU21HSEdYQWJ4SmVLQ3hQSzc4SXB5My1RVUhENUlMRnFkTUFBWGlPVThKQVRkTklfTlQzOWFQSXNoWUFlZXd0WGoxRjBBRm5tOFpTS3dQZGpCWmRPeXhDQ3FYeWh1ZFBISEJJOHExZ2trbklCem1CeVZwZTVpWi1MQldZdE82dzloYUNhaVhhdW0yWWRlWFU1aGVyUG5LVUFZWGhYdWFNaG5HM3rSAbQBQVVfeXFMT3BmNV9oZ0haclNtR0hHWEFieEplS0N4UEs3OElweTMtUVVIRDVJTEZxZE1BQVhpT1U4SkFUZE5JX05UMzlhUElzaFlBZWV3dFhqMUYwQUZubThaU0t3UGRqQlpkT3l4Q0NxWHlodWRQSEhCSThxMWdra25JQnptQnlWcGU1aVotTEJXWXRPNnc5aGFDYWlYYXVtMllkZVhVNWhlclBuS1VBWVhoWHVhTWhuRzN6?oc=5"
   },
   {
    "t": "Serangan rudal dan drone siang hari di Ukraina tewaskan 21 orang",
@@ -3151,16 +3151,16 @@
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5RLUR0cEJPemNFUmR4cDdxTFpNYlMyQUFJOHkzVmNVQ1AzelMzdzdTWWxwTElLcW9GLWNLd3JpMko5cFBaZS0wZ0Z5VWQzc3dOWHZ5ZF9RdW04MG1MNUg1b25HSktEMjZwZ0UwbWxQRGVvYlpQaE55TU9kLVRkUQ?oc=5"
   },
   {
-   "t": "Rusia serang pusat Kyiv dengan drone; korban jiwa dilaporkan",
-   "what": "Serangan drone Rusia menghantam pusat Kyiv pada 2 Desember, menyusul serangan rudal besar sehari sebelumnya, dilaporkan banyak media internasional.",
-   "impact": "Memperlemah harapan damai dan menjaga premi risiko geopolitik; dampak langsung ke pasar Indonesia kecil, energi dan emas bisa terdorong.",
-   "assets": "Minyak, emas, dolar AS",
+   "t": "Kerusuhan di Papua: polisi sebut 62 warga tewas, ~11 ribu mengungsi",
+   "what": "Kerusuhan di Jayapura dan Sorong berlanjut; Polri melaporkan 62 korban jiwa dan sekitar 11 ribu orang mengungsi. Laporan terbaru menyebut situasi mulai mereda, sementara pengungsi menanti kepulangan. Gubernur Papua Barat Daya menetapkan status darurat pascakerusuhan.",
+   "impact": "Dampak pasar langsung kecil, tetapi risiko politik domestik bisa menambah kehati-hatian investor asing pada aset Indonesia.",
+   "assets": "IHSG, rupiah",
    "sev": "sedang",
    "status": "berlangsung",
-   "cat": "perang",
-   "time": "2026-12-01T18:55:00Z",
-   "src": "Modern Ghana",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY19GMnFDWXFnUC03MGZjbkJlcEJMQll2X3Y4a1pLREZ1ZGFfTldFaFFINWFoSFFhRHJXLVA1LW14YU5xSW5oRXI3aEYtME54eGRfVGVvLWhtbEZKMmhhQVFIcnVfdmdrbUp4MXNsMWwtcmdnUkNlM3NhYlBzSklmMlhJUkNNSmVrbDl5azU0LUJ3d0szUWVaRtIBlwFBVV95cUxNVVU4c0Q4MGFOTGR3bllfMm5zZXNlN3B1SFpVcTRTd3NuWW95bXFpMVFLUDBDeW4wVURvTGtKd3VmZWEyTmp0MldobTlXNHFlLXdkLWoxZ3FpNDdEOEt1cE1aSTVXZGUwOUNSdGdHcE5EVk1jR192TWNZUC1VRHJYR1UwT1ZLNkp0aW1JOFBRVGNWbnVHc2Rz?oc=5"
+   "cat": "indonesia",
+   "time": "2026-12-02T04:32:26Z",
+   "src": "CNBC Indonesia",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcGY1X2hnSFpyU21HSEdYQWJ4SmVLQ3hQSzc4SXB5My1RVUhENUlMRnFkTUFBWGlPVThKQVRkTklfTlQzOWFQSXNoWUFlZXd0WGoxRjBBRm5tOFpTS3dQZGpCWmRPeXhDQ3FYeWh1ZFBISEJJOHExZ2trbklCem1CeVZwZTVpWi1MQldZdE82dzloYUNhaVhhdW0yWWRlWFU1aGVyUG5LVUFZWGhYdWFNaG5HM3rSAbQBQVVfeXFMT3BmNV9oZ0haclNtR0hHWEFieEplS0N4UEs3OElweTMtUVVIRDVJTEZxZE1BQVhpT1U4SkFUZE5JX05UMzlhUElzaFlBZWV3dFhqMUYwQUZubThaU0t3UGRqQlpkT3l4Q0NxWHlodWRQSEhCSThxMWdra25JQnptQnlWcGU1aVotTEJXWXRPNnc5aGFDYWlYYXVtMllkZVhVNWhlclBuS1VBWVhoWHVhTWhuRzN6?oc=5"
   }
  ]
 }
