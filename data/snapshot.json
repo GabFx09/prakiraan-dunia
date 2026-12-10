@@ -185,17 +185,6 @@
  ],
  "history": [
   {
-   "t": "2026-11-16T21:58:00Z",
-   "risk": 80,
-   "btc": 65327.66,
-   "gold": 3859.3,
-   "brent": 91.82,
-   "spx": 7416.59,
-   "ihsg": 5320.981,
-   "usdidr": 18126.0,
-   "ust10": 5.121
-  },
-  {
    "t": "2026-11-17T01:10:00Z",
    "risk": 80,
    "btc": 64549.33,
@@ -2031,6 +2020,17 @@
    "ihsg": 5262.599,
    "usdidr": 18288.0,
    "ust10": 4.937
+  },
+  {
+   "t": "2026-12-10T03:58:00Z",
+   "risk": 78,
+   "btc": 48886.7,
+   "gold": 3807.0,
+   "brent": 87.68,
+   "spx": 7258.07,
+   "ihsg": 5276.448,
+   "usdidr": 18380.0,
+   "ust10": 4.937
   }
  ],
  "horizons": [
@@ -2595,24 +2595,24 @@
   },
   {
    "c": "neu",
-   "d": "-2,87% hari ini",
+   "d": "-2,25% hari ini",
    "h": "brent",
    "k": "Minyak Brent",
-   "v": "$88,15"
+   "v": "$87,68"
   },
   {
    "c": "neu",
-   "d": "+1,13% hari ini",
+   "d": "+0,14% hari ini",
    "h": "gold",
    "k": "Emas / oz",
-   "v": "$3.840"
+   "v": "$3.807"
   },
   {
    "c": "neu",
-   "d": "+5,30% hari ini",
+   "d": "+3,36% hari ini",
    "h": "btc",
    "k": "Bitcoin",
-   "v": "$49.806"
+   "v": "$48.887"
   },
   {
    "c": "neu",
@@ -2623,17 +2623,17 @@
   },
   {
    "c": "neu",
-   "d": "-1,68% hari ini",
+   "d": "+0,26% hari ini",
    "h": "ihsg",
    "k": "IHSG",
-   "v": "5.263"
+   "v": "5.276"
   },
   {
    "c": "neu",
-   "d": "-0,50% hari ini",
+   "d": "+0,01% hari ini",
    "h": "usdidr",
    "k": "USD/IDR",
-   "v": "18.288"
+   "v": "18.380"
   },
   {
    "c": "neu",
@@ -2644,9 +2644,9 @@
  ],
  "regimeText": "The Fed menaikkan bunga ke 4,00–4,25% dan memberi sinyal kenaikan lanjutan pada 2027, tetapi pasar bereaksi tenang dan imbal hasil turun. Hormuz dan rupiah tetap menjadi sumber risiko utama.",
  "regimeTitle": "Bunga AS naik lagi, saham AI dan kripto mulai stabil, Hormuz rapuh",
- "risk": 79,
- "riskNote": "Risiko tinggi, sedikit turun: keputusan Fed sudah terjawab dan imbal hasil turun, tetapi Hormuz dan rupiah masih rawan.",
- "updatedAt": "2026-12-10T00:58:00Z",
+ "risk": 78,
+ "riskNote": "Risiko tinggi, sedikit turun: Fed sudah terjawab dan imbal hasil turun, tetapi Hormuz, Houthi–Saudi, dan rupiah masih rawan.",
+ "updatedAt": "2026-12-10T03:58:00Z",
  "cycles": [
   {
    "id": "ekonomi",
@@ -2947,17 +2947,17 @@
   {
    "k": "Indonesia",
    "v": 80,
-   "note": "Rupiah ~18.290; IHSG -1,68%"
+   "note": "Rupiah ~18.380; IHSG rebound tipis"
   }
  ],
  "alerts": [],
  "brief": {
   "date": "2026-12-10",
   "points": [
-   "Fed menaikkan bunga 25 bps ke 4,00–4,25% dan memberi sinyal dua kenaikan lagi pada 2027; S&P 500 nyaris datar di ~7.258.",
-   "Imbal hasil AS 10 tahun turun ke ~4,94%, emas naik ke ~$3.840, Brent turun ke ~$88; Bitcoin ~$49.800 setelah sempat melewati $50.000.",
-   "IHSG ditutup 5.263 (-1,68%) dan rupiah ~Rp18.288 per dolar; analis menilai IHSG masih rentan koreksi.",
-   "Hormuz masih rapuh (tanker terkena ranjau) dan serangan Houthi–Saudi memanas; risiko geopolitik tetap tinggi.",
+   "Fed menaikkan bunga ke 4,00–4,25% dan memberi sinyal kenaikan lanjutan pada 2027; S&P 500 nyaris datar di ~7.258, imbal hasil AS 10 tahun ~4,94%.",
+   "Emas ~$3.807, Brent turun ke ~$87,68, Bitcoin ~$48.887.",
+   "IHSG ~5.276 (+0,26% pagi ini setelah turun lima hari beruntun) dan rupiah ~Rp18.380 per dolar.",
+   "Geopolitik tetap panas: Hormuz rapuh, serangan Houthi ke Arab Saudi, dan serangan Ukraina–Rusia berlanjut.",
    "Pantau: CPI AS malam ini (20:30 WIB) dan RDG BI 15–16 Desember."
   ]
  },
@@ -3026,6 +3026,18 @@
   }
  ],
  "events": [
+  {
+   "t": "Serangan rudal dan drone Ukraina di Taganrog, Rusia: 8 tewas, 78 luka",
+   "what": "Serangan rudal dan drone Ukraina ke kota Taganrog di Rusia selatan menewaskan delapan orang dan melukai 78 lainnya, menurut laporan media.",
+   "impact": "Menjaga premi risiko geopolitik; dampak langsung ke pasar Indonesia kecil, minyak dan emas bisa sedikit terdorong.",
+   "assets": "Minyak, emas, dolar AS",
+   "sev": "rendah",
+   "status": "berlangsung",
+   "cat": "perang",
+   "time": "2026-12-08T23:00:05Z",
+   "src": "Dailyhunt",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNM2pZYXNudjdPYmdvSnRpdHpDVmpvZUQ0N0llM3M0cnQ2WHZ2aE5yOTdENXY4WndCNE9aNkt4NjFNVVRFUy1rYk5idnpjaWtYVE16SktsdkliVndtN3lLR3FJcFRUUWp3MmtfUm5ISlk1VHVrdUdDaHlyMHN6MjJ6WUdETlRSNHJuN3FQLWtvZXB3QzFwNzlGMzV1NDlUUEpTZXhiaU5wcnJZSEVOMFZITTZDUmc0V0RWXzk3dHVrekV0VHRYLUpQenVIb0Y1OW1raWZhOGM3UHJuYTFvSDV0ZnUybU4wMkJQVl9TcGZKbXl6dGdVamYzZFEzOXEwd1pXM2RQMUJvdURjUQ?oc=5"
+  },
   {
    "t": "Iran sebut empat tanker terkena ranjau dan terbakar di Selat Hormuz",
    "what": "Iran menyebut empat tanker menabrak ranjau dan terbakar di timur Selat Hormuz, sementara perundingan AS-Iran buntu dan blokade berlanjut.",
@@ -3157,18 +3169,6 @@
    "time": "2026-12-08T15:51:00Z",
    "src": "Latin Times",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fSk1ETGlLMDdGaTRWd2RzUXlUTy1yMkZUcDJkX2J4Zk1NejFsbjlwWmlVenlyQmZBcUVxZlZfZENZRDlVaVRIXzZRRkRtaktGaFc4TDZEUGZzMllmT2ZIUy1sMFZnSVhMUFdDYnV4cG9JTG4yVkpZU2VxQQ?oc=5"
-  },
-  {
-   "t": "Iran perluas serangan di Selat Hormuz ke kapal tunda",
-   "what": "Iran memasukkan 26 kapal tunda ke daftar hitam dan serangan terhadap kapal tunda serta tanker dilaporkan berlanjut, sementara pembicaraan Oman-Iran soal pembukaan selat masih berjalan.",
-   "impact": "Biaya dan risiko pelayaran naik sehingga harga minyak tetap rawan bergejolak; bagi Rupiah, minyak mahal menekan impor BBM dan neraca.",
-   "assets": "Brent, rupiah, inflasi",
-   "sev": "tinggi",
-   "status": "berlangsung",
-   "cat": "perang",
-   "time": "2026-11-28T12:00:00Z",
-   "src": "gCaptain",
-   "url": "https://gcaptain.com/four-more-ships-attacked-as-iran-widens-hormuz-crackdown-to-tugboats/"
   }
  ]
 }
