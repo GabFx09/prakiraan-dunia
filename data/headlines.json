@@ -1,7 +1,32 @@
 {
- "updatedAt": "2026-12-10T09:12:40Z",
+ "updatedAt": "2026-12-10T09:27:20Z",
  "source": "Google News RSS",
  "items": [
+  {
+   "topic": "indonesia",
+   "lang": "id",
+   "t": "IHSG Ditutup Menguat, Sentimen Positif Warnai Perdagangan Saham di Bursa Efek Indonesia",
+   "src": "TopBusiness.id",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZjNhNjJTZUI4T29NblNTRm5Vbnk1LVhTVTctbVQwVDMwY1EyYkNISGY2Q0tiVFVVTndzclhfSlYwcTgxQWh5OThUNzBuNG1aSzRhWFV6R3ZvVHNOemh2Z3FXbUhzbUI4dEptWEM5c0dEdWxIdGtzYzh6THRlcXlFYjFkRWdfYXZncjNuSm5MRVFuVFdSQ0QtNDJOZW5Db3lpY2xBNHZJbHpadnpzVGt4ZzVYdGV0VEFUQV9KRFplOFB0OEU?oc=5",
+   "time": "2026-12-10T09:18:00Z"
+  },
+  {
+   "topic": "geopolitik",
+   "lang": "en",
+   "t": "Japan deepens Middle East oil ties despite Iran war risks",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSEtkbUlQa2NseEFUNnJxNGhfWHlSMjMyampIZFp3d054dWxyX09kd1UzUnRfWlQybzRtTHQxX21Vc3pydkJodUhXVUhMbk9UTWtnR045ZE1VTnlvRXp5cUZkWjRpQ2V2X2RLM0R5Z2tEZkxIWUxKZXJTOEl4ZUdmZ1JRNmV2dXJLT2JTVDllbk1MbVdheUFsLUhoNi12SWFtZ2lGZF9uMlUxdGMyelE?oc=5",
+   "time": "2026-12-10T09:17:43Z",
+   "t_id": "Jepang memperdalam hubungan minyak Timur Tengah meskipun ada risiko perang dengan Iran"
+  },
+  {
+   "topic": "indonesia",
+   "lang": "id",
+   "t": "IHSG Ditutup Menguat 0,95% ke Level 5.312,36",
+   "src": "CNBC Indonesia",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcnNmVW5JU2ZqZkJmQ1NwRUViZklYdG1peHRrZnFnaTFSQ1loa2Q0T25TYWQxRF9HU1E2bFpJMUluampDMHplcUFkaV9tbFpjc004ODdQNE5veWpNamJGZWstSk0zX1NGcXlGX2V2aFg1bTFiNUN5a1hKWlloU3ZDTV9ydVVQVGltd3pCZ1l2OFNISU1hVndXSkpXRXlvRjk1ejkycNIBqgFBVV95cUxNOEhOcUtnTEhMaHZibUNXMllDWnVjRms2WGJ6Qm5KVGNpcVRRaGRyTDVZZFNEMWJPQUg5RmxEaGhJWHVMWHpzTHhTUFlzWHRheDBUWmxwa0F6bEVZc1JKRXN1eVhnX1NKT293RzJia3g3eFFoUkdjUTdreGxndzB0dTY2VWtIMTREV0h0eHFmTnVnbVdTUXFoMldiWUZYNnZUZ3JQaXU4UmRvZw?oc=5",
+   "time": "2026-12-10T09:04:24Z"
+  },
   {
    "topic": "emas",
    "lang": "en",
@@ -62,15 +87,6 @@
    "time": "2026-12-10T07:11:00Z"
   },
   {
-   "topic": "geopolitik",
-   "lang": "en",
-   "t": "COMMENTARY: Iran war risks fracturing Saudi-Russia oil pact",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObm9OU3Y5aGctSGEwdVJibjNkZGZndGtFbFhOR0NLR0dkUmY0YldGWVFFNXZFSnctRW53Y2ZsNklEM1JpM0pJM2gzaFRzblpKTVl1ZlAwV0Nxa3JhVWhmZHUtM0k4cGxHZG9udl9KWGFnSWR5MTN1YkVXaWVOeXdJd0ptbUJiWlFkVEd4QVhJWDRKYnYxQVgyakZ4bUhJbEQ5V1M2M2UzUVJaQ3Q5amVDZXl6ZDdCeVE?oc=5",
-   "time": "2026-12-10T07:08:34Z",
-   "t_id": "KOMENTAR: Perang Iran berisiko mematahkan pakta minyak Saudi-Rusia"
-  },
-  {
    "topic": "indonesia",
    "lang": "id",
    "t": "Saham-saham ini diburu asing kala IHSG naik 0,48% di sesi I",
@@ -102,14 +118,6 @@
    "src": "Iconomics",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcG5RNVg3OXZUMUFfamtndXhHbGg2Sk9FQTFtRmtOSmlOZW5SeHJnM1lRMjVEMm14TlVDcEljMTVRNDZORkFGei1pUENJT0Z2cWxxUzNhSTNzTmcwaUh4R0VjQzdmNEJ3NlM0Mm1GOEhTclFkaTdXWjBhRXlyMEVDU1dZV1VFWjNrcHFBOGtDREZlb2F4eHVYa1hDU2xPV2c3RGNpT1RMcVQ1dw?oc=5",
    "time": "2026-12-10T06:12:08Z"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "IHSG Hijau di Sesi I, Asing Borong 10 Saham Ini",
-   "src": "CNBC Indonesia",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUkExd3Y4Q3YySFJNOHgzTXNaSnNGdXFabW9mMFpqNWVKbEVzcUxLandzeF9oS2dIOUJLQWM2WHJLV1F1ZjdzLUI1dllLYlA3OFFzSkF3SDlUWThvWXp5NFN5aExuQkxKeFo0QzI4clZNaDN4RG9TYmhxSHVLNUdRQ0pCWXlvLWlYaHlEWVBqVkNCd1FIaVBRN0NRaXY1Y0NVWF9STjZ0aW5hSDJ00gGyAUFVX3lxTE5MQmI0ellpNmxhX2xzUjh3S1hhVURRTGhYMHRITkNjZHRDR3BlQnFod2M1VzBCeWJEOUR3eHJDemk2RWMtR0c3UlZHZHcxVm9BaXF5TTlEc3RtZnlSbFZvNFhTeHlkVVY4YlJrQlkzY2VNa19PYlp3NGpsTW1DYmlSQzVOSXJWQ2J3U19PV1FfVTVJMGM2T3lyeHdLcVpsbGwzZUYxTDhEN3ZKQXFna1dyalE?oc=5",
-   "time": "2026-12-10T06:04:43Z"
   },
   {
    "topic": "indonesia",
@@ -154,21 +162,30 @@
    "t_id": "Fed menaikkan suku bunga, memperkirakan akan terjadi kenaikan lebih lanjut; Warsh mengatakan inflasi terlalu tinggi"
   },
   {
-   "topic": "ai-teknologi",
-   "lang": "en",
-   "t": "AI data centre, power capex stocks Anant Raj, Hitachi Energy, others rally up to 5%. What’s behind this?",
-   "src": "The Economic Times",
-   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPOWQzcUItQ2VEdmhhdktFSktvUk5uUFcxUjE4Z2twY0lBZC1CbFRzZGFDeXBjemczV2xlN2lZUnNhLTVSNVBvSGc2MkY5M3dKdFFzbzk5WVJGbFhjNWdJRTFYU2NPRVEwV1E4ZmFINWk4aU9PamVjTHZXYkRRelpLU3I0WWNzZGdTRi16ZGtURW1sS1lhZG5EdFB4MF90eWd0S2xza0JWXzVaeTVxMGN3dkVnMXQzaUhHRjdSUXNLTTVfMG5od3FPOFd4emdFamEycVZmNUFUZFRILW9ETHZ1djFnTERDZWJsYnF1ZDJoVnZSOUpKdDVURjd1UXRVSDY5YXdhN1lxYUlPQm1q0gGGAkFVX3lxTFBXQVpkaE9RaXZZTzVQRXBMdGlORXNicV9SZEFnTk5HUWxBMC00OXV3X1ZCTU54STZZR0dNdkNDbXhldlRhRVdqd3dPV09NNE5ZczdHbDYwNHhFTThaWXg5NU0zV2N4RzVGNHZkTXduTHRmRlBoZklEc3psbHktYTJTN1VodWJYaXhqNXNpOHEtY1NZXzdid0Y1ZFBJUlJRSGhjaWdRVFRmU183VERwUnVMN0o2eHV4dTl0cWpkaXg4Wl9fRUI3MERkdXRDYV81VzMyWkx0ek9kejVTUFo4WDRPUmpEaU1zOHZXTzNOcm5Iblp3TGhKblpiQXBJZEdSTDNzTTYxbWc?oc=5",
-   "time": "2026-12-10T05:16:19Z",
-   "t_id": "Pusat data AI, saham belanja modal listrik Anant Raj, Hitachi Energy, dan lainnya menguat hingga 5%. Ada apa di balik ini?"
-  },
-  {
    "topic": "indonesia",
    "lang": "id",
    "t": "IHSG Sesi I Menguat 0,48 Persen ke Level 5.287",
    "src": "Pasardana",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOUt1MklINlNlWncyNFc1OGZwbjdSTzVSNHhrSDB2dW5hczVSc0QxM1BDbzA0WXkzWjEtLWVfLTVhcWprMUlmVVdlNGxrNnAtVTNxSkFEbE56R0s5eXZjUzBSUVlPeEJ4UVF2UzlDLXpTbHpsOTZFR1NGMFV3OWRYaGszcVI1aVMzRmkw?oc=5",
    "time": "2026-12-10T05:16:00Z"
+  },
+  {
+   "topic": "kripto",
+   "lang": "en",
+   "t": "BTC price range on Dec 10, 2026 at 1am EST Prediction Market",
+   "src": "Robinhood",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNlVRdDhZV2FHYmo4WWl4TzY3cmRlOTNxZUctNmxlY25QeGVfd0t1QVhVNmdDNDZubFQxclBtdUNYSjJnYl9lZHBxOWpkaEg2YU42d00tNjRfUEZQTEhqVEctSHRYY29XcHZ0TEhYNjhMMHBMelpBSHo2WUpQTU44eU9IUHZ4c3JaT2JBWGJHR0x3VzdjNEc1M3hTVmRvNmh6WlpFYWNKSWlQT2NVY1pGVnRzYXdzZw?oc=5",
+   "time": "2026-12-10T05:06:44Z",
+   "t_id": "Kisaran harga BTC pada 10 Des 2026 pukul 1 pagi EST Prediction Market"
+  },
+  {
+   "topic": "ai-teknologi",
+   "lang": "en",
+   "t": "Global AI stocks sink as Nvidia CEO's exit deepens sector selloff",
+   "src": "The Standard (HK)",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLTNpcWd5RTZXSlV4dFZZNDJPYW1iQUE5LUlKdS1JRW0tMUpTRlBnTWVCelRpSmNBMlZGelNHVHlSM0lEMEpZYmV6VVBGY04xY18zOVd0OGJDZHdlbngzdmpfaXdTanBNMWMtLVJNbDhrenROUFRIN3VIMjFrdHY1NmdWU2J2RGVCR085SWEydy04YjVyUUlkMWM2U0hOeWVRSHZMSTBtMjFrbG9qeGwxcXpFVGUxeTBaS3c?oc=5",
+   "time": "2026-12-10T05:04:40Z",
+   "t_id": "Saham AI global merosot karena keluarnya CEO Nvidia memperdalam aksi jual sektor ini"
   },
   {
    "topic": "geopolitik",
@@ -212,15 +229,6 @@
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFZ2cnQ1dlY2QzZSNFJoSVFpVzNkQ3RzbXY3VmtKYjNqaU54dTNoYU5GVE9yOEs5UUdVZ3lhS3R2SXJReWxqLTFXTHJZTFlaam55RWE5TVZFQXlUcmtOeERfa0xFeUJ4R2sxLUs3RDBvRG9saGFfd3RPX1JwSDVzdlc2WkVuMUx4RXBxU1VJMDlVWE5zS2VNVnY3RjdNZUduVWpSZXFxMkRwODhnNDRWUERxdko5RTZOVDBoWUk1Tkl5WHZjby1B?oc=5",
    "time": "2026-12-10T04:08:00Z",
    "t_id": "Dow Jones Berjangka Jatuh; Nvidia Mengajukan 10-Q, Pendapatan Broadcom Kuat Setelah Saham Menghapus Kerugian Fed"
-  },
-  {
-   "topic": "kripto",
-   "lang": "en",
-   "t": "BTC price range on Dec 10, 2026 at 12am EST Crypto Prediction Market",
-   "src": "Robinhood",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOW04LWJYd0h0cERMWG80dXd3U3kzdlhraV9ReFpreENjUU5lRXEtMFFPYm1zWXRqUV9LNG5tV0FrNjBnVkdRbEhSZmtnYzNwZ01sbzY2RWNHWV9wZ0NaZEpUc3Q4dVAyV0lhS3JpQm9TV1RZdnQ5X1dDYnRYZEZEUkFxSVBSMW9FdUI2V1lsR1NfS2Q3ZjIxWERTNV9BeVdyT1dCc3Y2cGtCV1VBbFRFN2dHclMtRk0?oc=5",
-   "time": "2026-12-10T04:04:32Z",
-   "t_id": "Kisaran harga BTC pada 10 Des 2026 pukul 12 pagi EST Pasar Prediksi Kripto"
   },
   {
    "topic": "indonesia",
@@ -307,14 +315,6 @@
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ITmpTTWlQdVBMNkU4RmMxUW42YTUyUDlxWUhTVGx0WVBHNUFKMkoxb3VXV1RzVktOX3pqX1NwVUJkNVV5SVItZWJHUnVUaW4zN3c?oc=5",
    "time": "2026-12-10T01:32:16Z",
    "t_id": "AS mendesak pemilik kapal untuk meningkatkan pengiriman minyak melalui Selat Hormuz - FT"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "Fed Rate Naik, Saatnya IHSG Rebound? Saham IPO, Cek Ini! Momentum Komoditas Emas",
-   "src": "Maybank Trade ID",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaFprVXFsSHBRbHpCdXl6Z1RDaktuT0FQZTl5NWNmeS1zQjJqSjdNM20yMWM0dnhUcjZSLVdrODVBcDlVQThEbW93eWdOMjBxQi12UzVNWnB3dDRkaWkxeTBxYWhFX0pFSmdtU2RET0E5ci1WbUVBX0pMY3Y0NlduNXJoNGhaWTktTVpzejZTbG5xd2hqUW1STnhvcjBHRDZoLXVodC1sZmpqaGZNNkNwSW4xZU9YaG8?oc=5",
-   "time": "2026-12-10T01:30:00Z"
   },
   {
    "topic": "ai-teknologi",
@@ -449,6 +449,15 @@
    "t_id": "HSBC Melihat Pergeseran Besar Pasar Saham Menuju 2027"
   },
   {
+   "topic": "emas",
+   "lang": "en",
+   "t": "Gold price slips as Fed signals more rate hikes ahead in 2027",
+   "src": "Mining.com",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVE15SHlMSXI4N3ZZbWdUOU5QcGsteWViMm5tc0UwWWQ2U3d3eFVwUkJIVmZVUFlzcFA2U1AzLWY1SjFLbFRTZ3R6LTV3R2xjSmFEX3I3bHBXZ3d4V2xYLVVNN1pIZm9VNmxvQ09YVzFqdm9UNHhEeHJ1WkY5cU1OYlJBbS1FOHE3b3NKWHowSnlUR00?oc=5",
+   "time": "2026-12-09T20:14:04Z",
+   "t_id": "Harga emas tergelincir karena Fed memberi sinyal kenaikan suku bunga lebih lanjut pada tahun 2027"
+  },
+  {
    "topic": "bank-sentral",
    "lang": "en",
    "t": "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
@@ -500,15 +509,6 @@
    "src": "ANTARA News Makassar",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQjUxVXBRZTNNVDNxREw3ZkVVMFdsY2pJSHNTT0ZUYXBhTGF1Vjl5N2ZZckJRTmxlUlFPUWw0emI2NHp0X2VFQl9nanJod3RhTUJLR3ZMWkJlaUhEalVGNlA1Wk5nVDBIUE9RRHFjYXdOQ2lweVNCWXB6VENwV3BlbENieG9FUmpJUDdsc2YtMEdsdmNRU2g1Wm9kTGh6enpIUWNuOUZVSk1weGg4THpESDdDUlp2a0toTTV3?oc=5",
    "time": "2026-12-09T18:57:21Z"
-  },
-  {
-   "topic": "emas",
-   "lang": "en",
-   "t": "Gold price nears $3,800 as Fed decision puts 2027 rates in focus",
-   "src": "FXStreet",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZlppenl5UHhaN2sxRGRHeFpDUWpKYmtqY3pUWGlpZnlRcXB4VWMwWGhlbWlQMjhPY0tDUWVSZFRlQ2dhR252TWxheFNQM205d2Y5TV9JNzh6NTY2Wm82WUVhdVkwSkt6NnhtRkZhQXludUJRczF1YWx3U3IxMlhjcTZPS1AwcGpibzRvZi1DM1E3Yk80QVZBUGtyQmd6U3dZOTkwZU0yTGtFdw?oc=5",
-   "time": "2026-12-09T18:03:55Z",
-   "t_id": "Harga emas mendekati $3.800 karena keputusan Fed menempatkan suku bunga pada tahun 2027 sebagai fokus"
   },
   {
    "topic": "geopolitik",
