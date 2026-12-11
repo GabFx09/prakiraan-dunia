@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T22:17:13Z",
+ "updatedAt": "2026-12-11T22:31:53Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -84,29 +84,32 @@
    ]
   },
   {
-   "id": "kerusuhan-202612112021-4140",
-   "cat": "kerusuhan",
-   "label": "Kerusuhan & protes besar",
-   "lang": "en",
-   "title": "Gov. Moore declares State of Emergency after cyber incident affecting unemployment portal",
-   "src": "KDNL",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSlpTLWM2V1VBNDhEMzFuMFRncDhqMi1tRFJwaXNvcVItcDhPVTdVTS1jemFZdV9UcDdvUU13dWQ0TzRIdUdfS2FKMG0xUFBoOGY3cy1oNXBMUFZNMUJPakVWdFlVb0QtZDRSdlJaODJNOThJMmNUYnJGb19ZaHVQLVpqRm1yWllMTTdhaUlaODV5UDAwNldFTWQ3REYtX3F6WHc?oc=5",
-   "sources": 2,
-   "recent6h": 2,
+   "id": "indonesia-202612110628-869e",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Andra Soni Sambut Kedatangan 15 Warga Banten Terdampak Kerusuhan Papua",
+   "src": "tvbangsa.id",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR1k3enlmaVlYWWw3U2RhcjFESTdzVE5Tb000SFJPOFB3LTREQlFIS1I0TGdlUlU0a1JsZEZlSVNGVlB1VEduYVVTY0JPaE1kX202ZzlaNWxfbGVsS1ZKdjZZUlFoR2VLbnJQdGoxbk9JbHNEMjVoNXpIMDl6TFRkZTljY3l1My1TcDJPQm1keVpQUHZWY05jRXRUMTFRSXJLd3BubXJ2QzVFcGJTemdr?oc=5",
+   "sources": 3,
+   "recent6h": 0,
    "score": 3.0,
-   "level": "kecil",
-   "first": "2026-12-11T20:21:17Z",
-   "last": "2026-12-11T21:19:57Z",
-   "assets": "Mata uang lokal, saham negara terkait, emas",
+   "level": "sedang",
+   "first": "2026-12-11T01:10:56Z",
+   "last": "2026-12-11T16:04:09Z",
+   "assets": "IHSG, rupiah, SBN",
    "more": [
     {
-     "t": "State of emergency declared in Maryland over cyber attack",
-     "src": "FOX 5 DC",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lcmFCYTFxbXVrd3hYa1F5V3JDNjNyMENIOXJPbHZJYTdrT0NhQVRncUw4REpWVm1PVS1QaG5ST09DQ0duYzZSeHNkUmxQUDBVUHV1YVNqQU15LU5OY2fSAWNBVV95cUxOVzdLdEpaam9WTkNIWkR0UF82UHR6ZFg4NzAzRVVpM1dZY29RMG1uNENlLUhEOWFPbnQzSWNBck5oU2xoODNjcTdScnMtaVcxVzNPQ2dkSUQ4Z2FxN2hQNnZLd1k?oc=5",
-     "t_id": "Keadaan darurat diumumkan di Maryland karena serangan dunia maya"
+     "t": "Momen Pemberangkatan Marinir Mengajar ke Papua, Bawa Misi Pendidikan ke Anak Terdampak Kerusuhan",
+     "src": "Tribun Video",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX0hMSlZDYndJUG84N2NCSzYydVdGRkRlbkdCeWRZcVZfQkY2ZDJVREtDWXkwZHMySzdKX0tQdWZUNFhIYjBjN0hzdm9MYzE1TDFuSnkzYk1lTWRDekZJb0ZxZ190cFc1Wk01WVphLTJTaEtaZnVEcDA5MXJ2c3d0ZEV6Ml9XVVhSOGxLSDI0WWNVSnNwUWJjY3V5RkpFSEdOWXBqdFBrVEl3TEswamNxUkdhRHBQSFgxUVNnT1FiaF9UUTFnRzJkcXJXcDlhdzlzX1E?oc=5"
+    },
+    {
+     "t": "Pemulihan Trauma Siswa Terdampak Kerusuhan Papua Menjadi Prioritas Kemendikdasmen",
+     "src": "Papuanewsonline.com",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY0RUeWJQbnZTWFJ5U3lMTkFxTHlPWWI4dHNaNUVoU2tuaWFXMXpQRk0zcmx1cktXaHJubTdDMHV0aHdrblRaU1E5dzd3bUhwUko0Yko4anhEd1hsVTNrczYtX0xvc1BTVFpfbVg0bmduVnFrLURBQWZPNWp4TEVVdXo3dDd0RjNuN3FsVjV6SDlmVmc5NTJDNHI5RDhBXzZ3MFNUak5ITzhqcjFrOXc?oc=5"
     }
-   ],
-   "title_id": "Gubernur Moore mengumumkan Keadaan Darurat setelah insiden dunia maya yang memengaruhi portal pengangguran"
+   ]
   },
   {
    "id": "indonesia-202612111303-014c",
@@ -253,8 +256,8 @@
    "src": "Adomonline.com",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNG0zMTlvOVF0UU9MUXItQk1tV2IxRDFPdzRxM1JETU1RUkdrRTdYS2toZlBMRVczZThvcTBfNWxDblFlTGxXcU56QzNQTWxhMEFEUWlFSGJmV2RCLXUzT0xySm53WGZiaUFva2JRbzBVcTlrN0IwXzI0bk40SXdWVFJ6c2NTTlpBbkp5QnhLZ1dMVW9sbXh2emJPcm5ZRFBQdDYxVlBmTjM?oc=5",
    "sources": 2,
-   "recent6h": 1,
-   "score": 2.5,
+   "recent6h": 0,
+   "score": 2.0,
    "level": "kecil",
    "first": "2026-12-11T15:09:58Z",
    "last": "2026-12-11T16:26:24Z",
@@ -278,8 +281,8 @@
    "src": "The Federal",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMk9hMXA0bkZQMGZqejIyX3BkdkNGZnN4TGZFeWZhNFhOQ3oxNFEzcFNrd0FZU3RtcExqcHdZUmZGY2Y0dlB1YkdTTENGWFlaVVhxR1c3eHRNUEFNd0IxVE9TWjh3VG5MSFc0R0U4QkJoUTZIdnM0WjFSb1p5Q1JDNFd5ZGlxSlF2enc3UTR3dU1GbXE4Qkg1TFlVV0RNZ1lZdWlwZGhzRmE3TlNxNjdDelktTkZFTllSVVpiVW45cDdpS2pua3lISkNWMVg?oc=5",
    "sources": 2,
-   "recent6h": 1,
-   "score": 2.5,
+   "recent6h": 0,
+   "score": 2.0,
    "level": "kecil",
    "first": "2026-12-10T16:29:20Z",
    "last": "2026-12-11T16:17:49Z",
@@ -314,29 +317,6 @@
      "t": "Pecundang Netanyahu Serukan Demo Besar-Besaran Tumbangkan Eisenkot",
      "src": "republika.co.id",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOXkwRGpXTzVROXJlT08tMnFnZUdSN3VVcmdhenVxblRvVUJ1czRaLUR1QTVUN2lmT3RHVWpsaXVkaUtpR2V3UjlhdVVpSm82cnFOOWRQUzUwT0Vkdmp5VVQ5ZlF0RHN0eWIzdVhYRnpPdWtqNXRlS0I2WDctbklhb1U0UjhDRWtTamFhOGFMUDdBc21WTkJqQTZzTkctUDFWZUdrV0VRczUzZHVzNk01Vg?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "indonesia-202612110628-869e",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
-   "title": "Kerusuhan di Papua, Dua Warga Banyuwangi Jadi Korban: Satu Tewas, Satu Luka",
-   "src": "suara indonesia",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNXdFblpmTTVDUFRUTXVsZGp0ekxER2FCLVQ4ajd3UkU2djN6aGFKbC15djJjdU9wUW5qbl80TjZNaDJNZVZFblk2Z19VeGxTNEk0S2pMT2VDOTlIMzMwZ2JRWWEzbFNMYnJhbWJpYXpvbjFZUXJxNWNTTjBVUWkxOGsteDA1NE1BZVA3RDlFc2RFSG90T1NQYnFGbWVwaEMwbURYWVBYWlN3alNValR4RGRycVgzdWdteXl4SEhudDJYaEk?oc=5",
-   "sources": 2,
-   "recent6h": 0,
-   "score": 2.0,
-   "level": "kecil",
-   "first": "2026-12-11T01:10:56Z",
-   "last": "2026-12-11T13:30:00Z",
-   "assets": "IHSG, rupiah, SBN",
-   "more": [
-    {
-     "t": "Dua Kali Alami Kerusuhan di Wamena, Muammar Enggan Balik ke Papua",
-     "src": "Tirasonline.com",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNEZzVlRUOGhrX1JIV1JjZ1RGOG5jaGxtMTVPTEJ5NERiZG4xWWJBVnNxUnRkNXBTVmtxVDNGZklJSkZndzJwRm02NmQ1djJJbFZBU0tyZnR2SEtUSUlOVGp1N1dQdENSeEtKZm1DOWlFMGt3VlVJTFBfWWgyVkxuYjFYYk52aXV4b1VPcEdwRUp1bFRKZnd6MU9ZOWJuRnl3RVBR0gGjAUFVX3lxTE80RnNWVFQ4aGtfUkhXUmNnVEY4bmNobG0xNU9MQnk0RGJkbjFZYkFWc3FSdGQ1cFNWa3FUM0ZmSUlKRmd3MnBGbTY2ZDV2MklsVkFTS3JmdHZIS1RJSU5UanU3V1B0Q1J4S0pmbUM5aUUwa3dWVUlMUF9ZaDJWTG5iMVhiTnZpdXhvVU9wR3BFSnVsVEpmd3oxT1k5Ym5GeXdFUFE?oc=5"
     }
    ]
   },
@@ -387,31 +367,6 @@
     }
    ],
    "title_id": "Serangan siber terhadap Kementerian Dalam Negeri Ceko mengganggu layanan publik secara nasional"
-  },
-  {
-   "id": "energi-202612110920-f239",
-   "cat": "energi",
-   "label": "Gangguan energi & pasokan",
-   "lang": "en",
-   "title": "IEA: Global oil supply down 2.3M barrels per day in November amid escalating attacks",
-   "src": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdFZKZ09PdVZuNVp3T2VDWE1vdkxUVWpWeG05Y1BIYVJLQWpxSnZYNWdZVWJTSmUzZGozcnpPckdTUFNxbzdtRzVnUV83RnE5RkE2Y1NaaDhJR1p1QjI5WExtbUF4Vkh3bFhWZ0gwM3ZOc1IzaWxtNVVZaTZzNi1mOElSRXZ1Z21CRnJ5S0RJa1FJVUY0OXFFMWNNcE9hQ3BrZFJuSGtwM0cycE8tNjNUSzQ0RS11cFAxdDZrOE1aSm9yZw?oc=5",
-   "sources": 2,
-   "recent6h": 0,
-   "score": 2.0,
-   "level": "kecil",
-   "first": "2026-12-11T09:20:47Z",
-   "last": "2026-12-11T10:28:39Z",
-   "assets": "Minyak, gas, rupiah, inflasi",
-   "more": [
-    {
-     "t": "Gulf attacks wipe out October's oil supply recovery, IEA says",
-     "src": "The National",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRWdaQkNINlNFWWU3b3hlc0g1ZUlpa0o1RXBTNnZYd1Q3MUhnR2QxeUxGYWN3UWhRbFJlTWwxTVZYNzRzLW5SbzRwcmZDY3pfM1JPbkcwTUpUbmNIdFBNTUxSS01ndWtoSF9MMEw5ckV1RHR6QThNeERLN3ZKaVN0REhzclQtQ0VFY2tqdFFXWmQtSHJfQlRsWnJNNnJTbG9YMUtqcVBaV0hSSEp2VTI2Ui1Ld2VyQTl5dEZEUlhwNEtpRDlaR0RwYTFqczgyQ3lab2NtOTJWb1M?oc=5",
-     "t_id": "Serangan di Teluk menghapus pemulihan pasokan minyak pada bulan Oktober, kata IEA"
-    }
-   ],
-   "title_id": "IEA: Pasokan minyak global turun 2,3 juta barel per hari di bulan November di tengah meningkatnya serangan"
   },
   {
    "id": "perang-202612101925-29d6",
@@ -465,30 +420,11 @@
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVVRhd3lJSlVFM3VoMV9nOENrNXlyRHdJazlRbW5kMlFrYko1NFN0LXVFVkU2S3kxZUJTZlhjbXNaYzh0VmZqbEJyakFMUXJzX0puZWtCM0JMTFVJZjFrT0p3d1MyMno4bkhvcVpHbzRWbzNxbUU5dENaVHd1NnN5NGlGWDBOcE8wZXQ0VVN1RThCR01ZMFJVSjZRSjdGYkJlQjU3dmVlVk9BQQ?oc=5"
     }
    ]
-  },
-  {
-   "id": "indonesia-202612110537-a25d",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
-   "title": "Momen Pemberangkatan Marinir Mengajar ke Papua, Bawa Misi Pendidikan ke Anak Terdampak Kerusuhan",
-   "src": "Tribun Video",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX0hMSlZDYndJUG84N2NCSzYydVdGRkRlbkdCeWRZcVZfQkY2ZDJVREtDWXkwZHMySzdKX0tQdWZUNFhIYjBjN0hzdm9MYzE1TDFuSnkzYk1lTWRDekZJb0ZxZ190cFc1Wk01WVphLTJTaEtaZnVEcDA5MXJ2c3d0ZEV6Ml9XVVhSOGxLSDI0WWNVSnNwUWJjY3V5RkpFSEdOWXBqdFBrVEl3TEswamNxUkdhRHBQSFgxUVNnT1FiaF9UUTFnRzJkcXJXcDlhdzlzX1E?oc=5",
-   "sources": 2,
-   "recent6h": 0,
-   "score": 2.0,
-   "level": "kecil",
-   "first": "2026-12-11T05:37:42Z",
-   "last": "2026-12-11T06:58:00Z",
-   "assets": "IHSG, rupiah, SBN",
-   "more": [
-    {
-     "t": "Pemulihan Trauma Siswa Terdampak Kerusuhan Papua Menjadi Prioritas Kemendikdasmen",
-     "src": "Papuanewsonline.com",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY0RUeWJQbnZTWFJ5U3lMTkFxTHlPWWI4dHNaNUVoU2tuaWFXMXpQRk0zcmx1cktXaHJubTdDMHV0aHdrblRaU1E5dzd3bUhwUko0Yko4anhEd1hsVTNrczYtX0xvc1BTVFpfbVg0bmduVnFrLURBQWZPNWp4TEVVdXo3dDd0RjNuN3FsVjV6SDlmVmc5NTJDNHI5RDhBXzZ3MFNUak5ITzhqcjFrOXc?oc=5"
-    }
-   ]
   }
  ],
- "errors": []
+ "errors": [
+  "kerusuhan: HTTP Error 429: Too Many Requests",
+  "politik: HTTP Error 429: Too Many Requests",
+  "energi: HTTP Error 429: Too Many Requests"
+ ]
 }
