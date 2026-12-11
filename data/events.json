@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T05:25:30Z",
+ "updatedAt": "2026-12-11T05:40:11Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -10,14 +10,20 @@
    "title": "Russian ballistic missile strikes hit Kyiv and Dnipro, killing four in Kyiv region",
    "src": "SSBCrack",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaHNqMUpObTFXdVhmX1ZNd0N3b1RfZXJITEdIaTF5YzIzRWRMUWxyWndCVFVvcER1elJxdHM4STEwNk9fQ0prUkZic2ZIY0lhUVdrdkdOS2toem9HU2xRX2c2R2lkUGpDa2JhOFVPN2NQYlhQYkNxRmJVR250VUdTSU5hNjZjbG9FQmNuMmZKTVpyZzgtTzFPcjZOVjZmMkF5OHczekh1TXdpUGpL?oc=5",
-   "sources": 9,
-   "recent6h": 3,
-   "score": 10.5,
+   "sources": 11,
+   "recent6h": 4,
+   "score": 13.0,
    "level": "besar",
    "first": "2026-12-10T04:06:04Z",
    "last": "2026-12-11T03:23:46Z",
    "assets": "Minyak, emas, dolar AS, saham pertahanan",
    "more": [
+    {
+     "t": "Ukraine war briefing: Russian missiles hammer Kyiv and Dnipro as Putin vows to fight on",
+     "src": "AOL.co.uk",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLU5nOEo0WS1CZWFEa1lhd3ZuNG5jT281WTE4Y2J6c1ktT2RnZHJLaW1WOXRQMHZuZmJhT3YtVFZ3WDhlMVhrMVlHRjhYR085N0hWcnk2QWwtWldsZGNIRTIzUHFUalhCTXNWV3dOZ3A3a3BjWkhFeUdJcU5hZFVWeGVjWHFqTGJHaFdR?oc=5",
+     "t_id": "Pengarahan perang Ukraina: Rudal Rusia menghantam Kyiv dan Dnipro saat Putin bersumpah untuk terus berjuang"
+    },
     {
      "t": "Russian Missiles Damage Kyiv Bridge and Metro Infrastructure",
      "src": "BeritaJejaring.co.id",
@@ -35,15 +41,95 @@
      "src": "Deccan Herald",
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS21OR1JpU091SnZVc2JaU0NfZ1FXLTZFNFgyeVNCYzVMWnFGRXFWRmZyN0FncU1nSnN4aHV4cWdBNUxSRmtWRzdVUFRPWTRJZ3phbGtHNi1qZ3pXTkxPbzhqRFJvcUMwbXFzWkNiLWhQUlh1dEh1SF9YUEFSV1JxTnVZd2NQTVVzMHo5Y0JtdHNobldiajRscEh2SXlGQ0xCU1lkT1Zjb3BvUTVwV0JpR3d6WTBqZ1ZUUnk5bmdLRlZydTA?oc=5",
      "t_id": "Rudal balistik Rusia menyerang Kyiv, mencapai sasaran infrastruktur, kata walikota"
-    },
-    {
-     "t": "Russia Fires 16 Ballistic Missiles at Kyiv and Dnipro in Under an Hour, Zelenskyy Says",
-     "src": "UNITED24 Media",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaWRpS0tsOFdCcUt3WVhMUERZRzcwTDZOSGcxMXAxbVAtaVVfQl9aZWZuV2xQcXBMSjFfRDhudE1LSDhKU25uTmRrSWRXaDN1aHdmZkZTaFQ4SEYwZG5yU1pqN3RISnV2ejM4Y3pGZ05MbjRrZl94UTlDNU5RWjRJS2NlUUJBOFA4NTdiMFdDWk5rOUxrMVdjbTJQNzg5RmhIZ21iMS1IdGd0UkJzZjJ6U0pYODJjbnJaY0tIZXZJYlFCTG5BZEUwalM2Mnk?oc=5",
-     "t_id": "Rusia Menembakkan 16 Rudal Balistik ke Kyiv dan Dnipro dalam Waktu Kurang dari Satu Jam, Kata Zelenskyy"
     }
    ],
    "title_id": "Serangan rudal balistik Rusia menghantam Kyiv dan Dnipro, menewaskan empat orang di wilayah Kyiv"
+  },
+  {
+   "id": "siber-202612100553-d4fa",
+   "cat": "siber",
+   "label": "Serangan siber & gangguan sistem",
+   "lang": "en",
+   "title": "Unemployment insurance websites down in several US states after suspected cyberattack",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVFZJNjQwWjE0V2lQYTkwenhISjNtdXNhSTkxc2dMRVdJYnd3SURQcDdzUUt4bEItN0RGN0tTOXZUejJsLU1lTVJ0NHZvdU9Lei1qdlhaYzV2VVF0OWs0MnhGYVBBeVViZTV5VEZlRmptZW5BbTdFSDNpVEwxQ3pWTFBCSUVRclZrczNLMUlLR25RQVRmYW92Y2hzbS0xZm0yNS1MMkpyUjlfWVBZUTcxSHh5U29rVXdyenVIbnJ5R1Y?oc=5",
+   "sources": 9,
+   "recent6h": 1,
+   "score": 9.5,
+   "level": "besar",
+   "first": "2026-12-10T05:53:00Z",
+   "last": "2026-12-11T02:17:34Z",
+   "assets": "Saham teknologi & perusahaan terdampak",
+   "more": [
+    {
+     "t": "At least 7 state unemployment systems remain offline after cyberattacks leveraged by AI",
+     "src": "StateScoop",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeUN4b1Rzb0tUN3BMY0RDUklyb0JlRmlmcV9lTFNfM1owLWR5SUV3RGpfMVVHRUNIRHBfMEtHQU9NdlBpSFh5d2h5MVBSTmpqM1dEVEhvS0x1OWduTl9ZRk1kQThEd0pQdU40SnRDdUFTZDAyTEUtQllWb1Nkd0l5U2pINWFYNW96ODhQa2JibWtzUXVNanJjdnpNdDFKVlRpc01ZRjN2QVNweklHTWFabw?oc=5",
+     "t_id": "Setidaknya 7 sistem pengangguran negara bagian masih offline setelah serangan siber yang memanfaatkan AI"
+    },
+    {
+     "t": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
+     "src": "ABC7 New York",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUEQ2eUFPY1REOW5BUHpkUmVYTENfZnJWeHdTbzZZN2R1d3l6M1dFdjZUeU40RjBhMUFaenM0VE1Xd3MwSkdrQkdJaUwwTzF4YS1jMU1MMy1jNUxPeGZLdUJZTnZqOUxaZFlsWUk0U2FfYkdHRkQ2ZE9hNEtFcDUyOFMxcjlCaldVTzlTTDd0elNiTE0taXhna0l3WlB0MUFPYzNNVHh1THBTMDQ2LUEzZ1Z6X28ybVVCOUZaMVdCVDRDUQ?oc=5",
+     "t_id": "Serangan siber memengaruhi klaim pengangguran dan gaji pemerintah di banyak negara bagian"
+    },
+    {
+     "t": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
+     "src": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLV3hTcE1PZWVySVpkcC1YMThfdWJxbGJqWlRzUW83TnZZVmNwajF3LXo2TGJCcS13XzdXbi16d2NOMHE4bG9TU1d1ZTk0OTF0bWJOSmdObmtvUjBlNTdNcHR6MjduQ254dUppQnAyUDVPSG1OcjZrdTlBc19LNUnSAYQBQVVfeXFMTTZZeVU5NHo1LURsOHRiVG9Db3c0R1ZSR3FSa2RxQ0lQaW1CZ1lDTWJFNGRwV3JJSE1kdkRWN2FwRGtiM0dkbUVzU0laXzhEV2pteTBFMDU1V1Q1WUMtVWs3MGlDLVpBR2xOUUtOUUtKSGRqZC02YVZKTFdJLXN2Sk5BUWFR?oc=5",
+     "t_id": "Serangan siber terhadap pengangguran mengganggu situs-situs tunjangan negara. Apa yang harus diketahui oleh pekerja yang menganggur"
+    },
+    {
+     "t": "Unemployment insurance websites down in several states after suspected cyberattack",
+     "src": "NBC News",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObk5rcDl2TXVzYXBXS21LVVc1dU1xeTdsbVdYanVLdDlRSC10dllBVDhEbTFVay00eFFDWWRldTVsSVdwUkc2YkRfajZhc19uNklucUNpMlluWUlwQm9mang4THRjNUJtelAxV1hUdGRKenF1SGpnclEwdm1FLVM5QWxJT0V3bldhLTNscVF6UmN2dlJkMV9PZms5bG1uU25aU25fMHd1NkpsVElicjR4WFZsaGNwZXdSOGlMbHBvVXo5YkY3?oc=5",
+     "t_id": "Situs web asuransi pengangguran mati di beberapa negara bagian setelah dugaan serangan siber"
+    }
+   ],
+   "title_id": "Situs web asuransi pengangguran tidak aktif di beberapa negara bagian AS setelah dugaan serangan siber"
+  },
+  {
+   "id": "kesehatan-202612100828-f8b3",
+   "cat": "kesehatan",
+   "label": "Wabah & darurat kesehatan",
+   "lang": "en",
+   "title": "Nepal steps up surveillance after Nipah virus outbreak in India",
+   "src": "Asia News Network",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ3pUMTF5elBTWWNQMG4yVWtYNVUydUo3MHRUVFVTd2VXQTl2TjBoLUprYlZlVVhicGNpQnZ2ZzRiN1Fka0JGY0U5SnZjeU9NZXkwSElBUnlpeHBSUV9uZ3ZhOTFGdkU1ODJhVk5MbFpYbmVQSGJHVFVHb3I3TVJfRVlQN1M4VmFGM2p5TExIVE1jUWs?oc=5",
+   "sources": 6,
+   "recent6h": 1,
+   "score": 6.5,
+   "level": "besar",
+   "first": "2026-12-10T08:28:39Z",
+   "last": "2026-12-11T02:34:05Z",
+   "assets": "Saham farmasi, maskapai, pasar luas",
+   "more": [
+    {
+     "t": "Five die in Nipah outbreak in Jagtial, Karimnagar districts, as of Thursday",
+     "src": "The Hindu",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZWRIdm9kcEZRTmFnQ2NRY1RGLWNJYzZZbGhWQ0xEUnhvWElySDFFMUlQa1JkNlU3bTVLVGtRdm1UekN5OHk4SlhkVmVlMnp4WjJFS2tKRW81UHNRVlo3STJicnBlU0E4WTdESktqZEFwSVNBWmVtdDg5R0RLOHZZWkFmdHhBRVkyNTk5bjhoYVVVRTVNd1VwcDltSy13WllONTBhN1piTmtxNDlpTUplQ0U1RXhFMG5VS2ZXTTVKWXdPSFZkYm94VHZSNXZmeXUyRFdPNjN0eTlPZ9IB4AFBVV95cUxOQTFZRG15SWNENDFoa2ZfRDdBbE1nS3lpVW1UOGxPZV82WW9pNVd1OVB1N0tUWXR0MkduVmNkUDAzVXdlMlZmYzhzeHp5ajNIN1NTYllfN3M5UWxPSUNMMEFRMG1tQ0RjZVNJakRiZ09RbXdObVFTWloyZFdDYzhLdzJuLXBJVEZmemtqbGdoZVN5LWNYSVNIbmFNSHZtcDB5SThRZVJIWWpfVmF0VnEzd0pwNHJSbktDT3daN294cE1KN3l1ZVVGOHJseWsxQVlualNUVkRrWTM1MjllMk8tRg?oc=5",
+     "t_id": "Lima orang meninggal dalam wabah Nipah di Jagtial, distrik Karimnagar, pada hari Kamis"
+    },
+    {
+     "t": "Nipah outbreak in India: Hunt for patient zero intensifies as Telangana reports five deaths",
+     "src": "Gulf News",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQN2JVVVBqMElXVjZhUHlwelByUlNYeE9iemdoNUlSYlgxS29uSFM1dDN4MjdOSEFjcC1kMWctUEwtNFRqN2QwOUMzVkI2N0xjUUhYTGwwUEhoSTZQZzJmcDNyd21uU0VuSWpLbTNHMlZLeHdTTzY0R0NaUEtacUE1VnhOM3hfeTRVakg3OThLY09tOE95RnJmYmIzWWo5d0pXNExv0gG4AUFVX3lxTE5GeERWemRzYXVYX1I2QmFjSXE2cnNMNUdZNGlZaUpQb1Y4TnFjQXh3S1NDblhvWHNxa1EzcFJKMjZRZVNKRmJNeklweHRNSXExMnh4NlJWMXNSMUFkUndubS1PemlmNmR3Y01nd09TUG1iWTVEckUtOWhlWVVWekZIM2FnSV84djZxX2p5blN5ZmdUeDRpVFdOdUFwc0ZJYzMwMUhSRWJxZWZpYnNieXg5SnFmYWdsaW0?oc=5",
+     "t_id": "Wabah Nipah di India: Perburuan pasien nol meningkat ketika Telangana melaporkan lima kematian"
+    },
+    {
+     "t": "Death toll from Nipah virus rises to five as India races to contain outbreak",
+     "src": "Yahoo News New Zealand",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5IMFREbmtzTkpPUFZDOTBWMWRsSlA5MjFHQk9ockxUM1NUS1QyTkNFdS1TRTVGSjZXZGZWdUpBaHBvenY2dUJmOTZYLUdxeHJVVDJqQ3hwYU1YLVZ3ODh3ZkdRLUlTaUNRSjVTWnR2UHlPZFRzdFp0Yw?oc=5",
+     "t_id": "Korban tewas akibat virus Nipah meningkat menjadi lima saat India berupaya membendung wabah ini"
+    },
+    {
+     "t": "Telangana cancels healthcare staff leave amid Nipah virus outbreak",
+     "src": "India News Network",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMkVwMEduY0kxQXpldjM1OHh5WDRxeFFNZXpPbzV3Vk5xdTlsdkNCRVFUZThvTFpXSHJWRUpidmQyVG5HQk5udHctWGZYbVZLWDlHQUZZeGZyQVBPa3dZS2swY3BrSjBGOWlNRnhQYTN6RzU2b3ZTM2ZPc25JZDY2aTcwQUJQRXlHZkUybFpFM1l5X1VBdmM2Q1Zvd0RhcENEZ3M0UnVPdGc5MlNxS0xMbQ?oc=5",
+     "t_id": "Telangana membatalkan cuti staf layanan kesehatan di tengah wabah virus Nipah"
+    }
+   ],
+   "title_id": "Nepal meningkatkan pengawasan setelah wabah virus Nipah di India"
   },
   {
    "id": "perang-202612100746-b16e",
@@ -290,6 +376,49 @@
    "title_id": "Zona Minyak Fujairah Terkena Kebakaran Setelah Serangan Drone saat UEA Mengatakan Mereka Mencegat Rudal Iran"
   },
   {
+   "id": "siber-202612100842-0710",
+   "cat": "siber",
+   "label": "Serangan siber & gangguan sistem",
+   "lang": "en",
+   "title": "Amadeus outage disrupts more than 100 domestic flights across Japan",
+   "src": "https://www.thetraveler.org/",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYk1XNE94ZjRYcFBPRUlWVWZVa0dMcnYyaWF1a1Ezekp1MVQ2ODQ4Sk5RYnpoR3BmVUxCTmxESFk5ZTFxMDVEcFlLNDd6TmxNYXl6X1JiN1VydUREUEt0SzZBZzI0R0xHekFsNER4S0stcXBXQmdoaDNVd2tQSHdZM2RlRmNTS1R3dzBYR0hQdlpabUI4R3hHaDlhWFc2WVk?oc=5",
+   "sources": 3,
+   "recent6h": 0,
+   "score": 3.0,
+   "level": "sedang",
+   "first": "2026-12-10T08:42:24Z",
+   "last": "2026-12-10T13:55:29Z",
+   "assets": "Saham teknologi & perusahaan terdampak",
+   "more": [
+    {
+     "t": "American Airlines flights resume after brief IT outage led to nationwide ground stop",
+     "src": "ABC News - Breaking News, Latest News and Videos",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeVBualA4LWNuZkc4eTZybC1GdlJFbHo5QV9EWDY5MEFUYTVncjFQdElhYVVYNktKdERYeXY5WWxWeWwxS0Y2ZXd0cVFsZnUxYi1QeU50Sm8zbHZVek5URXRHckpEQUhIXzNJUDhZdzN2NkQ5cm84X0t1ZnZWYk81b0d5MUIzM3lhSWdGdGFrSV9RYjdaOS0yeUdzNm1yMEdSRzBDb9IBqgFBVV95cUxOc2JMNVZ2TXN0RVNJcXRMVXgwMWw0bTdGQnFLcDF3eEJtSndBYTRoSjM2RWwxeUJIdXhNX3ZJWlpFUVB3MjZQcWRoZVBPOXMxYUVaVjk4QmRlZDA4Znl3c1lyOV9RdWQ1QW55bUw1dGVDdHJCYzRabk0xc2VxdU1jSktQX2hyQWhkTHdvYzBPcTJXaUdUclVpTHN0ZTFGbUZhblFENEtlSDBwQQ?oc=5",
+     "t_id": "Penerbangan American Airlines dilanjutkan setelah pemadaman TI singkat yang menyebabkan penghentian penerbangan secara nasional"
+    },
+    {
+     "t": "Amadeus Outage: 116 Japan Airlines Flights Cancelled in One Day",
+     "src": "MiGFlug",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb1I4Um5lV29rSk52Q2NPRmUwdmRNOEc1b2JDMzZTSG9HSlZDSjIwYVdZenFxaWZlQ3JHbVB6NE1kTXA5VEZsNEI2SlhBekp6RWZPYXFxLVZaV21qRVAzMVJXRU5xaGtoRndwQjdYbXpfamxWVWxlXzVoVTVVSEwxTFVNNG1ZdENIQXVLOWRQdVM5dlpGUFR0TFFjS3NidFdVcnpzUVdjX0oyT2x1WFFhWmpIcmJLQQ?oc=5",
+     "t_id": "Pemadaman Amadeus: 116 Penerbangan Japan Airlines Dibatalkan dalam Satu Hari"
+    },
+    {
+     "t": "Japan flight disruptions ease after Amadeus check-in outage",
+     "src": "https://www.thetraveler.org/",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYW5DSDhEajl1Nkt2WEZXX3B0NUh6UEp6amtXUklVY3BLajhKQXRsWTBlUjhyVk84OWl2cXU0UjlpMjd5MUw5UFpCZHllQnUwX2NUY1gxYUFSUGQzOWdPX1N1WkVPa1dTanpCdXhqcEVVTFFRZmlnaEthVm51N1R6d1lvamNxbnVJVUNkSFhMeUU0Zw?oc=5",
+     "t_id": "Gangguan penerbangan di Jepang mereda setelah penghentian check-in Amadeus"
+    },
+    {
+     "t": "Amadeus apologises after system outage disrupts Japan flights",
+     "src": "https://www.thetraveler.org/",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTG0tUGxkUExDeWdtekZ0aGVtQVZ3WHJUaTFRWXdBZUZaa1plZ090VTdfbW5wMmxISHQ2bFdSRG5lSXVQbWJ3ck1jbjV4ZXhJWGZVVzlIaHA0UlF2dmxwbTFTTk5LbEtsLUhnSU5HdnN3cktxRXhaOEZ5YzhFcnUyTmoydnNZVGRYbWZ4Wm5hREk3SzhM?oc=5",
+     "t_id": "Amadeus meminta maaf setelah pemadaman sistem mengganggu penerbangan Jepang"
+    }
+   ],
+   "title_id": "Pemadaman listrik Amadeus mengganggu lebih dari 100 penerbangan domestik di seluruh Jepang"
+  },
+  {
    "id": "indonesia-202612100459-ad5f",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
@@ -368,6 +497,31 @@
    "title_id": "Anggota Parlemen Independen Craig Garland Mengancam Mosi Tidak Percaya Diri Atas Izin Salmon Florfenicol Tasmania"
   },
   {
+   "id": "kesehatan-202612101200-5ae9",
+   "cat": "kesehatan",
+   "label": "Wabah & darurat kesehatan",
+   "lang": "en",
+   "title": "The Measles Outbreak Is Getting a New Plan — Just Not From the CDC",
+   "src": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYVFMUTFWOEt5aWFMWDZuOHI1enRwMHJmQzNMWjgtTjVkUG5SVUt0VjZ5LWEzY19FQVh2bHBxQlhINTNPQzZYZG9zcG5xbDBybXR1NFhOVHdsa2JGSFhFbUpRbjlueFlyeFBqRElaLUhNT18xSFdfX1c1NEpWeVJUQURiWU1pMWF4bHJtY3dUc2Y1NTN3NnhNblhLTEkyZmNlQnpwSVhUYUt5cVRPNjV0Q3ZTNERWUQ?oc=5",
+   "sources": 2,
+   "recent6h": 0,
+   "score": 2.0,
+   "level": "kecil",
+   "first": "2026-12-10T12:00:17Z",
+   "last": "2026-12-10T21:42:41Z",
+   "assets": "Saham farmasi, maskapai, pasar luas",
+   "more": [
+    {
+     "t": "The measles outbreak is getting a new plan — just not from the CDC",
+     "src": "The Iola Register",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNzVvaTJyVEdCaS1BZE50M0ViaGo4TzZ0MDJiM0RyWFRKWU5rQldOQy1NUTI1M1QtR2NsS3ZwajBqNHJBaGxIcXVoaFpZaWY2RUh1Z09TVkVuTG1nV1g1V3E4TDZqa3FJRlpaT0ZXRmF2Y21ueVBBdnp6Y2hnMk9abGJTVFVwVFctY2pZWk1BZUtTMGZmLUlJNXpyVWNiMGdIc2J4T1BwVG9mOUFYVVBxRTFR?oc=5",
+     "t_id": "Wabah campak mendapat rencana baru – hanya saja bukan dari CDC"
+    }
+   ],
+   "title_id": "Wabah Campak Mendapatkan Rencana Baru — Bukan Dari CDC"
+  },
+  {
    "id": "perang-202612101430-cadd",
    "cat": "perang",
    "label": "Perang & serangan militer",
@@ -416,31 +570,6 @@
    ]
   },
   {
-   "id": "perang-202612100939-3372",
-   "cat": "perang",
-   "label": "Perang & serangan militer",
-   "lang": "en",
-   "title": "A missile attack in the Russian city of Bóljov leaves at least two dead and several injured",
-   "src": "Demócrata",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZWxWN0o3cjlmT3FSQ3AycVJRTGJqR3ZMRExLeldrdU1fSEVtaFQ5a0t6M1dISVlnYThxaU5RcUNTdFZUVHctNUVyM1kzNG91Q05lY2hwaFNQSnpuZU5JQWc3WWVicWMwVVNCaGdmeDQ0ektZNngtUVd5ODNnbmFVaXZCaFRDSzVsNWlaNjFOWm1pN0VuS0F3Z1ZmWHBKaG4wM1Rjc3VfX0xCSXpRdUs5YjBaVzNvWGNSdENoUzdObEFVRWVZQ0FUY1dBaElNdjBEUEk2a9IB1AFBVV95cUxQZWxWN0o3cjlmT3FSQ3AycVJRTGJqR3ZMRExLeldrdU1fSEVtaFQ5a0t6M1dISVlnYThxaU5RcUNTdFZUVHctNUVyM1kzNG91Q05lY2hwaFNQSnpuZU5JQWc3WWVicWMwVVNCaGdmeDQ0ektZNngtUVd5ODNnbmFVaXZCaFRDSzVsNWlaNjFOWm1pN0VuS0F3Z1ZmWHBKaG4wM1Rjc3VfX0xCSXpRdUs5YjBaVzNvWGNSdENoUzdObEFVRWVZQ0FUY1dBaElNdjBEUEk2aw?oc=5",
-   "sources": 2,
-   "recent6h": 0,
-   "score": 2.0,
-   "level": "kecil",
-   "first": "2026-12-10T09:39:53Z",
-   "last": "2026-12-10T16:06:30Z",
-   "assets": "Minyak, emas, dolar AS, saham pertahanan",
-   "more": [
-    {
-     "t": "Houthi Missile Attack on Riyadh Skyscraper Leaves 13 Injured, Including One Indian",
-     "src": "Dailyhunt",
-     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQR3pVYU9BVkt2QXpyMWxUR2VhRDNHTGpTSjlhY1k3RmpfQ0lfRzBqdF85U2hLUTJZczFBNHVVMGc0NFh4OHQyemRDY3VxaFdxVXRaNEJCczBKLVlWNlNxMnZKTEVRM05xU1RZN1JmSVRoNVVzRHVKRTMzMHBqYVlvTmJjWUV3YjdYM2x5RWNqdE00TzY5SmhMRXVQTTVJZ09EM3BHWDIyRVlDbzFIWWtkYnVrVE5EQVFLSUhPRUFrdm1nZmNZUi1ibmZ6QXVVbEhXNGJZcFNOV3ZfanJ1MXlaeUcyTzZMdGh2WkN2UmpMOXNnMVdhdURSeFdUSUpyNHRCaFUxdnVR?oc=5",
-     "t_id": "Serangan Rudal Houthi di Pencakar Langit Riyadh Menyebabkan 13 Orang Terluka, Termasuk Satu Orang India"
-    }
-   ],
-   "title_id": "Serangan rudal di kota Bóljov di Rusia menyebabkan sedikitnya dua orang tewas dan beberapa lainnya luka-luka"
-  },
-  {
    "id": "indonesia-202612100304-8312",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
@@ -462,6 +591,56 @@
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTW13d2tuV1ZmYlRzNG5jYUViT0hIczRndF9aRlV0XzBudjlqenBPTndSLWt0NEd4azFXSTQzLTFmYmk1ZTN1elZxcTZaMDZFekVpNVA3YnR1dEwtUjB1cFJfX1BKSElxOU5ZWmN2VTRGT0RyUFZKVkVocUtrUkF1cE9xd2t0eFRsNE9GX1pfZU9TYW44RV9uV3gzTWtVa1Q4YnlWelFXWVh1YnNqV1oxQ05DcFZQX0tsWV9VRlBuTEdpN05xanNNbEg4X1otN3RGM3N5Y0hPZw?oc=5"
     }
    ]
+  },
+  {
+   "id": "siber-202612101048-d4d1",
+   "cat": "siber",
+   "label": "Serangan siber & gangguan sistem",
+   "lang": "en",
+   "title": "Another global ChatGPT outage (resolved)",
+   "src": "Marketing4eCommerce",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORGN6NzUyNklVWkFyUUV4TTNnd3Nib0FpZ1dJRU52M09YM1R3WkdKOHliYmlySFFXUXEtTEhGZE84WGo1U2hiQ3lXc0FiYVdyVnhHT19mTUFyRTA4VmxYeGFVMTh2bUIzdHdHcmZ1MERHTUM2OWpDLTZIeU5Kd2p0TS1zSkkzcTZNblQ1Ym8zVG9SNGtESTgwVFB4c2ZtUQ?oc=5",
+   "sources": 2,
+   "recent6h": 0,
+   "score": 2.0,
+   "level": "kecil",
+   "first": "2026-12-10T10:48:49Z",
+   "last": "2026-12-10T14:22:37Z",
+   "assets": "Saham teknologi & perusahaan terdampak",
+   "more": [
+    {
+     "t": "OpenAI Outage Today: Is OpenAI Down in the UK? Users Report ChatGPT Access, Login, AI Chat, API, Codex and Service Issues | Check Latest Downdetector Status",
+     "src": "The Sunday Guardian",
+     "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPUVRGSnVqMFRybzNTZTc2U25rdXFoVHN3ZnZIRVVVTVlWZ3p4TXRiYWZEaGRRVHlmdHdELW1lVlg0d0hTTDVZOUpBcFBObFp5UFVtbFB1bVlHQmJkU2NLRl84bWdkYi1ENFpGS2VQdl9kZktmbUlCdElJSU1SaWlvVTlkcjRndG5lVGFXU2dJZHRFSnNxZTlWd0pQcFFDbTF3dXljNTc2VzN2VEZSQzRVaHdEbnAyUldTSzFxUDBnTnlNV2RjMU1ObnlBODBrQnFqZDJfYk1hb3VTTGM5alJaWUtKaHM4eWF4cWVQRk05SXhvNS1laWNVNFVQRnlaOVBWSXJITExtV1ViQ1NYeDJjNDRhY1dWNGNZRzVjSnEta0w2QdIBpwJBVV95cUxQZVY1TFAzRW03V25sd2R4c29NN2IxWFFrdVdwZFl1cmk3b3ZJTW50ZFVxb2ZsWEZGS2JHYzJYVUhCZmNDVXN5eHl0aTZQMjVnUF9ETG1ncjN4a1VFaFFnZTZ6ckUtOXFjSWNsbVlOWnFoYWxTNVVPVzlOajJTREtpYkdXTTJzTGt6aVUybmYtdndwdS1ablBvWERKdXVNNWJ6OGpzMDBFQjhaQm9lcG56aVBVVmRDSV9ZSktuNkdEbEdJWS1Ibk1MY0JONnZtMGNia0xrN211LTQ5M2lmdE1sYUFfZUtWMGJQaXlyZV9oQ2plVnN6aVQ2N2FJSlhCV2lnRkNrdzJZcWJNYTEzTXk0aXZvSUZfS3pJUTh1UURFcFB0dU1LdnJZ?oc=5",
+     "t_id": "Pemadaman OpenAI Hari Ini: Apakah OpenAI Tidak Aktif di Inggris? Laporan Pengguna Masalah Akses ChatGPT, Login, Obrolan AI, API, Codex dan Layanan | Periksa Status Downdetector Terbaru"
+    }
+   ],
+   "title_id": "Gangguan ChatGPT global lainnya (terselesaikan)"
+  },
+  {
+   "id": "kesehatan-202612100744-391f",
+   "cat": "kesehatan",
+   "label": "Wabah & darurat kesehatan",
+   "lang": "en",
+   "title": "Telangana Nipah outbreak: No new cases, AP ramps up border surveillance",
+   "src": "The Federal",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSjN5ZEdUaExxMkJsWEUzVFhQYk9UZExranlEZVZsMUZpWTJZQjFqNGxCazY0UHpnNEVnTzdTcmp5S3doQXNpY0xHT2x6Y3ctQktLY2wtem9wRTJEZmJ0XzIwVkRhaXNnSFJaNVBydGJDd09fMnExbU4zbUFxQlNCMExwM29HNVJqVmVOR1g0WGZFQ2JqM2ZrTWEzZmtrYlpfT2YxcXRKMFhzb3l1X1RGT2ZqcFFnakgtcE5DOUZiaU9zeEI5SDNudW5mTQ?oc=5",
+   "sources": 2,
+   "recent6h": 0,
+   "score": 2.0,
+   "level": "kecil",
+   "first": "2026-12-10T07:44:00Z",
+   "last": "2026-12-10T12:57:20Z",
+   "assets": "Saham farmasi, maskapai, pasar luas",
+   "more": [
+    {
+     "t": "\"Fatality rate 40-70%, early care crucial\": Former WHO chief scientist on Nipah outbreak in Telangana",
+     "src": "ANI News",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZjg5c0g4aGFkSjVBaFFIUVRnbHhDY3JYeDIyX0hCVWhxT0FudUsyU2Y3WHg3b3FnS2ZQNkVQdEt2YjBIMjNnVDRRV3FsbWFqSFNWZkdXaTlicndleU91UUVsVU1PQWU1UmwySng5Uk0ybGozb2c4ODJhRU1aVlVsYTl0bTBlaFJGcFRDN3Y3SFV1RmN6dFZFbzZOUlcxYU5MNG9QT2JyZkZ1eTVxUWVrQlJsS3hpMnh0QjVfYXhTUDRDUFRENFBNakRvSWV4dnltbUgyZ0MtWVBjQnN6d2pINGpnUlphQktCSkN5c1drdTA5OFk?oc=5",
+     "t_id": "“Tingkat kematian 40-70%, perawatan dini sangat penting”: Mantan kepala ilmuwan WHO yang menangani wabah Nipah di Telangana"
+    }
+   ],
+   "title_id": "Wabah Telangana Nipah: Tidak ada kasus baru, AP meningkatkan pengawasan perbatasan"
   },
   {
    "id": "perang-202612100226-8abb",
@@ -489,9 +668,5 @@
    "title_id": "Tiga bengkel di pabrik drone Atlant Aero Taganrog kemungkinan besar hancur akibat serangan rudal Neptunus"
   }
  ],
- "errors": [
-  "siber: HTTP Error 429: Too Many Requests",
-  "kesehatan: HTTP Error 429: Too Many Requests",
-  "energi: HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }
