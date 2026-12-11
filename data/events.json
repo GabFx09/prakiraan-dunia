@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T18:37:00Z",
+ "updatedAt": "2026-12-11T18:51:36Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -10,9 +10,9 @@
    "title": "Three killed in Kherson region: Russian missile strikes a farmstead",
    "src": "Корабелов.ІНФО",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSXZDX2pob2N5a2FwTVEtNzZBc3h5UTFrUm1fN05YSVRXZlQtamRrNkRZNzh1a2dPRDhnOUlrNE1iWXVmRkpJUmQyWjRDcGNLV19BMUx6TWNvbnExbEJhX09RUkJGWFVrd2RsbjRxV3c3TmVYYXE2bFhZTFpEaFBCUnNPTUh5YWVBYm9VM1ZqWXpUdE82cHFEaDJFRW5FXzhsN1lqQ2o1bTJLQVVq?oc=5",
-   "sources": 9,
+   "sources": 8,
    "recent6h": 1,
-   "score": 9.5,
+   "score": 8.5,
    "level": "besar",
    "first": "2026-12-10T18:06:54Z",
    "last": "2026-12-11T16:37:35Z",
@@ -46,6 +46,49 @@
    "title_id": "Tiga orang tewas di wilayah Kherson: rudal Rusia menyerang lahan pertanian"
   },
   {
+   "id": "kesehatan-202612102252-f036",
+   "cat": "kesehatan",
+   "label": "Wabah & darurat kesehatan",
+   "lang": "en",
+   "title": "Florida's Record Dengue Outbreak Shows Signs of Winding Down as Officials Weigh Endemic Status",
+   "src": "Wisevoter",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNVRNbVhEME1SYS05SV9rcVJkMUstcU9hQS1NTGRaQk8xRE14VWo0QkFGcE1yaTAzSExvdm53Uktza0lsNF9ueDlqaGRRQ2xzcHZESUJMQUxTSkU1RUd5aUxmUjJ5ZVZFN181V0NwUm5tRmk0WGZaY25KUG1jSHUzczdXNm51aGRzNTdDaWowT29pdw?oc=5",
+   "sources": 5,
+   "recent6h": 4,
+   "score": 7.0,
+   "level": "sedang",
+   "first": "2026-12-10T22:52:00Z",
+   "last": "2026-12-11T18:29:00Z",
+   "assets": "Saham farmasi, maskapai, pasar luas",
+   "more": [
+    {
+     "t": "Florida’s dengue outbreak is waning, but experts worry the virus will stay",
+     "src": "CTV News",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSm12SUFyMEl3aGFaRHZQXzkwT09wTE4wdHJJVHlQaUxpc0hleUZzeS05NGhoVUxERUpkSy0tTjlwSUVkd1FfLTFtTXRFeXA3czdIMWQyYV9kRU9zN1FaN0lBV0Z3aTF3cmdaaDJxU0doRlhmY3dzazdUZ0FITHR3WlBJVjRTZFZITk11VXNJbVBDZVVIYzNxXzVla2ROV0VWei15Slc4cWc1b2djRGRV?oc=5",
+     "t_id": "Wabah demam berdarah di Florida sudah berkurang, namun para ahli khawatir virus ini akan tetap ada"
+    },
+    {
+     "t": "Florida’s dengue outbreak is waning, but experts worry the disease could be taking root",
+     "src": "Toronto Star",
+     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOY0FmdmFjX2QxUENtT3pXRng1dEQ3TE5VOXNDcWFuM2cwQ01rSGd3bWFOWXZpemhscnc2RXhQUDQ2d2NpemxlWUpTSWNiU1FvaHdGd1ZjQm1KUk5SRF84aXo4c3pDNFNJaExNYUZaWG1MLTI3Sjh2aUxkbDNidk9pdDFiUVR3U3dvM1ZybDhueTg5enBjXzJuT3FxSXdDWGdrT1VhV0NhLVpWU2xhUTZKNUJwWTN5UDJDTEhHSGhCYmJsbkNGenZ2aVdmcVFYNzZTek5YVHh5eGpCYjNaVmd3Q2djbGt5WXQteVZQcENmUWlxSjN1OUNPNk1TMDNyVDhMZlJ3SmVHek4tclpoYVJyQ0l4dw?oc=5",
+     "t_id": "Wabah demam berdarah di Florida sudah berkurang, namun para ahli khawatir penyakit ini akan semakin mengakar"
+    },
+    {
+     "t": "Florida's dengue outbreak is waning, but experts worry the disease could be taking root",
+     "src": "WFTV",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQUNjSlBEMXlNRXZEWGZVYVFhVDkzLVdZTjRaTFcyT3NiZ2dYaXpxSFVJdUJ5TnJXNldVTzZRWTlHT19XbTMzQ0p3SVlGSUQ4anBTVmVEbVFWbE1yUFNKX0pJYmp4aHlrVXZLVmRwTEc3NFNfUjNsekpiRXYwQjlaSWJuY0h2NnAxR0E4VGpwM3Q3SUFOQlHSAZYBQVVfeXFMTUFDY0pQRDF5TUV2RFhmVWFRYVQ5My1XWU40WkxXMk9zYmdnWGl6cUhVSXVCeU5yVzZXVU82UVk5R09fV20zM0NKd0lZRklEOGpwU1ZlRG1RVmxNclBTSl9KSWJqeGh5a1V2S1ZkcExHNzRTX1IzbHpKYkV2MEI5WklibmNIdjZwMUdBOFRqcDN0N0lBTkJR?oc=5",
+     "t_id": "Wabah demam berdarah di Florida sudah berkurang, namun para ahli khawatir penyakit ini akan semakin mengakar"
+    },
+    {
+     "t": "Is Florida's dengue outbreak over? Case rise slower after records set",
+     "src": "Sarasota Herald-Tribune",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb2owX1JXVWt1Wlc5VUt4Q1NzcWhjU1lNdmJzUmpkU0c5VDdCVWVMdkh0UEp1bTl4TTdaNkYwNUlNMUhyUDdCS3JlejVidmZERVkwU3JnT2NGMENveWJQZGJPQi1pa0R6ZTZwbHQ0VlhlSUlJLUstUkFvNTlSY3RmVWtfaWhLaEZKeVotc1lpSE44VlZib3gwSlh1X1pPb1RsQXdTWUw0dlhzQXBCQ3BkOEJSUWl1VUpubUE?oc=5",
+     "t_id": "Apakah wabah demam berdarah di Florida sudah berakhir? Kasus meningkat lebih lambat setelah rekor dibuat"
+    }
+   ],
+   "title_id": "Rekor Wabah Demam Berdarah di Florida Menunjukkan Tanda-tanda Mereda saat Para Pejabat Mempertimbangkan Status Endemiknya"
+  },
+  {
    "id": "perang-202612110323-b73f",
    "cat": "perang",
    "label": "Perang & serangan militer",
@@ -53,10 +96,10 @@
    "title": "LIVE: Ukraine war updates: Russian attack injures three, damages buildings in Odesa",
    "src": "Latest news from Azerbaijan",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVkpaR1A2djI1cmFNc2Fuc3RiRm9FS2xHR2dRU3JSbWJuQ1ViLVNnMW0xSFBwdEQ1bFRfN2JBRHdZQi0wZVN6cEItTmR5YVc0N0ZrMC1uVHlVTlR5RVV1VlVheDFJYWpQOExXdUt0UWczT3VNb08xTmxBTGRfaWFIM0d2TlhhR3NrZmpFZUwtN29TVlpjMFdSRG0yWEt3cV94MGo4?oc=5",
-   "sources": 6,
+   "sources": 5,
    "recent6h": 1,
-   "score": 6.5,
-   "level": "besar",
+   "score": 5.5,
+   "level": "sedang",
    "first": "2026-12-11T03:23:06Z",
    "last": "2026-12-11T14:03:51Z",
    "assets": "Minyak, emas, dolar AS, saham pertahanan",
@@ -80,43 +123,44 @@
      "t_id": "Serangan rudal menghantam wilayah Cherkasy di Ukraina"
     },
     {
-     "t": "Russian Missile Strike on Ukraine's Kyiv Region Kills Two, Injures Six",
-     "src": "Caspian Post",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQmEyQ2ZMc1NEY0pmb21YWjZyODVmWmJzTEtfbU5oY0EzM3VELTFGT3I5U192aVBZQW9xMEQ0TGkxYXFQaVhud1BXQ0NyalV2bTVOaGtWak5Ncm92YzNHc3ZrRmktczAxUWdpa2NCeWpPVjlNYnNTaG1HUm5QajRMU0JJT0tyZGZMQ1JxdWlvTGVDMXVXTVJEVVhPZEk2THpMdmww?oc=5"
+     "t": "Russian missile and drone attack hits Ukraine targets",
+     "src": "UkrMedia News",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWV8tbElGVDdJX01wWkpjUHVseVk3RXVvMkZ4ZktRUmtXWmpINDRzbnJkRzRKRUJRdl9UOGJJZ1VaOFhKX3RJNzZiMHFWUzJmWmlRVGZ0RnIzWEVwOEtpd2FUUHVsdGRSLW5GTzBjZ1lGaklXeF9HTWxiOUJJbXZQSkR0TU51VnQzZ0Fiaw?oc=5",
+     "t_id": "Serangan rudal dan drone Rusia menghantam sasaran Ukraina"
     }
    ],
    "title_id": "LANGSUNG: Pembaruan perang Ukraina: Serangan Rusia melukai tiga orang, merusak bangunan di Odessa"
   },
   {
-   "id": "kesehatan-202612102252-f036",
-   "cat": "kesehatan",
-   "label": "Wabah & darurat kesehatan",
-   "lang": "en",
-   "title": "Florida's Record Dengue Outbreak Shows Signs of Winding Down as Officials Weigh Endemic Status",
-   "src": "Wisevoter",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNVRNbVhEME1SYS05SV9rcVJkMUstcU9hQS1NTGRaQk8xRE14VWo0QkFGcE1yaTAzSExvdm53Uktza0lsNF9ueDlqaGRRQ2xzcHZESUJMQUxTSkU1RUd5aUxmUjJ5ZVZFN181V0NwUm5tRmk0WGZaY25KUG1jSHUzczdXNm51aGRzNTdDaWowT29pdw?oc=5",
+   "id": "indonesia-202612110628-869e",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Kerusuhan di Papua, Dua Warga Banyuwangi Jadi Korban: Satu Tewas, Satu Luka",
+   "src": "suara indonesia",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNXdFblpmTTVDUFRUTXVsZGp0ekxER2FCLVQ4ajd3UkU2djN6aGFKbC15djJjdU9wUW5qbl80TjZNaDJNZVZFblk2Z19VeGxTNEk0S2pMT2VDOTlIMzMwZ2JRWWEzbFNMYnJhbWJpYXpvbjFZUXJxNWNTTjBVUWkxOGsteDA1NE1BZVA3RDlFc2RFSG90T1NQYnFGbWVwaEMwbURYWVBYWlN3alNValR4RGRycVgzdWdteXl4SEhudDJYaEk?oc=5",
    "sources": 4,
-   "recent6h": 3,
-   "score": 5.5,
+   "recent6h": 2,
+   "score": 5.0,
    "level": "sedang",
-   "first": "2026-12-10T22:52:00Z",
-   "last": "2026-12-11T18:29:00Z",
-   "assets": "Saham farmasi, maskapai, pasar luas",
+   "first": "2026-12-11T01:10:56Z",
+   "last": "2026-12-11T13:30:00Z",
+   "assets": "IHSG, rupiah, SBN",
    "more": [
     {
-     "t": "Florida's dengue outbreak is waning, but experts worry the disease could be taking root",
-     "src": "The Tribune-Democrat",
-     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNby1CYXZwdzFWTmRTRnJWUG9ScXhURkxDUG1TQmhrTUhkZzdqeDE5Ni0wZlZFLXNSMjR4QkVKaWRXdTJuYThMLXN2S1k3YnZXV3BaTTRkaFdPaWhvVlpkV2dQQTk4eHhLeW51ZHZldjN3NnhxSVhZUTJMcFBKeXhidXJXWHlHSEd4U2ktMG9iWHdmYVFuRTY4d0JENzdRN0VPcmR1LVBPRFVsLU9VSFppS1JJdUpDU2dUeWxpaFNPOWdNd2VTekxDOGRja2VjMVAwVV92V0pvZkJjMlNBQjJVeE43MjZWVnhoaHVQR0thd1lINVE2ZS10dHEwcHk4bEh4dUVIbUQ0MA?oc=5"
+     "t": "62 Perantau Minangkabau Korban Kerusuhan Wamena Dipulangkan ke Sumatra Barat",
+     "src": "Media Indonesia",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVUdQd1lPMzNuYmtkTnpuNFo0TFJpdUZOYkoyNzd6TVc0aGQwc1N2LTBNcG9maXRmRUYtX0h3U3ZxMUdHNml6bUdlS3RDR0l3R2V2RWhLOVQteTRyYjRheWVHNGdISlNjN2JmNHBXZ0lnT1dpOEdmV3l2OUNSMGlLeTJNRFY3cmJsS2pYX0VKX25UOTNLRmJBWkROQnA4dS1KU05PWV90dzNzOEZBbXdYcm5vNm1wN09LV1hCMA?oc=5"
     },
     {
-     "t": "Florida's dengue outbreak is waning, but experts worry the disease could be taking root",
-     "src": "The Independent",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLW9XZFlxcW1QVVA5eUpJaGNBY0FrdER5RFVTS24yem15MlZYVnNDcTE4aGRFN05TbEM2aHFlTjhwQVp6Z01WTXV4LV9vaUF6c3BwWEtYQkNiTmI0ZGpuT0VXVFB2R3p5cE9QOGlQcGt2MkdDS0tPYjY0cE40N0VPMllGcmNGbWRfdWx1anFDZ3JsQU56R1plVkdZdEE4OC16UkQwS0djUmY?oc=5"
+     "t": "Warga Jambewangi Banyuwangi Jadi Korban Kerusuhan Papua Dipulangkan",
+     "src": "TIMES Network AI",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdzF1a0lJb2hEZ0tqdFpUMWNFWm9sM0lpUllKZklBcERRNXNCcFk5NjhkUmN0QjJLd1NROVMxSVNxZnBPekM0WHZkNFNyRVkwRlNRZjBrWThFN1JjYmczQkJJSnJGYXhlQXZuNWFSeDJtLThuQXFpUWF6TnpwUUFjb09MWmY5QXBLMHl1Unh6Nks?oc=5"
     },
     {
-     "t": "Is Florida's dengue outbreak over? Case rise slower after records set",
-     "src": "Sarasota Herald-Tribune",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb2owX1JXVWt1Wlc5VUt4Q1NzcWhjU1lNdmJzUmpkU0c5VDdCVWVMdkh0UEp1bTl4TTdaNkYwNUlNMUhyUDdCS3JlejVidmZERVkwU3JnT2NGMENveWJQZGJPQi1pa0R6ZTZwbHQ0VlhlSUlJLUstUkFvNTlSY3RmVWtfaWhLaEZKeVotc1lpSE44VlZib3gwSlh1X1pPb1RsQXdTWUw0dlhzQXBCQ3BkOEJSUWl1VUpubUE?oc=5"
+     "t": "Warga Toraja Korban Kerusuhan Wamena Dipulangkan, IKT Jayawijaya Apresiasi Gubernur Sulsel",
+     "src": "Lutimterkini",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNam5QMHJFa19CcFpMZ0loLTBjQWJDMnZYYl9aRkZmNDZGUkdLZWdjWVp3cG02WTdIejlBMGpaTFlhRC1DODl2bjM3eFN6S1YwZXFpMW1fRW82WXJtTjhaTWxlX0FRZjE4Ym50Zjd6M2VONkNYYkJZWVB2RDE1WkhpVTBkSE55VmZRQ0o5REJNS1VyQVpIY0cxMGVyNVo3c0N0OGFrLWIxalFLbl9EZWE4d3FxMjY3dw?oc=5"
     }
    ]
   },
@@ -154,7 +198,8 @@
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU3hxdXJENWUxTlBUYkh6QXRESE9zQi0xaVhNLUd1aGwyNXpqMVlVVmRlZldWUENuMloxRFlWWm9xRFo5aXJoUjBfek9ZMzdLVV8xRHp6aExDQnV6cTZfMGxfSTROT2RvYjAweFU1aHBubklmcC1vTXhyQ0hiTmhfei1RZVhsNzRUZW1vV1pZRE0?oc=5",
      "t_id": "Sistem Pengangguran Negara Menjadi Offline Saat Pejabat Menyelidiki Serangan Siber"
     }
-   ]
+   ],
+   "title_id": "Serangan siber membuat sistem penggajian negara menjadi offline. Inilah yang kami ketahui sejauh ini."
   },
   {
    "id": "indonesia-202612102141-2162",
@@ -273,31 +318,6 @@
    "title_id": "Tidak ada kasus Nipah baru di Telangana; wabah terbatas di Jagtial, Karimnagar"
   },
   {
-   "id": "kesehatan-202612102028-f08e",
-   "cat": "kesehatan",
-   "label": "Wabah & darurat kesehatan",
-   "lang": "en",
-   "title": "India quarantines more than 400 people following Nipah virus outbreak",
-   "src": "ITIJ",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTlBLUE10Y29nUDlPc0lTVEtVODRSaXFTeHlaMjVWVUYtc1o0emlCZzNEbTk5MmlZTWVxM18tTGtXVnc5SjBPemo2ZkY4ZnFGOXNzbm4yM2s1MTZLaGY2dGRvbl9OYjJZQi1VNjE1TGozTFB5SkNFUC1RZk9RQnNqQ3V4NlctNGRscFJndFRqQTZiSldocERUNDM1a0pSdw?oc=5",
-   "sources": 2,
-   "recent6h": 1,
-   "score": 2.5,
-   "level": "kecil",
-   "first": "2026-12-10T20:28:45Z",
-   "last": "2026-12-11T15:12:00Z",
-   "assets": "Saham farmasi, maskapai, pasar luas",
-   "more": [
-    {
-     "t": "India Nipah Virus Outbreak Kills Five, Nearly 700 Quarantined",
-     "src": "WE News English",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZFRXRXByeHZKbU5tRjhhNXlGdk15YnMzYjdZYUxyaW5NQ01UWktSaDZ3b0RwMnZDZm1ieVFwTm1GYVlhZm1ONFNsWUhqZFI3WE5kS3hWMkZ0NFNxNlpma0g2bVY3Z3M5bmFJaTFscFpMYVJkYW5ZZ0hZVFVDQmtaaXBWeXpWdThpQVhtZ2tKTEY?oc=5",
-     "t_id": "Wabah Virus Nipah di India Tewaskan Lima Orang, Hampir 700 Orang Dikarantina"
-    }
-   ],
-   "title_id": "India mengkarantina lebih dari 400 orang setelah wabah virus Nipah"
-  },
-  {
    "id": "indonesia-202612110001-7f6c",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
@@ -316,7 +336,7 @@
     {
      "t": "Kisah Warga Lumajang Saat Kerusuhan Wamena, Sembunyi 2 Jam di Selokan Bersama Istri dan Anak",
      "src": "Kompas.com",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLWRQZ3F6ZFBObTRvVXU1UGQ0YVJZcHNTNXZvTEZUd05hZjBFb3A3OUp2LVc3MnZwZWRmRGh4c1V0SHRON0lhdVlxUVdMYlVMbnhMaTRoblA1UjU0bG1XVnpUZkdqS1ZXenpDMGliNUVVMHVvYVlMRGhlSWdTZ2NaOGRjcWVGSE5FZU9jNmYxb0pTVGlYYlFKQjhYdl9neF9DS2xPYnB3bmxlZklrZUlrN2RUaDhRcExON1NmdGdvaw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMXZMNkUzVTVkaktscGIycmRFaFduc0M4SGduUVJycE1EbEpZbUtjYkRfcnFGTmlPWVIyMFJoa1FnMzJ2eXlIY1RJWGVaVHE3MjIxOWtCcDFGd2VjdjlrVWVTTkN2ZVNXSG9aanRQUkFHOFdwbld4X2RaTy1kTDFIakdWeHV0RklaTFppd3k5VVl3RVRoRVducG51VWFTdENremtoTXNiS2lwNDJ1cmxSbVdLbGF6NXBFa1RHTTloQkwyY0pRS3lrTG1fLXpJTkRrTnlmeENnSU15U0p1?oc=5"
     }
    ]
   },
@@ -340,52 +360,6 @@
      "t": "Pecundang Netanyahu Serukan Demo Besar-Besaran Tumbangkan Eisenkot",
      "src": "republika.co.id",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOXkwRGpXTzVROXJlT08tMnFnZUdSN3VVcmdhenVxblRvVUJ1czRaLUR1QTVUN2lmT3RHVWpsaXVkaUtpR2V3UjlhdVVpSm82cnFOOWRQUzUwT0Vkdmp5VVQ5ZlF0RHN0eWIzdVhYRnpPdWtqNXRlS0I2WDctbklhb1U0UjhDRWtTamFhOGFMUDdBc21WTkJqQTZzTkctUDFWZUdrV0VRczUzZHVzNk01Vg?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "indonesia-202612110628-869e",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
-   "title": "Kerusuhan di Papua, Dua Warga Banyuwangi Jadi Korban: Satu Tewas, Satu Luka",
-   "src": "suara indonesia",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNXdFblpmTTVDUFRUTXVsZGp0ekxER2FCLVQ4ajd3UkU2djN6aGFKbC15djJjdU9wUW5qbl80TjZNaDJNZVZFblk2Z19VeGxTNEk0S2pMT2VDOTlIMzMwZ2JRWWEzbFNMYnJhbWJpYXpvbjFZUXJxNWNTTjBVUWkxOGsteDA1NE1BZVA3RDlFc2RFSG90T1NQYnFGbWVwaEMwbURYWVBYWlN3alNValR4RGRycVgzdWdteXl4SEhudDJYaEk?oc=5",
-   "sources": 2,
-   "recent6h": 1,
-   "score": 2.5,
-   "level": "kecil",
-   "first": "2026-12-11T01:10:56Z",
-   "last": "2026-12-11T13:30:00Z",
-   "assets": "IHSG, rupiah, SBN",
-   "more": [
-    {
-     "t": "Dua Kali Alami Kerusuhan di Wamena, Muammar Enggan Balik ke Papua",
-     "src": "Tirasonline.com",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNEZzVlRUOGhrX1JIV1JjZ1RGOG5jaGxtMTVPTEJ5NERiZG4xWWJBVnNxUnRkNXBTVmtxVDNGZklJSkZndzJwRm02NmQ1djJJbFZBU0tyZnR2SEtUSUlOVGp1N1dQdENSeEtKZm1DOWlFMGt3VlVJTFBfWWgyVkxuYjFYYk52aXV4b1VPcEdwRUp1bFRKZnd6MU9ZOWJuRnl3RVBR0gGjAUFVX3lxTE80RnNWVFQ4aGtfUkhXUmNnVEY4bmNobG0xNU9MQnk0RGJkbjFZYkFWc3FSdGQ1cFNWa3FUM0ZmSUlKRmd3MnBGbTY2ZDV2MklsVkFTS3JmdHZIS1RJSU5UanU3V1B0Q1J4S0pmbUM5aUUwa3dWVUlMUF9ZaDJWTG5iMVhiTnZpdXhvVU9wR3BFSnVsVEpmd3oxT1k5Ym5GeXdFUFE?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "indonesia-202612110110-f544",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
-   "title": "62 Perantau Minangkabau Korban Kerusuhan Wamena Dipulangkan ke Sumatra Barat",
-   "src": "Media Indonesia",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVUdQd1lPMzNuYmtkTnpuNFo0TFJpdUZOYkoyNzd6TVc0aGQwc1N2LTBNcG9maXRmRUYtX0h3U3ZxMUdHNml6bUdlS3RDR0l3R2V2RWhLOVQteTRyYjRheWVHNGdISlNjN2JmNHBXZ0lnT1dpOEdmV3l2OUNSMGlLeTJNRFY3cmJsS2pYX0VKX25UOTNLRmJBWkROQnA4dS1KU05PWV90dzNzOEZBbXdYcm5vNm1wN09LV1hCMA?oc=5",
-   "sources": 2,
-   "recent6h": 1,
-   "score": 2.5,
-   "level": "kecil",
-   "first": "2026-12-11T01:10:56Z",
-   "last": "2026-12-11T12:53:00Z",
-   "assets": "IHSG, rupiah, SBN",
-   "more": [
-    {
-     "t": "Warga Toraja Korban Kerusuhan Wamena Dipulangkan, IKT Jayawijaya Apresiasi Gubernur Sulsel",
-     "src": "Lutimterkini",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNam5QMHJFa19CcFpMZ0loLTBjQWJDMnZYYl9aRkZmNDZGUkdLZWdjWVp3cG02WTdIejlBMGpaTFlhRC1DODl2bjM3eFN6S1YwZXFpMW1fRW82WXJtTjhaTWxlX0FRZjE4Ym50Zjd6M2VONkNYYkJZWVB2RDE1WkhpVTBkSE55VmZRQ0o5REJNS1VyQVpIY0cxMGVyNVo3c0N0OGFrLWIxalFLbl9EZWE4d3FxMjY3dw?oc=5"
     }
    ]
   },
@@ -507,31 +481,6 @@
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSkhqdjJWSFROYVc0NWRMeW42ekE5Q1JmSzh0c2daZWVQTEJveTBfLURZa3Z1V3ozN21zbDJfY3NzdXNlTUpRQUJpazQ1ZmMtTWhNd01vNmZ2QTF3YXI2WmNReUtOdjdiVVN2SmstMkw3V2J0Tm90WkNEZ1VxVUpaZXU2dTRpY0tjMjV4UGJMVTdZSHhMZm5xTjI5QTNRNlVNSC1MMDd1NFliRFZxZkZDRXNjWEtGYjdxNFRHMF9BdFJ2N04xVG9hS2ZuUGJ6eFFDdkVQVTR3?oc=5"
     }
    ]
-  },
-  {
-   "id": "politik-202612102227-8dc7",
-   "cat": "politik",
-   "label": "Guncangan politik",
-   "lang": "en",
-   "title": "Independent MP Craig Garland Threatens No-Confidence Motion Over Tasmania's Salmon Florfenicol Permit",
-   "src": "Wisevoter",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeHJQc3puUWFqLU5JMzNvRFpRdjBGQUNTTVlMTjF6QXU2MTQzN1hyamNCUFlPYjU0TFVKaFR0amVvdUg2U3JSOHZXaE1mMGczUlZhNU9heXRuOUd3RVRZOTl2ZjQ0ZEwyZVdxM0I2dHVsZVRMenFoQnMwN2VNa0dWallOaGVxMk5SQ2lZUFlxT1VMZ1RGb25lb1JvT05JVGFmVF9tOEdB?oc=5",
-   "sources": 2,
-   "recent6h": 0,
-   "score": 2.0,
-   "level": "kecil",
-   "first": "2026-12-10T22:27:24Z",
-   "last": "2026-12-11T02:22:00Z",
-   "assets": "Mata uang & obligasi negara terkait",
-   "more": [
-    {
-     "t": "Craig Garland threatens no-confidence motion over salmon antibiotic",
-     "src": "Pulse Tasmania",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdU0xVF9HblVPX1pURnJ5aFhzampjVjVfTTRicHcxSG1HQ3k3SzhxLXkyRUJ4dHJXRDJzY1U5cHJYWHNrRTdFN2VLUW9tVThZd09ISWFLSTVXdFpnZGVoeXIwelFXOHpVOWJWQkZrVEd5dkVlX2gtRmNDbU9yQ3ViRENwcGxFaHFaOU9KOXVaTFRTVDByVGxIVk9BQWVmZF9oT3lHNA?oc=5",
-     "t_id": "Craig Garland mengancam mosi tidak percaya atas antibiotik salmon"
-    }
-   ],
-   "title_id": "Anggota Parlemen Independen Craig Garland Mengancam Mosi Tidak Percaya Diri Atas Izin Salmon Florfenicol Tasmania"
   },
   {
    "id": "siber-202612101939-f27f",
