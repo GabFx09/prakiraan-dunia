@@ -1,15 +1,31 @@
 {
- "updatedAt": "2026-12-11T02:14:43Z",
+ "updatedAt": "2026-12-11T02:29:24Z",
  "source": "Google News RSS",
  "items": [
   {
-   "topic": "geopolitik",
+   "topic": "indonesia",
+   "lang": "id",
+   "t": "Perkuat rupiah, Bank Indonesia perlu naikkan bunga 50 bps?",
+   "src": "IDNFinancials",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMW02a0lsdWJQbzRfZHFwWW9RVWYtZEktNGVXTmRObjVmMUJpYzZmbFdEZ1h2VExTSjZDNDZMUVBkMDdhaWJLaWFSUWk0TVNVUjdZalE2WUhBSlNZeER2dENLV2t5RzE3STA3THpPU1Bkb0tZNnFZYUs5STMwb0ZsYWZMN2tFd2I3RHBFTjZkS00xYjdXRDdUZUJHOWNIeEFvQkE?oc=5",
+   "time": "2026-12-11T02:20:00Z"
+  },
+  {
+   "topic": "indonesia",
+   "lang": "id",
+   "t": "Kurs Dolar AS di BCA, Bank Mandiri, BRI & BNI Hari Ini, Jumat 11 Desember 2026",
+   "src": "investor.id",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTURKcEZJOTdPb1lwSEY5SVJhSmFzRWJVeG1JWmJGcmNrRW4zMkN3cVpERzhoWDBIekNkR05tWWlYX0toc0JSa3hBcjlISEl0bUl1a1pEQmQ3aHF1ckFRbDlpYV9hcUxLV0lSLTRUekFSZXFqeEVrNWtjak1fQmFudTlSOHRpNlg4bm16b205VS1laU8yX3ZUWkhFam1MNkt1TTJWbENNSENXSms?oc=5",
+   "time": "2026-12-11T02:15:00Z"
+  },
+  {
+   "topic": "ai-teknologi",
    "lang": "en",
-   "t": "US claims Iran left with no oil at sea as Hormuz proposal still on table",
-   "src": "Shipping Telegraph",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSWpLdkEtd0xyQkdIUGt3aVdDeVBlMkdlbjJrVWZpbGxNSGJFdWFfWG02c0o5TE94MF9TelEzdlJzaU5TVWFKMEdJR3F4eWRuSmJHZEg0eUFvMkpiWmdvNUhINDJQRjlWWV94a0szZEpmdnFhWkppdDB0UEVrUS1qWTJoaGZCanYwdk4tZWsyVkpNLWtPY2tvN0pEdVR0T056a2FyYURaU21xTnpjR0kxSWxBMWVGRTVEY2lLdA?oc=5",
-   "time": "2026-12-11T02:00:36Z",
-   "t_id": "AS mengklaim Iran tidak memiliki minyak di laut karena proposal Hormuz masih diajukan"
+   "t": "AMD stock fell harder than Nvidia in Thursday's chip selloff",
+   "src": "Startup Fortune",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSzExOE5kX09HZzVBeFlnU25wWGlqbEQ0NDVfalRCTUdaUkFjV3ZnN2M1MURGdmtGY1VaeTduekx4UmdXV0x4LVlLVV9qZmx4bnBlOWlmZDJJY2QzQXktWEluYjFOSEJlZ2g5WFFKXzR4YkZ6MmFPYTZKbGhRLUxXYzBxZnF4ZS1ZWk03eW95M18?oc=5",
+   "time": "2026-12-11T02:14:58Z",
+   "t_id": "Saham AMD jatuh lebih keras daripada Nvidia dalam aksi jual chip pada hari Kamis"
   },
   {
    "topic": "indonesia",
@@ -210,7 +226,7 @@
    "topic": "saham-as",
    "lang": "en",
    "t": "Here’s What Wall Street Is Saying About the Stock Selloff",
-   "src": "Bloomberg",
+   "src": "Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN2FoSm9hc1R3Wl9malpOcDhJdmFVbnhpd0MzWExaa0tCME1NeVVLd3hoSHlHenVyLXpERUlKZlFyQng1UWpkY2cwejBDeDRIdGd1eXBxeU1DZHlwcTc1YVNpc083aXZRS3JsbE5NMkFweUZsSFhlRU5xRk05bFI2Q2JkcHIzOTFsSGFad0lEeWZmd2V1eTFhM2RUbDBTUUhxUGJHbFJXd1BxOGF4MWtHZw?oc=5",
    "time": "2026-12-10T21:32:10Z",
    "t_id": "Inilah Yang Dikatakan Wall Street Tentang Aksi Jual Saham"
@@ -342,6 +358,15 @@
    "t_id": "Fed Menaikkan Suku Bunga Lagi dan Berencana Menaikkan Lebih Banyak"
   },
   {
+   "topic": "geopolitik",
+   "lang": "en",
+   "t": "U.S. Presses for More Hormuz Transits But Offers No Additional Military Support, Sources Say",
+   "src": "gCaptain",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNzRGbWtLaG9sMHNBVjdURVVvMk5LamtpbHJqN0ZLa0hPQjBHUW1rem5SNU1zMVJLbmpRLUhzUFJBU3hqWjhxajRUZXdzSW9jZmtzOXA0WmtfWDdRXy1XaXBSSng2N2hER19WOGRXTlc5V1pVTHUtU0tFZGRNVl9KbWszUUFleWt4ZlJRb0h5TWptLWM1YXZkRC0yYzVpc0FlQ2NibWl0N1hfQzU5Smh0Q0VR?oc=5",
+   "time": "2026-12-10T17:11:50Z",
+   "t_id": "A.S. Menekan Lebih Banyak Transit Hormuz Tapi Tidak Memberikan Dukungan Militer Tambahan, Kata Sumber"
+  },
+  {
    "topic": "emas",
    "lang": "en",
    "t": "Gold Crashes Toward Its Worst Year Since 2013",
@@ -384,15 +409,6 @@
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZXlmd0dZdTBpZ0R2T0wtaGU1X2ZmNzhfeHBNOXE3c0tfOFNkUTE2LV9kMVhIOWtDRTFQZmMzeG94ZGt1VjhDYU4zRnhEcS1HRUEwSkRocGRvQngwR2hYMU0wa29PaXdUSHVpeTlQb3o2UW1NT1gxLU1ydHNnd2VTcjZsa0ZzM0tHYnVibUtZbElpdkt1cHlFZDhNX1ZDLUdmRnBWcHhqeDhQaExPWmtpSDVod1V4ZVZsM0hkNFVCdkFSQmNKNUlGLVdSUmlHQkJq?oc=5",
    "time": "2026-12-10T16:35:00Z",
    "t_id": "Apa arti kenaikan suku bunga The Fed bagi kartu kredit, hipotek, dan tabungan"
-  },
-  {
-   "topic": "ai-teknologi",
-   "lang": "en",
-   "t": "Applied Optoelectronics Sinks 14% in a Week in the AI Selloff. Its Hyperscaler Deals Are Take-or-Pay. Time to Buy?",
-   "src": "TIKR.com",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOcWltMkJkbjBrN0pUVEQxR0FTTEVZUEI2T3R5bUMtSEFxUFQ3Mm5aWkdmd3NrOG84emJ1OHNWTW42M0VPN09LRFcwUktrNW9XbTdZV2g5VE5UVFh3VkRiS1daTHMxeU50ZkRTSk5RLW9VV0p2MUtlYXptYUJoZGFqWEtPNmNGeTQ5MnFWOEJpblQ0UWNlZkJRWjhONVR4YzgtdjVZRThSYks5MERuUnlIZVZsaGNESlRuMnV5a2ZUUnY2Y2NaSXo0eE55VlNoOGZWa0xFTGxYaUNEWGlBN3lRTGs3dW5vWlk3X1Q5cU9jMUZQN0Y0aEZiRzMyWlB3WGNtUjBieG5ybVI?oc=5",
-   "time": "2026-12-10T16:31:54Z",
-   "t_id": "Optoelektronik Terapan Turun 14% dalam Seminggu dalam Aksi Jual AI. Penawaran Hyperscalernya adalah Ambil-atau-Bayar. Saatnya Membeli?"
   },
   {
    "topic": "indonesia",
@@ -455,6 +471,14 @@
    "t_id": "AS Tekan Perusahaan Pelayaran Tingkatkan Lalu Lintas Minyak Melalui Selat Hormuz"
   },
   {
+   "topic": "indonesia",
+   "lang": "id",
+   "t": "BI dan Aparat Musnahkan 16.705 Lembar Uang Palsu, Pecahan Rp100 Ribu Mendominasi",
+   "src": "METRORIAU.COM",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNT3RUb29fZUtXVWRlcUxUY0xwSEZ6dmd3Q1gycnRjTWxRVjlIR29LTVBOUThoTlpReFlfamREV3g2bi14OE80V2dLc2RYN1FuWmw1YWtOX0RDanNrc2cyNHk1Z2x1SHJSOGtncEpBNVpUS19aVDV6dkNJeXV4bHNfZnRSQUl3c2lGeWZ2TmVjdXdiQUhtUG41Y2dOdk1jWndDTGtkaVpNMGE5Y0dWY0lPbDRZQTdjdUFCVkE?oc=5",
+   "time": "2026-12-10T14:15:51Z"
+  },
+  {
    "topic": "emas",
    "lang": "en",
    "t": "Gold Price Forecast: Higher Fed Rate Projections Threaten Rallies",
@@ -462,15 +486,6 @@
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORHlMaUk0aU5vZnBCOC1OX0NmR05BVkVSbDNzNVZCM0dpTktrbGh3VC01RGlIamJrcWNjWXdPSDFNdTJSQ05LSy1rNVpmMUZFZ2MwU1oxM3EzMTU3NnZuTUttTllaMG82SkY4Wjg4ZzJvWTgybVR1QzlkNGFPS3Vxd2dwRk1sVi1nOWhXdlpyNTI5UkQzOHU5UF9vX3JCVE9NNjROdFJwOWNHdDJJNnNkN1lralVrdw?oc=5",
    "time": "2026-12-10T13:31:04Z",
    "t_id": "Perkiraan Harga Emas: Proyeksi Suku Bunga Fed yang Lebih Tinggi Mengancam Reli"
-  },
-  {
-   "topic": "china",
-   "lang": "en",
-   "t": "China and other US trading partners hit back at Trump's new tariff plans",
-   "src": "ABC News - Breaking News, Latest News and Videos",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdTJwU0R5ZUU5WTEtWFZZc3R4dDUwSDFRYXd0U3dUM2hpTWJkZ2hTbk82ejZvWGJvRmUtRkdTVTBaYUxSeVlXRm83dTFvR1o5bERQN2VUaHBUTENoYkRpS0xHTDVUaHh1WDlNUGhybXQyTVRxNno5UGh1VU1CcGtzRmhTNWsyd2MtMk5LM2Izbm1FVkxwZFhFdXhB0gGfAUFVX3lxTFBkNlBmVGlaMG5Pb3pYdXR4WGRjYXh4cVp6UnU2dy1MTjhpZkc1bHhFZ0R1SzlYSTJCTm1TN3dJTW5EUm8yUkh2WTRsVE1od1ZOcDJ4N3JfWFF3cEhBeVJKeDlOWFdtLTNuckMwdDRYU1FwWFpsd1VURlhqODhuRlB3OUVmYVM4NnZDN0JISF9iWHpQQldrcGRXdFRRLTl5aw?oc=5",
-   "time": "2026-12-10T13:23:44Z",
-   "t_id": "Tiongkok dan mitra dagang AS lainnya membalas rencana tarif baru Trump"
   },
   {
    "topic": "kripto",
@@ -507,24 +522,6 @@
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV2dUbU9GWFFhZFFUX0NPOXVDazF6SWpkZURXLVMwcU95RFV5dkc0aWZaZGlyaWVvTEZMMzAtaHNHa3d0b3BXS3d4WHR5ZnplZHdZUm9qM3c3MEp1T2N5WjB4WWtNcjkzVmgycU1EcnFFRHFFQUhaeUV2NkxIY2R3cVRTdWk2aUl3ajBMbXBfa2tkY0ZaT015M05WSTloTXROZlJQVEg3VmdrZFZIUGfSAbMBQVVfeXFMTXZvM1BiUEV5bmhmdzdDbkY4WGJpa1JlaEpRVHRWZUo4TkFha2hscWJtbXNrek5rdHY1NzZyUHhwT2x4VEktaFpJNVByblFPWnAyUjRVTmxFdnpTT2E2dEMzNEdtb0tna0p5RDFSOHZheFhKOWl5VVZyX3Uzd1lvc2lrNnlIN0piRUpLczlyblRTZEJ6ZThHaUZKSGtDQlNsMkRscHpqdWNUR0VjMThaSS1pVXc?oc=5",
    "time": "2026-12-10T12:21:44Z",
    "t_id": "Mengapa Bank Sentral Amerika menaikkan suku bunga dan apakah mereka akan mengekang inflasi?"
-  },
-  {
-   "topic": "kripto",
-   "lang": "en",
-   "t": "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge",
-   "src": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeGRtSUJ2YW0xZEpGZVV2aGxlUl9Vb040S2dKNHhVbjZGWTRZeDFUbmNiQjg1djl5UzhEdERNZHA5RjF3d2UtOW1FaGZ5RDcyRk5kVjdreDhzYS1mUC1UVjBMdi1peTkyR0N4MGNlYjNOa2xNRThma2QyZDljSndPUtIBhgFBVV95cUxNeEE4VkVsVnlrVUc1cXJOdVhDdWk4SDFiSXJ4b0kwTTBsMlh5X0s2Mzg1S2tlNmtWY2Y5N3c2NlZwOVBvN1QxT1c0Z0V2cmpRa3c0MDF1SXdJRWdhMkpLa2VlYm9MZkdSZldLSTczcUlYOFh5eUtuLVg5WU5MNGlCOGxRTERJdw?oc=5",
-   "time": "2026-12-10T12:01:45Z",
-   "t_id": "Apa yang ditunjukkan oleh ETF bitcoin tentang toleransi rasa sakit investor kripto saat harga anjlok"
-  },
-  {
-   "topic": "emas",
-   "lang": "en",
-   "t": "Gold Outlook 2027: Navigating the bends",
-   "src": "World Gold Council",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Pay1CTDItcVd3djlUWVFVclVYNUVRSkhNeko1QXdvVW8wYkdWd3BGUG1lVjFLcXFQQ0tEdVJGTDluMWpCQlRYRThpamlqdFBYazZUaXhuX2xLSS02MWtiN0h5eElsUQ?oc=5",
-   "time": "2026-12-10T12:00:00Z",
-   "t_id": "Gold Outlook 2027: Menavigasi tikungan"
   }
  ],
  "errors": []
