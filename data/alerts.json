@@ -1,7 +1,17 @@
 {
- "updatedAt": "2026-12-11T15:12:01Z",
+ "updatedAt": "2026-12-11T15:41:26Z",
  "channel": "Prakiraan Dunia",
  "items": [
+  {
+   "id": "ev-kesehatan-202612111215-89a9",
+   "time": "2026-12-11T15:41:26Z",
+   "orig": "Ebola outbreak in Congo tops 13,000 confirmed cases",
+   "level": "penting",
+   "kind": "peristiwa",
+   "title": "🌍 Kesehatan: Wabah Ebola di Kongo mencapai 13.000 kasus terkonfirmasi",
+   "body": "Diberitakan 6 media (Howl.Link). Biasanya berdampak ke: Saham farmasi, maskapai, pasar luas. Judul asli: Ebola outbreak in Congo tops 13,000 confirmed cases. Berita lain: Wabah Ebola di Kongo mencapai 13.000 kasus terkonfirmasi (New York Daily News); Kasus Ebola di Kongo mencapai angka 13.000 ketika PBB memperingatkan wabah ini tidak menunjukkan tanda-tanda melambat (The Hans India)",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBJUklkcEtwNG1obzVmUUY3VXlIX054YzVVTmt0MmJFUHZHWndyY2hwX1J3MjI4MWVWYmJr?oc=5"
+  },
   {
    "id": "ev-perang-202612101806-11b5",
    "time": "2026-12-11T15:12:01Z",
@@ -590,16 +600,6 @@
    "title": "Emas melonjak 3,1% dalam sehari",
    "body": "Harga terakhir 3.624. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
    "url": "https://gabfx09.github.io/prakiraan-dunia/#gold"
-  },
-  {
-   "id": "ev-siber-202611222123-81e9",
-   "time": "2026-11-23T02:55:58Z",
-   "orig": "US intelligence chief predicts more tech outages as systems undergo upgrades",
-   "level": "penting",
-   "kind": "peristiwa",
-   "title": "🌍 Siber/gangguan sistem: Kepala intelijen AS memperkirakan akan lebih banyak pemadaman teknologi seiring dengan peningkatan sistem",
-   "body": "Diberitakan 8 media (The Economic Times). Biasanya berdampak ke: Saham teknologi & perusahaan terdampak. Judul asli: US intelligence chief predicts more tech outages as systems undergo upgrades. Berita lain: Kepala intelijen AS memperingatkan akan lebih banyak pemadaman teknologi seiring dengan peningkatan sistem yang sudah tua (Business Upturn); Warga Amerika diperkirakan akan mengalami lebih banyak pemadaman dan gangguan teknologi ketika perusahaan dan lembaga pemerintah menggantikan sistem yang sudah tua, kata pejabat tinggi intelijen AS pada hari Minggu. Baca selengkapnya: https://www.gmanetwork.com/news/topstories/world/1010445/us-i (Facebook)",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORzlzVnM3d21XaHZjRnVNQjFTSkZ4dmpVYnc2Rm1vSzJlelhiUkUwNDJIemJ5TWpvNGlURElGdjJjanBYR0NzSmFtREhZVDc1RlB0RWZiOTU3Ul8tUFpwTUpmdVZQcU84TF9sU1p5T0JGVHRGUXhMM0NfOTE3dF9wSWJsa0dxVnJ1RFBWOG41QUhSUFpxTXlHU0UtLWVsVExMQ29tTTVSWTBNZnFKdjF6dmk2ZFdWUkdlajlOT2VpNUpJQmNWOG9LWEtjdjVYZjRvM0NuN2xUMVl0UldGbnk4SDZ6aXR5Z3JkdU040gHkAUFVX3lxTFA5WFZ0YzF4a2RwYmtXYjlXUEZ0SUVMMnBUdXI5dUFhQS1uTnVCeWdwTWQ4aXZlVE5PdUpadmRMVVpPNWVyMjk5Zjg0d1phUXJ2YkFwLXdlejhSQzZrd0F0NHE0dF9FVFNWT1ZRUXk3RnVrYzM5a2tyYS0zRmFKWTJITG1BUWhKU0l2cFk2UjdNM09Vd0RPSF9NZGFuX3loakNxcFVUN2VCN1p5Z3dTMXc1VzdVYzYtWEh6OEE2V3d1WTBBX3BHWGtsZ2N0UVVtbEZDUTYtLWhsTHVUWkFzLXdfQ1EyXw?oc=5"
   }
  ],
  "sent": [
@@ -622,6 +622,7 @@
   "ev-kesehatan-202612071223-3d6f",
   "ev-kesehatan-202612071633-55de",
   "ev-kesehatan-202612080817-df79",
+  "ev-kesehatan-202612111215-89a9",
   "ev-perang-202611280313-98c2",
   "ev-perang-202611290359-51cf",
   "ev-perang-202612010512-ceae",
@@ -629,7 +630,6 @@
   "ev-perang-202612101806-11b5",
   "ev-politik-202611231527-08cd",
   "ev-siber-202611221953-b54c",
-  "ev-siber-202611222123-81e9",
   "ev-siber-202612070250-c5dc",
   "ev-siber-202612090258-a53d",
   "ev-siber-202612100502-d4fa",
