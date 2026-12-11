@@ -1,7 +1,50 @@
 {
- "updatedAt": "2026-12-11T03:13:34Z",
+ "updatedAt": "2026-12-11T03:28:12Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
+  {
+   "id": "perang-202612100406-8f1a",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
+   "lang": "en",
+   "title": "Russian ballistic missile strikes hit Kyiv and Dnipro, killing four in Kyiv region",
+   "src": "SSBCrack",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaHNqMUpObTFXdVhmX1ZNd0N3b1RfZXJITEdIaTF5YzIzRWRMUWxyWndCVFVvcER1elJxdHM4STEwNk9fQ0prUkZic2ZIY0lhUVdrdkdOS2toem9HU2xRX2c2R2lkUGpDa2JhOFVPN2NQYlhQYkNxRmJVR250VUdTSU5hNjZjbG9FQmNuMmZKTVpyZzgtTzFPcjZOVjZmMkF5OHczekh1TXdpUGpL?oc=5",
+   "sources": 11,
+   "recent6h": 3,
+   "score": 12.5,
+   "level": "besar",
+   "first": "2026-12-10T04:06:04Z",
+   "last": "2026-12-11T03:23:46Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "more": [
+    {
+     "t": "Russian Missiles Damage Kyiv Bridge and Metro Infrastructure",
+     "src": "BeritaJejaring.co.id",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUHlCUFdieWFmdnFyQ1Rrb0RlLWlHSDVzT2xTeXdaS1VVdnduZzdVdmFrQ2VSSGFMd1NJQ21KaUw1WTdQZnVPSjlnMHdpZW5QOGcxZkZwZnN1YkY2ZXhxUmtRTV92RGhIV3Qtc1VwR3FBRC1tbHBZMy1MaVJHQ3hZag?oc=5",
+     "t_id": "Rudal Rusia Merusak Jembatan Kyiv dan Infrastruktur Metro"
+    },
+    {
+     "t": "Russian Missiles Damage Kyiv Bridge and Metro Infrastructure",
+     "src": "Demokratis.co.id",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE45Q1hjUHlzV2lnMDhxeXFpbzdRdHo0aENIV0tKR0pCaDN1QmNqdVhsQkJLWDVwQjZFdkNaVXhUWEhqRUVibzVNaU9RVG1Tenh0MWxrYXNTREFaNVdMWU1ZRVRBUzhBRXlndWdWWmtTQ1FSYy12T3k4Q3hzRQ?oc=5",
+     "t_id": "Rudal Rusia Merusak Jembatan Kyiv dan Infrastruktur Metro"
+    },
+    {
+     "t": "Russian ballistic missiles attack Kyiv, hit infrastructure target, mayor says",
+     "src": "Deccan Herald",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS21OR1JpU091SnZVc2JaU0NfZ1FXLTZFNFgyeVNCYzVMWnFGRXFWRmZyN0FncU1nSnN4aHV4cWdBNUxSRmtWRzdVUFRPWTRJZ3phbGtHNi1qZ3pXTkxPbzhqRFJvcUMwbXFzWkNiLWhQUlh1dEh1SF9YUEFSV1JxTnVZd2NQTVVzMHo5Y0JtdHNobldiajRscEh2SXlGQ0xCU1lkT1Zjb3BvUTVwV0JpR3d6WTBqZ1ZUUnk5bmdLRlZydTA?oc=5",
+     "t_id": "Rudal balistik Rusia menyerang Kyiv, mencapai sasaran infrastruktur, kata walikota"
+    },
+    {
+     "t": "Russia Fires 16 Ballistic Missiles at Kyiv and Dnipro in Under an Hour, Zelenskyy Says",
+     "src": "UNITED24 Media",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaWRpS0tsOFdCcUt3WVhMUERZRzcwTDZOSGcxMXAxbVAtaVVfQl9aZWZuV2xQcXBMSjFfRDhudE1LSDhKU25uTmRrSWRXaDN1aHdmZkZTaFQ4SEYwZG5yU1pqN3RISnV2ejM4Y3pGZ05MbjRrZl94UTlDNU5RWjRJS2NlUUJBOFA4NTdiMFdDWk5rOUxrMVdjbTJQNzg5RmhIZ21iMS1IdGd0UkJzZjJ6U0pYODJjbnJaY0tIZXZJYlFCTG5BZEUwalM2Mnk?oc=5",
+     "t_id": "Rusia Menembakkan 16 Rudal Balistik ke Kyiv dan Dnipro dalam Waktu Kurang dari Satu Jam, Kata Zelenskyy"
+    }
+   ],
+   "title_id": "Serangan rudal balistik Rusia menghantam Kyiv dan Dnipro, menewaskan empat orang di wilayah Kyiv"
+  },
   {
    "id": "indonesia-202612100304-8312",
    "cat": "indonesia",
@@ -41,47 +84,47 @@
    ]
   },
   {
-   "id": "perang-202612100406-62f8",
-   "cat": "perang",
-   "label": "Perang & serangan militer",
+   "id": "siber-202612100502-d4fa",
+   "cat": "siber",
+   "label": "Serangan siber & gangguan sistem",
    "lang": "en",
-   "title": "Russian Missiles Damage Kyiv Bridge and Metro Infrastructure",
-   "src": "cwibc.co.id",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZRnBRcURjZXJzRzcyTlRVTWlXWFR1cmJyNE9LWGpuUGZNaHpTclVodl9HTGFLZExlbEhkc3hQOHV5bmJtSVQwdzZrdmE4UnA2dDlaYV9pTEpGRHZ6UGxWdmdQYUl1TUVRN01FbG5pVHpTNFJ3?oc=5",
-   "sources": 9,
-   "recent6h": 1,
-   "score": 9.5,
+   "title": "Unemployment insurance websites down in several US states after suspected cyberattack",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVFZJNjQwWjE0V2lQYTkwenhISjNtdXNhSTkxc2dMRVdJYnd3SURQcDdzUUt4bEItN0RGN0tTOXZUejJsLU1lTVJ0NHZvdU9Lei1qdlhaYzV2VVF0OWs0MnhGYVBBeVViZTV5VEZlRmptZW5BbTdFSDNpVEwxQ3pWTFBCSUVRclZrczNLMUlLR25RQVRmYW92Y2hzbS0xZm0yNS1MMkpyUjlfWVBZUTcxSHh5U29rVXdyenVIbnJ5R1Y?oc=5",
+   "sources": 8,
+   "recent6h": 0,
+   "score": 8.0,
    "level": "besar",
-   "first": "2026-12-10T04:06:04Z",
-   "last": "2026-12-11T00:15:59Z",
-   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "first": "2026-12-10T05:02:28Z",
+   "last": "2026-12-10T18:09:30Z",
+   "assets": "Saham teknologi & perusahaan terdampak",
    "more": [
     {
-     "t": "Russian ballistic missiles attack Kyiv, hit infrastructure target, mayor says",
-     "src": "Deccan Herald",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS21OR1JpU091SnZVc2JaU0NfZ1FXLTZFNFgyeVNCYzVMWnFGRXFWRmZyN0FncU1nSnN4aHV4cWdBNUxSRmtWRzdVUFRPWTRJZ3phbGtHNi1qZ3pXTkxPbzhqRFJvcUMwbXFzWkNiLWhQUlh1dEh1SF9YUEFSV1JxTnVZd2NQTVVzMHo5Y0JtdHNobldiajRscEh2SXlGQ0xCU1lkT1Zjb3BvUTVwV0JpR3d6WTBqZ1ZUUnk5bmdLRlZydTA?oc=5",
-     "t_id": "Rudal balistik Rusia menyerang Kyiv, mencapai sasaran infrastruktur, kata walikota"
+     "t": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
+     "src": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLV3hTcE1PZWVySVpkcC1YMThfdWJxbGJqWlRzUW83TnZZVmNwajF3LXo2TGJCcS13XzdXbi16d2NOMHE4bG9TU1d1ZTk0OTF0bWJOSmdObmtvUjBlNTdNcHR6MjduQ254dUppQnAyUDVPSG1OcjZrdTlBc19LNUnSAYQBQVVfeXFMTTZZeVU5NHo1LURsOHRiVG9Db3c0R1ZSR3FSa2RxQ0lQaW1CZ1lDTWJFNGRwV3JJSE1kdkRWN2FwRGtiM0dkbUVzU0laXzhEV2pteTBFMDU1V1Q1WUMtVWs3MGlDLVpBR2xOUUtOUUtKSGRqZC02YVZKTFdJLXN2Sk5BUWFR?oc=5",
+     "t_id": "Serangan siber terhadap pengangguran mengganggu situs-situs tunjangan negara. Apa yang harus diketahui oleh pekerja yang menganggur"
     },
     {
-     "t": "Russia Fires 16 Ballistic Missiles at Kyiv and Dnipro in Under an Hour, Zelenskyy Says",
-     "src": "UNITED24 Media",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaWRpS0tsOFdCcUt3WVhMUERZRzcwTDZOSGcxMXAxbVAtaVVfQl9aZWZuV2xQcXBMSjFfRDhudE1LSDhKU25uTmRrSWRXaDN1aHdmZkZTaFQ4SEYwZG5yU1pqN3RISnV2ejM4Y3pGZ05MbjRrZl94UTlDNU5RWjRJS2NlUUJBOFA4NTdiMFdDWk5rOUxrMVdjbTJQNzg5RmhIZ21iMS1IdGd0UkJzZjJ6U0pYODJjbnJaY0tIZXZJYlFCTG5BZEUwalM2Mnk?oc=5",
-     "t_id": "Rusia Menembakkan 16 Rudal Balistik ke Kyiv dan Dnipro dalam Waktu Kurang dari Satu Jam, Kata Zelenskyy"
+     "t": "Unemployment insurance websites down in several states after suspected cyberattack",
+     "src": "NBC News",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObk5rcDl2TXVzYXBXS21LVVc1dU1xeTdsbVdYanVLdDlRSC10dllBVDhEbTFVay00eFFDWWRldTVsSVdwUkc2YkRfajZhc19uNklucUNpMlluWUlwQm9mang4THRjNUJtelAxV1hUdGRKenF1SGpnclEwdm1FLVM5QWxJT0V3bldhLTNscVF6UmN2dlJkMV9PZms5bG1uU25aU25fMHd1NkpsVElicjR4WFZsaGNwZXdSOGlMbHBvVXo5YkY3?oc=5",
+     "t_id": "Situs web asuransi pengangguran mati di beberapa negara bagian setelah dugaan serangan siber"
     },
     {
-     "t": "Russia launches ballistic missile attack on Ukraine: explosions rock Dnipro, infrastructure facility hit in Kyiv",
-     "src": "Головне в Україні",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMUNmWHR1TFRnUDFXZWtqSlc0ZTYxWVNmclAzUXgyS3FOMmJoWVpsWFdHZXpGTGxBaUxyWXpGTThWLTlCLTVkeGdLMHdoaHhFaGt0NVNCTTlfaExKd0xMS1o1SGxzMG90V0M1R1VKY1FzTGpleFBJLTdiaHdzcnVmQTRnNzAtWU9lakpsYjVSUXhoMU5EenRnOXpxcDNmRWstTE1Yb2xCbE56TVhKRDRZTEhvZW90d0t4aUdPcWpqb0lsdlRkRFBqWUpqWE92c1ZYcG9abEIyNTItZ0XSAeABQVVfeXFMUFJNdTNSeW1XZ1ZHZWVjWXI0ZmlCOFkxc21nbFZKSGhqZWdJQzdEZ0Y0MUptLTAzSXZDSnJYZFhxbncyeHp3X1pCMnN3RU1XNW81NzYxemFJN1BhWmh1WC1TUU5Jb0Z1R3kwbHhSeGhhT3lrcWZjN2ZYVDJPdDEyVTRYMWJZVm1aeGpHOWtsUEgwc2VpRHUxNmxqbU1ESnpxRmphRVNqSHd3TWd1ZUZKRHRjdkZBcnV2U2NwcERvSHVxZ2dkQ281NTZORDJYZ3BKQ015TjVKN3N4LUhxNVN3SV8?oc=5",
-     "t_id": "Rusia melancarkan serangan rudal balistik ke Ukraina: ledakan mengguncang Dnipro, fasilitas infrastruktur menghantam Kyiv"
+     "t": "Unemployment insurance websites down in several states after suspected cyberattack",
+     "src": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPakdWTTZqUktUdlRVOWhJa2piUHlQSEZ2ZHBzeVBXcjBONEI2UFJ4U3gtSkxnaTZ2SUhRZWFhekJQNzVpUTNJYS1NV2twTWNfS2NFZllDS2R1ZVBRbExRUUVSU1RzekRWeXhZRUxISW95TE1BdXpmX2p3MVBRVTIzZlo4ZERMQnRqOWNqMFMyd3ZTaThHdVVqWWJlSVh6bHdwbW12NkhUa0g5NTBxbm9YUWNmRV9JTW4xYVdjZkprak5ZenFfbURLS3VVVHFDRzBkYWhGOQ?oc=5",
+     "t_id": "Situs web asuransi pengangguran mati di beberapa negara bagian setelah dugaan serangan siber"
     },
     {
-     "t": "Russian ballistic missiles rock Kyiv, key infrastructure reportedly hit",
-     "src": "The Kyiv Independent",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVW9ZdndZUXIxX2taUVVpdl9Jek83Qjg5NUJkX0E1eGZuaVlYMXpxSkhCb1N1SE5ZcWlMSnJDZVlCYWVHOWNCYVA5R3JqNzFfNWNvNWhrUUJ3OW1RcUUzSDhsNWtKZnY1RHFGRkNuYWFjTV9LWnA5dlNvRGlsWDZZMXB0YXJCYTVKMXhzTVVPMEJ0OFdpVjRDU2hPZG5ibXQwY1F0UzdlTQ?oc=5",
-     "t_id": "Rudal balistik Rusia mengguncang Kyiv, dan infrastruktur utama dilaporkan terkena dampaknya"
+     "t": "AI-Powered Cyberattacks Hit Unemployment Systems in 17 States as Portals Go Dark in Texas, Maryland and More",
+     "src": "International Business Times Australia",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOVpJQ0ZmVjJQUUdMQzRPeHg3bmxmZkw1VEcxWFZRUWVlVktuMC1GdHRHZVJVSjFHQ0Y3eDBZVVUzYXZ0WDl1YUVUTEFTejcteks0LTkwZEtlWGRDZ1FHaW9ZT0dQZnEwYlhjT3dVdnNfT1k3bUpVcG5xdzZhY0xscHZrV2E?oc=5",
+     "t_id": "Serangan Siber yang Didukung AI Menghantam Sistem Pengangguran di 17 Negara Bagian Saat Portal Menjadi Gelap di Texas, Maryland, dan Lainnya"
     }
    ],
-   "title_id": "Rudal Rusia Merusak Jembatan Kyiv dan Infrastruktur Metro"
+   "title_id": "Situs web asuransi pengangguran tidak aktif di beberapa negara bagian AS setelah dugaan serangan siber"
   },
   {
    "id": "kesehatan-202612100506-4bbc",
@@ -127,49 +170,6 @@
    "title_id": "Nepal meningkatkan pengawasan setelah wabah virus Nipah di India"
   },
   {
-   "id": "siber-202612100502-d4fa",
-   "cat": "siber",
-   "label": "Serangan siber & gangguan sistem",
-   "lang": "en",
-   "title": "Unemployment insurance websites down in several US states after suspected cyberattack",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVFZJNjQwWjE0V2lQYTkwenhISjNtdXNhSTkxc2dMRVdJYnd3SURQcDdzUUt4bEItN0RGN0tTOXZUejJsLU1lTVJ0NHZvdU9Lei1qdlhaYzV2VVF0OWs0MnhGYVBBeVViZTV5VEZlRmptZW5BbTdFSDNpVEwxQ3pWTFBCSUVRclZrczNLMUlLR25RQVRmYW92Y2hzbS0xZm0yNS1MMkpyUjlfWVBZUTcxSHh5U29rVXdyenVIbnJ5R1Y?oc=5",
-   "sources": 7,
-   "recent6h": 0,
-   "score": 7.0,
-   "level": "besar",
-   "first": "2026-12-10T05:02:28Z",
-   "last": "2026-12-10T18:09:30Z",
-   "assets": "Saham teknologi & perusahaan terdampak",
-   "more": [
-    {
-     "t": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
-     "src": "CNBC",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLV3hTcE1PZWVySVpkcC1YMThfdWJxbGJqWlRzUW83TnZZVmNwajF3LXo2TGJCcS13XzdXbi16d2NOMHE4bG9TU1d1ZTk0OTF0bWJOSmdObmtvUjBlNTdNcHR6MjduQ254dUppQnAyUDVPSG1OcjZrdTlBc19LNUnSAYQBQVVfeXFMTTZZeVU5NHo1LURsOHRiVG9Db3c0R1ZSR3FSa2RxQ0lQaW1CZ1lDTWJFNGRwV3JJSE1kdkRWN2FwRGtiM0dkbUVzU0laXzhEV2pteTBFMDU1V1Q1WUMtVWs3MGlDLVpBR2xOUUtOUUtKSGRqZC02YVZKTFdJLXN2Sk5BUWFR?oc=5",
-     "t_id": "Serangan siber terhadap pengangguran mengganggu situs-situs tunjangan negara. Apa yang harus diketahui oleh pekerja yang menganggur"
-    },
-    {
-     "t": "Unemployment insurance websites down in several states after suspected cyberattack",
-     "src": "NewsBreak: Local News & Alerts",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPakdWTTZqUktUdlRVOWhJa2piUHlQSEZ2ZHBzeVBXcjBONEI2UFJ4U3gtSkxnaTZ2SUhRZWFhekJQNzVpUTNJYS1NV2twTWNfS2NFZllDS2R1ZVBRbExRUUVSU1RzekRWeXhZRUxISW95TE1BdXpmX2p3MVBRVTIzZlo4ZERMQnRqOWNqMFMyd3ZTaThHdVVqWWJlSVh6bHdwbW12NkhUa0g5NTBxbm9YUWNmRV9JTW4xYVdjZkprak5ZenFfbURLS3VVVHFDRzBkYWhGOQ?oc=5",
-     "t_id": "Situs web asuransi pengangguran mati di beberapa negara bagian setelah dugaan serangan siber"
-    },
-    {
-     "t": "AI-Powered Cyberattacks Hit Unemployment Systems in 17 States as Portals Go Dark in Texas, Maryland and More",
-     "src": "International Business Times Australia",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOVpJQ0ZmVjJQUUdMQzRPeHg3bmxmZkw1VEcxWFZRUWVlVktuMC1GdHRHZVJVSjFHQ0Y3eDBZVVUzYXZ0WDl1YUVUTEFTejcteks0LTkwZEtlWGRDZ1FHaW9ZT0dQZnEwYlhjT3dVdnNfT1k3bUpVcG5xdzZhY0xscHZrV2E?oc=5",
-     "t_id": "Serangan Siber yang Didukung AI Menghantam Sistem Pengangguran di 17 Negara Bagian Saat Portal Menjadi Gelap di Texas, Maryland, dan Lainnya"
-    },
-    {
-     "t": "Cyberattacks Hit Unemployment Systmes in 17 US States: Reports",
-     "src": "Tasnim",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLU5HNkZ1akxJQi1zLTVUb2l3d0pnbkJHcFpaTHAzSHREeFVXdXVIUUNrZm50azJOTnBZZXo1Ukh1czdJTGtaQVBtd1d1OFFsdGxZc0xwRUtoM0NmZlRONE4xM3JXbjBsbXVzbGpESTl4emN2ZHJHYzcyXzhzYU1JRjREcFpNMVFseElBZnZfaUFVeWF1RW5lN2pNWjZaT1NvcWNkbVVCZnJMT0g0TTZ0N2JTWC0tZHNHRGfSAboBQVVfeXFMTi1ORzZGdWpMSUItcy01VG9pd3dKZ25CR3BaWkxwM0h0RHhVV3V1SFFDa2ZudGsyTk5wWWV6NVJIdXM3SUxrWkFQbXdXdThRbHRsWXNMcEVLaDNDZmZUTjROMTNyV24wbG11c2xqREk5eHpjdmRyR2M3Ml84c2FNSUY0RHBaTTFRbHhJQWZ2X2lBVXlhdUVuZTdqTVo2Wk9Tb3FjZG1VQmZyTE9INE02dDdiU1gtLWRzR0Rn?oc=5",
-     "t_id": "Serangan Siber Menghantam Sistem Pengangguran di 17 Negara Bagian AS: Laporan"
-    }
-   ],
-   "title_id": "Situs web asuransi pengangguran tidak aktif di beberapa negara bagian AS setelah dugaan serangan siber"
-  },
-  {
    "id": "perang-202612100746-b16e",
    "cat": "perang",
    "label": "Perang & serangan militer",
@@ -178,13 +178,19 @@
    "src": "Air & Space Forces Magazine",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM3l1RTNPXzJNMzVNcWpKUGEtZGtCcUZTeU9lanhBNjlmUERONjQ0TVRzNXRvdkhUMzNEYTN0S1V0bzN0c3BCLUxoYUZuaWVJMFFOc3BQaVpXdDVvMzQwamNobXJ2OGNncUg4a3dIcWoyTzRyQk1OelQyZ1Y0VExNR3ZB?oc=5",
    "sources": 5,
-   "recent6h": 1,
-   "score": 5.5,
+   "recent6h": 2,
+   "score": 6.0,
    "level": "sedang",
    "first": "2026-12-10T07:46:24Z",
    "last": "2026-12-11T01:08:03Z",
    "assets": "Minyak, emas, dolar AS, saham pertahanan",
    "more": [
+    {
+     "t": "Iran war live: Israel PM Netanyahu ousted as Gadi Eisenkot takes power",
+     "src": "Arabian Business",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5",
+     "t_id": "Perang Iran langsung: PM Israel Netanyahu digulingkan saat Gadi Eisenkot mengambil alih kekuasaan"
+    },
     {
      "t": "FBI warns Iran aspired to attack California with drones in retaliation for war: Alert",
      "src": "ABC News - Breaking News, Latest News and Videos",
@@ -202,12 +208,6 @@
      "src": "DD News",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMUZ6MUpQX1d3VEpvYjUwWWlJZ2RmNEY2WTk3YldIRVpVRFBqcVdodzhjZzd4QjdUQmlWR1VDRnUyQ0VGLTd4Qk1vMHBpZzZYNldWTFdZdWprb3hVQkMxSnRNTWQ3MVNSU2t5NXlLUWlIOTlPQTFabkRhTnp5UkxtQjdFT09WVGhjdnZMMzdobG5sZw?oc=5",
      "t_id": "Berapa banyak orang yang tewas dalam perang AS-Israel melawan Iran?"
-    },
-    {
-     "t": "Iran war live: Trump says US is winning the war and won’t ‘quit’",
-     "src": "Arabian Business",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5",
-     "t_id": "Perang Iran langsung: Trump mengatakan AS memenangkan perang dan tidak akan ‘berhenti’"
     }
    ],
    "title_id": "Anggota Parlemen Mempertanyakan Calon NORAD atas Serangan Udara Mematikan dalam Perang Iran"
@@ -416,6 +416,37 @@
    "title_id": "Zona Minyak Fujairah Terkena Kebakaran Setelah Serangan Drone saat UEA Mengatakan Mereka Mencegat Rudal Iran"
   },
   {
+   "id": "kesehatan-202612100506-4bbc",
+   "cat": "kesehatan",
+   "label": "Wabah & darurat kesehatan",
+   "lang": "en",
+   "title": "Telangana Nipah outbreak: No new cases, AP ramps up border surveillance",
+   "src": "The Federal",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSjN5ZEdUaExxMkJsWEUzVFhQYk9UZExranlEZVZsMUZpWTJZQjFqNGxCazY0UHpnNEVnTzdTcmp5S3doQXNpY0xHT2x6Y3ctQktLY2wtem9wRTJEZmJ0XzIwVkRhaXNnSFJaNVBydGJDd09fMnExbU4zbUFxQlNCMExwM29HNVJqVmVOR1g0WGZFQ2JqM2ZrTWEzZmtrYlpfT2YxcXRKMFhzb3l1X1RGT2ZqcFFnakgtcE5DOUZiaU9zeEI5SDNudW5mTQ?oc=5",
+   "sources": 3,
+   "recent6h": 0,
+   "score": 3.0,
+   "level": "sedang",
+   "first": "2026-12-10T04:39:05Z",
+   "last": "2026-12-10T12:57:20Z",
+   "assets": "Saham farmasi, maskapai, pasar luas",
+   "more": [
+    {
+     "t": "\"Fatality rate 40-70%, early care crucial\": Former WHO chief scientist on Nipah outbreak in Telangana",
+     "src": "ANI News",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZjg5c0g4aGFkSjVBaFFIUVRnbHhDY3JYeDIyX0hCVWhxT0FudUsyU2Y3WHg3b3FnS2ZQNkVQdEt2YjBIMjNnVDRRV3FsbWFqSFNWZkdXaTlicndleU91UUVsVU1PQWU1UmwySng5Uk0ybGozb2c4ODJhRU1aVlVsYTl0bTBlaFJGcFRDN3Y3SFV1RmN6dFZFbzZOUlcxYU5MNG9QT2JyZkZ1eTVxUWVrQlJsS3hpMnh0QjVfYXhTUDRDUFRENFBNakRvSWV4dnltbUgyZ0MtWVBjQnN6d2pINGpnUlphQktCSkN5c1drdTA5OFk?oc=5",
+     "t_id": "“Tingkat kematian 40-70%, perawatan dini sangat penting”: Mantan kepala ilmuwan WHO yang menangani wabah Nipah di Telangana"
+    },
+    {
+     "t": "Telangana Nipah outbreak claims five lives, nearly 700 under surveillance",
+     "src": "The News Minute",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeS1OQlViT0t0MUZPTXNtMTZJRy1udkxiOUhyWTA0VzRWQU1LQkNUZVg0RExCRldPYUZzaHU5LWlGTHNXN2poYnF4T0pDdXFLbTBGTWgxMnc4RXBhanZYWVlmbWNreHBxT3B0YVNRYU1xYkNLUTRVeUR0WVNmOTQ2azZ4WWwtZ0RpMlBkRnZBNnlad1JJOGNERjZaanNsclBVZXhlRVJ6TTlQdHhzNWNRY2NB?oc=5",
+     "t_id": "Wabah Telangana Nipah merenggut lima nyawa, hampir 700 orang berada dalam pengawasan"
+    }
+   ],
+   "title_id": "Wabah Telangana Nipah: Tidak ada kasus baru, AP meningkatkan pengawasan perbatasan"
+  },
+  {
    "id": "kesehatan-202612101200-5ae9",
    "cat": "kesehatan",
    "label": "Wabah & darurat kesehatan",
@@ -539,31 +570,6 @@
     }
    ],
    "title_id": "Gangguan ChatGPT global lainnya (terselesaikan)"
-  },
-  {
-   "id": "kesehatan-202612100506-4bbc",
-   "cat": "kesehatan",
-   "label": "Wabah & darurat kesehatan",
-   "lang": "en",
-   "title": "Telangana Nipah outbreak: No new cases, AP ramps up border surveillance",
-   "src": "The Federal",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSjN5ZEdUaExxMkJsWEUzVFhQYk9UZExranlEZVZsMUZpWTJZQjFqNGxCazY0UHpnNEVnTzdTcmp5S3doQXNpY0xHT2x6Y3ctQktLY2wtem9wRTJEZmJ0XzIwVkRhaXNnSFJaNVBydGJDd09fMnExbU4zbUFxQlNCMExwM29HNVJqVmVOR1g0WGZFQ2JqM2ZrTWEzZmtrYlpfT2YxcXRKMFhzb3l1X1RGT2ZqcFFnakgtcE5DOUZiaU9zeEI5SDNudW5mTQ?oc=5",
-   "sources": 2,
-   "recent6h": 0,
-   "score": 2.0,
-   "level": "kecil",
-   "first": "2026-12-10T04:39:05Z",
-   "last": "2026-12-10T12:57:20Z",
-   "assets": "Saham farmasi, maskapai, pasar luas",
-   "more": [
-    {
-     "t": "Telangana Nipah outbreak claims five lives, nearly 700 under surveillance",
-     "src": "The News Minute",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeS1OQlViT0t0MUZPTXNtMTZJRy1udkxiOUhyWTA0VzRWQU1LQkNUZVg0RExCRldPYUZzaHU5LWlGTHNXN2poYnF4T0pDdXFLbTBGTWgxMnc4RXBhanZYWVlmbWNreHBxT3B0YVNRYU1xYkNLUTRVeUR0WVNmOTQ2azZ4WWwtZ0RpMlBkRnZBNnlad1JJOGNERjZaanNsclBVZXhlRVJ6TTlQdHhzNWNRY2NB?oc=5",
-     "t_id": "Wabah Telangana Nipah merenggut lima nyawa, hampir 700 orang berada dalam pengawasan"
-    }
-   ],
-   "title_id": "Wabah Telangana Nipah: Tidak ada kasus baru, AP meningkatkan pengawasan perbatasan"
   },
   {
    "id": "indonesia-202612100242-fd02",
