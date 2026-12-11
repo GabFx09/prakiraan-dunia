@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T20:05:12Z",
+ "updatedAt": "2026-12-11T20:19:53Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -10,9 +10,9 @@
    "title": "Three killed in Kherson region: Russian missile strikes a farmstead",
    "src": "Корабелов.ІНФО",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSXZDX2pob2N5a2FwTVEtNzZBc3h5UTFrUm1fN05YSVRXZlQtamRrNkRZNzh1a2dPRDhnOUlrNE1iWXVmRkpJUmQyWjRDcGNLV19BMUx6TWNvbnExbEJhX09RUkJGWFVrd2RsbjRxV3c3TmVYYXE2bFhZTFpEaFBCUnNPTUh5YWVBYm9VM1ZqWXpUdE82cHFEaDJFRW5FXzhsN1lqQ2o1bTJLQVVq?oc=5",
-   "sources": 8,
+   "sources": 7,
    "recent6h": 1,
-   "score": 8.5,
+   "score": 7.5,
    "level": "besar",
    "first": "2026-12-11T03:23:06Z",
    "last": "2026-12-11T16:37:35Z",
@@ -46,6 +46,37 @@
    "title_id": "Tiga orang tewas di wilayah Kherson: rudal Rusia menyerang lahan pertanian"
   },
   {
+   "id": "kesehatan-202612102252-f036",
+   "cat": "kesehatan",
+   "label": "Wabah & darurat kesehatan",
+   "lang": "en",
+   "title": "Florida's Record Dengue Outbreak Shows Signs of Winding Down as Officials Weigh Endemic Status",
+   "src": "Wisevoter",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNVRNbVhEME1SYS05SV9rcVJkMUstcU9hQS1NTGRaQk8xRE14VWo0QkFGcE1yaTAzSExvdm53Uktza0lsNF9ueDlqaGRRQ2xzcHZESUJMQUxTSkU1RUd5aUxmUjJ5ZVZFN181V0NwUm5tRmk0WGZaY25KUG1jSHUzczdXNm51aGRzNTdDaWowT29pdw?oc=5",
+   "sources": 3,
+   "recent6h": 2,
+   "score": 4.0,
+   "level": "sedang",
+   "first": "2026-12-10T22:52:00Z",
+   "last": "2026-12-11T18:29:00Z",
+   "assets": "Saham farmasi, maskapai, pasar luas",
+   "more": [
+    {
+     "t": "Florida's Dengue Outbreak Is Waning, but Experts Worry the Disease Could Be Taking Root",
+     "src": "U.S. News & World Report",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdENrUGl3LWh3OG03YWl2Xy1NUm16Nk5hd0p4dC1BbkZCSGJIak9ydktTR1FTX3psWUFJQkZaRnE4NUV2emk3V2N6V2sxZk9oc2JWeU1PcmVGb18wUklBdElERWdQUG9iVnhPQjlnOXpFd2Q1cFRxbV91VEJEbGpqeFlWcXFIVnNFZWRmTmdBRVRuUU1ZTWthREhCa3Jhd3BwQ2w2bmJwdnk0S1pZM3FtdWVkTnoyT1dxakJNc0RCR2VZRGw0SUVKMUV2MmNIMmFPZDNpbkx6Y1R1MFp6VEE?oc=5",
+     "t_id": "Wabah Demam Berdarah di Florida Sudah Menurun, Tapi Para Ahli Khawatir Penyakit Ini Bisa Berakar"
+    },
+    {
+     "t": "Is Florida's dengue outbreak over? Case rise slower after records set",
+     "src": "Sarasota Herald-Tribune",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb2owX1JXVWt1Wlc5VUt4Q1NzcWhjU1lNdmJzUmpkU0c5VDdCVWVMdkh0UEp1bTl4TTdaNkYwNUlNMUhyUDdCS3JlejVidmZERVkwU3JnT2NGMENveWJQZGJPQi1pa0R6ZTZwbHQ0VlhlSUlJLUstUkFvNTlSY3RmVWtfaWhLaEZKeVotc1lpSE44VlZib3gwSlh1X1pPb1RsQXdTWUw0dlhzQXBCQ3BkOEJSUWl1VUpubUE?oc=5",
+     "t_id": "Apakah wabah demam berdarah di Florida sudah berakhir? Kasus meningkat lebih lambat setelah rekor dibuat"
+    }
+   ],
+   "title_id": "Rekor Wabah Demam Berdarah di Florida Menunjukkan Tanda-tanda Mereda saat Para Pejabat Mempertimbangkan Status Endemiknya"
+  },
+  {
    "id": "indonesia-202612110001-7f6c",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
@@ -69,7 +100,40 @@
     {
      "t": "Kisah Warga Lumajang Saat Kerusuhan Wamena, Sembunyi 2 Jam di Selokan Bersama Istri dan Anak",
      "src": "Kompas.com",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLWRQZ3F6ZFBObTRvVXU1UGQ0YVJZcHNTNXZvTEZUd05hZjBFb3A3OUp2LVc3MnZwZWRmRGh4c1V0SHRON0lhdVlxUVdMYlVMbnhMaTRoblA1UjU0bG1XVnpUZkdqS1ZXenpDMGliNUVVMHVvYVlMRGhlSWdTZ2NaOGRjcWVGSE5FZU9jNmYxb0pTVGlYYlFKQjhYdl9neF9DS2xPYnB3bmxlZklrZUlrN2RUaDhRcExON1NmdGdvaw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMXZMNkUzVTVkaktscGIycmRFaFduc0M4SGduUVJycE1EbEpZbUtjYkRfcnFGTmlPWVIyMFJoa1FnMzJ2eXlIY1RJWGVaVHE3MjIxOWtCcDFGd2VjdjlrVWVTTkN2ZVNXSG9aanRQUkFHOFdwbld4X2RaTy1kTDFIakdWeHV0RklaTFppd3k5VVl3RVRoRVducG51VWFTdENremtoTXNiS2lwNDJ1cmxSbVdLbGF6NXBFa1RHTTloQkwyY0pRS3lrTG1fLXpJTkRrTnlmeENnSU15U0p1?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "indonesia-202612110628-869e",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Kerusuhan di Papua, Dua Warga Banyuwangi Jadi Korban: Satu Tewas, Satu Luka",
+   "src": "suara indonesia",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNXdFblpmTTVDUFRUTXVsZGp0ekxER2FCLVQ4ajd3UkU2djN6aGFKbC15djJjdU9wUW5qbl80TjZNaDJNZVZFblk2Z19VeGxTNEk0S2pMT2VDOTlIMzMwZ2JRWWEzbFNMYnJhbWJpYXpvbjFZUXJxNWNTTjBVUWkxOGsteDA1NE1BZVA3RDlFc2RFSG90T1NQYnFGbWVwaEMwbURYWVBYWlN3alNValR4RGRycVgzdWdteXl4SEhudDJYaEk?oc=5",
+   "sources": 4,
+   "recent6h": 0,
+   "score": 4.0,
+   "level": "sedang",
+   "first": "2026-12-11T01:10:56Z",
+   "last": "2026-12-11T13:30:00Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "62 Perantau Minangkabau Korban Kerusuhan Wamena Dipulangkan ke Sumatra Barat",
+     "src": "Media Indonesia",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVUdQd1lPMzNuYmtkTnpuNFo0TFJpdUZOYkoyNzd6TVc0aGQwc1N2LTBNcG9maXRmRUYtX0h3U3ZxMUdHNml6bUdlS3RDR0l3R2V2RWhLOVQteTRyYjRheWVHNGdISlNjN2JmNHBXZ0lnT1dpOEdmV3l2OUNSMGlLeTJNRFY3cmJsS2pYX0VKX25UOTNLRmJBWkROQnA4dS1KU05PWV90dzNzOEZBbXdYcm5vNm1wN09LV1hCMA?oc=5"
+    },
+    {
+     "t": "Warga Jambewangi Banyuwangi Jadi Korban Kerusuhan Papua Dipulangkan",
+     "src": "TIMES Network AI",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdzF1a0lJb2hEZ0tqdFpUMWNFWm9sM0lpUllKZklBcERRNXNCcFk5NjhkUmN0QjJLd1NROVMxSVNxZnBPekM0WHZkNFNyRVkwRlNRZjBrWThFN1JjYmczQkJJSnJGYXhlQXZuNWFSeDJtLThuQXFpUWF6TnpwUUFjb09MWmY5QXBLMHl1Unh6Nks?oc=5"
+    },
+    {
+     "t": "Warga Toraja Korban Kerusuhan Wamena Dipulangkan, IKT Jayawijaya Apresiasi Gubernur Sulsel",
+     "src": "Lutimterkini",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNam5QMHJFa19CcFpMZ0loLTBjQWJDMnZYYl9aRkZmNDZGUkdLZWdjWVp3cG02WTdIejlBMGpaTFlhRC1DODl2bjM3eFN6S1YwZXFpMW1fRW82WXJtTjhaTWxlX0FRZjE4Ym50Zjd6M2VONkNYYkJZWVB2RDE1WkhpVTBkSE55VmZRQ0o5REJNS1VyQVpIY0cxMGVyNVo3c0N0OGFrLWIxalFLbl9EZWE4d3FxMjY3dw?oc=5"
     }
    ]
   },
@@ -191,31 +255,6 @@
    ]
   },
   {
-   "id": "kesehatan-202612102252-f036",
-   "cat": "kesehatan",
-   "label": "Wabah & darurat kesehatan",
-   "lang": "en",
-   "title": "Florida's Dengue Outbreak Is Waning, but Experts Worry the Disease Could Be Taking Root",
-   "src": "U.S. News & World Report",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdENrUGl3LWh3OG03YWl2Xy1NUm16Nk5hd0p4dC1BbkZCSGJIak9ydktTR1FTX3psWUFJQkZaRnE4NUV2emk3V2N6V2sxZk9oc2JWeU1PcmVGb18wUklBdElERWdQUG9iVnhPQjlnOXpFd2Q1cFRxbV91VEJEbGpqeFlWcXFIVnNFZWRmTmdBRVRuUU1ZTWthREhCa3Jhd3BwQ2w2bmJwdnk0S1pZM3FtdWVkTnoyT1dxakJNc0RCR2VZRGw0SUVKMUV2MmNIMmFPZDNpbkx6Y1R1MFp6VEE?oc=5",
-   "sources": 2,
-   "recent6h": 1,
-   "score": 2.5,
-   "level": "kecil",
-   "first": "2026-12-10T22:52:00Z",
-   "last": "2026-12-11T17:55:00Z",
-   "assets": "Saham farmasi, maskapai, pasar luas",
-   "more": [
-    {
-     "t": "Is Florida's dengue outbreak over? Case rise slower after records set",
-     "src": "Sarasota Herald-Tribune",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb2owX1JXVWt1Wlc5VUt4Q1NzcWhjU1lNdmJzUmpkU0c5VDdCVWVMdkh0UEp1bTl4TTdaNkYwNUlNMUhyUDdCS3JlejVidmZERVkwU3JnT2NGMENveWJQZGJPQi1pa0R6ZTZwbHQ0VlhlSUlJLUstUkFvNTlSY3RmVWtfaWhLaEZKeVotc1lpSE44VlZib3gwSlh1X1pPb1RsQXdTWUw0dlhzQXBCQ3BkOEJSUWl1VUpubUE?oc=5",
-     "t_id": "Apakah wabah demam berdarah di Florida sudah berakhir? Kasus meningkat lebih lambat setelah rekor dibuat"
-    }
-   ],
-   "title_id": "Wabah Demam Berdarah di Florida Sudah Menurun, Tapi Para Ahli Khawatir Penyakit Ini Bisa Berakar"
-  },
-  {
    "id": "siber-202612111334-6ad3",
    "cat": "siber",
    "label": "Serangan siber & gangguan sistem",
@@ -314,52 +353,6 @@
    "title_id": "Serangan siber membuat sistem penggajian negara menjadi offline. Inilah yang kami ketahui sejauh ini."
   },
   {
-   "id": "indonesia-202612110628-869e",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
-   "title": "Kerusuhan di Papua, Dua Warga Banyuwangi Jadi Korban: Satu Tewas, Satu Luka",
-   "src": "suara indonesia",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNXdFblpmTTVDUFRUTXVsZGp0ekxER2FCLVQ4ajd3UkU2djN6aGFKbC15djJjdU9wUW5qbl80TjZNaDJNZVZFblk2Z19VeGxTNEk0S2pMT2VDOTlIMzMwZ2JRWWEzbFNMYnJhbWJpYXpvbjFZUXJxNWNTTjBVUWkxOGsteDA1NE1BZVA3RDlFc2RFSG90T1NQYnFGbWVwaEMwbURYWVBYWlN3alNValR4RGRycVgzdWdteXl4SEhudDJYaEk?oc=5",
-   "sources": 2,
-   "recent6h": 0,
-   "score": 2.0,
-   "level": "kecil",
-   "first": "2026-12-11T01:10:56Z",
-   "last": "2026-12-11T13:30:00Z",
-   "assets": "IHSG, rupiah, SBN",
-   "more": [
-    {
-     "t": "Dua Kali Alami Kerusuhan di Wamena, Muammar Enggan Balik ke Papua",
-     "src": "Tirasonline.com",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNEZzVlRUOGhrX1JIV1JjZ1RGOG5jaGxtMTVPTEJ5NERiZG4xWWJBVnNxUnRkNXBTVmtxVDNGZklJSkZndzJwRm02NmQ1djJJbFZBU0tyZnR2SEtUSUlOVGp1N1dQdENSeEtKZm1DOWlFMGt3VlVJTFBfWWgyVkxuYjFYYk52aXV4b1VPcEdwRUp1bFRKZnd6MU9ZOWJuRnl3RVBR0gGjAUFVX3lxTE80RnNWVFQ4aGtfUkhXUmNnVEY4bmNobG0xNU9MQnk0RGJkbjFZYkFWc3FSdGQ1cFNWa3FUM0ZmSUlKRmd3MnBGbTY2ZDV2MklsVkFTS3JmdHZIS1RJSU5UanU3V1B0Q1J4S0pmbUM5aUUwa3dWVUlMUF9ZaDJWTG5iMVhiTnZpdXhvVU9wR3BFSnVsVEpmd3oxT1k5Ym5GeXdFUFE?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "indonesia-202612110110-f544",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
-   "title": "62 Perantau Minangkabau Korban Kerusuhan Wamena Dipulangkan ke Sumatra Barat",
-   "src": "Media Indonesia",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVUdQd1lPMzNuYmtkTnpuNFo0TFJpdUZOYkoyNzd6TVc0aGQwc1N2LTBNcG9maXRmRUYtX0h3U3ZxMUdHNml6bUdlS3RDR0l3R2V2RWhLOVQteTRyYjRheWVHNGdISlNjN2JmNHBXZ0lnT1dpOEdmV3l2OUNSMGlLeTJNRFY3cmJsS2pYX0VKX25UOTNLRmJBWkROQnA4dS1KU05PWV90dzNzOEZBbXdYcm5vNm1wN09LV1hCMA?oc=5",
-   "sources": 2,
-   "recent6h": 0,
-   "score": 2.0,
-   "level": "kecil",
-   "first": "2026-12-11T01:10:56Z",
-   "last": "2026-12-11T12:53:00Z",
-   "assets": "IHSG, rupiah, SBN",
-   "more": [
-    {
-     "t": "Warga Toraja Korban Kerusuhan Wamena Dipulangkan, IKT Jayawijaya Apresiasi Gubernur Sulsel",
-     "src": "Lutimterkini",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNam5QMHJFa19CcFpMZ0loLTBjQWJDMnZYYl9aRkZmNDZGUkdLZWdjWVp3cG02WTdIejlBMGpaTFlhRC1DODl2bjM3eFN6S1YwZXFpMW1fRW82WXJtTjhaTWxlX0FRZjE4Ym50Zjd6M2VONkNYYkJZWVB2RDE1WkhpVTBkSE55VmZRQ0o5REJNS1VyQVpIY0cxMGVyNVo3c0N0OGFrLWIxalFLbl9EZWE4d3FxMjY3dw?oc=5"
-    }
-   ]
-  },
-  {
    "id": "indonesia-202612111146-ee02",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
@@ -399,10 +392,10 @@
    "assets": "Saham teknologi & perusahaan terdampak",
    "more": [
     {
-     "t": "Czech cyberattack takes down interior ministry, police and fire sites",
-     "src": "Around Prague",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOd1Jka2lCNlJjOHBFN2VKNWxjb0lDWVFoYTU0Skh2amlHM0xRaWlYSWk3a1BKMUFJY3Nsc01wSk13U002OEk5R1I4WUplWTZ6XzYyV1diYXFpNWtHVEVMVldpbFo5TjlqSzU1T3lhQ1FOT0xleFlKLWhWM2RrTjY0UmJYWUNLZFQ4Q1Zld1NOWHJVcVJ0NG94YUY0UTlBYW50LUZtazBJRHdidmRZdldHWlh3aXBkVEpHOHUtdUpn?oc=5",
-     "t_id": "Serangan siber di Ceko menghancurkan kementerian dalam negeri, polisi, dan lokasi pemadam kebakaran"
+     "t": "Cyberattack disrupts Czech government websites and eDoklady digital IDs",
+     "src": "Expats.cz",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa284eHd4UGkzaEVmTnRjM3FiNGlBZngzWHUtYVVWS1RYWHhoVzZCZUo0Zl9UMlNmbTVRa1ZkNDFFQkNSQ3B1WHFXZUx3QkM1OS1PdzdSclJBb2x1bjJSN29nWHdweWduelhaT3ZJTS1YRGt1Y2hqVmZXR3dBXzZsTTVRN2pFYmFWSnFZQ2E4QmVTWFZEdU5jd1A0Uk5UMHNxaU56MDFueExZbGZXaFl1OGhn?oc=5",
+     "t_id": "Serangan siber mengganggu situs web pemerintah Ceko dan ID digital eDoklady"
     }
    ],
    "title_id": "Serangan siber terhadap Kementerian Dalam Negeri Ceko mengganggu layanan publik secara nasional"
@@ -448,6 +441,11 @@
    "last": "2026-12-11T07:42:00Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
+    {
+     "t": "15 Polisi Terluka saat Amankan Demo di Kantor PBB, Kena Lemparan Batu hingga Terinjak",
+     "src": "tvbangsa.id",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZE1CZHJlemhYcWNIa2c3bFlTV3VBemw5d3VISGpkNmRYUGxFa2FJSWIxNWNKZUdhQ0EyaWpobXR4Z3NlRThnVGlJMW1ZR2FkVVBmdVJDM3NTSDdCOXdDX09jTm5XSGM3VGhCR09sVE9GaGtNT1lwRVE4QVBobjFqOUphb0pHRllFN096TWlPQTN2R2h0OS04aGUxbm1taHlkTG0yVUdHZ0Q4QnRwLXdzeWF2ZEJiVmRiZVRndXNFSW10UQ?oc=5"
+    },
     {
      "t": "15 Polisi Luka-luka Imbas Demo di Kantor Perwakilan PBB di Jakarta",
      "src": "tvbangsa.id",
