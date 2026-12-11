@@ -1,7 +1,16 @@
 {
- "updatedAt": "2026-12-11T16:09:56Z",
+ "updatedAt": "2026-12-11T16:24:40Z",
  "source": "Google News RSS",
  "items": [
+  {
+   "topic": "kripto",
+   "lang": "en",
+   "t": "TD Cowen Cuts 2027 Bitcoin Target to $104,000 After Quantum Selloff",
+   "src": "Bitcoin Magazine",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11UmxfZXFQVmoxdERwMnhkNTNhc09SQ2otWnN2Y3ZRcWZ0dGxyOEVNdFlULUdocGVUc3dIcThlTE5vMVJIT1JDU21lYWY0N1I0Y0FnaE1mZWFKTVVQQ2I5U1RiM2tXSnRFc0pnUU1LVDlkallG?oc=5",
+   "time": "2026-12-11T16:20:04Z",
+   "t_id": "TD Cowen Memotong Target Bitcoin 2027 menjadi $104,000 Setelah Quantum Selloff"
+  },
   {
    "topic": "geopolitik",
    "lang": "en",
@@ -19,6 +28,15 @@
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcWxDV2gwNURMNzNkTHNHNmZaNE42ZVoxV1RfRGhISkVUTXI3YVVTX1dCSEJ6X25PbDNVSFdBeGRFbVl4aU5OUFk4NGJFbG93SWUxTkNMdFZPM25HM2Y4VDBJOVdkY1hPTm1vRWlFVml6THVBWG9zWnFIZGMxWGhiRHRtMnl3UXgzdk1QSzV3?oc=5",
    "time": "2026-12-11T15:51:33Z",
    "t_id": "Nvidia, Saham Chip Rebound Sebelum Dibuka Setelah Penjualan AI"
+  },
+  {
+   "topic": "ai-teknologi",
+   "lang": "en",
+   "t": "Oil Prices, Energy Stocks, Nvidia | December 11 Barron’s Daily",
+   "src": "Barron's",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNS1NNjJQNWNnR19uSjlST2stcUF3QzFvTklKVzZUYXBoS1RYRzNFYzdZVDAwR1Y0bXIydFl3dWxKdGVReDl3NTBUdTV0R1gzWDhBRHM4MjlqUU5wR2lweE1KNUNVZE5xMjBReHpNdGczNE5NVlhkX2ZyNlFuVWlwVQ?oc=5",
+   "time": "2026-12-11T15:43:00Z",
+   "t_id": "Harga Minyak, Stok Energi, Nvidia | 11 Desember Harian Barron"
   },
   {
    "topic": "ai-teknologi",
@@ -91,24 +109,6 @@
    "time": "2026-12-11T14:07:00Z"
   },
   {
-   "topic": "kripto",
-   "lang": "en",
-   "t": "BTC price range on Dec 11, 2026 at 10am EST Crypto Prediction Market",
-   "src": "Robinhood",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYzgzMG9UTXBDYjE5bGhEYTN3dDRxQXhKR2pTcGtnbmdNZmQ0Z2JpMDNhRDB4Q1BzemZVeWJac0ZpOFNtZm0yVXhicldhWnRWb0tjbXNmS0VhNGxESnNNdk9xZXJoNlhHVkRfWGlRMWltU2VBTkRIVWJBRjN3a05LbG56NC1kaGF3cjJ0WGU5MzRoZzNWN1R0RHRKdXpFSjJjRnNkTXN5cDJMOVdiRGpkMlcwTXJvQ0k?oc=5",
-   "time": "2026-12-11T14:03:38Z",
-   "t_id": "Kisaran harga BTC pada 11 Des 2026 pukul 10 pagi EST Pasar Prediksi Kripto"
-  },
-  {
-   "topic": "kripto",
-   "lang": "en",
-   "t": "Bitcoin Price Slides Below $47,000 Overnight After Wall Street’s Worst Day Since November",
-   "src": "Bitcoin Magazine",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xcXJWNTNGVnVvZVNnZGtZRnJVOHhIMFBKZl9ndjcxaWpxc2pBMHMzUXU2ak0ta0cxVFk1M1o1Q1cxMnlVNnN5OFJoa3AzeTJNVnJ4eFdjSks5cExDY1VvbGhIM3F3N3RsNF9lVmlycE1nWjlHZnpJ?oc=5",
-   "time": "2026-12-11T14:01:22Z",
-   "t_id": "Harga Bitcoin Turun Di Bawah $47,000 Semalam Setelah Hari Terburuk Wall Street Sejak November"
-  },
-  {
    "topic": "emas",
    "lang": "en",
    "t": "Current price of gold as of December 11, 2026",
@@ -118,20 +118,12 @@
    "t_id": "Harga emas saat ini per 11 Desember 2026"
   },
   {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "Kebijakan Fiskal dan Moneter Indonesia dalam Mengendalikan Inflasi serta Me Halaman 1",
-   "src": "Kompasiana.com",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRUh1NGkxM3R4cHlFaHh5UFkwaVlNN2thZ3ZOb0xIR01ZMjJDN2JURnFzRUZ1dUtjSnV2V3dpRVQ4blZTYTFIRHg5Wm9UU3dtSzBoeHAzRTlVYWx2bDE0ZXVtR1RBdWxUdml0akwyeUpWYS1mcGtTT2xGU1dtSXVIcldWa1pSR1pzSTlWZ2ZiM1R5aEdicFBTN2xId0pHRVpQQXE3c0MyNWJhcWxXMllseHJOYTkxSzliSEtFZ3I3enlOUnI0MHRzSTRUTmRGNHpPV0k1bXBKdTBnUQ?oc=5",
-   "time": "2026-12-11T13:41:50Z"
-  },
-  {
    "topic": "bank-sentral",
    "lang": "en",
    "t": "Fed rate hike will hit those with credit card debt hardest",
-   "src": "ABC7 Los Angeles",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYTdmejkwM0xVekFfVXhweTlnb1l0WEtUbmRkcTc2U1E1OGtLUkVtV1RkYkp3YmNjYXBkMVBnRE9ZWWMtYlQtaDRYRkw1bHVqMDNoX1MxeWtFUUJ2SmZvbDUxMzZHQ3VqZ1NzMERjZWg3ZEYtNnNJTElwckxJZm9xNWlPbXB3Q2M?oc=5",
-   "time": "2026-12-11T13:30:26Z",
+   "src": "ABC7 New York",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdnVyMndLYkxnbmhFNXZweFZoLXctbFpjMk1ETUtIOWlHdHZHQTE3RjRaRnBYY3Z3b0pKRHRlM1JLWmlGOFk5dVNwV1NKSEhJZDQ2MHpQVlBZYWZkSHkzVm1tc3VRSjdUVXI2LWpTMU1kaldNaEM0RnR3VkNRNTZfWVpVVnREUmVFUnc?oc=5",
+   "time": "2026-12-11T13:32:32Z",
    "t_id": "Kenaikan suku bunga The Fed akan memberikan pukulan paling berat bagi mereka yang memiliki utang kartu kredit"
   },
   {
@@ -188,15 +180,6 @@
    "t_id": "Prospek Harga Emas 2027: Akankah Harga Naik atau Turun? Dewan Emas Dunia memperkirakan kenaikan sebesar 20% namun memperingatkan adanya koreksi sebesar 15%."
   },
   {
-   "topic": "ai-teknologi",
-   "lang": "en",
-   "t": "Oil Prices, Energy Stocks, Nvidia | December 11 Barron’s Daily",
-   "src": "Barron's",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNS1NNjJQNWNnR19uSjlST2stcUF3QzFvTklKVzZUYXBoS1RYRzNFYzdZVDAwR1Y0bXIydFl3dWxKdGVReDl3NTBUdTV0R1gzWDhBRHM4MjlqUU5wR2lweE1KNUNVZE5xMjBReHpNdGczNE5NVlhkX2ZyNlFuVWlwVQ?oc=5",
-   "time": "2026-12-11T12:39:00Z",
-   "t_id": "Harga Minyak, Stok Energi, Nvidia | 11 Desember Harian Barron"
-  },
-  {
    "topic": "indonesia",
    "lang": "id",
    "t": "BI Pematang Siantar dorong upaya penguatan peran Toppis dalam kendali inflasi",
@@ -214,6 +197,15 @@
    "t_id": "Harga emas hari ini, Jumat 11 Desember 2026: Harga emas anjlok saat pembukaan karena kenaikan suku bunga terasa di seluruh pasar"
   },
   {
+   "topic": "geopolitik",
+   "lang": "en",
+   "t": "IRGC Navy Says Two Oil Tankers Hit Naval Mines East of Strait of Hormuz, Sparking Fires: how 5 outlets framed it",
+   "src": "NewsCord",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNX1VFTm5LX2IyOEVYOVRUZkt1TlJKdmtUNVA3NENhMGdWUnVHTEFpRm5VZzFhdmZmZnVuQU8xbGhkazdFSmY5Z2EtYXo2STlPMmY3Z1Y2ZHpzdjQ4YjJIRUxveHpWN3F5YXJPeGdxOGJsZFU4NDdWVlF2WnNDX0lIRXdfOFlXd3JnMkhwTXFMUHl3QnlhRVZvZGVJblZXVVJSREZxUHZvRHJwY3dqSThoSzFiWFN5Y1BMVG14ZEsxdkoyUlhTUWZFLUNwNkhiOTJfNDJkb0RXckJfUHdxcTltQW1POHhLc3RFT2c?oc=5",
+   "time": "2026-12-11T12:20:28Z",
+   "t_id": "Angkatan Laut IRGC Mengatakan Dua Kapal Tanker Minyak Menghantam Ranjau Laut di Timur Selat Hormuz, Memicu Kebakaran: bagaimana 5 outlet membingkainya"
+  },
+  {
    "topic": "kripto",
    "lang": "en",
    "t": "Bitcoin trades at 33% below its long-term trend, other assets are faring worse",
@@ -221,15 +213,6 @@
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON215M2FXSVY3bVcydHNPVHV6YlNMNVJUT3NuSG5MTHF3NTZFeGduYlRQX0RSNzJQMnVCYmhGNlFNYnc0OU5HT3hxTks1UURFbU9Xa2R4ZWE4cUg3d2tpWlFhY0JadmI0NXE5QTcyTXFsMjBHd2tuMjlVU1RRSjh4cU1RYnBodmZhSE5BcHgxNDRMSkVOZWE1YWRRVy1DTHpjeDZ0YUF4TFhkQThQWC1GUWVhN1RPTXg0LWJmaDJOb3c?oc=5",
    "time": "2026-12-11T12:15:38Z",
    "t_id": "Bitcoin diperdagangkan 33% di bawah tren jangka panjangnya, aset lain bernasib lebih buruk"
-  },
-  {
-   "topic": "geopolitik",
-   "lang": "en",
-   "t": "IRGC Navy Says Two Oil Tankers Hit Naval Mines East of Strait of Hormuz, Sparking Fires: how 5 outlets framed it",
-   "src": "NewsCord",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNX1VFTm5LX2IyOEVYOVRUZkt1TlJKdmtUNVA3NENhMGdWUnVHTEFpRm5VZzFhdmZmZnVuQU8xbGhkazdFSmY5Z2EtYXo2STlPMmY3Z1Y2ZHpzdjQ4YjJIRUxveHpWN3F5YXJPeGdxOGJsZFU4NDdWVlF2WnNDX0lIRXdfOFlXd3JnMkhwTXFMUHl3QnlhRVZvZGVJblZXVVJSREZxUHZvRHJwY3dqSThoSzFiWFN5Y1BMVG14ZEsxdkoyUlhTUWZFLUNwNkhiOTJfNDJkb0RXckJfUHdxcTltQW1POHhLc3RFT2c?oc=5",
-   "time": "2026-12-11T12:02:05Z",
-   "t_id": "Angkatan Laut IRGC Mengatakan Dua Kapal Tanker Minyak Menghantam Ranjau Laut di Timur Selat Hormuz, Memicu Kebakaran: bagaimana 5 outlet membingkainya"
   },
   {
    "topic": "china",
@@ -299,6 +282,15 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWl9LWjFNdXRoNmxjSEJlS2Y5a0d0Ui1lZ2JsOHNSQWxxVlVTOXl6RWVIaWFKV1dwZGZxeE10SXJveDJobWdtdHdidGpyV29UODR6akRJQlVFaXhKYmU3dVRtVEVpaGN0S21Sa0RpTzBKdW1qWFU1OG4zMTMyMzl4UUJiNFJWd1pXS3dJeVVjdTY1NVpBcGlyTU9mWDlLX3JHa09lcWVFRzd3YVU?oc=5",
    "time": "2026-12-11T10:28:49Z",
    "t_id": "Perkiraan Bitcoin: ketakutan komputasi kuantum menyeret BTC ke $50,000"
+  },
+  {
+   "topic": "geopolitik",
+   "lang": "en",
+   "t": "IRGC says two oil tankers hit naval mines in Strait of Hormuz, sparking fires",
+   "src": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ0hhLXg0ZnJkY013elo2RWQxWXpZckhzSmtrQVNxV1hZckRpaXltaUo2cXk3aHp5Z2xhaHZxLWhqTGk4Q3NHMmhrSlN1MlNPMFVxdmpzOHVZVzJsMDBCMUdrcFE0Y08wM3dNWHBncVk2WjVIeVl3QzM2aXkyLTF3TGRYZmFpTUxCTjRtcUEtZENmdk5VeTdzbGFzcXFzVGNLMkpNcnR5UW42UTQ0aHB4OUJTT2JYWHFmNzE1VDJLbw?oc=5",
+   "time": "2026-12-11T10:26:58Z",
+   "t_id": "IRGC mengatakan dua kapal tanker minyak menabrak ranjau laut di Selat Hormuz, sehingga memicu kebakaran"
   },
   {
    "topic": "geopolitik",
@@ -475,6 +467,14 @@
    "src": "KONTAN",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbzIwUHdoWWJqRGtCa2VLZVVpUE9IZDhQdHFFWHVWd2hYVEpVU2hBLVo2RHJldTZlVC1PUGIwRUw0a01yaFQ3WTNhR1BWbTlvalhCQkZfZDNLdkc5TjA3NGlFTzZJakhiX3MzckVncnJIMFREOF9PMk13bEMzX3FvcllVX2dKYkJBZVQ2cld3aGNTeHNlT3Z0Y1habTNkRlFMcmxMRA?oc=5",
    "time": "2026-12-11T01:39:10Z"
+  },
+  {
+   "topic": "indonesia",
+   "lang": "id",
+   "t": "Harga Pangan Berisiko Tekan Inflasi Indonesia pada 2027",
+   "src": "Limapagi",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LeTZoejJwT1pCdm9BWVlkb2tjUmFwZDRBbklqY3RET19PQnFqbmszRUduN2pFMS1WSW1tQ1JXdi1KM2UwTzh2c0ZuLV9mZUNSY2MzenQ0X2xaSUdFNFo3U0FBN2NYZw?oc=5",
+   "time": "2026-12-11T01:25:44Z"
   },
   {
    "topic": "kripto",
