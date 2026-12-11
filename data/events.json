@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T19:50:34Z",
+ "updatedAt": "2026-12-11T20:05:12Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -10,9 +10,9 @@
    "title": "Three killed in Kherson region: Russian missile strikes a farmstead",
    "src": "Корабелов.ІНФО",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSXZDX2pob2N5a2FwTVEtNzZBc3h5UTFrUm1fN05YSVRXZlQtamRrNkRZNzh1a2dPRDhnOUlrNE1iWXVmRkpJUmQyWjRDcGNLV19BMUx6TWNvbnExbEJhX09RUkJGWFVrd2RsbjRxV3c3TmVYYXE2bFhZTFpEaFBCUnNPTUh5YWVBYm9VM1ZqWXpUdE82cHFEaDJFRW5FXzhsN1lqQ2o1bTJLQVVq?oc=5",
-   "sources": 7,
-   "recent6h": 2,
-   "score": 8.0,
+   "sources": 8,
+   "recent6h": 1,
+   "score": 8.5,
    "level": "besar",
    "first": "2026-12-11T03:23:06Z",
    "last": "2026-12-11T16:37:35Z",
@@ -25,6 +25,12 @@
      "t_id": "LANGSUNG: Pembaruan perang Ukraina: Serangan Rusia melukai tiga orang, merusak bangunan di Odessa"
     },
     {
+     "t": "Ukraine strikes Russian plant supplying Iskander, Kinzhal missile components, General Staff says",
+     "src": "The Kyiv Independent",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdV9XWXlYVU93ajlCLVBRd0FfYUlYTDZOb1RDa2MwMDRTWXFKV3NQZENHVEtQVm5XZGxYQ0NQZWY1eEZhX1Nnc25wTGZFWkFoZjJ3TVNCNm96V0RUNnJ0dncyeGxHSjBPd0E5TWlkWmlreHFacGRPckxkWWF1NU5WaGNEdHFZSS1tRzVqekZNTU9UZDBrakZQbUExb1hnRUE1VkZvSW9DSllDOXFja1JwRGg4V0pzR0U3WEJ0UmtPNzc?oc=5",
+     "t_id": "Ukraina menyerang pabrik Rusia yang memasok komponen rudal Iskander dan Kinzhal, kata Staf Umum"
+    },
+    {
      "t": "A Deadly Russian Strike Hits Ukraine's Kyiv Region After A 16-Missile Barrage, Officials Say",
      "src": "ETV Bharat",
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMjhIV0FUQXIxa0Y4X0ktNVJqODdHLVJ5WXpwSjF1c1dXTHFqLU0ta2VrWGQzaFdEd2dBVWFTOElZdjM5MkhpTDBvOE54ejlEQ29UVHM4N0ZFR1ZwakVJNWE5c2NPMEZuN1cydjh5NWNRZjg0QVEydTlPbXBkWjZmb2JLVWRQM3d1dzlMd2hId1NUWUdNUE5jclBsdVp3MDZGeWtZbnp3enBZWEZ1bjZvYi05WDBPWTQ3RGlWendmRnR4MWlseFRxWEtQdw?oc=5",
@@ -35,147 +41,35 @@
      "src": "UkrMedia News",
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44QV9weU5aemdRNmlJR1FiN21tck5iU2VEMzhmSGFaSFFFeTZLbHlQcGEtTFRRNVZkZ1JUeEoxVU5kRlJ3Y0dXSGNwclktUHRQdmJibGhkY19nZWZtYkVVbldlWU9WTHhvYlp3XzhrTlJwdFlsVEROTmtB?oc=5",
      "t_id": "Pemadaman listrik di Ukraina setelah serangan rudal 11 Desember"
-    },
-    {
-     "t": "Three killed, nine injured in Russian missile and drone strikes on Dnipropetrovsk region",
-     "src": "RBC-Ukraine",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNakFhWGtaZnh5Sm1zX0N5YnczZUhqX09vdGM1OXgyUFMxTDZOS0VYU2RRb1U2eDZPS3dpQVRaRE1sZ1NKNEZiQVBKOG1XTElIMTFGcmRpNDVZNXdYWEVWT09mUmZwTmM4UVdBdzE5NS00MThsWDJtVXJwakQ2SXFHekFTc21Pb1dhTWFDM2R5U0ItRk5zeFFN?oc=5",
-     "t_id": "Tiga tewas, sembilan terluka dalam serangan rudal dan drone Rusia di wilayah Dnipropetrovsk"
     }
    ],
    "title_id": "Tiga orang tewas di wilayah Kherson: rudal Rusia menyerang lahan pertanian"
-  },
-  {
-   "id": "kesehatan-202612102252-f036",
-   "cat": "kesehatan",
-   "label": "Wabah & darurat kesehatan",
-   "lang": "en",
-   "title": "Florida’s dengue outbreak is waning, but experts worry the virus will stay",
-   "src": "CTV News",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSm12SUFyMEl3aGFaRHZQXzkwT09wTE4wdHJJVHlQaUxpc0hleUZzeS05NGhoVUxERUpkSy0tTjlwSUVkd1FfLTFtTXRFeXA3czdIMWQyYV9kRU9zN1FaN0lBV0Z3aTF3cmdaaDJxU0doRlhmY3dzazdUZ0FITHR3WlBJVjRTZFZITk11VXNJbVBDZVVIYzNxXzVla2ROV0VWei15Slc4cWc1b2djRGRV?oc=5",
-   "sources": 3,
-   "recent6h": 2,
-   "score": 4.0,
-   "level": "sedang",
-   "first": "2026-12-10T22:52:00Z",
-   "last": "2026-12-11T18:18:41Z",
-   "assets": "Saham farmasi, maskapai, pasar luas",
-   "more": [
-    {
-     "t": "Florida's dengue outbreak is waning, but experts worry the disease could be taking root",
-     "src": "Bozeman Daily Chronicle",
-     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOU2tyME1qUURIemVWQXg4X2hhTHN5XzYzUl9FT185SmtLd0ptYzlIVlRVdkhPZFJEaXpuMnpyWVBhdXN3SHJUUXRGMkxYSzIzdEFfZC16V29NdHB2UkFaaS1JRDZxQ0tHdTBfNng4THpFUTkwem43cTJydWhXZTB0d2d5aGZKdUprVFY2ck5yYXNIek1TQkZHRHNDN2ZyZ2tZZzFqdGQyc3kwaTFQdE4tX0hUbnotT040bmFYSzFIMXQ3dGQ2T0hBdVdyTUNIN3NvR0gydFBwbGhpZ1N4eElMeFRuYk14MmtVblpIQll3a0g0eGI5RC1pOV9ieGtjRkZ0U0ZqUHpsZnJ5bDFnWjREWA?oc=5",
-     "t_id": "Wabah demam berdarah di Florida sudah berkurang, namun para ahli khawatir penyakit ini akan semakin mengakar"
-    },
-    {
-     "t": "Is Florida's dengue outbreak over? Case rise slower after records set",
-     "src": "Sarasota Herald-Tribune",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb2owX1JXVWt1Wlc5VUt4Q1NzcWhjU1lNdmJzUmpkU0c5VDdCVWVMdkh0UEp1bTl4TTdaNkYwNUlNMUhyUDdCS3JlejVidmZERVkwU3JnT2NGMENveWJQZGJPQi1pa0R6ZTZwbHQ0VlhlSUlJLUstUkFvNTlSY3RmVWtfaWhLaEZKeVotc1lpSE44VlZib3gwSlh1X1pPb1RsQXdTWUw0dlhzQXBCQ3BkOEJSUWl1VUpubUE?oc=5",
-     "t_id": "Apakah wabah demam berdarah di Florida sudah berakhir? Kasus meningkat lebih lambat setelah rekor dibuat"
-    }
-   ],
-   "title_id": "Wabah demam berdarah di Florida sudah berkurang, namun para ahli khawatir virus ini akan tetap ada"
-  },
-  {
-   "id": "indonesia-202612110628-869e",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
-   "title": "Kerusuhan di Papua, Dua Warga Banyuwangi Jadi Korban: Satu Tewas, Satu Luka",
-   "src": "suara indonesia",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNXdFblpmTTVDUFRUTXVsZGp0ekxER2FCLVQ4ajd3UkU2djN6aGFKbC15djJjdU9wUW5qbl80TjZNaDJNZVZFblk2Z19VeGxTNEk0S2pMT2VDOTlIMzMwZ2JRWWEzbFNMYnJhbWJpYXpvbjFZUXJxNWNTTjBVUWkxOGsteDA1NE1BZVA3RDlFc2RFSG90T1NQYnFGbWVwaEMwbURYWVBYWlN3alNValR4RGRycVgzdWdteXl4SEhudDJYaEk?oc=5",
-   "sources": 4,
-   "recent6h": 0,
-   "score": 4.0,
-   "level": "sedang",
-   "first": "2026-12-11T01:10:56Z",
-   "last": "2026-12-11T13:30:00Z",
-   "assets": "IHSG, rupiah, SBN",
-   "more": [
-    {
-     "t": "62 Perantau Minangkabau Korban Kerusuhan Wamena Dipulangkan ke Sumatra Barat",
-     "src": "Media Indonesia",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVUdQd1lPMzNuYmtkTnpuNFo0TFJpdUZOYkoyNzd6TVc0aGQwc1N2LTBNcG9maXRmRUYtX0h3U3ZxMUdHNml6bUdlS3RDR0l3R2V2RWhLOVQteTRyYjRheWVHNGdISlNjN2JmNHBXZ0lnT1dpOEdmV3l2OUNSMGlLeTJNRFY3cmJsS2pYX0VKX25UOTNLRmJBWkROQnA4dS1KU05PWV90dzNzOEZBbXdYcm5vNm1wN09LV1hCMA?oc=5"
-    },
-    {
-     "t": "Warga Jambewangi Banyuwangi Jadi Korban Kerusuhan Papua Dipulangkan",
-     "src": "TIMES Network AI",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdzF1a0lJb2hEZ0tqdFpUMWNFWm9sM0lpUllKZklBcERRNXNCcFk5NjhkUmN0QjJLd1NROVMxSVNxZnBPekM0WHZkNFNyRVkwRlNRZjBrWThFN1JjYmczQkJJSnJGYXhlQXZuNWFSeDJtLThuQXFpUWF6TnpwUUFjb09MWmY5QXBLMHl1Unh6Nks?oc=5"
-    },
-    {
-     "t": "Warga Toraja Korban Kerusuhan Wamena Dipulangkan, IKT Jayawijaya Apresiasi Gubernur Sulsel",
-     "src": "Lutimterkini",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNam5QMHJFa19CcFpMZ0loLTBjQWJDMnZYYl9aRkZmNDZGUkdLZWdjWVp3cG02WTdIejlBMGpaTFlhRC1DODl2bjM3eFN6S1YwZXFpMW1fRW82WXJtTjhaTWxlX0FRZjE4Ym50Zjd6M2VONkNYYkJZWVB2RDE1WkhpVTBkSE55VmZRQ0o5REJNS1VyQVpIY0cxMGVyNVo3c0N0OGFrLWIxalFLbl9EZWE4d3FxMjY3dw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "perang-202612101925-29d6",
-   "cat": "perang",
-   "label": "Perang & serangan militer",
-   "lang": "en",
-   "title": "Russian ballistic missiles rock Kyiv, damage critical water infrastructure",
-   "src": "The Kyiv Independent",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVW9ZdndZUXIxX2taUVVpdl9Jek83Qjg5NUJkX0E1eGZuaVlYMXpxSkhCb1N1SE5ZcWlMSnJDZVlCYWVHOWNCYVA5R3JqNzFfNWNvNWhrUUJ3OW1RcUUzSDhsNWtKZnY1RHFGRkNuYWFjTV9LWnA5dlNvRGlsWDZZMXB0YXJCYTVKMXhzTVVPMEJ0OFdpVjRDU2hPZG5ibXQwY1F0UzdlTQ?oc=5",
-   "sources": 4,
-   "recent6h": 0,
-   "score": 4.0,
-   "level": "sedang",
-   "first": "2026-12-10T19:25:48Z",
-   "last": "2026-12-11T10:00:11Z",
-   "assets": "Minyak, emas, dolar AS, saham pertahanan",
-   "more": [
-    {
-     "t": "Fujairah Oil Zone Hit by Fire After Drone Attack as UAE Says it Intercepted Iran Missiles",
-     "src": "EnergyNow.com",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUmRjOW5iTlYxTE5NSkNHZlRTZXJRWXBZTEJMZ0FyNFItWWtPV3pmWUdnVTF0M2JzMmxOTmMyMU5MMG1nM3VJcnk2OS1OMXBrS3IxbTBvVVZVb1N0S2F6M1ZSS09kT18yOWZvZUh1MEdWSzlhTWw2TlAxWmpHcGZOZEN0U0haVUNBWHBPeS1ZNzVzYmlBZkMxTmFkb25vbERIeUx1eDBSeHNoUkVSUjVkc1dZeG8yYUZRbFJoTA?oc=5",
-     "t_id": "Zona Minyak Fujairah Terkena Kebakaran Setelah Serangan Drone saat UEA Mengatakan Mereka Mencegat Rudal Iran"
-    },
-    {
-     "t": "Russian missiles strike Kyiv overnight, injuring multiple people and damaging water utility",
-     "src": "The New Voice of Ukraine",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ2tyaDVVNjFzUFprNzFNdDhQZ1hYbEl1Y3RfdU0xVXpXOXUtek5CWTQ1M1BaZTZmb0J6dVNCRnF6SThxM3Nhbm9uYndtZ19DSVhjTFFnb2JISmRvY1FwRDN2UnV5SmduNEtxMGg5WDMyY1hGc2xRbkJKWnFzaUFMQTdQbllBMnRleVJ5M2NNS1JsSjBSSjVtTTVpOWhlWkdNUWt5TENTZUNsQWVNQjhQV2xEd0R6aGNhcjE1NWdqd0I4VGJUSXNxRlJXSdIBxwFBVV95cUxPZDV3RWhCNGVGaEp2MFNwSGl3RXhWOS13TDJpT2hLUmEweTE2aUNGMUxnWWpCdnVRaWx2X1lNVzBEeUtMQUpiR3VBM2FnM1hXVWkyMGpYRXQ5RGZNMXppV0Q0dW1fZ2c3andla2doNFh0elhRYjRIZTNKdzVMdDR1eGlZUlJlbTdIWkFha3pLdWN1M29iVGdwTV94djduMlNON0tVTjRlbEVuUFFBRW0waG9xWGJIUFU0QUxqRVRHaDZ6NldVejZz?oc=5",
-     "t_id": "Rudal Rusia menyerang Kyiv semalaman, melukai banyak orang dan merusak fasilitas air"
-    },
-    {
-     "t": "Russian ballistic missiles attack Kyiv, hit infrastructure target, mayor says",
-     "src": "Deccan Herald",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS21OR1JpU091SnZVc2JaU0NfZ1FXLTZFNFgyeVNCYzVMWnFGRXFWRmZyN0FncU1nSnN4aHV4cWdBNUxSRmtWRzdVUFRPWTRJZ3phbGtHNi1qZ3pXTkxPbzhqRFJvcUMwbXFzWkNiLWhQUlh1dEh1SF9YUEFSV1JxTnVZd2NQTVVzMHo5Y0JtdHNobldiajRscEh2SXlGQ0xCU1lkT1Zjb3BvUTVwV0JpR3d6WTBqZ1ZUUnk5bmdLRlZydTA?oc=5",
-     "t_id": "Rudal balistik Rusia menyerang Kyiv, mencapai sasaran infrastruktur, kata walikota"
-    }
-   ],
-   "title_id": "Rudal balistik Rusia mengguncang Kyiv dan merusak infrastruktur air yang penting"
   },
   {
    "id": "indonesia-202612110001-7f6c",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
    "lang": "id",
-   "title": "Rumahnya Terbakar dalam Kerusuhan Wamena, 26 Warga Sukoharjo Pulang Kampung Selasa Depan",
-   "src": "Kompas.com",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOY1FDSGdpVTcwbE9aT0dtRVVCNXNOU2UyTWo4YkJzYmVJdUV6YzJXMkVGUzQ2dzY0MDA2MDAtNlRFbUR5MkY3bVNUeDhMSkY2MnFadnRZOGVhcm9JMFZiNjZIbHQwQ052dlRxUDVwNVFGa051S2tDc3c1WlhHeDViZjViNjVFeHVCMzF6MVpBN1BfRzR0UGFOSEJOVUt1b1pqVEF4b3NIa21UVXBrY3JxQzdEd09RYW8za2wxWk56TnhlSXIyUVNGTk1CUWd0c1c5bHY2LXcyYTdfdHJldnRpZHhTQVNrZw?oc=5",
+   "title": "Pemkab Lumajang sambut kepulangan warga penyintas kerusuhan Wamena",
+   "src": "ANTARA News",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQc3VHNWpNZFgtSjlQQ1JXZ3dBSWxrRDRBUzJ6Nm1LT2YtVXRfR0FzSFoza2QtSGJEVmVGWDJLemZnNFhyUm4yQW1OcnNDV3ZsNlpzVkg5TEVqdTlaNDhkTTA1M3hqcjI2NkljUS1RZk9jbDZDX2gzbHdfRm56S09YZUVFbmdUeHVsbElOREw4WGgzWDhjR3F6ME1aa2hxMWViQWNtWVBaT2RKRUVudXVNY3BXVVQyNmNxU3UwQVJCa2dLNGdyZDdVSmxjLVBpRHFhQV9mdW5RNEsxZmd3Q21tMU5MS1VOdEZqX3czM21HdVNFUm9DMFNFa3NFdzk1XzQwS25kLXpn?oc=5",
    "sources": 3,
-   "recent6h": 1,
-   "score": 3.5,
+   "recent6h": 2,
+   "score": 4.0,
    "level": "sedang",
    "first": "2026-12-11T00:01:00Z",
-   "last": "2026-12-11T14:05:06Z",
+   "last": "2026-12-11T15:04:02Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
     {
-     "t": "13 Tahun Merintis Usaha Hingga Memiliki Showroom Motor Bekas di Wamena, Kini Ludes Pasca Kerusuhan, Pemilik Selamat dan Kembali ke Kota Probolinggo",
-     "src": "beritajatim.com",
-     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPVmJhVXBiSHNMd2MybEs5QXhtbHFTeGNRdVRZWThaYUlaRHo5VkZjRGl2S0Q0cmstZ2Jvc3o2bkhCd2dkTWloMzJqR25tMFRtUGpvS0Via1NSZDFFU0U0UC1QczA2amlfQWZ6VGNYMkl1UjFqNUIzR3N4MldyM0tKWm9TNGdmenMtWFhSMEJ5RUwzY3J4S0FYbllsS0JjbFN3TjJQcDBOdTJSTnJKSXc2czlna2U0RGJIQm1RNFFUaWtXNE0zeGwzeDhTNTBkSUQ4MVhDdXFnSHlVR3ZhRUo1ejJ2a2ZMSXBxUm42a0p6N3RETHV0UEZvdEcxSmk2QQ?oc=5"
+     "t": "Kisah Sumainah, Perantau Surabaya di Wamena yang Selamat dari Kerusuhan Berkat Sembunyi di Rumah",
+     "src": "tvbangsa.id",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOFQ2LVQ5NnloWnd3aW1DVGtNbEVoeHJ5aGloVURoXzR4OXhDdkJBbWlneE1YSy0ybFJxOVhfS3l1WkVzLS1fcFNBazBzdUYtOXFGcE5LallHZFVaQW5SSmt2cHEwMjR0RlFDNWxlakw4STVqYTVUT0FjYVBZSkFseTVmWWhHc2ZwM3pweHZja0tWLS1aS0xyNnhkRE93LUNBRmlBR3Y1ckFNeHRpWW5PRnhrYXFTaHBrZDBLVU9jcGZtOVl3WXAtREtuVkhoSnZK?oc=5"
     },
     {
-     "t": "Selamat dari Kerusuhan Wamena, Gauri Jadi Balita Sebatang Kara usai Kehilangan Seluruh Keluarga Inti",
-     "src": "Cepos Online",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQS3BULThpV1JaWmpTbGw3N0FGdDRpaC1QZGV3eUFMTVFoeUVqcFp4dGJJX3hnbnRQN0h1SXI5S0NGY2dmYk0yLVJfanRTNmhTRjRleWNQN01PdzB1R0tXUmJmd3UxcTRjTTRaWklCeFd6c0FHcDdkY3VYeXU1UXJLMVJxVGdGY3VOY0Z3VGNkcWNFTG1vTTN1TkhERjMxcmlKUFFwVWIwaENjVnVCMG50QjNYZVRVeF9lOHFvU0ZuREVILWxJVTN4UVo2MkVSdEpraktHRjhObkVBVk5p0gHiAUFVX3lxTFBwUElCWUdNZzh3MEFOUFhUcDFwMUdYcFF0U2piZmZ5UWhEWlRJV08yZTZEeHZRLXVHSjQ0LTJPSVN0aU1lMzg5NjN2SXhjSlZaaVppeGtjNEE1ZUVoWll6V1BBb1AzWk1FQXRNLW1Lb0FUc2J2NUZvWlhiRjc2OXhMWURJbHpCblJoSzRnZnhMQVAxMWZOdmFWdzBxVUkwdzlGVm5WSzhxWGhNUGRvakcwMEg1TW5YNXFqcEtJS2JZMVItWEozaVNZR1FDYU5HNTlicWxuZnpEZHRVNlFidk1ObUE?oc=5"
-    },
-    {
-     "t": "Kehilangan Tempat Tinggal akibat Kerusuhan Wamena, Widya Pulang ke Probolinggo",
+     "t": "Kisah Warga Lumajang Saat Kerusuhan Wamena, Sembunyi 2 Jam di Selokan Bersama Istri dan Anak",
      "src": "Kompas.com",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPek92OEhoOUNKTjhnOHZJbzMzd1lIcGl3VXlNUzVlX20yTFBZV2JRZjZzSTlicUlBdkQyZVhrLXZsazFKR2xvN3NVWExIMEg3RHpybkJPcjJ5MlhlZGtnRnlVZFhNZHFoZnRUbGtXdmRZT09odEhfSGZ6X0lTaEtYc0xxLWMyWXh1X3M2eEt2aTNPMWgzNk9fTi0tU3QwNVVKWXdFdW1BUlZzMWJSNlpieG1FSGpqOVdnN2Fr?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLWRQZ3F6ZFBObTRvVXU1UGQ0YVJZcHNTNXZvTEZUd05hZjBFb3A3OUp2LVc3MnZwZWRmRGh4c1V0SHRON0lhdVlxUVdMYlVMbnhMaTRoblA1UjU0bG1XVnpUZkdqS1ZXenpDMGliNUVVMHVvYVlMRGhlSWdTZ2NaOGRjcWVGSE5FZU9jNmYxb0pTVGlYYlFKQjhYdl9neF9DS2xPYnB3bmxlZklrZUlrN2RUaDhRcExON1NmdGdvaw?oc=5"
     }
    ]
   },
@@ -203,6 +97,70 @@
     }
    ],
    "title_id": "Pemadaman jaringan MTN disebabkan oleh sistem pendingin yang salah, bukan serangan siber – Sam George"
+  },
+  {
+   "id": "indonesia-202612110001-7f6c",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Rumahnya Terbakar dalam Kerusuhan Wamena, 26 Warga Sukoharjo Pulang Kampung Selasa Depan",
+   "src": "Kompas.com",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOY1FDSGdpVTcwbE9aT0dtRVVCNXNOU2UyTWo4YkJzYmVJdUV6YzJXMkVGUzQ2dzY0MDA2MDAtNlRFbUR5MkY3bVNUeDhMSkY2MnFadnRZOGVhcm9JMFZiNjZIbHQwQ052dlRxUDVwNVFGa051S2tDc3c1WlhHeDViZjViNjVFeHVCMzF6MVpBN1BfRzR0UGFOSEJOVUt1b1pqVEF4b3NIa21UVXBrY3JxQzdEd09RYW8za2wxWk56TnhlSXIyUVNGTk1CUWd0c1c5bHY2LXcyYTdfdHJldnRpZHhTQVNrZw?oc=5",
+   "sources": 3,
+   "recent6h": 0,
+   "score": 3.0,
+   "level": "sedang",
+   "first": "2026-12-11T00:01:00Z",
+   "last": "2026-12-11T14:05:06Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "13 Tahun Merintis Usaha Hingga Memiliki Showroom Motor Bekas di Wamena, Kini Ludes Pasca Kerusuhan, Pemilik Selamat dan Kembali ke Kota Probolinggo",
+     "src": "beritajatim.com",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPVmJhVXBiSHNMd2MybEs5QXhtbHFTeGNRdVRZWThaYUlaRHo5VkZjRGl2S0Q0cmstZ2Jvc3o2bkhCd2dkTWloMzJqR25tMFRtUGpvS0Via1NSZDFFU0U0UC1QczA2amlfQWZ6VGNYMkl1UjFqNUIzR3N4MldyM0tKWm9TNGdmenMtWFhSMEJ5RUwzY3J4S0FYbllsS0JjbFN3TjJQcDBOdTJSTnJKSXc2czlna2U0RGJIQm1RNFFUaWtXNE0zeGwzeDhTNTBkSUQ4MVhDdXFnSHlVR3ZhRUo1ejJ2a2ZMSXBxUm42a0p6N3RETHV0UEZvdEcxSmk2QQ?oc=5"
+    },
+    {
+     "t": "Selamat dari Kerusuhan Wamena, Gauri Jadi Balita Sebatang Kara usai Kehilangan Seluruh Keluarga Inti",
+     "src": "Cepos Online",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQS3BULThpV1JaWmpTbGw3N0FGdDRpaC1QZGV3eUFMTVFoeUVqcFp4dGJJX3hnbnRQN0h1SXI5S0NGY2dmYk0yLVJfanRTNmhTRjRleWNQN01PdzB1R0tXUmJmd3UxcTRjTTRaWklCeFd6c0FHcDdkY3VYeXU1UXJLMVJxVGdGY3VOY0Z3VGNkcWNFTG1vTTN1TkhERjMxcmlKUFFwVWIwaENjVnVCMG50QjNYZVRVeF9lOHFvU0ZuREVILWxJVTN4UVo2MkVSdEpraktHRjhObkVBVk5p0gHiAUFVX3lxTFBwUElCWUdNZzh3MEFOUFhUcDFwMUdYcFF0U2piZmZ5UWhEWlRJV08yZTZEeHZRLXVHSjQ0LTJPSVN0aU1lMzg5NjN2SXhjSlZaaVppeGtjNEE1ZUVoWll6V1BBb1AzWk1FQXRNLW1Lb0FUc2J2NUZvWlhiRjc2OXhMWURJbHpCblJoSzRnZnhMQVAxMWZOdmFWdzBxVUkwdzlGVm5WSzhxWGhNUGRvakcwMEg1TW5YNXFqcEtJS2JZMVItWEozaVNZR1FDYU5HNTlicWxuZnpEZHRVNlFidk1ObUE?oc=5"
+    },
+    {
+     "t": "Kehilangan Tempat Tinggal akibat Kerusuhan Wamena, Widya Pulang ke Probolinggo",
+     "src": "Kompas.com",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPek92OEhoOUNKTjhnOHZJbzMzd1lIcGl3VXlNUzVlX20yTFBZV2JRZjZzSTlicUlBdkQyZVhrLXZsazFKR2xvN3NVWExIMEg3RHpybkJPcjJ5MlhlZGtnRnlVZFhNZHFoZnRUbGtXdmRZT09odEhfSGZ6X0lTaEtYc0xxLWMyWXh1X3M2eEt2aTNPMWgzNk9fTi0tU3QwNVVKWXdFdW1BUlZzMWJSNlpieG1FSGpqOVdnN2Fr?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "perang-202612101925-29d6",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
+   "lang": "en",
+   "title": "Russian ballistic missiles rock Kyiv, damage critical water infrastructure",
+   "src": "The Kyiv Independent",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVW9ZdndZUXIxX2taUVVpdl9Jek83Qjg5NUJkX0E1eGZuaVlYMXpxSkhCb1N1SE5ZcWlMSnJDZVlCYWVHOWNCYVA5R3JqNzFfNWNvNWhrUUJ3OW1RcUUzSDhsNWtKZnY1RHFGRkNuYWFjTV9LWnA5dlNvRGlsWDZZMXB0YXJCYTVKMXhzTVVPMEJ0OFdpVjRDU2hPZG5ibXQwY1F0UzdlTQ?oc=5",
+   "sources": 3,
+   "recent6h": 0,
+   "score": 3.0,
+   "level": "sedang",
+   "first": "2026-12-10T19:25:48Z",
+   "last": "2026-12-11T10:00:11Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "more": [
+    {
+     "t": "Russian missiles strike Kyiv overnight, injuring multiple people and damaging water utility",
+     "src": "The New Voice of Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ2tyaDVVNjFzUFprNzFNdDhQZ1hYbEl1Y3RfdU0xVXpXOXUtek5CWTQ1M1BaZTZmb0J6dVNCRnF6SThxM3Nhbm9uYndtZ19DSVhjTFFnb2JISmRvY1FwRDN2UnV5SmduNEtxMGg5WDMyY1hGc2xRbkJKWnFzaUFMQTdQbllBMnRleVJ5M2NNS1JsSjBSSjVtTTVpOWhlWkdNUWt5TENTZUNsQWVNQjhQV2xEd0R6aGNhcjE1NWdqd0I4VGJUSXNxRlJXSdIBxwFBVV95cUxPZDV3RWhCNGVGaEp2MFNwSGl3RXhWOS13TDJpT2hLUmEweTE2aUNGMUxnWWpCdnVRaWx2X1lNVzBEeUtMQUpiR3VBM2FnM1hXVWkyMGpYRXQ5RGZNMXppV0Q0dW1fZ2c3andla2doNFh0elhRYjRIZTNKdzVMdDR1eGlZUlJlbTdIWkFha3pLdWN1M29iVGdwTV94djduMlNON0tVTjRlbEVuUFFBRW0waG9xWGJIUFU0QUxqRVRHaDZ6NldVejZz?oc=5",
+     "t_id": "Rudal Rusia menyerang Kyiv semalaman, melukai banyak orang dan merusak fasilitas air"
+    },
+    {
+     "t": "Russian ballistic missiles attack Kyiv, hit infrastructure target, mayor says",
+     "src": "Deccan Herald",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS21OR1JpU091SnZVc2JaU0NfZ1FXLTZFNFgyeVNCYzVMWnFGRXFWRmZyN0FncU1nSnN4aHV4cWdBNUxSRmtWRzdVUFRPWTRJZ3phbGtHNi1qZ3pXTkxPbzhqRFJvcUMwbXFzWkNiLWhQUlh1dEh1SF9YUEFSV1JxTnVZd2NQTVVzMHo5Y0JtdHNobldiajRscEh2SXlGQ0xCU1lkT1Zjb3BvUTVwV0JpR3d6WTBqZ1ZUUnk5bmdLRlZydTA?oc=5",
+     "t_id": "Rudal balistik Rusia menyerang Kyiv, mencapai sasaran infrastruktur, kata walikota"
+    }
+   ],
+   "title_id": "Rudal balistik Rusia mengguncang Kyiv dan merusak infrastruktur air yang penting"
   },
   {
    "id": "indonesia-202612102141-a25d",
@@ -233,35 +191,54 @@
    ]
   },
   {
-   "id": "siber-202612101955-8b46",
+   "id": "kesehatan-202612102252-f036",
+   "cat": "kesehatan",
+   "label": "Wabah & darurat kesehatan",
+   "lang": "en",
+   "title": "Florida's Dengue Outbreak Is Waning, but Experts Worry the Disease Could Be Taking Root",
+   "src": "U.S. News & World Report",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdENrUGl3LWh3OG03YWl2Xy1NUm16Nk5hd0p4dC1BbkZCSGJIak9ydktTR1FTX3psWUFJQkZaRnE4NUV2emk3V2N6V2sxZk9oc2JWeU1PcmVGb18wUklBdElERWdQUG9iVnhPQjlnOXpFd2Q1cFRxbV91VEJEbGpqeFlWcXFIVnNFZWRmTmdBRVRuUU1ZTWthREhCa3Jhd3BwQ2w2bmJwdnk0S1pZM3FtdWVkTnoyT1dxakJNc0RCR2VZRGw0SUVKMUV2MmNIMmFPZDNpbkx6Y1R1MFp6VEE?oc=5",
+   "sources": 2,
+   "recent6h": 1,
+   "score": 2.5,
+   "level": "kecil",
+   "first": "2026-12-10T22:52:00Z",
+   "last": "2026-12-11T17:55:00Z",
+   "assets": "Saham farmasi, maskapai, pasar luas",
+   "more": [
+    {
+     "t": "Is Florida's dengue outbreak over? Case rise slower after records set",
+     "src": "Sarasota Herald-Tribune",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb2owX1JXVWt1Wlc5VUt4Q1NzcWhjU1lNdmJzUmpkU0c5VDdCVWVMdkh0UEp1bTl4TTdaNkYwNUlNMUhyUDdCS3JlejVidmZERVkwU3JnT2NGMENveWJQZGJPQi1pa0R6ZTZwbHQ0VlhlSUlJLUstUkFvNTlSY3RmVWtfaWhLaEZKeVotc1lpSE44VlZib3gwSlh1X1pPb1RsQXdTWUw0dlhzQXBCQ3BkOEJSUWl1VUpubUE?oc=5",
+     "t_id": "Apakah wabah demam berdarah di Florida sudah berakhir? Kasus meningkat lebih lambat setelah rekor dibuat"
+    }
+   ],
+   "title_id": "Wabah Demam Berdarah di Florida Sudah Menurun, Tapi Para Ahli Khawatir Penyakit Ini Bisa Berakar"
+  },
+  {
+   "id": "siber-202612111334-6ad3",
    "cat": "siber",
    "label": "Serangan siber & gangguan sistem",
    "lang": "en",
-   "title": "At least 7 state unemployment systems remain offline after cyberattacks leveraged by AI",
-   "src": "StateScoop",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeUN4b1Rzb0tUN3BMY0RDUklyb0JlRmlmcV9lTFNfM1owLWR5SUV3RGpfMVVHRUNIRHBfMEtHQU9NdlBpSFh5d2h5MVBSTmpqM1dEVEhvS0x1OWduTl9ZRk1kQThEd0pQdU40SnRDdUFTZDAyTEUtQllWb1Nkd0l5U2pINWFYNW96ODhQa2JibWtzUXVNanJjdnpNdDFKVlRpc01ZRjN2QVNweklHTWFabw?oc=5",
-   "sources": 3,
-   "recent6h": 0,
-   "score": 3.0,
-   "level": "sedang",
-   "first": "2026-12-10T19:55:00Z",
-   "last": "2026-12-11T02:17:34Z",
+   "title": "Principal 401(k) customers can protect their savings during the outage",
+   "src": "qz.com",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56eEtSeFMwdlpiMXhUR3NtUzkzOF9xX1pvZjBDRndkckhYWDJnNVl3Nk81empObnVDcS1PWml4eXhQelFLTnZjdmNSanpDTXhrb0JTcmdISjhzU0tVMUZzV3VCSzZURjM5OUs5RlQybjJlWFQ1RWxBMWlR?oc=5",
+   "sources": 2,
+   "recent6h": 1,
+   "score": 2.5,
+   "level": "kecil",
+   "first": "2026-12-11T13:34:46Z",
+   "last": "2026-12-11T16:52:57Z",
    "assets": "Saham teknologi & perusahaan terdampak",
    "more": [
     {
-     "t": "7 States’ Unemployment Systems Down After 17 States Are Hit With Cyberattack",
-     "src": "Truthout",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTzZkUE54MUQwbTM0ZUp5ZlpWRVlqbUdyaV9MZGVMQURjR19zZFV0eVpFRzlvZjFaTi0yZVM1eDZVYXRpb2pONU5BYWZXNTNuVVVwbFlhc3hlRjNWZm1ZUUdsR1RZZ0VNNXlnVVlYano5cGZOWDZSMmp6SWdvVkhwenc1X18yZXhUMHN4QXhESmYwemw0MHR2ODV5ZzNZYzBRRkxJeDVtWEpqQQ?oc=5",
-     "t_id": "Sistem Pengangguran di 7 Negara Bagian Turun Setelah 17 Negara Bagian Dihantam Serangan Siber"
-    },
-    {
-     "t": "State Unemployment Systems Go Offline As Officials Probe Cyberattack",
-     "src": "Business Insider",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU3hxdXJENWUxTlBUYkh6QXRESE9zQi0xaVhNLUd1aGwyNXpqMVlVVmRlZldWUENuMloxRFlWWm9xRFo5aXJoUjBfek9ZMzdLVV8xRHp6aExDQnV6cTZfMGxfSTROT2RvYjAweFU1aHBubklmcC1vTXhyQ0hiTmhfei1RZVhsNzRUZW1vV1pZRE0?oc=5",
-     "t_id": "Sistem Pengangguran Negara Menjadi Offline Saat Pejabat Menyelidiki Serangan Siber"
+     "t": "Principal outage escalates, triggering 401(k) blackouts at AmEx, McCormick, others",
+     "src": "Investing.com",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVTZ3M1NKdFpUYXlqOWJXQnAtcVlydFNFd3VETGFQMXFPT3VkVGlqVEZGWkZ3Uy1WZVJhYzh5bnRaaTl0N2h0eHF5c2NzNmg0S0NCdVlYQXBNY2xqZGc0dHRlX0U2YWI2eDhJR2Jvekd2XzV6TXppVkxfX0FvVENTejNjazczZlZZcHczeFVUVndsR0RNR0tsaThtSEhiM1RLenl0YWV5TC1MUVFIbEhJUzlXRjlpMlpKRUtpcm1qVkM3U3NzLVRQaHZnMzZsZFk?oc=5",
+     "t_id": "Pemadaman listrik utama meningkat, memicu pemadaman 401(k) di AmEx, McCormick, dan lainnya"
     }
    ],
-   "title_id": "Setidaknya 7 sistem pengangguran negara bagian masih offline setelah serangan siber yang memanfaatkan AI"
+   "title_id": "Pelanggan utama 401(k) dapat melindungi tabungan mereka selama pemadaman listrik"
   },
   {
    "id": "kesehatan-202612101629-337c",
@@ -289,29 +266,6 @@
    "title_id": "Tidak ada kasus Nipah baru di Telangana; wabah terbatas di Jagtial, Karimnagar"
   },
   {
-   "id": "indonesia-202612110001-7f6c",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
-   "title": "Pemkab Lumajang sambut kepulangan warga penyintas kerusuhan Wamena",
-   "src": "ANTARA News",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQc3VHNWpNZFgtSjlQQ1JXZ3dBSWxrRDRBUzJ6Nm1LT2YtVXRfR0FzSFoza2QtSGJEVmVGWDJLemZnNFhyUm4yQW1OcnNDV3ZsNlpzVkg5TEVqdTlaNDhkTTA1M3hqcjI2NkljUS1RZk9jbDZDX2gzbHdfRm56S09YZUVFbmdUeHVsbElOREw4WGgzWDhjR3F6ME1aa2hxMWViQWNtWVBaT2RKRUVudXVNY3BXVVQyNmNxU3UwQVJCa2dLNGdyZDdVSmxjLVBpRHFhQV9mdW5RNEsxZmd3Q21tMU5MS1VOdEZqX3czM21HdVNFUm9DMFNFa3NFdzk1XzQwS25kLXpn?oc=5",
-   "sources": 2,
-   "recent6h": 1,
-   "score": 2.5,
-   "level": "kecil",
-   "first": "2026-12-11T00:01:00Z",
-   "last": "2026-12-11T15:04:02Z",
-   "assets": "IHSG, rupiah, SBN",
-   "more": [
-    {
-     "t": "Kisah Warga Lumajang Saat Kerusuhan Wamena, Sembunyi 2 Jam di Selokan Bersama Istri dan Anak",
-     "src": "Kompas.com",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMXZMNkUzVTVkaktscGIycmRFaFduc0M4SGduUVJycE1EbEpZbUtjYkRfcnFGTmlPWVIyMFJoa1FnMzJ2eXlIY1RJWGVaVHE3MjIxOWtCcDFGd2VjdjlrVWVTTkN2ZVNXSG9aanRQUkFHOFdwbld4X2RaTy1kTDFIakdWeHV0RklaTFppd3k5VVl3RVRoRVducG51VWFTdENremtoTXNiS2lwNDJ1cmxSbVdLbGF6NXBFa1RHTTloQkwyY0pRS3lrTG1fLXpJTkRrTnlmeENnSU15U0p1?oc=5"
-    }
-   ]
-  },
-  {
    "id": "indonesia-202612111234-a967",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
@@ -331,6 +285,77 @@
      "t": "Pecundang Netanyahu Serukan Demo Besar-Besaran Tumbangkan Eisenkot",
      "src": "republika.co.id",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOXkwRGpXTzVROXJlT08tMnFnZUdSN3VVcmdhenVxblRvVUJ1czRaLUR1QTVUN2lmT3RHVWpsaXVkaUtpR2V3UjlhdVVpSm82cnFOOWRQUzUwT0Vkdmp5VVQ5ZlF0RHN0eWIzdVhYRnpPdWtqNXRlS0I2WDctbklhb1U0UjhDRWtTamFhOGFMUDdBc21WTkJqQTZzTkctUDFWZUdrV0VRczUzZHVzNk01Vg?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "siber-202612101955-8b46",
+   "cat": "siber",
+   "label": "Serangan siber & gangguan sistem",
+   "lang": "en",
+   "title": "Cyberattacks knocked state payroll systems offline. Here's what we know so far.",
+   "src": "Yahoo Tech",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOblczTUtZa0JZZ3FSaGtJUFNNTWMzODBkTVBYcm5MeEFXbUxxcWlLNmF1WUhIMk10ZVRMaEN0MUdaLTVVQXVEZmVlLTZCbWJzMWNLZE9lM09SWElOLVJJQkhoSUlLc0ZtZHdZRTNlOWdDdE9EcGVfNVp2MFJrLURrV2wycFU0N0tCY2N1Wmdqa2F0LXpnVTF4RTIxTGFXZ0xySE5OVEQwejFiNmQwZjE3b3JyclRXOGp6WFJGQ21uZl9FZ3BzOVBIM3pqZ0NudHBpWTFYakxRQW1scW9YdWZjblNVUDU?oc=5",
+   "sources": 2,
+   "recent6h": 0,
+   "score": 2.0,
+   "level": "kecil",
+   "first": "2026-12-10T19:55:00Z",
+   "last": "2026-12-11T14:02:21Z",
+   "assets": "Saham teknologi & perusahaan terdampak",
+   "more": [
+    {
+     "t": "At least 7 state unemployment systems remain offline after cyberattacks leveraged by AI",
+     "src": "StateScoop",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeUN4b1Rzb0tUN3BMY0RDUklyb0JlRmlmcV9lTFNfM1owLWR5SUV3RGpfMVVHRUNIRHBfMEtHQU9NdlBpSFh5d2h5MVBSTmpqM1dEVEhvS0x1OWduTl9ZRk1kQThEd0pQdU40SnRDdUFTZDAyTEUtQllWb1Nkd0l5U2pINWFYNW96ODhQa2JibWtzUXVNanJjdnpNdDFKVlRpc01ZRjN2QVNweklHTWFabw?oc=5",
+     "t_id": "Setidaknya 7 sistem pengangguran negara bagian masih offline setelah serangan siber yang memanfaatkan AI"
+    }
+   ],
+   "title_id": "Serangan siber membuat sistem penggajian negara menjadi offline. Inilah yang kami ketahui sejauh ini."
+  },
+  {
+   "id": "indonesia-202612110628-869e",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Kerusuhan di Papua, Dua Warga Banyuwangi Jadi Korban: Satu Tewas, Satu Luka",
+   "src": "suara indonesia",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNXdFblpmTTVDUFRUTXVsZGp0ekxER2FCLVQ4ajd3UkU2djN6aGFKbC15djJjdU9wUW5qbl80TjZNaDJNZVZFblk2Z19VeGxTNEk0S2pMT2VDOTlIMzMwZ2JRWWEzbFNMYnJhbWJpYXpvbjFZUXJxNWNTTjBVUWkxOGsteDA1NE1BZVA3RDlFc2RFSG90T1NQYnFGbWVwaEMwbURYWVBYWlN3alNValR4RGRycVgzdWdteXl4SEhudDJYaEk?oc=5",
+   "sources": 2,
+   "recent6h": 0,
+   "score": 2.0,
+   "level": "kecil",
+   "first": "2026-12-11T01:10:56Z",
+   "last": "2026-12-11T13:30:00Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Dua Kali Alami Kerusuhan di Wamena, Muammar Enggan Balik ke Papua",
+     "src": "Tirasonline.com",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNEZzVlRUOGhrX1JIV1JjZ1RGOG5jaGxtMTVPTEJ5NERiZG4xWWJBVnNxUnRkNXBTVmtxVDNGZklJSkZndzJwRm02NmQ1djJJbFZBU0tyZnR2SEtUSUlOVGp1N1dQdENSeEtKZm1DOWlFMGt3VlVJTFBfWWgyVkxuYjFYYk52aXV4b1VPcEdwRUp1bFRKZnd6MU9ZOWJuRnl3RVBR0gGjAUFVX3lxTE80RnNWVFQ4aGtfUkhXUmNnVEY4bmNobG0xNU9MQnk0RGJkbjFZYkFWc3FSdGQ1cFNWa3FUM0ZmSUlKRmd3MnBGbTY2ZDV2MklsVkFTS3JmdHZIS1RJSU5UanU3V1B0Q1J4S0pmbUM5aUUwa3dWVUlMUF9ZaDJWTG5iMVhiTnZpdXhvVU9wR3BFSnVsVEpmd3oxT1k5Ym5GeXdFUFE?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "indonesia-202612110110-f544",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "62 Perantau Minangkabau Korban Kerusuhan Wamena Dipulangkan ke Sumatra Barat",
+   "src": "Media Indonesia",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVUdQd1lPMzNuYmtkTnpuNFo0TFJpdUZOYkoyNzd6TVc0aGQwc1N2LTBNcG9maXRmRUYtX0h3U3ZxMUdHNml6bUdlS3RDR0l3R2V2RWhLOVQteTRyYjRheWVHNGdISlNjN2JmNHBXZ0lnT1dpOEdmV3l2OUNSMGlLeTJNRFY3cmJsS2pYX0VKX25UOTNLRmJBWkROQnA4dS1KU05PWV90dzNzOEZBbXdYcm5vNm1wN09LV1hCMA?oc=5",
+   "sources": 2,
+   "recent6h": 0,
+   "score": 2.0,
+   "level": "kecil",
+   "first": "2026-12-11T01:10:56Z",
+   "last": "2026-12-11T12:53:00Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Warga Toraja Korban Kerusuhan Wamena Dipulangkan, IKT Jayawijaya Apresiasi Gubernur Sulsel",
+     "src": "Lutimterkini",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNam5QMHJFa19CcFpMZ0loLTBjQWJDMnZYYl9aRkZmNDZGUkdLZWdjWVp3cG02WTdIejlBMGpaTFlhRC1DODl2bjM3eFN6S1YwZXFpMW1fRW82WXJtTjhaTWxlX0FRZjE4Ym50Zjd6M2VONkNYYkJZWVB2RDE1WkhpVTBkSE55VmZRQ0o5REJNS1VyQVpIY0cxMGVyNVo3c0N0OGFrLWIxalFLbl9EZWE4d3FxMjY3dw?oc=5"
     }
    ]
   },
