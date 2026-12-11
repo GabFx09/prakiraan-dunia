@@ -185,17 +185,6 @@
  ],
  "history": [
   {
-   "t": "2026-11-17T16:05:00Z",
-   "risk": 81,
-   "btc": 63357.49,
-   "gold": 3891.0,
-   "brent": 93.06,
-   "spx": 7297.07,
-   "ihsg": 5304.755,
-   "usdidr": 18158.0,
-   "ust10": 5.119
-  },
-  {
    "t": "2026-11-17T19:05:00Z",
    "risk": 81,
    "btc": 63644.94,
@@ -2031,6 +2020,17 @@
    "ihsg": 5312.355,
    "usdidr": 18299.0,
    "ust10": 4.929
+  },
+  {
+   "t": "2026-12-11T01:05:00Z",
+   "risk": 83,
+   "spx": 7046.57,
+   "ihsg": 5312.355,
+   "gold": 3679.3,
+   "brent": 89.18,
+   "usdidr": 18299.0,
+   "ust10": 4.929,
+   "btc": 47081.53
   }
  ],
  "horizons": [
@@ -2087,28 +2087,28 @@
    "targets": [
     {
      "key": "ihsg",
-     "low": 5058.0,
-     "high": 5542.0
+     "low": 5048.0,
+     "high": 5591.0
     },
     {
      "key": "usdidr",
-     "low": 17706.0,
-     "high": 19090.0
+     "low": 17620.0,
+     "high": 19004.0
     },
     {
      "key": "gold",
-     "low": 3494.0,
-     "high": 4013.0
+     "low": 3470.0,
+     "high": 3994.0
     },
     {
      "key": "btc",
-     "low": 39639.0,
-     "high": 57200.0
+     "low": 39522.0,
+     "high": 57296.0
     },
     {
      "key": "spx",
-     "low": 6671.0,
-     "high": 7508.0
+     "low": 6657.0,
+     "high": 7518.0
     }
    ]
   },
@@ -2164,28 +2164,28 @@
    "targets": [
     {
      "key": "brent",
-     "low": 71.64,
-     "high": 107.31
+     "low": 73.46,
+     "high": 109.98
     },
     {
      "key": "gold",
-     "low": 3321.0,
-     "high": 4222.0
+     "low": 3296.0,
+     "high": 4204.0
     },
     {
      "key": "usdidr",
-     "low": 17224.0,
-     "high": 19624.0
+     "low": 17139.0,
+     "high": 19537.0
     },
     {
      "key": "ihsg",
-     "low": 4892.0,
-     "high": 5731.0
+     "low": 4862.0,
+     "high": 5804.0
     },
     {
      "key": "spx",
-     "low": 6388.0,
-     "high": 7839.0
+     "low": 6367.0,
+     "high": 7861.0
     }
    ]
   },
@@ -2595,24 +2595,24 @@
   },
   {
    "c": "neu",
-   "d": "-0,07% hari ini",
+   "d": "-0,58% hari ini",
    "h": "brent",
    "k": "Minyak Brent",
-   "v": "$89,64"
+   "v": "$89,18"
   },
   {
    "c": "neg",
-   "d": "-2,45% hari ini",
+   "d": "-3,22% hari ini",
    "h": "gold",
    "k": "Emas / oz",
-   "v": "$3.709"
+   "v": "$3.679"
   },
   {
    "c": "neg",
-   "d": "-6,05% hari ini",
+   "d": "-6,62% hari ini",
    "h": "btc",
    "k": "Bitcoin",
-   "v": "$47.369"
+   "v": "$47.082"
   },
   {
    "c": "neg",
@@ -2630,7 +2630,7 @@
   },
   {
    "c": "neu",
-   "d": "-0,44% hari ini",
+   "d": "-0,35% hari ini",
    "h": "usdidr",
    "k": "USD/IDR",
    "v": "18.299"
@@ -2645,8 +2645,8 @@
  "regimeText": "Saham AS jatuh hampir 3% dan Bitcoin turun sekitar 6% karena kekhawatiran kenaikan bunga lanjutan serta pembiayaan infrastruktur AI. Hormuz masih rapuh dan rupiah rawan sebelum RDG BI pekan depan.",
  "regimeTitle": "Aksi jual tajam Wall Street; bunga tinggi, AI, Hormuz dan rupiah jadi sorotan",
  "risk": 83,
- "riskNote": "Risiko naik ke 83: aksi jual saham AS dan kripto makin dalam, bunga tinggi, Hormuz rapuh.",
- "updatedAt": "2026-12-10T21:57:32Z",
+ "riskNote": "Risiko tetap tinggi di 83: aksi jual saham AS, kripto dan emas berlanjut, bunga tinggi, Hormuz rapuh.",
+ "updatedAt": "2026-12-11T01:05:00Z",
  "cycles": [
   {
    "id": "ekonomi",
@@ -2942,7 +2942,7 @@
   {
    "k": "Likuiditas & dolar",
    "v": 82,
-   "note": "BTC -6%, emas -2,5%; UST10 ~4,93%"
+   "note": "BTC -6%, emas -3%; UST10 ~4,93%"
   },
   {
    "k": "Indonesia",
@@ -2954,11 +2954,11 @@
  "brief": {
   "date": "2026-12-11",
   "points": [
-   "Wall Street ambruk: S&P 500 turun ~2,9% ke ~7.047 dan Dow merosot ~1.500 poin karena kekhawatiran kenaikan bunga lanjutan serta pembiayaan infrastruktur AI (Nvidia memimpin penurunan).",
-   "Bitcoin turun ~6% ke ~$47.400 dan emas turun ~2,5% ke ~$3.709; imbal hasil UST 10 tahun ~4,93%.",
-   "IHSG ditutup naik 0,95% ke 5.312 sebelum aksi jual Wall Street; rupiah ~Rp18.299 per dolar. Pasar Asia berisiko terseret saat dibuka.",
-   "Hormuz tetap rapuh dan Brent ~$90; AS memperluas gencatan dagang dengan Tiongkok.",
-   "Pantau: pembukaan Asia, RDG BI 15–16 Desember, ECB 17 Desember dan BoJ 18 Desember."
+   "Wall Street ambruk ~2,9% (S&P 500 ~7.047) karena kekhawatiran bunga tinggi dan pembiayaan infrastruktur AI; Nvidia memimpin penurunan.",
+   "Bitcoin turun sekitar 6-7% ke ~$47.100 dan emas turun ~3% ke ~$3.679; imbal hasil UST 10 tahun ~4,93%.",
+   "MPR memilih Wakil Presiden baru hari ini (Jumat, 11/12); IHSG kemarin naik 0,95% ke 5.312, rupiah ~Rp18.299 per dolar. Pasar Asia berisiko terseret Wall Street.",
+   "Hormuz tetap rapuh: Iran mengklaim kapal tanker terkena ranjau (dibantah AS), dan serangan terhadap tanker di lepas Fujairah dikonfirmasi UKMTO. Brent ~$89.",
+   "Pantau: pembukaan Asia, RDG BI 15-16 Desember, ECB 17 Desember dan BoJ 18 Desember."
   ]
  },
  "calendar": [
@@ -3044,6 +3044,30 @@
    "time": "2026-12-10T14:30:00Z",
    "src": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5"
+  },
+  {
+   "t": "MPR memilih Wakil Presiden baru pengganti Gibran, sidang 11 Desember",
+   "what": "MPR menggelar sidang paripurna pemilihan Wapres pukul 09.00 WIB setelah Gibran mundur pada 12 November; Presiden Prabowo mengajukan dua calon (Andi Amran Sulaiman dan Sugiono, menurut Suara.com).",
+   "impact": "Dampak pasar diperkirakan kecil bila prosesnya mulus, tetapi menjadi sorotan investor asing terhadap stabilitas politik dan IHSG.",
+   "assets": "IHSG, rupiah",
+   "sev": "sedang",
+   "status": "berlangsung",
+   "cat": "politik",
+   "time": "2026-12-11T00:00:00Z",
+   "src": "JawaPos",
+   "url": "https://www.jawapos.com/politik/2612110029/mpr-gelar-sidang-paripurna-pemilihan-wapres-baru-hari-ini-dimulai-pukul-0900-wib"
+  },
+  {
+   "t": "Tanker diserang di lepas Fujairah; Iran klaim tanker kena ranjau di Hormuz",
+   "what": "UKMTO mengklasifikasikan kebakaran tanker di timur Fujairah (UEA) sebagai serangan, dan beberapa tanker dilaporkan diserang dalam sekitar 48 jam. Klaim Iran soal tanker terkena ranjau di Selat Hormuz dibantah AS.",
+   "impact": "Risiko pasokan minyak tetap ada sehingga Brent rawan bergejolak, dengan tekanan pada rupiah lewat impor energi.",
+   "assets": "Minyak Brent, rupiah, inflasi",
+   "sev": "tinggi",
+   "status": "berlangsung",
+   "cat": "perang",
+   "time": "2026-12-10T04:06:04Z",
+   "src": "Anadolu Agency",
+   "url": "https://aa.com.tr/en/middle-east/iran-says-oil-tanker-caught-fire-after-hitting-mine-in-strait-of-hormuz/4153226"
   },
   {
    "t": "Mahasiswa demo Hari HAM di Jakarta, desak Menteri HAM dicopot",
@@ -3152,30 +3176,6 @@
    "time": "2026-12-03T09:00:00Z",
    "src": "CNBC",
    "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
-  },
-  {
-   "t": "Serangan rudal dan drone siang hari di Ukraina tewaskan 21 orang",
-   "what": "Serangan rudal dan drone Rusia menghantam beberapa kota Ukraina; 21 orang tewas dan Kedutaan Jerman rusak, menurut laporan media.",
-   "impact": "Memperkuat premi risiko geopolitik; dampak langsung ke pasar Indonesia kecil, energi dan emas bisa terdorong.",
-   "assets": "Minyak, emas, dolar AS",
-   "sev": "sedang",
-   "status": "berlangsung",
-   "cat": "perang",
-   "time": "2026-12-02T23:08:43Z",
-   "src": "CBC",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5RLUR0cEJPemNFUmR4cDdxTFpNYlMyQUFJOHkzVmNVQ1AzelMzdzdTWWxwTElLcW9GLWNLd3JpMko5cFBaZS0wZ0Z5VWQzc3dOWHZ5ZF9RdW04MG1MNUg1b25HSktEMjZwZ0UwbWxQRGVvYlpQaE55TU9kLVRkUQ?oc=5"
-  },
-  {
-   "t": "Kerusuhan di Papua: polisi sebut 62 warga tewas, ~11 ribu mengungsi",
-   "what": "Kerusuhan di Jayapura dan Sorong berlanjut; Polri melaporkan 62 korban jiwa dan sekitar 11 ribu orang mengungsi. Laporan terbaru menyebut situasi mulai mereda, sementara pengungsi menanti kepulangan. Gubernur Papua Barat Daya menetapkan status darurat pascakerusuhan.",
-   "impact": "Dampak pasar langsung kecil, tetapi risiko politik domestik bisa menambah kehati-hatian investor asing pada aset Indonesia.",
-   "assets": "IHSG, rupiah",
-   "sev": "sedang",
-   "status": "berlangsung",
-   "cat": "indonesia",
-   "time": "2026-12-02T04:32:26Z",
-   "src": "CNBC Indonesia",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcGY1X2hnSFpyU21HSEdYQWJ4SmVLQ3hQSzc4SXB5My1RVUhENUlMRnFkTUFBWGlPVThKQVRkTklfTlQzOWFQSXNoWUFlZXd0WGoxRjBBRm5tOFpTS3dQZGpCWmRPeXhDQ3FYeWh1ZFBISEJJOHExZ2trbklCem1CeVZwZTVpWi1MQldZdE82dzloYUNhaVhhdW0yWWRlWFU1aGVyUG5LVUFZWGhYdWFNaG5HM3rSAbQBQVVfeXFMT3BmNV9oZ0haclNtR0hHWEFieEplS0N4UEs3OElweTMtUVVIRDVJTEZxZE1BQVhpT1U4SkFUZE5JX05UMzlhUElzaFlBZWV3dFhqMUYwQUZubThaU0t3UGRqQlpkT3l4Q0NxWHlodWRQSEhCSThxMWdra25JQnptQnlWcGU1aVotTEJXWXRPNnc5aGFDYWlYYXVtMllkZVhVNWhlclBuS1VBWVhoWHVhTWhuRzN6?oc=5"
   }
  ]
 }
