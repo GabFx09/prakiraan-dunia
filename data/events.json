@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T23:19:03Z",
+ "updatedAt": "2026-12-11T23:33:37Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -84,6 +84,37 @@
    ]
   },
   {
+   "id": "kerusuhan-202612112021-4140",
+   "cat": "kerusuhan",
+   "label": "Kerusuhan & protes besar",
+   "lang": "en",
+   "title": "Maryland declares State of Emergency over cyber threats",
+   "src": "FOX 5 DC",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lZGllMkVhTVFOLXpaTzkxbWktN2F3ckRySHFSMGd2emVVNC1ZcW5FeGt2SGVUeTVLWnFYZG1NTEQ0alBXUzhYWWRsb0NIYU9NZFlOeHI3eGFsb0ZLcWfSAWNBVV95cUxQOUhZWm51RmZ6S291WWM0N1RXUl80R2tfM3YzM1d1dFNaWVBvNE5wd3plSFI1cnI4Mjd4dk41cUlQZXBKTlVhekhCdjZnNTIteGNIdkk1LXpITXgyMG5ncUZXd0E?oc=5",
+   "sources": 2,
+   "recent6h": 3,
+   "score": 3.5,
+   "level": "kecil",
+   "first": "2026-12-11T20:21:17Z",
+   "last": "2026-12-11T23:12:52Z",
+   "assets": "Mata uang lokal, saham negara terkait, emas",
+   "more": [
+    {
+     "t": "Gov. Moore declares State of Emergency after cyber incident affecting unemployment portal",
+     "src": "KDNL",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSlpTLWM2V1VBNDhEMzFuMFRncDhqMi1tRFJwaXNvcVItcDhPVTdVTS1jemFZdV9UcDdvUU13dWQ0TzRIdUdfS2FKMG0xUFBoOGY3cy1oNXBMUFZNMUJPakVWdFlVb0QtZDRSdlJaODJNOThJMmNUYnJGb19ZaHVQLVpqRm1yWllMTTdhaUlaODV5UDAwNldFTWQ3REYtX3F6WHc?oc=5",
+     "t_id": "Gubernur Moore mengumumkan Keadaan Darurat setelah insiden dunia maya yang memengaruhi portal pengangguran"
+    },
+    {
+     "t": "State of emergency declared in Maryland over cyber attack",
+     "src": "FOX 5 DC",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lcmFCYTFxbXVrd3hYa1F5V3JDNjNyMENIOXJPbHZJYTdrT0NhQVRncUw4REpWVm1PVS1QaG5ST09DQ0duYzZSeHNkUmxQUDBVUHV1YVNqQU15LU5OY2fSAWNBVV95cUxOVzdLdEpaam9WTkNIWkR0UF82UHR6ZFg4NzAzRVVpM1dZY29RMG1uNENlLUhEOWFPbnQzSWNBck5oU2xoODNjcTdScnMtaVcxVzNPQ2dkSUQ4Z2FxN2hQNnZLd1k?oc=5",
+     "t_id": "Keadaan darurat diumumkan di Maryland karena serangan dunia maya"
+    }
+   ],
+   "title_id": "Maryland mengumumkan Keadaan Darurat atas ancaman dunia maya"
+  },
+  {
    "id": "indonesia-202612110628-869e",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
@@ -110,56 +141,6 @@
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNEZzVlRUOGhrX1JIV1JjZ1RGOG5jaGxtMTVPTEJ5NERiZG4xWWJBVnNxUnRkNXBTVmtxVDNGZklJSkZndzJwRm02NmQ1djJJbFZBU0tyZnR2SEtUSUlOVGp1N1dQdENSeEtKZm1DOWlFMGt3VlVJTFBfWWgyVkxuYjFYYk52aXV4b1VPcEdwRUp1bFRKZnd6MU9ZOWJuRnl3RVBR0gGjAUFVX3lxTE80RnNWVFQ4aGtfUkhXUmNnVEY4bmNobG0xNU9MQnk0RGJkbjFZYkFWc3FSdGQ1cFNWa3FUM0ZmSUlKRmd3MnBGbTY2ZDV2MklsVkFTS3JmdHZIS1RJSU5UanU3V1B0Q1J4S0pmbUM5aUUwa3dWVUlMUF9ZaDJWTG5iMVhiTnZpdXhvVU9wR3BFSnVsVEpmd3oxT1k5Ym5GeXdFUFE?oc=5"
     }
    ]
-  },
-  {
-   "id": "perang-202612111835-e70c",
-   "cat": "perang",
-   "label": "Perang & serangan militer",
-   "lang": "en",
-   "title": "The New York Times. . A car bomb attack in Kyiv on Friday was the first of its kind in the capital in nearly five years of full-scale war, raising questions on Russia’s new tactics against Ukraine. https://nytimes.visitlink.me/G4Zif3",
-   "src": "Facebook",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZEZnMjBtaVVOWlN3UmJTV21CVml4a20wTEhwZXhOVHliMUNRLUJvM2drYnlmd1NEdDg0dzlsdWNLckVhWGpRaEFsZHBacXVzM1N6YlBCOTAwMkhoWXpIXzF6V0Q1ZTFmemZvNXZCYnYwcEVCSW1lX2pTaVItMlpSMGZHUldyYWkxTVVCUDhpU1NiUXRGbHAtOFIwTXhfQTh0dmc?oc=5",
-   "sources": 2,
-   "recent6h": 2,
-   "score": 3.0,
-   "level": "kecil",
-   "first": "2026-12-11T18:35:30Z",
-   "last": "2026-12-11T23:10:02Z",
-   "assets": "Minyak, emas, dolar AS, saham pertahanan",
-   "more": [
-    {
-     "t": "Ukraine-Russia war news today: Kyiv car bomb kills general, 3 others; 20 killed in missile strike on bus",
-     "src": "ABC7 Bay Area",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS2t3dHF2dXUzc2xMbGM3QjYxbG1EQXdxN3NaRW5pYUppSHhYU0I4RjY1eGtZM3lQRGJTaDQ1MkVlQ1ZIRE1TajJOVi1qRmtSdld5VmZOcjNsNGxuOEtUSWU2RUtibzVfYVVpeUJmQi1XQ21HeXBXVWprN1JiLVNfeWdPTHZUNU1NQTV4OHRxYXB2SHh1UTQyVjRUUnZmSVg4Nmo5OUdOSDdtdnBQOEZnNUVLTlRhY3VEQWRQRENnM1BNMnNrak1MXzRhdG91OE1N0gHQAUFVX3lxTE9La3d0cXZ1dTNzbExsYzdCNjFsbURBd3E3c1pFbmlhSmlIeFhTQjhGNjV4a1kzeVBEYlNoNDUyRWVDVkhETVNqMk5WLWpGa1J2V3lWZk5yM2w0bG44S1RJZTZFS2JvNV9hVWl5QmZCLVdDbUd5cFdVams3UmItU195Z09MdlQ1TU1BNXg4dHFhcHZIeHVRNDJWNFRSdmZJWDg2ajk5R05IN212cFA4Rmc1RUtOVGFjdURBZFBEQ2czUE0yc2tqTUxfNGF0b3U4TU0?oc=5",
-     "t_id": "Berita Perang Ukraina-Rusia Hari Ini: Bom Mobil Kyiv Tewaskan Jenderal, 3 Lainnya; 20 tewas dalam serangan rudal di bus"
-    }
-   ],
-   "title_id": "Waktu New York. . Serangan bom mobil di Kyiv pada hari Jumat adalah yang pertama di ibukota dalam hampir lima tahun perang skala penuh, menimbulkan pertanyaan mengenai taktik baru Rusia melawan Ukraina. https://nytimes.visitlink.me/G4Zif3"
-  },
-  {
-   "id": "kerusuhan-202612112021-4140",
-   "cat": "kerusuhan",
-   "label": "Kerusuhan & protes besar",
-   "lang": "en",
-   "title": "Gov. Moore declares State of Emergency after cyber incident affecting unemployment portal",
-   "src": "KDNL",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSlpTLWM2V1VBNDhEMzFuMFRncDhqMi1tRFJwaXNvcVItcDhPVTdVTS1jemFZdV9UcDdvUU13dWQ0TzRIdUdfS2FKMG0xUFBoOGY3cy1oNXBMUFZNMUJPakVWdFlVb0QtZDRSdlJaODJNOThJMmNUYnJGb19ZaHVQLVpqRm1yWllMTTdhaUlaODV5UDAwNldFTWQ3REYtX3F6WHc?oc=5",
-   "sources": 2,
-   "recent6h": 2,
-   "score": 3.0,
-   "level": "kecil",
-   "first": "2026-12-11T20:21:17Z",
-   "last": "2026-12-11T21:19:57Z",
-   "assets": "Mata uang lokal, saham negara terkait, emas",
-   "more": [
-    {
-     "t": "State of emergency declared in Maryland over cyber attack",
-     "src": "FOX 5 DC",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lcmFCYTFxbXVrd3hYa1F5V3JDNjNyMENIOXJPbHZJYTdrT0NhQVRncUw4REpWVm1PVS1QaG5ST09DQ0duYzZSeHNkUmxQUDBVUHV1YVNqQU15LU5OY2fSAWNBVV95cUxOVzdLdEpaam9WTkNIWkR0UF82UHR6ZFg4NzAzRVVpM1dZY29RMG1uNENlLUhEOWFPbnQzSWNBck5oU2xoODNjcTdScnMtaVcxVzNPQ2dkSUQ4Z2FxN2hQNnZLd1k?oc=5",
-     "t_id": "Keadaan darurat diumumkan di Maryland karena serangan dunia maya"
-    }
-   ],
-   "title_id": "Gubernur Moore mengumumkan Keadaan Darurat setelah insiden dunia maya yang memengaruhi portal pengangguran"
   },
   {
    "id": "indonesia-202612110001-7f6c",
