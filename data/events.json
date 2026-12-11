@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T22:31:53Z",
+ "updatedAt": "2026-12-11T22:46:31Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -11,8 +11,8 @@
    "src": "Корабелов.ІНФО",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSXZDX2pob2N5a2FwTVEtNzZBc3h5UTFrUm1fN05YSVRXZlQtamRrNkRZNzh1a2dPRDhnOUlrNE1iWXVmRkpJUmQyWjRDcGNLV19BMUx6TWNvbnExbEJhX09RUkJGWFVrd2RsbjRxV3c3TmVYYXE2bFhZTFpEaFBCUnNPTUh5YWVBYm9VM1ZqWXpUdE82cHFEaDJFRW5FXzhsN1lqQ2o1bTJLQVVq?oc=5",
    "sources": 7,
-   "recent6h": 1,
-   "score": 7.5,
+   "recent6h": 0,
+   "score": 7.0,
    "level": "besar",
    "first": "2026-12-11T03:23:06Z",
    "last": "2026-12-11T16:37:35Z",
@@ -82,6 +82,31 @@
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNam5QMHJFa19CcFpMZ0loLTBjQWJDMnZYYl9aRkZmNDZGUkdLZWdjWVp3cG02WTdIejlBMGpaTFlhRC1DODl2bjM3eFN6S1YwZXFpMW1fRW82WXJtTjhaTWxlX0FRZjE4Ym50Zjd6M2VONkNYYkJZWVB2RDE1WkhpVTBkSE55VmZRQ0o5REJNS1VyQVpIY0cxMGVyNVo3c0N0OGFrLWIxalFLbl9EZWE4d3FxMjY3dw?oc=5"
     }
    ]
+  },
+  {
+   "id": "kerusuhan-202612112021-4140",
+   "cat": "kerusuhan",
+   "label": "Kerusuhan & protes besar",
+   "lang": "en",
+   "title": "Gov. Moore declares State of Emergency after cyber incident affecting unemployment portal",
+   "src": "KDNL",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSlpTLWM2V1VBNDhEMzFuMFRncDhqMi1tRFJwaXNvcVItcDhPVTdVTS1jemFZdV9UcDdvUU13dWQ0TzRIdUdfS2FKMG0xUFBoOGY3cy1oNXBMUFZNMUJPakVWdFlVb0QtZDRSdlJaODJNOThJMmNUYnJGb19ZaHVQLVpqRm1yWllMTTdhaUlaODV5UDAwNldFTWQ3REYtX3F6WHc?oc=5",
+   "sources": 2,
+   "recent6h": 2,
+   "score": 3.0,
+   "level": "kecil",
+   "first": "2026-12-11T20:21:17Z",
+   "last": "2026-12-11T21:19:57Z",
+   "assets": "Mata uang lokal, saham negara terkait, emas",
+   "more": [
+    {
+     "t": "State of emergency declared in Maryland over cyber attack",
+     "src": "FOX 5 DC",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lcmFCYTFxbXVrd3hYa1F5V3JDNjNyMENIOXJPbHZJYTdrT0NhQVRncUw4REpWVm1PVS1QaG5ST09DQ0duYzZSeHNkUmxQUDBVUHV1YVNqQU15LU5OY2fSAWNBVV95cUxOVzdLdEpaam9WTkNIWkR0UF82UHR6ZFg4NzAzRVVpM1dZY29RMG1uNENlLUhEOWFPbnQzSWNBck5oU2xoODNjcTdScnMtaVcxVzNPQ2dkSUQ4Z2FxN2hQNnZLd1k?oc=5",
+     "t_id": "Keadaan darurat diumumkan di Maryland karena serangan dunia maya"
+    }
+   ],
+   "title_id": "Gubernur Moore mengumumkan Keadaan Darurat setelah insiden dunia maya yang memengaruhi portal pengangguran"
   },
   {
    "id": "indonesia-202612110628-869e",
@@ -321,6 +346,29 @@
    ]
   },
   {
+   "id": "indonesia-202612110628-869e",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Kerusuhan di Papua, Dua Warga Banyuwangi Jadi Korban: Satu Tewas, Satu Luka",
+   "src": "suara indonesia",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNXdFblpmTTVDUFRUTXVsZGp0ekxER2FCLVQ4ajd3UkU2djN6aGFKbC15djJjdU9wUW5qbl80TjZNaDJNZVZFblk2Z19VeGxTNEk0S2pMT2VDOTlIMzMwZ2JRWWEzbFNMYnJhbWJpYXpvbjFZUXJxNWNTTjBVUWkxOGsteDA1NE1BZVA3RDlFc2RFSG90T1NQYnFGbWVwaEMwbURYWVBYWlN3alNValR4RGRycVgzdWdteXl4SEhudDJYaEk?oc=5",
+   "sources": 2,
+   "recent6h": 0,
+   "score": 2.0,
+   "level": "kecil",
+   "first": "2026-12-11T01:10:56Z",
+   "last": "2026-12-11T13:30:00Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Dua Kali Alami Kerusuhan di Wamena, Muammar Enggan Balik ke Papua",
+     "src": "Tirasonline.com",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNEZzVlRUOGhrX1JIV1JjZ1RGOG5jaGxtMTVPTEJ5NERiZG4xWWJBVnNxUnRkNXBTVmtxVDNGZklJSkZndzJwRm02NmQ1djJJbFZBU0tyZnR2SEtUSUlOVGp1N1dQdENSeEtKZm1DOWlFMGt3VlVJTFBfWWgyVkxuYjFYYk52aXV4b1VPcEdwRUp1bFRKZnd6MU9ZOWJuRnl3RVBR0gGjAUFVX3lxTE80RnNWVFQ4aGtfUkhXUmNnVEY4bmNobG0xNU9MQnk0RGJkbjFZYkFWc3FSdGQ1cFNWa3FUM0ZmSUlKRmd3MnBGbTY2ZDV2MklsVkFTS3JmdHZIS1RJSU5UanU3V1B0Q1J4S0pmbUM5aUUwa3dWVUlMUF9ZaDJWTG5iMVhiTnZpdXhvVU9wR3BFSnVsVEpmd3oxT1k5Ym5GeXdFUFE?oc=5"
+    }
+   ]
+  },
+  {
    "id": "indonesia-202612111146-ee02",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
@@ -367,6 +415,31 @@
     }
    ],
    "title_id": "Serangan siber terhadap Kementerian Dalam Negeri Ceko mengganggu layanan publik secara nasional"
+  },
+  {
+   "id": "energi-202612110920-f239",
+   "cat": "energi",
+   "label": "Gangguan energi & pasokan",
+   "lang": "en",
+   "title": "IEA: Global oil supply down 2.3M barrels per day in November amid escalating attacks",
+   "src": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdFZKZ09PdVZuNVp3T2VDWE1vdkxUVWpWeG05Y1BIYVJLQWpxSnZYNWdZVWJTSmUzZGozcnpPckdTUFNxbzdtRzVnUV83RnE5RkE2Y1NaaDhJR1p1QjI5WExtbUF4Vkh3bFhWZ0gwM3ZOc1IzaWxtNVVZaTZzNi1mOElSRXZ1Z21CRnJ5S0RJa1FJVUY0OXFFMWNNcE9hQ3BrZFJuSGtwM0cycE8tNjNUSzQ0RS11cFAxdDZrOE1aSm9yZw?oc=5",
+   "sources": 2,
+   "recent6h": 0,
+   "score": 2.0,
+   "level": "kecil",
+   "first": "2026-12-11T09:20:47Z",
+   "last": "2026-12-11T10:28:39Z",
+   "assets": "Minyak, gas, rupiah, inflasi",
+   "more": [
+    {
+     "t": "Gulf attacks wipe out October's oil supply recovery, IEA says",
+     "src": "The National",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRWdaQkNINlNFWWU3b3hlc0g1ZUlpa0o1RXBTNnZYd1Q3MUhnR2QxeUxGYWN3UWhRbFJlTWwxTVZYNzRzLW5SbzRwcmZDY3pfM1JPbkcwTUpUbmNIdFBNTUxSS01ndWtoSF9MMEw5ckV1RHR6QThNeERLN3ZKaVN0REhzclQtQ0VFY2tqdFFXWmQtSHJfQlRsWnJNNnJTbG9YMUtqcVBaV0hSSEp2VTI2Ui1Ld2VyQTl5dEZEUlhwNEtpRDlaR0RwYTFqczgyQ3lab2NtOTJWb1M?oc=5",
+     "t_id": "Serangan di Teluk menghapus pemulihan pasokan minyak pada bulan Oktober, kata IEA"
+    }
+   ],
+   "title_id": "IEA: Pasokan minyak global turun 2,3 juta barel per hari di bulan November di tengah meningkatnya serangan"
   },
   {
    "id": "perang-202612101925-29d6",
@@ -422,9 +495,5 @@
    ]
   }
  ],
- "errors": [
-  "kerusuhan: HTTP Error 429: Too Many Requests",
-  "politik: HTTP Error 429: Too Many Requests",
-  "energi: HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }
