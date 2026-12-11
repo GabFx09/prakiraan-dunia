@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T10:12:22Z",
+ "updatedAt": "2026-12-11T10:27:04Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -11,8 +11,8 @@
    "src": "Kyiv Post",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxR0V3V3dwVHVmMjF2cjFRQm5QSTJtSW5vOTRtbzJEaTM3dEVtM0lyRUoyXzNYM0ZTcFd0bWJtZElXOWc2N0JaZmZVWQ?oc=5",
    "sources": 13,
-   "recent6h": 5,
-   "score": 15.5,
+   "recent6h": 6,
+   "score": 16.0,
    "level": "besar",
    "first": "2026-12-10T16:06:30Z",
    "last": "2026-12-11T09:49:51Z",
@@ -25,6 +25,12 @@
      "t_id": "Rusia melancarkan serangan rudal ke Ukraina, ledakan dilaporkan di Oblast Cherkasy"
     },
     {
+     "t": "Fujairah Oil Zone Hit by Fire After Drone Attack as UAE Says it Intercepted Iran Missiles",
+     "src": "EnergyNow.com",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUmRjOW5iTlYxTE5NSkNHZlRTZXJRWXBZTEJMZ0FyNFItWWtPV3pmWUdnVTF0M2JzMmxOTmMyMU5MMG1nM3VJcnk2OS1OMXBrS3IxbTBvVVZVb1N0S2F6M1ZSS09kT18yOWZvZUh1MEdWSzlhTWw2TlAxWmpHcGZOZEN0U0haVUNBWHBPeS1ZNzVzYmlBZkMxTmFkb25vbERIeUx1eDBSeHNoUkVSUjVkc1dZeG8yYUZRbFJoTA?oc=5",
+     "t_id": "Zona Minyak Fujairah Terkena Kebakaran Setelah Serangan Drone saat UEA Mengatakan Mereka Mencegat Rudal Iran"
+    },
+    {
      "t": "Russian missiles strike Kyiv overnight, injuring multiple people and damaging water utility",
      "src": "The New Voice of Ukraine",
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ2tyaDVVNjFzUFprNzFNdDhQZ1hYbEl1Y3RfdU0xVXpXOXUtek5CWTQ1M1BaZTZmb0J6dVNCRnF6SThxM3Nhbm9uYndtZ19DSVhjTFFnb2JISmRvY1FwRDN2UnV5SmduNEtxMGg5WDMyY1hGc2xRbkJKWnFzaUFMQTdQbllBMnRleVJ5M2NNS1JsSjBSSjVtTTVpOWhlWkdNUWt5TENTZUNsQWVNQjhQV2xEd0R6aGNhcjE1NWdqd0I4VGJUSXNxRlJXSdIBxwFBVV95cUxPZDV3RWhCNGVGaEp2MFNwSGl3RXhWOS13TDJpT2hLUmEweTE2aUNGMUxnWWpCdnVRaWx2X1lNVzBEeUtMQUpiR3VBM2FnM1hXVWkyMGpYRXQ5RGZNMXppV0Q0dW1fZ2c3andla2doNFh0elhRYjRIZTNKdzVMdDR1eGlZUlJlbTdIWkFha3pLdWN1M29iVGdwTV94djduMlNON0tVTjRlbEVuUFFBRW0waG9xWGJIUFU0QUxqRVRHaDZ6NldVejZz?oc=5",
@@ -35,12 +41,6 @@
      "src": "RBC-Ukraine",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNakFhWGtaZnh5Sm1zX0N5YnczZUhqX09vdGM1OXgyUFMxTDZOS0VYU2RRb1U2eDZPS3dpQVRaRE1sZ1NKNEZiQVBKOG1XTElIMTFGcmRpNDVZNXdYWEVWT09mUmZwTmM4UVdBdzE5NS00MThsWDJtVXJwakQ2SXFHekFTc21Pb1dhTWFDM2R5U0ItRk5zeFFN?oc=5",
      "t_id": "Tiga tewas, sembilan terluka dalam serangan rudal dan drone Rusia di wilayah Dnipropetrovsk"
-    },
-    {
-     "t": "Russian ballistic missile attacks on Kyiv, Dnipro kill four, damage infrastructure",
-     "src": "İlke Haber Ajansı",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb21jaFBxbFFUSTI3ZWFoUV80M0VJSmdLSDBnVlFBZVRBSW4yeUFpRmVEcGtMNUdtS3FwTnhqdUJTLUc5Y3A4al9xQUE1R3BiN0xiclJ2ZzBjekdsYTBycTBSMUNGVXFHbExuUDBpMHlIYzZFcjhnNWpCWVVvX0t3dkhxMlRiYVpxVmNEMndONlVaVklSWkdOTWJIOTFHNWZ0bGtxRXdOSi0zYXhlMDhpM0J0VXVodVBpVi1J?oc=5",
-     "t_id": "Serangan rudal balistik Rusia di Kyiv, Dnipro membunuh empat orang, merusak infrastruktur"
     }
    ],
    "title_id": "Rusia Serang Kyiv, 12 Wilayah Dengan 28 Rudal, Lebih dari 150 Drone Semalam, Tewaskan 5 Orang, Kata Zelensky"
@@ -89,40 +89,78 @@
    "title_id": "Wabah Nipah Di Telangana: 7 Update Yang Harus Anda Ketahui Daripada Panik"
   },
   {
-   "id": "indonesia-202612101022-2162",
+   "id": "indonesia-202612100242-fd02",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
    "lang": "id",
-   "title": "Tragedi Asrama Kendari-Wamena TERUNGKAP, Pandji Pragiwaksono: Sebuah Kerusuhan yang Dipicu oleh Sebuah Hoaks!",
-   "src": "Mantra Sukabumi",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWnRtOW9JYUl4enVyR2F3d0xNLWdoV0FxWVBaSTlmcnRrSE81eWNCaldSTENpREpGRDZMQUs5MU9yVkJWeG1TQnFPZ09QTkRLNHFrUnhqYUU5ZVIxVGw4Z2duM0JTbkduaW9lUElrRTA5Rk9LNFNQbzBMN185Q04xYWxKRDFYY3RkWWtMV1gzeU9BMTRHRDlwbjFRTHJHeUZBR0Y4NFNkWUZvbnNFT2pNUFVDRU1hcDU4aDd5LXNnY25MYVBzdnBhcmNVUC1IMnkzSWFKb2NzWmxVSWFub2FPZkVUX1F5WEpfc0N3RldaUFhIY3dBWkgwUnNlc3Q4R0VR?oc=5",
-   "sources": 7,
-   "recent6h": 3,
-   "score": 8.5,
+   "title": "230 Warga Sumut Dipulangkan dari Papua Usai Kerusuhan Wamena, 33 Orang ke Medan",
+   "src": "Kompas.com",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcmNPM3Aydjk5eGpiSG9VazFLNjVsTU1id2tvQ0dzOG9mdzE5OGlRUC1FbTRybU8zdEQydXZOTE04U0d0TUFEWmJzRzhVNUpzc21LLTNRVTlFd3ViMkdNRHdkdVNmeHBvMWhGR3d2N21aSXBhRnJPSEt2NFlUSHhoSWo2aDMyekJqd3NTSVRZZDdxZ1p6dnBablVuRjQ5OEs2Z283ZXoxTmZXRndhdUM0bGlkUVdCWVlxdGVHb1NtVlhEMUlXWThUSA?oc=5",
+   "sources": 6,
+   "recent6h": 1,
+   "score": 6.5,
    "level": "besar",
-   "first": "2026-12-10T10:22:00Z",
-   "last": "2026-12-11T08:45:00Z",
+   "first": "2026-12-10T02:42:00Z",
+   "last": "2026-12-11T10:06:00Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
     {
-     "t": "Momen Pemberangkatan Marinir Mengajar ke Papua, Bawa Misi Pendidikan ke Anak Terdampak Kerusuhan",
-     "src": "Tribun Video",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX0hMSlZDYndJUG84N2NCSzYydVdGRkRlbkdCeWRZcVZfQkY2ZDJVREtDWXkwZHMySzdKX0tQdWZUNFhIYjBjN0hzdm9MYzE1TDFuSnkzYk1lTWRDekZJb0ZxZ190cFc1Wk01WVphLTJTaEtaZnVEcDA5MXJ2c3d0ZEV6Ml9XVVhSOGxLSDI0WWNVSnNwUWJjY3V5RkpFSEdOWXBqdFBrVEl3TEswamNxUkdhRHBQSFgxUVNnT1FiaF9UUTFnRzJkcXJXcDlhdzlzX1E?oc=5"
+     "t": "72 Warga DIY Terjebak Kerusuhan Wamena, Sultan Siapkan Pemulangan dengan Hercules",
+     "src": "Joglo News",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVlNrMDhYYU9QZS1TOVhWbll6dlk4Xy1pRTZkQm1wV2xuWnI3REhkei13OG5qOWNxYTVUV2ZmN2dpamlvUnhrQ1JGcTd6eHoxOHA0NEVEeWR0RDVnMVEyYk5Qb2NJZ1Y4NDBwRnhSUzNfR0VZRXBZa1ZWamhXYWJTbXM4WEU0ckFnSjFkRV9wLUlmeXJJTWxtblBBcVY4RGpIalJDYVpiOE9SNWJaQ3laaFVvc2k?oc=5"
     },
     {
-     "t": "Pemulihan Trauma Siswa Terdampak Kerusuhan Papua Menjadi Prioritas Kemendikdasmen",
-     "src": "Papuanewsonline.com",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY0RUeWJQbnZTWFJ5U3lMTkFxTHlPWWI4dHNaNUVoU2tuaWFXMXpQRk0zcmx1cktXaHJubTdDMHV0aHdrblRaU1E5dzd3bUhwUko0Yko4anhEd1hsVTNrczYtX0xvc1BTVFpfbVg0bmduVnFrLURBQWZPNWp4TEVVdXo3dDd0RjNuN3FsVjV6SDlmVmc5NTJDNHI5RDhBXzZ3MFNUak5ITzhqcjFrOXc?oc=5"
+     "t": "Warga Toraja Korban Kerusuhan Wamena Dipulangkan, IKT Jayawijaya Apresiasi Gubernur Sulsel",
+     "src": "Lutimterkini",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNam5QMHJFa19CcFpMZ0loLTBjQWJDMnZYYl9aRkZmNDZGUkdLZWdjWVp3cG02WTdIejlBMGpaTFlhRC1DODl2bjM3eFN6S1YwZXFpMW1fRW82WXJtTjhaTWxlX0FRZjE4Ym50Zjd6M2VONkNYYkJZWVB2RDE1WkhpVTBkSE55VmZRQ0o5REJNS1VyQVpIY0cxMGVyNVo3c0N0OGFrLWIxalFLbl9EZWE4d3FxMjY3dw?oc=5"
     },
     {
-     "t": "Pakar Politik: Hoaks Kendari Hanya Pemicu, Kerusuhan Papua yang Tewaskan 62 Orang Berakar pada Luka Lama",
-     "src": "Suara Jayapura",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbG10RVc5TkxfclJxbnBfUFBteFJ1NzZ5S3VMRkZaS21GX0Y2R0s4T0pxa3NfeXk4V2JFbk84ZjVnaEh3R2t6dzJHaFcyVGE3TmJ3NmlBeGNNVmQ3aU1GUTZlM3ZUcXhHYlotQzZmN2FGUVFwVWFRaGJ0N3ptSU4zbmV2LVd1Y0M4MUpnSTltNXMxRG0zM29wQnpGNVdTaVpYbG41d0ZXMUJONlcyVEZZT3VJVWFKYzV6OUdYck1Qa0o5STlpLV9hRFVxdG9wbWlXb3RFWnREZk02ZkdZdXV1d2VvUzFOcVFtdHg0YkFGUXQ?oc=5"
+     "t": "Suasana Haru Saat Khofifah Sambangi Pengungsi Warga Jatim Korban Kerusuhan Wamena",
+     "src": "rentak.id",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbmRtMTNPY1o4NkkteUpuX3RHTWxtdE0yMjY5Y3AyQVFRMFFIODVOd2s5WEJXcW5VcVlGMGNWX0VWNXJvNTZMb2V5OE5FNXBNZkUwbktjQ2c5Q3VITVNPQmo5bUxIdjktTUowQ3pTOWEtWUh1WjJCSXlhNmhQTmFmd0JwaGUxeWZGMTFDNEhuMmloRlJaWjRwSjZNR2lhNHZPVXc?oc=5"
     },
     {
-     "t": "Kerusuhan Papua Dipicu Hoaks, Sosiolog Ungkap Akar Trauma Kolektif hingga Solusi Mitigasi",
+     "t": "Khofifah Jenguk Warga Jatim Korban Kerusuhan Wamena di Jayapura, Kepulangan Mulai Jumat",
+     "src": "Surya.co.id",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU2p0ZmlnZW1zSjFPbjhkQ241Q0didWZuM2R2Uk1HRGZKZXpLWWp0dU0wSlQ3QjZzRW15V1NQQ2dWVmdUSFZBNXFncUV3ZjhYOEhUYVVSb1VUNDBKNzF5QTNNOTktbVZ1MzRrLWd0Y0ZiVmNBd25hekhaa1g2NVpxakpZdGJFZFo2a2dHR3J4bG0wY1V2SV9uQXlBWlozbzhRa3BYXzJnajhQMmZ5U3RyeGhHMXEzUG5hM29iZXFDMDZnSTlWaTNYQVVoQQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "indonesia-202612100304-8312",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Soroti Pembatasan Aspirasi dan Tindakan Represif, Aktivis di Sorong Gelar Demo Hari HAM Sedunia",
+   "src": "Tribun Video",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTzFmV19iSk1Vd0ozVEVSck5Pcl9oNmQwM1dXR0EyMzNNS0RubzJYVHZQc2p5OUVJSDBnZmFhYzhRS016Zlg5cjFWZTAyVHJpSDFySmJ1dmNzRGk0SXd2MU9xTnFRY1Z0OHFhNFc3THlCeWdhOXVHNjFaWXdWeVR3bGs0SW8tZVJObDk4ZzNDSGh5ZDZhc05vN3g5RjN2REg5QUgtbGxWZV9tWmNPWnRtcExVNmVsMktVLUxrZG5xUUQ5MWpkTEhGbmNSa3p4Q1dH?oc=5",
+   "sources": 6,
+   "recent6h": 1,
+   "score": 6.5,
+   "level": "besar",
+   "first": "2026-12-10T03:04:20Z",
+   "last": "2026-12-11T07:45:07Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Polri Kerahkan 2.970 Personel Amankan Demo di DPR dan KPU",
+     "src": "Tribratanews",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS3BGMmpnelVaZTBpM0VDOGNwN095STZONFYwOU92cnlaMDhwNEs3d01WZnVaekkwdS1GcDlaWDc0cUs3TDdva0FfYW5qS3BhdGpQMHBkdlZXdmk2TG5YcTdqbWhOYUF0R2Y5Rl8tbjFaWjI3cFExclhMeWg5a2dWcFc3emRuV2JTVmxVRndoTWdBVWI5UVZGSXdTRlZ2cFU?oc=5"
+    },
+    {
+     "t": "Menteri Natalius Pigai DiCall Out Pendemo",
      "src": "Cepos Online",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUGdaZVE4RkhqTC1qMFVNS01NSFRTM05BT0x4LXVidWhMY1JfYk1QNDJLWFY5TzdjUlhicVk5b2RlX3NUZ2dJYlB4U1lCYVItQ0xnUGgxUEFhZ1p2TktVamVFY0doSUJ0cElFMlRFMFkwb0JHQkhjbl9KNG41SUhPdVB6UGw4cVZYRjlOY1hSWk40SVQwdzdFVW51ZGdNR0h6T2pDVmlhenBubmthYWtCTXcxQkZtRUpOT3ppdjBwRDR0ajVwZGtqUnRsLU9MUdIB0wFBVV95cUxOR1VVX3VpZ19oUHdOX09hOG1vcDRvUjdnWGFXNGV2b2wyV3BQMXhDcmJMUGNXREZFdEoyZ1AtOG9qV21SRmN0NlZpREtGbmJnRHQ3OGtvVFNtTm8yVWY2anBvZDlCLXJUN2YzaTJlOGdBeS10NEdMMm1sM0kyaWFDMlZFN0VCYkVoLVlRa1ZSYkVlSkhacG5WUy1NWURHZWVKT0pCMTcyN0xoSWw4T3RqQjBkNWJiR2pBekE2aUotNVRQZFN6c0p3Z3BzdEdSZ0RCbnk0?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaEQ1NFJZNjRxLXlPeE1Qd2JDdVVndy1xN3ZWVGNmSWMxcE5KRHhablpyYm5qeHN0MUtOdEczQTNVWnptSk9mNm1kM1pPNmpvUE5BbldwYVlLdExYZE1BM2FwX0MwOFBOdnNSSU1xWTktNWM0c2Q0dk8yTnQtcThUMGVTTzBFNmZxempWNlJtZ9IBlAFBVV95cUxQYTZ1RGRYWjZLY3pra2lKRWFoZWlBU2ZBWTVrcE5LY1BlZlNpSWNwVllWdmRzdDRvNHgzb0ttZGZBTlNaY210ZGtHUmQ1UWgzZkNaQlRiVWc1VjQwb21WdmxUck5UOEY0cWxlRVNGRDlsY1B6Q205NWhpNGhCQ2xBZlI5b1FuODVlZlFOdlk0NGRPZjVh?oc=5"
+    },
+    {
+     "t": "BEM SI Gelar Demo di Istana Negara Hari Ini, Bawa 11 Tuntutan Soal HAM",
+     "src": "gebrak.id",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRV9DallrakdFb2dua3NzRWV5LUEyUjFZelcxb0F0Y1Z4OXdDRnVnZ1pmOVNxU0V4eHZQX2hrUWNGN25JdUVlT2N6ei1xemhuQm4xUzBwZGRTU1RvV3k3NFlxbjRGU3poUkN4X1JuQVlOSFAwWHQ2QVdLVVBablFUb0xGOVJOWWNWVVl6RzFtQU5HMmlfc0xyNEpWT3g3czhNN1Z0V2F3Yw?oc=5"
+    },
+    {
+     "t": "Demo BEM SI Memanas! Natalius Pigai Didesak Mundur, 17 Kasus Pelanggaran HAM Kembali Disorot",
+     "src": "OWRITE",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWGVIdG50Q05ESHkyZGR0VjU1Tl9VeExNNWpFQ2tQMXNTY3AyZ2tCemhoTTlRZDRURmkyWENZbUkzbnFTQzBIVnJjWER5RW9UellmTGxMS0cyY2t2MjZFSVRBN1RNcEhQbHNuNHZvcEpTSnhwSVFHVjd0SjdUbThqeXlnWDNCZ2lmcXBXdVVTZi1mU1k2VG9nMFJ2YkZjdFdzQWhzYlc0b2xjTi1DTXdiZFdqejBIYmI0U2haNXFCdjlVN2NCbk1VRE9QZVBKeDNBLVE?oc=5"
     }
    ]
   },
@@ -170,78 +208,40 @@
    "title_id": "Serangan rudal menghantam wilayah Cherkasy di Ukraina"
   },
   {
-   "id": "indonesia-202612100242-fd02",
+   "id": "indonesia-202612101022-2162",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
    "lang": "id",
-   "title": "72 Warga DIY Terjebak Kerusuhan Wamena, Sultan Siapkan Pemulangan dengan Hercules",
-   "src": "Joglo News",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVlNrMDhYYU9QZS1TOVhWbll6dlk4Xy1pRTZkQm1wV2xuWnI3REhkei13OG5qOWNxYTVUV2ZmN2dpamlvUnhrQ1JGcTd6eHoxOHA0NEVEeWR0RDVnMVEyYk5Qb2NJZ1Y4NDBwRnhSUzNfR0VZRXBZa1ZWamhXYWJTbXM4WEU0ckFnSjFkRV9wLUlmeXJJTWxtblBBcVY4RGpIalJDYVpiOE9SNWJaQ3laaFVvc2k?oc=5",
-   "sources": 6,
-   "recent6h": 0,
-   "score": 6.0,
-   "level": "besar",
-   "first": "2026-12-10T02:42:00Z",
-   "last": "2026-12-11T03:22:39Z",
-   "assets": "IHSG, rupiah, SBN",
-   "more": [
-    {
-     "t": "Warga Toraja Korban Kerusuhan Wamena Dipulangkan, IKT Jayawijaya Apresiasi Gubernur Sulsel",
-     "src": "Lutimterkini",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNam5QMHJFa19CcFpMZ0loLTBjQWJDMnZYYl9aRkZmNDZGUkdLZWdjWVp3cG02WTdIejlBMGpaTFlhRC1DODl2bjM3eFN6S1YwZXFpMW1fRW82WXJtTjhaTWxlX0FRZjE4Ym50Zjd6M2VONkNYYkJZWVB2RDE1WkhpVTBkSE55VmZRQ0o5REJNS1VyQVpIY0cxMGVyNVo3c0N0OGFrLWIxalFLbl9EZWE4d3FxMjY3dw?oc=5"
-    },
-    {
-     "t": "Suasana Haru Saat Khofifah Sambangi Pengungsi Warga Jatim Korban Kerusuhan Wamena",
-     "src": "rentak.id",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbmRtMTNPY1o4NkkteUpuX3RHTWxtdE0yMjY5Y3AyQVFRMFFIODVOd2s5WEJXcW5VcVlGMGNWX0VWNXJvNTZMb2V5OE5FNXBNZkUwbktjQ2c5Q3VITVNPQmo5bUxIdjktTUowQ3pTOWEtWUh1WjJCSXlhNmhQTmFmd0JwaGUxeWZGMTFDNEhuMmloRlJaWjRwSjZNR2lhNHZPVXc?oc=5"
-    },
-    {
-     "t": "Khofifah Jenguk Warga Jatim Korban Kerusuhan Wamena di Jayapura, Kepulangan Mulai Jumat",
-     "src": "Surya.co.id",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU2p0ZmlnZW1zSjFPbjhkQ241Q0didWZuM2R2Uk1HRGZKZXpLWWp0dU0wSlQ3QjZzRW15V1NQQ2dWVmdUSFZBNXFncUV3ZjhYOEhUYVVSb1VUNDBKNzF5QTNNOTktbVZ1MzRrLWd0Y0ZiVmNBd25hekhaa1g2NVpxakpZdGJFZFo2a2dHR3J4bG0wY1V2SV9uQXlBWlozbzhRa3BYXzJnajhQMmZ5U3RyeGhHMXEzUG5hM29iZXFDMDZnSTlWaTNYQVVoQQ?oc=5"
-    },
-    {
-     "t": "Khofifah Siapkan Penerbangan Khusus dari Jayapura, Warga Jatim Terdampak Kerusuhan Wamena Segera Pulang",
-     "src": "Radar Bangsa",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWTRJcjZKdDJ2emhqZG5RVTc2NkNxNlV6WDFUYWxyTFJnamtzY3Z1N2Q2RkljaUVPN3Jnd293dEdzR2FIbUxGXzg2YkxqcGk5VVdQaWd2MmZiWVFVcTRLMGFwbldNaXZQV0hnX21CbDlNZFdBelBtWmtZbE5sblBaa1R5MmhhNGdUN0lFMVJCcTI5MV85M2JIZURzSGRqSTdzYnE4b0NMQTRRYWFxZ1JXaE83Z201RVNLWENxcHVFR0ctbHZGSTItRQ?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "indonesia-202612100304-8312",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
-   "title": "Soroti Pembatasan Aspirasi dan Tindakan Represif, Aktivis di Sorong Gelar Demo Hari HAM Sedunia",
-   "src": "Tribun Video",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTzFmV19iSk1Vd0ozVEVSck5Pcl9oNmQwM1dXR0EyMzNNS0RubzJYVHZQc2p5OUVJSDBnZmFhYzhRS016Zlg5cjFWZTAyVHJpSDFySmJ1dmNzRGk0SXd2MU9xTnFRY1Z0OHFhNFc3THlCeWdhOXVHNjFaWXdWeVR3bGs0SW8tZVJObDk4ZzNDSGh5ZDZhc05vN3g5RjN2REg5QUgtbGxWZV9tWmNPWnRtcExVNmVsMktVLUxrZG5xUUQ5MWpkTEhGbmNSa3p4Q1dH?oc=5",
+   "title": "Tragedi Asrama Kendari-Wamena TERUNGKAP, Pandji Pragiwaksono: Sebuah Kerusuhan yang Dipicu oleh Sebuah Hoaks!",
+   "src": "Mantra Sukabumi",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWnRtOW9JYUl4enVyR2F3d0xNLWdoV0FxWVBaSTlmcnRrSE81eWNCaldSTENpREpGRDZMQUs5MU9yVkJWeG1TQnFPZ09QTkRLNHFrUnhqYUU5ZVIxVGw4Z2duM0JTbkduaW9lUElrRTA5Rk9LNFNQbzBMN185Q04xYWxKRDFYY3RkWWtMV1gzeU9BMTRHRDlwbjFRTHJHeUZBR0Y4NFNkWUZvbnNFT2pNUFVDRU1hcDU4aDd5LXNnY25MYVBzdnBhcmNVUC1IMnkzSWFKb2NzWmxVSWFub2FPZkVUX1F5WEpfc0N3RldaUFhIY3dBWkgwUnNlc3Q4R0VR?oc=5",
    "sources": 5,
-   "recent6h": 1,
-   "score": 5.5,
+   "recent6h": 2,
+   "score": 6.0,
    "level": "sedang",
-   "first": "2026-12-10T03:04:20Z",
-   "last": "2026-12-11T07:45:07Z",
+   "first": "2026-12-10T10:22:00Z",
+   "last": "2026-12-11T08:45:00Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
     {
-     "t": "Menteri Natalius Pigai DiCall Out Pendemo",
+     "t": "Pemulihan Trauma Siswa Terdampak Kerusuhan Papua Menjadi Prioritas Kemendikdasmen",
+     "src": "Papuanewsonline.com",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY0RUeWJQbnZTWFJ5U3lMTkFxTHlPWWI4dHNaNUVoU2tuaWFXMXpQRk0zcmx1cktXaHJubTdDMHV0aHdrblRaU1E5dzd3bUhwUko0Yko4anhEd1hsVTNrczYtX0xvc1BTVFpfbVg0bmduVnFrLURBQWZPNWp4TEVVdXo3dDd0RjNuN3FsVjV6SDlmVmc5NTJDNHI5RDhBXzZ3MFNUak5ITzhqcjFrOXc?oc=5"
+    },
+    {
+     "t": "Pakar Politik: Hoaks Kendari Hanya Pemicu, Kerusuhan Papua yang Tewaskan 62 Orang Berakar pada Luka Lama",
+     "src": "Suara Jayapura",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbG10RVc5TkxfclJxbnBfUFBteFJ1NzZ5S3VMRkZaS21GX0Y2R0s4T0pxa3NfeXk4V2JFbk84ZjVnaEh3R2t6dzJHaFcyVGE3TmJ3NmlBeGNNVmQ3aU1GUTZlM3ZUcXhHYlotQzZmN2FGUVFwVWFRaGJ0N3ptSU4zbmV2LVd1Y0M4MUpnSTltNXMxRG0zM29wQnpGNVdTaVpYbG41d0ZXMUJONlcyVEZZT3VJVWFKYzV6OUdYck1Qa0o5STlpLV9hRFVxdG9wbWlXb3RFWnREZk02ZkdZdXV1d2VvUzFOcVFtdHg0YkFGUXQ?oc=5"
+    },
+    {
+     "t": "Kerusuhan Papua Dipicu Hoaks, Sosiolog Ungkap Akar Trauma Kolektif hingga Solusi Mitigasi",
      "src": "Cepos Online",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaEQ1NFJZNjRxLXlPeE1Qd2JDdVVndy1xN3ZWVGNmSWMxcE5KRHhablpyYm5qeHN0MUtOdEczQTNVWnptSk9mNm1kM1pPNmpvUE5BbldwYVlLdExYZE1BM2FwX0MwOFBOdnNSSU1xWTktNWM0c2Q0dk8yTnQtcThUMGVTTzBFNmZxempWNlJtZ9IBlAFBVV95cUxQYTZ1RGRYWjZLY3pra2lKRWFoZWlBU2ZBWTVrcE5LY1BlZlNpSWNwVllWdmRzdDRvNHgzb0ttZGZBTlNaY210ZGtHUmQ1UWgzZkNaQlRiVWc1VjQwb21WdmxUck5UOEY0cWxlRVNGRDlsY1B6Q205NWhpNGhCQ2xBZlI5b1FuODVlZlFOdlk0NGRPZjVh?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUGdaZVE4RkhqTC1qMFVNS01NSFRTM05BT0x4LXVidWhMY1JfYk1QNDJLWFY5TzdjUlhicVk5b2RlX3NUZ2dJYlB4U1lCYVItQ0xnUGgxUEFhZ1p2TktVamVFY0doSUJ0cElFMlRFMFkwb0JHQkhjbl9KNG41SUhPdVB6UGw4cVZYRjlOY1hSWk40SVQwdzdFVW51ZGdNR0h6T2pDVmlhenBubmthYWtCTXcxQkZtRUpOT3ppdjBwRDR0ajVwZGtqUnRsLU9MUdIB0wFBVV95cUxOR1VVX3VpZ19oUHdOX09hOG1vcDRvUjdnWGFXNGV2b2wyV3BQMXhDcmJMUGNXREZFdEoyZ1AtOG9qV21SRmN0NlZpREtGbmJnRHQ3OGtvVFNtTm8yVWY2anBvZDlCLXJUN2YzaTJlOGdBeS10NEdMMm1sM0kyaWFDMlZFN0VCYkVoLVlRa1ZSYkVlSkhacG5WUy1NWURHZWVKT0pCMTcyN0xoSWw4T3RqQjBkNWJiR2pBekE2aUotNVRQZFN6c0p3Z3BzdEdSZ0RCbnk0?oc=5"
     },
     {
-     "t": "BEM SI Gelar Demo di Istana Negara Hari Ini, Bawa 11 Tuntutan Soal HAM",
-     "src": "gebrak.id",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRV9DallrakdFb2dua3NzRWV5LUEyUjFZelcxb0F0Y1Z4OXdDRnVnZ1pmOVNxU0V4eHZQX2hrUWNGN25JdUVlT2N6ei1xemhuQm4xUzBwZGRTU1RvV3k3NFlxbjRGU3poUkN4X1JuQVlOSFAwWHQ2QVdLVVBablFUb0xGOVJOWWNWVVl6RzFtQU5HMmlfc0xyNEpWT3g3czhNN1Z0V2F3Yw?oc=5"
-    },
-    {
-     "t": "Demo BEM SI Memanas! Natalius Pigai Didesak Mundur, 17 Kasus Pelanggaran HAM Kembali Disorot",
-     "src": "OWRITE",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWGVIdG50Q05ESHkyZGR0VjU1Tl9VeExNNWpFQ2tQMXNTY3AyZ2tCemhoTTlRZDRURmkyWENZbUkzbnFTQzBIVnJjWER5RW9UellmTGxMS0cyY2t2MjZFSVRBN1RNcEhQbHNuNHZvcEpTSnhwSVFHVjd0SjdUbThqeXlnWDNCZ2lmcXBXdVVTZi1mU1k2VG9nMFJ2YkZjdFdzQWhzYlc0b2xjTi1DTXdiZFdqejBIYmI0U2haNXFCdjlVN2NCbk1VRE9QZVBKeDNBLVE?oc=5"
-    },
-    {
-     "t": "Mahasiswa Gelar Aksi Demo Hari HAM di Jakarta, Desak Menteri HAM Natalius Pigai Dicopot",
-     "src": "Tribun Video",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbW9QTWZ1ekhaMnU1NFZ6X0VWRFdfRmt2M0F0NEFDTWw2NTI3WGdUYldjYTF2a0J5dDBpLW1TS0tsdlE2MXVSRDV2R2xvd21yejJoUzdoRDludy1wZ3hGMmZkU2R6NjBhUnFsd3VVVFZLTXRUblYwWjc3azRfWVpZMmw2MFROVmZNS3pJMFdGX29GQUFlQ3BIQ1AwMHBEZDN4SmFxTzRIZGxlN2hnNWRlRkRQM1FxeWt6MzM5a1MzMkNqTi1qQkE?oc=5"
+     "t": "Kapolri Ajak Warga Rawat Papua Usai Kerusuhan, 10 Penyebar Hoaks Jadi Tersangka - Lamongan Network",
+     "src": "Lamongan Network",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRFZxN1RlRkgwWWNQM0hkLVBDYU04WUduX2FENm1oRjNEM3llb08xWjBWS2p6T2xjbFE2dTJHbEN4Tk1ZWkgzenpZYnpESXJHa0tGWGp0V3lpSll1XzNLYzB2Y2tYbGtzZUNXVGNnTEJSbUtCZm9aVmlKb0ZDdVd4Y2UyVWVZUHBoSlM5SkRVcVhxbFhrUkQ3VDh4VlhFczk2VGZJb3FQNVAtcWpRY2ZDb00zV0hINmVNR29JNmdoX0MzakVmMVNBR3FnenhYQdIB0wFBVV95cUxOdUthanJ4QXExMWNVMHl4QUhJQmtKdkdiNzRVNE44U2ZSZlpyMVpqaGJpTUJBaEVkREZfWFJVR3ktc25salFDOGJ4ZUppekpiZDQ4YkstZ2ktcGhsSXluSXd2amZuYW1VWWtWNTV2TndxNXhzazFYME5NaGxBTlZSWFQwMFQ5azM1SUFaNlZVaGVsVjRqY0ZFRnlaTmdmZ3A0ZGd2cVB6SlFRRHFHU1k3X2FZM1JZVjlpeGVYQmhYbENFWkZ2YmtBWlVPSldybVBJR1FV?oc=5"
     }
    ]
   },
@@ -250,17 +250,22 @@
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
    "lang": "id",
-   "title": "Guru Pendatang Pergi Imbas Kerusuhan Papua, Marinir Siap Gantikan",
-   "src": "detikcom",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQzRkZ3pmVEhFVzlUU2FlNnh5TWVSYWptcEJsNlJCWC1FemJKTVNkd25ORklybFlUaG5vcmNTbWhGQjlaQTN2dThxM0RxQnJuSFdtZlZKNE5jbEFsUlV4ZkJQX2FXY1ZQY295Y2dsUElCZ2pHMkZaSmt3d0stMWVIWUQxWm02WjdaakF5LUpLOU85S3J5V2wzQzh5MWRMbGU1RGpzN0FWWjcxRWp60gGyAUFVX3lxTE15b3J1R01xNGV4UUpkeTVUTXprR3NmTGFoZWdwN0pFLXlNcGxub193RVNGSHcwTE41QmNtSWJERldNb2duTGk0R3hla3Fmb2JqRFhLUTJwSWk3a2x2S1ZwTnJXOVdSUjJ2YjlVNzVHVmFzVjh3ZzlxR0psYnh2dWR4YTJiZzdnd0ttUFBzUk9DekxvZDA2T29LQWZRQm80clMyTF9GSEtKVzJ3WEJCOTZRN1E?oc=5",
-   "sources": 3,
-   "recent6h": 1,
-   "score": 3.5,
+   "title": "Momen Pemberangkatan Marinir Mengajar ke Papua, Bawa Misi Pendidikan ke Anak Terdampak Kerusuhan",
+   "src": "Tribun Video",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX0hMSlZDYndJUG84N2NCSzYydVdGRkRlbkdCeWRZcVZfQkY2ZDJVREtDWXkwZHMySzdKX0tQdWZUNFhIYjBjN0hzdm9MYzE1TDFuSnkzYk1lTWRDekZJb0ZxZ190cFc1Wk01WVphLTJTaEtaZnVEcDA5MXJ2c3d0ZEV6Ml9XVVhSOGxLSDI0WWNVSnNwUWJjY3V5RkpFSEdOWXBqdFBrVEl3TEswamNxUkdhRHBQSFgxUVNnT1FiaF9UUTFnRzJkcXJXcDlhdzlzX1E?oc=5",
+   "sources": 4,
+   "recent6h": 2,
+   "score": 5.0,
    "level": "sedang",
    "first": "2026-12-10T05:53:09Z",
-   "last": "2026-12-11T06:30:00Z",
+   "last": "2026-12-11T06:58:00Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
+    {
+     "t": "Guru Pendatang Pergi Imbas Kerusuhan Papua, Marinir Siap Gantikan",
+     "src": "detikcom",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQzRkZ3pmVEhFVzlUU2FlNnh5TWVSYWptcEJsNlJCWC1FemJKTVNkd25ORklybFlUaG5vcmNTbWhGQjlaQTN2dThxM0RxQnJuSFdtZlZKNE5jbEFsUlV4ZkJQX2FXY1ZQY295Y2dsUElCZ2pHMkZaSmt3d0stMWVIWUQxWm02WjdaakF5LUpLOU85S3J5V2wzQzh5MWRMbGU1RGpzN0FWWjcxRWp60gGyAUFVX3lxTE15b3J1R01xNGV4UUpkeTVUTXprR3NmTGFoZWdwN0pFLXlNcGxub193RVNGSHcwTE41QmNtSWJERldNb2duTGk0R3hla3Fmb2JqRFhLUTJwSWk3a2x2S1ZwTnJXOVdSUjJ2YjlVNzVHVmFzVjh3ZzlxR0psYnh2dWR4YTJiZzdnd0ttUFBzUk9DekxvZDA2T29LQWZRQm80clMyTF9GSEtKVzJ3WEJCOTZRN1E?oc=5"
+    },
     {
      "t": "Waka Komisi X DPR Usulkan Papua Ditetapkan sebagai Darurat Pendidikan akibat Eksodus Guru - Metro NTB",
      "src": "Metro NTB",
@@ -272,6 +277,43 @@
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMXc2YnB3cDcwdERIdFRhcG5DajZlOUpDYnM1aml5dkEyanJ2WUxCRkpoeHZocXpLUDBKc25oWmxtNGUycFlBaG9UcjkwVEN5QTRPZzZVWlRsc3FsYVAzRWNpa3E4SDRSWm5UYVBSQ1N3V1NaXzg5V1lPZFRLM3VKOE1nSktRcGx0dWNCM2NiU2RmSkd1Rm84UkdOWU5mWmM0YWpXRks4dy00MUpVN0sxZg?oc=5"
     }
    ]
+  },
+  {
+   "id": "siber-202612101233-d4fa",
+   "cat": "siber",
+   "label": "Serangan siber & gangguan sistem",
+   "lang": "en",
+   "title": "Unemployment insurance websites down in several US states after suspected cyberattack",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVFZJNjQwWjE0V2lQYTkwenhISjNtdXNhSTkxc2dMRVdJYnd3SURQcDdzUUt4bEItN0RGN0tTOXZUejJsLU1lTVJ0NHZvdU9Lei1qdlhaYzV2VVF0OWs0MnhGYVBBeVViZTV5VEZlRmptZW5BbTdFSDNpVEwxQ3pWTFBCSUVRclZrczNLMUlLR25RQVRmYW92Y2hzbS0xZm0yNS1MMkpyUjlfWVBZUTcxSHh5U29rVXdyenVIbnJ5R1Y?oc=5",
+   "sources": 4,
+   "recent6h": 0,
+   "score": 4.0,
+   "level": "sedang",
+   "first": "2026-12-10T12:33:17Z",
+   "last": "2026-12-10T22:16:33Z",
+   "assets": "Saham teknologi & perusahaan terdampak",
+   "more": [
+    {
+     "t": "7 States’ Unemployment Systems Down After 17 States Are Hit With Cyberattack",
+     "src": "Truthout",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTzZkUE54MUQwbTM0ZUp5ZlpWRVlqbUdyaV9MZGVMQURjR19zZFV0eVpFRzlvZjFaTi0yZVM1eDZVYXRpb2pONU5BYWZXNTNuVVVwbFlhc3hlRjNWZm1ZUUdsR1RZZ0VNNXlnVVlYano5cGZOWDZSMmp6SWdvVkhwenc1X18yZXhUMHN4QXhESmYwemw0MHR2ODV5ZzNZYzBRRkxJeDVtWEpqQQ?oc=5",
+     "t_id": "Sistem Pengangguran di 7 Negara Bagian Turun Setelah 17 Negara Bagian Dihantam Serangan Siber"
+    },
+    {
+     "t": "Unemployment insurance websites down in several states after suspected cyberattack",
+     "src": "NBC News",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObk5rcDl2TXVzYXBXS21LVVc1dU1xeTdsbVdYanVLdDlRSC10dllBVDhEbTFVay00eFFDWWRldTVsSVdwUkc2YkRfajZhc19uNklucUNpMlluWUlwQm9mang4THRjNUJtelAxV1hUdGRKenF1SGpnclEwdm1FLVM5QWxJT0V3bldhLTNscVF6UmN2dlJkMV9PZms5bG1uU25aU25fMHd1NkpsVElicjR4WFZsaGNwZXdSOGlMbHBvVXo5YkY3?oc=5",
+     "t_id": "Situs web asuransi pengangguran mati di beberapa negara bagian setelah dugaan serangan siber"
+    },
+    {
+     "t": "Unemployment insurance websites down in several states after suspected cyberattack",
+     "src": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPakdWTTZqUktUdlRVOWhJa2piUHlQSEZ2ZHBzeVBXcjBONEI2UFJ4U3gtSkxnaTZ2SUhRZWFhekJQNzVpUTNJYS1NV2twTWNfS2NFZllDS2R1ZVBRbExRUUVSU1RzekRWeXhZRUxISW95TE1BdXpmX2p3MVBRVTIzZlo4ZERMQnRqOWNqMFMyd3ZTaThHdVVqWWJlSVh6bHdwbW12NkhUa0g5NTBxbm9YUWNmRV9JTW4xYVdjZkprak5ZenFfbURLS3VVVHFDRzBkYWhGOQ?oc=5",
+     "t_id": "Situs web asuransi pengangguran mati di beberapa negara bagian setelah dugaan serangan siber"
+    }
+   ],
+   "title_id": "Situs web asuransi pengangguran tidak aktif di beberapa negara bagian AS setelah dugaan serangan siber"
   },
   {
    "id": "perang-202612110643-4aad",
@@ -322,37 +364,6 @@
    ]
   },
   {
-   "id": "siber-202612101233-d4fa",
-   "cat": "siber",
-   "label": "Serangan siber & gangguan sistem",
-   "lang": "en",
-   "title": "Unemployment insurance websites down in several US states after suspected cyberattack",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVFZJNjQwWjE0V2lQYTkwenhISjNtdXNhSTkxc2dMRVdJYnd3SURQcDdzUUt4bEItN0RGN0tTOXZUejJsLU1lTVJ0NHZvdU9Lei1qdlhaYzV2VVF0OWs0MnhGYVBBeVViZTV5VEZlRmptZW5BbTdFSDNpVEwxQ3pWTFBCSUVRclZrczNLMUlLR25RQVRmYW92Y2hzbS0xZm0yNS1MMkpyUjlfWVBZUTcxSHh5U29rVXdyenVIbnJ5R1Y?oc=5",
-   "sources": 3,
-   "recent6h": 0,
-   "score": 3.0,
-   "level": "sedang",
-   "first": "2026-12-10T12:33:17Z",
-   "last": "2026-12-10T18:09:30Z",
-   "assets": "Saham teknologi & perusahaan terdampak",
-   "more": [
-    {
-     "t": "Unemployment insurance websites down in several states after suspected cyberattack",
-     "src": "NBC News",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObk5rcDl2TXVzYXBXS21LVVc1dU1xeTdsbVdYanVLdDlRSC10dllBVDhEbTFVay00eFFDWWRldTVsSVdwUkc2YkRfajZhc19uNklucUNpMlluWUlwQm9mang4THRjNUJtelAxV1hUdGRKenF1SGpnclEwdm1FLVM5QWxJT0V3bldhLTNscVF6UmN2dlJkMV9PZms5bG1uU25aU25fMHd1NkpsVElicjR4WFZsaGNwZXdSOGlMbHBvVXo5YkY3?oc=5",
-     "t_id": "Situs web asuransi pengangguran mati di beberapa negara bagian setelah dugaan serangan siber"
-    },
-    {
-     "t": "Unemployment insurance websites down in several states after suspected cyberattack",
-     "src": "NewsBreak: Local News & Alerts",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPakdWTTZqUktUdlRVOWhJa2piUHlQSEZ2ZHBzeVBXcjBONEI2UFJ4U3gtSkxnaTZ2SUhRZWFhekJQNzVpUTNJYS1NV2twTWNfS2NFZllDS2R1ZVBRbExRUUVSU1RzekRWeXhZRUxISW95TE1BdXpmX2p3MVBRVTIzZlo4ZERMQnRqOWNqMFMyd3ZTaThHdVVqWWJlSVh6bHdwbW12NkhUa0g5NTBxbm9YUWNmRV9JTW4xYVdjZkprak5ZenFfbURLS3VVVHFDRzBkYWhGOQ?oc=5",
-     "t_id": "Situs web asuransi pengangguran mati di beberapa negara bagian setelah dugaan serangan siber"
-    }
-   ],
-   "title_id": "Situs web asuransi pengangguran tidak aktif di beberapa negara bagian AS setelah dugaan serangan siber"
-  },
-  {
    "id": "siber-202612100842-0710",
    "cat": "siber",
    "label": "Serangan siber & gangguan sistem",
@@ -383,7 +394,7 @@
     {
      "t": "Amadeus Outage: 116 Japan Airlines Flights Cancelled in One Day",
      "src": "MiGFlug",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb1I4Um5lV29rSk52Q2NPRmUwdmRNOEc1b2JDMzZTSG9HSlZDSjIwYVdZenFxaWZlQ3JHbVB6NE1kTXA5VEZsNEI2SlhBekp6RWZPYXFxLVZaV21qRVAzMVJXRU5xaGtoRndwQjdYbXpfamxWVWxlXzVoVTVVSEwxTFVNNG1ZdENIQXVLOWRQdVM5dlpGUFR0TFFjS3NidFdVcnpzUVdjX0oyT2x1WFFhWmpIcmJLQQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNDZTX1NLUFZqQ2VmdThkMk94M3QtN25KVlhhNngxWW1SVHdIeUhiVmdaZ1p4ajRMYllyREVIdFp4eUJCanN2dXdabW9JajdJLUZPTGFWY2tUTGxtT1VEcmJaMk5iRUtWVUF6aEtBZEVlMHg1SjR6QmkxY050VnpmaWlOd2d0NmxQRnRmcEVhMHRVNEJGQnhUU0Y3TkJBM3hSTFZ6cUtBeWExRUxrWlFMWHpB?oc=5",
      "t_id": "Pemadaman Amadeus: 116 Penerbangan Japan Airlines Dibatalkan dalam Satu Hari"
     }
    ],
@@ -488,29 +499,6 @@
     }
    ],
    "title_id": "Afghanistan, Pakistan Saling Serangan Udara Setelah Serangan Mematikan Terhadap Proyek Pertambangan Besar"
-  },
-  {
-   "id": "indonesia-202612101544-48e5",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
-   "title": "Tokoh Masyarakat Indramayu Soroti Sejumlah Aksi Demo",
-   "src": "RRI.co.id",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNODRTU3V5azl4UEw4Nkk0XzA4YUJqYnFLQnczeXdaX3ZYWndhY004eXZRcHJEMnB5QmhfSE02cU43NWhObGU2MExsOHNxanRidkJENGFsWklnZWNRVXRxSXUyZGxXSVExLWN2WW1BWk0tWFF1Wmp5MklReGgtS012WHNUVHdwNkx1d3JhcjM2SWlUOExWZEE0dzM1NA?oc=5",
-   "sources": 2,
-   "recent6h": 0,
-   "score": 2.0,
-   "level": "kecil",
-   "first": "2026-12-10T15:44:02Z",
-   "last": "2026-12-10T16:12:00Z",
-   "assets": "IHSG, rupiah, SBN",
-   "more": [
-    {
-     "t": "Polisi Amankan Sejumlah Aksi Massa Dari Demo Kemarin",
-     "src": "Tribratanews",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRzVXTHQ0STFad0s1UUdFRTBTalB0UHp4SS1NQUtlVVExb1p3M2dmV0tGbVE0TnVVbTZtRzlyR0J5eUp4UWZZZ2ozZnJ1Mmw4VldnVnF0SHYzUmlxV2g4MG1vaXJ2Wm9nNEFtNVhFd1hPS3BkbDN4MGczZkE4RVJTbmRETWxZNDdKcWJBUTVJZTVIX2lpbzFlQQ?oc=5"
-    }
-   ]
   },
   {
    "id": "indonesia-202612100304-8312",
