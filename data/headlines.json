@@ -1,7 +1,16 @@
 {
- "updatedAt": "2026-12-11T00:46:48Z",
+ "updatedAt": "2026-12-11T00:58:34Z",
  "source": "Google News RSS",
  "items": [
+  {
+   "topic": "saham-as",
+   "lang": "en",
+   "t": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
+   "time": "2026-12-11T00:32:15Z",
+   "t_id": "Wall St anjlok sekitar 3% karena AI khawatir akan guncangan teknologi dan kenaikan suku bunga yang lebih besar"
+  },
   {
    "topic": "indonesia",
    "lang": "id",
@@ -140,15 +149,6 @@
   {
    "topic": "saham-as",
    "lang": "en",
-   "t": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
-   "time": "2026-12-10T21:46:52Z",
-   "t_id": "Wall St anjlok sekitar 3% karena AI khawatir akan guncangan teknologi dan kenaikan suku bunga yang lebih besar"
-  },
-  {
-   "topic": "saham-as",
-   "lang": "en",
    "t": "Dow Drops More Than 1.5K Points in Wall Street Wipeout",
    "src": "Newser",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT3dvbmNRX3NDbVVkNElablNaXzNzSUpPVzZITlFUamdUcG96Vk8yVWctb1RfQjNDZmU5T3F4MjJDOEd6X1JLLVg4eFNsQmRiSmZCSUhfRUpzTEhOU0ZEQnNITHQxOXlCWVJlbVZWenA2ZEJjclhIVV9OTFNDekJ1akVBY21WSUZUUEh6cEN1VGlCdjVseTE1MTBn?oc=5",
@@ -167,15 +167,6 @@
   {
    "topic": "ai-teknologi",
    "lang": "en",
-   "t": "Nvidia leads Mag 7 selloff as concerns mount over AI infrastructure financing",
-   "src": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeV85YVNOVWplcVo1VzlsZERMaGxYM0sxelFIelFKc2Q3YkxpTlJNLUQtbFM0bDFoZjlvUVFiYm1OdGkxdHUwS1RvRndHNnJzWEhHVG1yX2FzVUNvbXZfd0p3UW5KZWVEN1RNNHctbkxHeVlEMnctU293aDBjUXVuZzR4ZGZyX2dyMHlVUDZBQnhGNVAxNmtxX0V0NWdoQUhuUWx4UlY5WVVRVS1sLV9heW9fZFdxMFAwbjRLQw?oc=5",
-   "time": "2026-12-10T21:16:46Z",
-   "t_id": "Nvidia memimpin aksi jual Mag 7 seiring meningkatnya kekhawatiran atas pembiayaan infrastruktur AI"
-  },
-  {
-   "topic": "ai-teknologi",
-   "lang": "en",
    "t": "Nvidia stock sinks 5% as chips, neoclouds take a hit amid hawkish Fed, financing worries",
    "src": "Yahoo Finance",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUk5WSlIzOWtNUjI4YjNjR0VYMVc1VU93aG9MWEhWRXhSTXA3NFowTGxOWkE5SXREcjNpdlJaWTMzTnBpbXdta0g4eEpoUW5wc0puVEdXa3duVmNtWnRxUU44VnExcmtNQ3hFNTFod0xyX0JIRW9UMG93VWc3Z1ZVQmVRajB1Y3dvQmZzY2htSnltUVRSU19kN2JzajNVbHplaXk5ZU1GMkg5d0dRRG4xNTZZLWU4a3NtTl9HMldrYXc1cm43UFBOamV2Sm52MHhDS24xanpNVjdOeGFreGVyeg?oc=5",
@@ -190,6 +181,15 @@
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORVNzSDVncGVnLXljcDBrNDFKQk5PMm53bVJVaUZaNk5ucUZJM21ybnJFdVhKN0dqY3BPUEZXRjAtQTduQ0t0Z19DQ3FBWFZzakxBWmFEdHVVUWJrdkZJMF9FRElUMU5hS28wNkRiNGRoM2V1XzRjbmJQdDRMUnZIZDFkZUpKQkJ1U2NGbEpyYUhNVzFON043RmNMZG53SlJhS1lB?oc=5",
    "time": "2026-12-10T21:06:00Z",
    "t_id": "Harga Emas Hari Ini: Emas Turun 3,30% pada 10 Desember 2026"
+  },
+  {
+   "topic": "ai-teknologi",
+   "lang": "en",
+   "t": "Nvidia leads Mag 7 selloff as concerns mount over AI infrastructure financing",
+   "src": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeV85YVNOVWplcVo1VzlsZERMaGxYM0sxelFIelFKc2Q3YkxpTlJNLUQtbFM0bDFoZjlvUVFiYm1OdGkxdHUwS1RvRndHNnJzWEhHVG1yX2FzVUNvbXZfd0p3UW5KZWVEN1RNNHctbkxHeVlEMnctU293aDBjUXVuZzR4ZGZyX2dyMHlVUDZBQnhGNVAxNmtxX0V0NWdoQUhuUWx4UlY5WVVRVS1sLV9heW9fZFdxMFAwbjRLQw?oc=5",
+   "time": "2026-12-10T20:47:45Z",
+   "t_id": "Nvidia memimpin aksi jual Mag 7 seiring meningkatnya kekhawatiran atas pembiayaan infrastruktur AI"
   },
   {
    "topic": "ai-teknologi",
@@ -281,6 +281,15 @@
    "time": "2026-12-10T16:49:40Z"
   },
   {
+   "topic": "saham-as",
+   "lang": "en",
+   "t": "S&P 500 drops as much as 2% following the latest reminder that inflation remains high",
+   "src": "KFOR",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdmQzb3l1Q2JzQ243bXNVWm5OdVZJWUYzV2NhbTdIXzJJbmd4Mld1bGNRQ1lkSUdRQU50eUJvak9MR1U5UWRmeGI2YkZNdUdGMmtoOGR1dnpCTG1HVzVyd0ZXMTZ5a1ZfdjdwcFFScG5DaUc5UDFNRC1XWldycThIcXNiNVJBOGZpQ05xSW9Ga3VUc1da0gGaAUFVX3lxTE1XSkRfTjNNU1hkUXZMbDJjZFF2cERvNTNUeTVESS1RaDNScURqcVlyREU1SEtlVndUYjJYa1pUWDdvdnBIdkdfUlhWVHF1NlExb3B6RGJSU0huWEtoQXlHTDlMTHBydjhTMWRUSHFSN2xILUs1blNZa1c4d1hJemVlbkNmeWV4ZUZCbWZuRHVyUEZWNEk5czBybkE?oc=5",
+   "time": "2026-12-10T16:41:25Z",
+   "t_id": "S&P 500 turun sebanyak 2% menyusul peringatan terbaru bahwa inflasi masih tinggi"
+  },
+  {
    "topic": "bank-sentral",
    "lang": "en",
    "t": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
@@ -288,15 +297,6 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
    "time": "2026-12-10T16:40:42Z",
    "t_id": "Fed menaikkan suku bunga, memperkirakan akan terjadi kenaikan lebih lanjut; Warsh mengatakan inflasi terlalu tinggi"
-  },
-  {
-   "topic": "emas",
-   "lang": "en",
-   "t": "Gold Price Unmoved as 'Unhinged' Trump Attacks Rate-Raising Fed",
-   "src": "BullionVault",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYXYxSUE1NzgtYi1RM2pveTBJN004a25tYVprSEN6eFNlOFJuMzk1bFJUdXRwR1ZmaWs3dWFLSk0yZmtWOVZIZmVrYkQ2c1MwNXA4c1ozckpOdXFQVzJqaEdLaXRfbTFFVHBWMlhOaU5CZ3hmdFA0TGRKeG9GSmNQbzFzTmZReUhVM1M2cEdWQ1BIZy1TN291SHMxMldHUQ?oc=5",
-   "time": "2026-12-10T16:39:22Z",
-   "t_id": "Harga Emas Tidak Bergerak karena Trump yang 'Tidak Tertekan' Menyerang Fed yang Menaikkan Suku Bunga"
   },
   {
    "topic": "bank-sentral",
@@ -385,12 +385,13 @@
    "t_id": "AS Tekan Perusahaan Pelayaran Tingkatkan Lalu Lintas Minyak Melalui Selat Hormuz"
   },
   {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "BI dan Aparat Musnahkan 16.705 Lembar Uang Palsu, Pecahan Rp100 Ribu Mendominasi",
-   "src": "METRORIAU.COM",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNT3RUb29fZUtXVWRlcUxUY0xwSEZ6dmd3Q1gycnRjTWxRVjlIR29LTVBOUThoTlpReFlfamREV3g2bi14OE80V2dLc2RYN1FuWmw1YWtOX0RDanNrc2cyNHk1Z2x1SHJSOGtncEpBNVpUS19aVDV6dkNJeXV4bHNfZnRSQUl3c2lGeWZ2TmVjdXdiQUhtUG41Y2dOdk1jWndDTGtkaVpNMGE5Y0dWY0lPbDRZQTdjdUFCVkE?oc=5",
-   "time": "2026-12-10T14:15:51Z"
+   "topic": "geopolitik",
+   "lang": "en",
+   "t": "Iran is losing the Strait of Hormuz: oil blackmail on the brakes did not work",
+   "src": "EADaily",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOWhZbFZrNXoySy1rMExaVmsxb2pvUDVjc01naWxyTm9xTmRvRE9jZGF5QUtaYUNWRjZfV00tRkpYSGhzLWlJUW1xWmFjS1NBbkVTQ1I4MThDaUF4TFRDZEtMRGs3R0ZubzFRcklibVExT2JPZThrdzNJWGlKc3c4NkNqUjlmeGRpckthVjZlRGlnUlRzWWNNUmM2OUQxTi1XNjhKZF9hUWYwdGtVTU5TV2VrdDRUZ9IBugFBVV95cUxNWUJnbzVaV1lzdFphOWtXWllpSEhzWk94d3lrSERUYlpVeXV5Q2V6VzVvNldnT0wzOHotLUVXNDI1dEFLS0dDOXdBS21qN3VDWHo0dlpWcUpXaV9IVDVxZDM1TnRpSEY5VGJiS2V2UzIyc0swUGFjeGxTMFBRcHFoaFg0ZWFWVTNjOXRTZVZicmNTRkU4N0hjUFJndkNXanlPRkgtUzJPaHFYWmNoc2VOdFpDelROT3Z5bEE?oc=5",
+   "time": "2026-12-10T14:08:00Z",
+   "t_id": "Iran kehilangan Selat Hormuz: pemerasan minyak tidak berhasil"
   },
   {
    "topic": "emas",
@@ -409,6 +410,15 @@
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORHlMaUk0aU5vZnBCOC1OX0NmR05BVkVSbDNzNVZCM0dpTktrbGh3VC01RGlIamJrcWNjWXdPSDFNdTJSQ05LSy1rNVpmMUZFZ2MwU1oxM3EzMTU3NnZuTUttTllaMG82SkY4Wjg4ZzJvWTgybVR1QzlkNGFPS3Vxd2dwRk1sVi1nOWhXdlpyNTI5UkQzOHU5UF9vX3JCVE9NNjROdFJwOWNHdDJJNnNkN1lralVrdw?oc=5",
    "time": "2026-12-10T13:31:04Z",
    "t_id": "Perkiraan Harga Emas: Proyeksi Suku Bunga Fed yang Lebih Tinggi Mengancam Reli"
+  },
+  {
+   "topic": "china",
+   "lang": "en",
+   "t": "China and other US trading partners hit back at Trump's new tariff plans",
+   "src": "ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdTJwU0R5ZUU5WTEtWFZZc3R4dDUwSDFRYXd0U3dUM2hpTWJkZ2hTbk82ejZvWGJvRmUtRkdTVTBaYUxSeVlXRm83dTFvR1o5bERQN2VUaHBUTENoYkRpS0xHTDVUaHh1WDlNUGhybXQyTVRxNno5UGh1VU1CcGtzRmhTNWsyd2MtMk5LM2Izbm1FVkxwZFhFdXhB0gGfAUFVX3lxTFBkNlBmVGlaMG5Pb3pYdXR4WGRjYXh4cVp6UnU2dy1MTjhpZkc1bHhFZ0R1SzlYSTJCTm1TN3dJTW5EUm8yUkh2WTRsVE1od1ZOcDJ4N3JfWFF3cEhBeVJKeDlOWFdtLTNuckMwdDRYU1FwWFpsd1VURlhqODhuRlB3OUVmYVM4NnZDN0JISF9iWHpQQldrcGRXdFRRLTl5aw?oc=5",
+   "time": "2026-12-10T13:23:44Z",
+   "t_id": "Tiongkok dan mitra dagang AS lainnya membalas rencana tarif baru Trump"
   },
   {
    "topic": "kripto",
@@ -474,30 +484,12 @@
    "t_id": "Gold Outlook 2027: Menavigasi tikungan"
   },
   {
-   "topic": "china",
-   "lang": "en",
-   "t": "China and other US trading partners hit back at Trump's new tariff plans",
-   "src": "ABC News - Breaking News, Latest News and Videos",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdTJwU0R5ZUU5WTEtWFZZc3R4dDUwSDFRYXd0U3dUM2hpTWJkZ2hTbk82ejZvWGJvRmUtRkdTVTBaYUxSeVlXRm83dTFvR1o5bERQN2VUaHBUTENoYkRpS0xHTDVUaHh1WDlNUGhybXQyTVRxNno5UGh1VU1CcGtzRmhTNWsyd2MtMk5LM2Izbm1FVkxwZFhFdXhB0gGfAUFVX3lxTFBkNlBmVGlaMG5Pb3pYdXR4WGRjYXh4cVp6UnU2dy1MTjhpZkc1bHhFZ0R1SzlYSTJCTm1TN3dJTW5EUm8yUkh2WTRsVE1od1ZOcDJ4N3JfWFF3cEhBeVJKeDlOWFdtLTNuckMwdDRYU1FwWFpsd1VURlhqODhuRlB3OUVmYVM4NnZDN0JISF9iWHpQQldrcGRXdFRRLTl5aw?oc=5",
-   "time": "2026-12-10T11:27:09Z",
-   "t_id": "Tiongkok dan mitra dagang AS lainnya membalas rencana tarif baru Trump"
-  },
-  {
-   "topic": "geopolitik",
-   "lang": "en",
-   "t": "COMMENTARY: Iran war risks fracturing Saudi-Russia oil pact",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObm9OU3Y5aGctSGEwdVJibjNkZGZndGtFbFhOR0NLR0dkUmY0YldGWVFFNXZFSnctRW53Y2ZsNklEM1JpM0pJM2gzaFRzblpKTVl1ZlAwV0Nxa3JhVWhmZHUtM0k4cGxHZG9udl9KWGFnSWR5MTN1YkVXaWVOeXdJd0ptbUJiWlFkVEd4QVhJWDRKYnYxQVgyakZ4bUhJbEQ5V1M2M2UzUVJaQ3Q5amVDZXl6ZDdCeVE?oc=5",
-   "time": "2026-12-10T11:02:28Z",
-   "t_id": "KOMENTAR: Perang Iran berisiko mematahkan pakta minyak Saudi-Rusia"
-  },
-  {
    "topic": "indonesia",
    "lang": "id",
-   "t": "The Fed Naikkan Suku Bunga, Ekonom Soroti Dampaknya Terhadap Rupiah - kumparan.com",
-   "src": "Kumparan.com",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYTM3QThCQ3V3Sk9wWFVfeG9mdG5CRElRZzF0enNSRTduX0tfZVhoUzktb2gxakNoaVlvR1g4Qm5OLU0zc3QxMFNvbkRjNnZCdzFETl9HOVdUaWdYZUlaOEtISlQtbnpVcHBKbjRfRmdUTl9HZF9Oc0FuVkFlMDBQMHl1V21mQUdFMGJiTUlwX1lUY210N3Jvc0xTNEwteEF2eDQxUVlnSVpqRUd2VHhuUnYwMVXSAbwBQVVfeXFMTWNuRUxYRGFzUmZ0TnMtOVN4UTFOcjRyUW5tQ0dVZkdvZUExRnRRYXFXaC0tTVhaVW02Q3V1bW91LWhDamszT3JpLW5yTmFKS0VqM0ZzVzlrVlYzNzdHbnFXSzBGa3BlZVYtUkpjbEZBWTY1QUpfbi1aS1lXM2cwT1V0WGZUV0duV0FEVmhLSEMyUHpldWs0QzdqUnVGUi1xS0NlelRodl9pRTFtcm54WWtkanRwd21DQTVXNU4?oc=5",
-   "time": "2026-12-10T10:59:00Z"
+   "t": "BI dan BOTASUPAL Sultra Musnahkan 852 Lembar Rupiah Palsu, Temuan 2026 Meningkat",
+   "src": "SultraKini.com",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRERKbUFyU1RqOF94Tm5vYlV1WWdrN1VEeWc3NFZyWFRScGtoVE82U1NmRWUtYW81UVcybkoxUHZaUExGRkJEOFJyVWQxMWF3cEF1VXAtNF9pNnZKSWJ1ZXVReWN0Vl8tdmZmU1VSZFJnTHFXSC01blJESXhnemxDb013S3dOQVN6UWEzOGZnMjlZSDFJeGZQcFVITzZleG02Sk1ZYS13?oc=5",
+   "time": "2026-12-10T11:42:21Z"
   },
   {
    "topic": "kripto",
@@ -524,6 +516,14 @@
    "src": "Fraksi PKS",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaHd0TjJIaGFIN21oWVFvcHYxLWpxYnhSNF9Kd1dPSDFrRnEzYjd4enZKZ0ZFMkFUUFFfX284Mk81YnlKWDU3eGV5WVpBU2toRlNDbUNMeWdJemxISTB4MExlV3Y4R0pFSnZlMG05ZjRiZDRSVDJCbnNqWGg1OEQ4OXBnaHd6ZTVsdUZiT095bVV1V0tjSEN1cjNZY190QmxxRjdHa3VlbEM2b3REMU1FMzFIb0M3c1lHSmwzc3FlUktySFoxRFE2VXZ6VzY0ZEg1RFdIOGNQWWJjLWxmUlE?oc=5",
    "time": "2026-12-10T10:09:38Z"
+  },
+  {
+   "topic": "indonesia",
+   "lang": "id",
+   "t": "Bunga The Fed Naik, Apa BI Rate Harus Ikutan? Ini Kata Kemenkeu",
+   "src": "CNBC Indonesia",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY3NIOFNPdXhtaUpFWkd2U2hIbnExMFZDcDcxMUJZb1phYy11NXF3d09kRHFoenBwYk5jWVpFalVxRzEzcTVlRVQwb0pVVVVPODUxS2JBYUNQcEdzUW13Y0w2M0lESG5SMjdIQmlaeEE2M3Z3WFl3RlFXYVV2MEdFb2RKbFU2YTg0X0VkMXNFeDJ0Vm1oSUdDY0xpcUxGWVVFZnZheUM5Nk03TGxqVGp4bXNjVFl6QXBmTnZEa9IBwgFBVV95cUxOajY2a2JzOThBaW5IWTdXdElJLTF3b0pfRy1DUkMxQVB3dWdmOXdZVmE1bDVWc0s4NnlyOUljaG8xelVlX09pa3NnMF9KSVN2aTFqV1Bnemtvczd5c1cwWWVJY2xRSWdEa2IzTWY1YlJDN1NkSk82TG1VdV9TT0dSYzFvbmZjZHBwOUxjM0xrWDk3aUJIcWltUmVSM1dDNXlXMjZTZlNuNGwxZTd4NzUzR0RVVjItNVoyR0xsV0xEUzBSdw?oc=5",
+   "time": "2026-12-10T09:55:33Z"
   }
  ],
  "errors": []

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T00:47:03Z",
+ "updatedAt": "2026-12-11T00:58:49Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -37,10 +37,9 @@
      "t_id": "Rusia melancarkan serangan rudal balistik ke Ukraina: ledakan mengguncang Dnipro, fasilitas infrastruktur menghantam Kyiv"
     },
     {
-     "t": "Russian ballistic missiles rock Kyiv, key infrastructure reportedly hit, at least 3 injured",
+     "t": "Russian ballistic missiles rock Kyiv, key infrastructure reportedly hit",
      "src": "The Kyiv Independent",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVW9ZdndZUXIxX2taUVVpdl9Jek83Qjg5NUJkX0E1eGZuaVlYMXpxSkhCb1N1SE5ZcWlMSnJDZVlCYWVHOWNCYVA5R3JqNzFfNWNvNWhrUUJ3OW1RcUUzSDhsNWtKZnY1RHFGRkNuYWFjTV9LWnA5dlNvRGlsWDZZMXB0YXJCYTVKMXhzTVVPMEJ0OFdpVjRDU2hPZG5ibXQwY1F0UzdlTQ?oc=5",
-     "t_id": "Rudal balistik Rusia mengguncang Kyiv, infrastruktur utama dilaporkan terkena, setidaknya 3 orang terluka"
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVW9ZdndZUXIxX2taUVVpdl9Jek83Qjg5NUJkX0E1eGZuaVlYMXpxSkhCb1N1SE5ZcWlMSnJDZVlCYWVHOWNCYVA5R3JqNzFfNWNvNWhrUUJ3OW1RcUUzSDhsNWtKZnY1RHFGRkNuYWFjTV9LWnA5dlNvRGlsWDZZMXB0YXJCYTVKMXhzTVVPMEJ0OFdpVjRDU2hPZG5ibXQwY1F0UzdlTQ?oc=5"
     }
    ],
    "title_id": "Rudal Rusia Merusak Jembatan Kyiv dan Infrastruktur Metro"
@@ -271,6 +270,36 @@
    "title_id": "Zona Minyak Fujairah Terkena Kebakaran Setelah Serangan Drone saat UEA Mengatakan Mereka Mencegat Rudal Iran"
   },
   {
+   "id": "perang-202612100959-f536",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
+   "lang": "en",
+   "title": "Iran war turns Dubai into a ghost city",
+   "src": "DW.com",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1laTdZT0xaRTNBR2tSSklTaHdpa0xxMWtxNkNlNzVCN2I0SVYwWlczcV9jcXRFSElpTnBIN1VKQUt5dF9mVmRQWTlmaDdKM0w4Y1RtbGp6VG16MkczMm1HaGJNUW9QNGVINUhISVNQNHFXYU9JZnhMa1k5dw?oc=5",
+   "sources": 3,
+   "recent6h": 0,
+   "score": 3.0,
+   "level": "sedang",
+   "first": "2026-12-10T07:46:24Z",
+   "last": "2026-12-10T13:29:04Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "more": [
+    {
+     "t": "How many people have been killed in the US-Israeli war on Iran?",
+     "src": "DD News",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMUZ6MUpQX1d3VEpvYjUwWWlJZ2RmNEY2WTk3YldIRVpVRFBqcVdodzhjZzd4QjdUQmlWR1VDRnUyQ0VGLTd4Qk1vMHBpZzZYNldWTFdZdWprb3hVQkMxSnRNTWQ3MVNSU2t5NXlLUWlIOTlPQTFabkRhTnp5UkxtQjdFT09WVGhjdnZMMzdobG5sZw?oc=5",
+     "t_id": "Berapa banyak orang yang tewas dalam perang AS-Israel melawan Iran?"
+    },
+    {
+     "t": "Iran war live: Trump says US is winning the war and won’t ‘quit’",
+     "src": "Arabian Business",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5"
+    }
+   ],
+   "title_id": "Perang Iran mengubah Dubai menjadi kota hantu"
+  },
+  {
    "id": "indonesia-202612100207-ad5f",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
@@ -320,9 +349,9 @@
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWElVaWc3YUJtdWxKZkg5czRCX0xGQXZ5Z2RQZkZlTThDYWVxcU52Q1kyOExfajhFM2NLVDVuZXdGSVFQZ1RHY01rbm9uR3gtT25teDJpUDFCV1FnV29PQlpCZFYxRDRnT3B2b0FhbFhvYzlIYW5oTzJtc2xBZ3hTVHRYV2x2REkzNUNQaUtpR0ZaUXJyUXVGekpFOA?oc=5"
     },
     {
-     "t": "Kerusuhan Papua: Jumlah Perantau Jawa Barat Ingin Pulang, Terus Bertambah - GenPI.co",
-     "src": "GenPI.co",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbUpSaXNDeTBIODNacE10MC1hLWRjTlhDdHZaMWxUZnpHN21DNDZaNV9Fa3BHQzI2YVh0ZTFYamlseFpYZm1hLWx4aDFZLTA2RlNyeExubFVKeldZNWVWaXVObVBMUTdyMkxVQXd0cDJtb3JmZWZGSnV6US1hUWRjVlpJRnFDRzJQZGhhYnRCSjlUSk9GaFY0cXJnR3ZIUFpMN3lVZjVrV1VWN0k3ZHVxdGx30gGyAUFVX3lxTE1tSlJpc0N5MEg4M1pwTXQwLWEtZGNOWEN0dloxbFRmekc3bUM0Nlo1X0VrcEdDMjZhWHRlMVhqaWx4WlhmbWEtbHhoMVktMDZGU3J4TG5sVUp6V1k1ZVZpdU5tUExRN3IyTFVBd3RwMm1vcmZlZkZKdXpRLWFRZGNWWklGcUNHMlBkaGFidEJKOVRKT0ZoVjRxcmdHdkhQWkw3eVVmNWtXVVY3STdkdXF0bHc?oc=5"
+     "t": "Korban Kena Panah saat Kerusuhan Papua Tiba di Toraja, Irfan Justru Ingin Kembali: “Saya Lahir dan Besar di Sana”",
+     "src": "harian fajar",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNS0xKZ3VVMmJVWjBDUFpSWDZXYnhlanc0WGhYMlI3ZDRiS0lCb0xDdHNDTWtROXdpT29DUWhtTzU1NUVjcHNkVU50Nzc1a25uZUtkUHNyaGM0dkE5ZVBsUTFlZFpTNGJnaTZneDBhMnI5ZnhYa2tXa1R2Ty1lRXltU0lPMEM5dXNRM1lCUUtsTmhZSXF5UkN2MVVHbjI0OGNrdVpPamd3eUZJaUFOSzN6UGtKMWVuRWs2UUhhRC1lZ3FWMkxXYlR1TlR2UEhGNnVlVlJXNWxBMHk5MWM?oc=5"
     }
    ]
   },
@@ -433,6 +462,31 @@
    "title_id": "Sistem Pengangguran Negara Menjadi Offline Saat Pejabat Menyelidiki Serangan Siber"
   },
   {
+   "id": "perang-202612100713-2833",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
+   "lang": "en",
+   "title": "Afghanistan, Pakistan Exchange Airstrikes After Deadly Attack On Major Mining Project",
+   "src": "Arise News",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN0dReFdsb3Q0dlcwU19Td08zdkNLTXhldmF0YVNKR2tPTTg0T0FLUy1SdVNXdExqZW5TTk1nd0hteXcxYVd2RV9IMUMwbjRzaEhGVm9RTElMbU4zZG5wQlpNRGV2YnlWdklKT0NoWkFRbDV2VWFuN0VPRHFuSlZ1X2RUVVNrTThLRVc5bFNiTzFLdGZmOW92LWxOTGxyS1F6MWlTNWRibUhwUQ?oc=5",
+   "sources": 2,
+   "recent6h": 0,
+   "score": 2.0,
+   "level": "kecil",
+   "first": "2026-12-09T16:16:00Z",
+   "last": "2026-12-10T18:56:15Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "more": [
+    {
+     "t": "Taliban and Pakistan exchange airstrikes following militant attack in southwest Pakistan",
+     "src": "The Long War Journal",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNVp4N3Y2N1FzOHY3T1FZWTcxMUJHYUJ0T2pvay1HYXktTllaNjVxXzhheUZiZGdLZlZFNWtYcktzMThnRzR4THd2LW94YmNTNENERWg2QlhhQjZITloxRm94Y2MzSG53V1Zfb195N2RaRDE4ZUtPM3NWNm1FWkZGUUExUk94cEZac0tiOUotVjBldW1Ncy1Oa0RyMmlFWTVfa2FHNDcyWlM0M0ZwbnpOcldKWU5VWVduM1JQbFFMQzhOMi0wUXU4b0paSVJGcWtJQ0JIRFBObw?oc=5",
+     "t_id": "Taliban dan Pakistan saling melancarkan serangan udara menyusul serangan militan di barat daya Pakistan"
+    }
+   ],
+   "title_id": "Afghanistan, Pakistan Saling Serangan Udara Setelah Serangan Mematikan Terhadap Proyek Pertambangan Besar"
+  },
+  {
    "id": "perang-202612100939-3372",
    "cat": "perang",
    "label": "Perang & serangan militer",
@@ -456,31 +510,6 @@
     }
    ],
    "title_id": "Serangan rudal di kota Bóljov di Rusia menyebabkan sedikitnya dua orang tewas dan beberapa lainnya luka-luka"
-  },
-  {
-   "id": "perang-202612100713-2833",
-   "cat": "perang",
-   "label": "Perang & serangan militer",
-   "lang": "en",
-   "title": "Taliban and Pakistan exchange airstrikes following militant attack in southwest Pakistan",
-   "src": "The Long War Journal",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNVp4N3Y2N1FzOHY3T1FZWTcxMUJHYUJ0T2pvay1HYXktTllaNjVxXzhheUZiZGdLZlZFNWtYcktzMThnRzR4THd2LW94YmNTNENERWg2QlhhQjZITloxRm94Y2MzSG53V1Zfb195N2RaRDE4ZUtPM3NWNm1FWkZGUUExUk94cEZac0tiOUotVjBldW1Ncy1Oa0RyMmlFWTVfa2FHNDcyWlM0M0ZwbnpOcldKWU5VWVduM1JQbFFMQzhOMi0wUXU4b0paSVJGcWtJQ0JIRFBObw?oc=5",
-   "sources": 2,
-   "recent6h": 0,
-   "score": 2.0,
-   "level": "kecil",
-   "first": "2026-12-09T16:16:00Z",
-   "last": "2026-12-10T14:30:26Z",
-   "assets": "Minyak, emas, dolar AS, saham pertahanan",
-   "more": [
-    {
-     "t": "Afghanistan, Pakistan Exchange Airstrikes After Deadly Attack On Major Mining Project",
-     "src": "Arise News",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN0dReFdsb3Q0dlcwU19Td08zdkNLTXhldmF0YVNKR2tPTTg0T0FLUy1SdVNXdExqZW5TTk1nd0hteXcxYVd2RV9IMUMwbjRzaEhGVm9RTElMbU4zZG5wQlpNRGV2YnlWdklKT0NoWkFRbDV2VWFuN0VPRHFuSlZ1X2RUVVNrTThLRVc5bFNiTzFLdGZmOW92LWxOTGxyS1F6MWlTNWRibUhwUQ?oc=5",
-     "t_id": "Afghanistan, Pakistan Saling Serangan Udara Setelah Serangan Mematikan Terhadap Proyek Pertambangan Besar"
-    }
-   ],
-   "title_id": "Taliban dan Pakistan saling melancarkan serangan udara menyusul serangan militan di barat daya Pakistan"
   },
   {
    "id": "siber-202612091805-da91",
@@ -511,44 +540,19 @@
      "t_id": "Amadeus meminta maaf setelah pemadaman sistem mengganggu penerbangan Jepang"
     },
     {
+     "t": "Amadeus outage disrupts more than 100 domestic flights across Japan",
+     "src": "https://www.thetraveler.org/",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZ1lIMFVYc1JBNXlMb1VoQlBac1U1LWVVVUYwZVlDRHRaRjVqcjdTUUo4a2luUm8zWFVLYnFYaFlpZjZaX0hTY2lHaV9wcmU4LTRHREoxVHp6emdXbm5EeEdQQnhZSXBIY1VKanVncGFFVjQzdHphV0hHd3E3VUEyVVo3YkhTUU5fZEVLN0c1Xzhxa19VaVo5dVlDQllIbDA?oc=5",
+     "t_id": "Pemadaman listrik Amadeus mengganggu lebih dari 100 penerbangan domestik di seluruh Jepang"
+    },
+    {
      "t": "System outage tied to Amadeus disrupts over 100 Japan flights",
      "src": "https://www.thetraveler.org/",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZmJSaGVDSEV2UG55U2p1WGlCcmFvckJsRTVoQnNwMmNaYzVWTkFxdmgtRl9QUGhfVWVuS3kweC1jWkRJTHBaMnM1TzRZVmVvemhSZXV0a1dCS0pZV3RHUjRBeUVYdTZTbmhRcFNGMTdCN2REQk80UEZuQ3VaVUQyVnF1ZzlkdkJtUERpTHpuV1BEc0NKREJV?oc=5",
      "t_id": "Pemadaman sistem yang terkait dengan Amadeus mengganggu lebih dari 100 penerbangan di Jepang"
-    },
-    {
-     "t": "Amadeus outage disrupts Japan and Hong Kong flights, hits JAL, ANA, Cathay",
-     "src": "https://www.thetraveler.org/",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZlhnU2V1QWRUVERNekNkR3NNNTZvcWJ3OE1MWHN5UWs0bGQ5NjNpa2NWUDVuTjAxeVVQVDBKQnRaOWZOSUZqM3FrdXJjYjllOE0zSmdwaGxRUUlCeENCMmhXZkVkT2pKNkNndUkyODdvVkZ0Y1hhSnNvdU1qd2hHWFk0UWFjOW9ZR2Z1a0ZtZEpCemZ4NWp3MUZnX2NEMVBxX1E?oc=5",
-     "t_id": "Pemadaman Amadeus mengganggu penerbangan Jepang dan Hong Kong, melanda JAL, ANA, Cathay"
     }
    ],
    "title_id": "Pemadaman listrik Amadeus mengganggu lebih dari 100 penerbangan domestik di seluruh Jepang"
-  },
-  {
-   "id": "perang-202612100959-f536",
-   "cat": "perang",
-   "label": "Perang & serangan militer",
-   "lang": "en",
-   "title": "Iran war turns Dubai into a ghost city",
-   "src": "DW.com",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1laTdZT0xaRTNBR2tSSklTaHdpa0xxMWtxNkNlNzVCN2I0SVYwWlczcV9jcXRFSElpTnBIN1VKQUt5dF9mVmRQWTlmaDdKM0w4Y1RtbGp6VG16MkczMm1HaGJNUW9QNGVINUhISVNQNHFXYU9JZnhMa1k5dw?oc=5",
-   "sources": 2,
-   "recent6h": 0,
-   "score": 2.0,
-   "level": "kecil",
-   "first": "2026-12-10T09:59:13Z",
-   "last": "2026-12-10T13:29:04Z",
-   "assets": "Minyak, emas, dolar AS, saham pertahanan",
-   "more": [
-    {
-     "t": "How many people have been killed in the US-Israeli war on Iran?",
-     "src": "DD News",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMUZ6MUpQX1d3VEpvYjUwWWlJZ2RmNEY2WTk3YldIRVpVRFBqcVdodzhjZzd4QjdUQmlWR1VDRnUyQ0VGLTd4Qk1vMHBpZzZYNldWTFdZdWprb3hVQkMxSnRNTWQ3MVNSU2t5NXlLUWlIOTlPQTFabkRhTnp5UkxtQjdFT09WVGhjdnZMMzdobG5sZw?oc=5",
-     "t_id": "Berapa banyak orang yang tewas dalam perang AS-Israel melawan Iran?"
-    }
-   ],
-   "title_id": "Perang Iran mengubah Dubai menjadi kota hantu"
   },
   {
    "id": "kesehatan-202612100506-4bbc",
