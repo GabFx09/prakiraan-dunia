@@ -1,7 +1,17 @@
 {
- "updatedAt": "2026-12-11T00:03:34Z",
+ "updatedAt": "2026-12-11T00:18:14Z",
  "channel": "Prakiraan Dunia",
  "items": [
+  {
+   "id": "px-gold-20261211-down",
+   "time": "2026-12-11T00:18:14Z",
+   "level": "penting",
+   "kind": "harga",
+   "key": "gold",
+   "title": "Emas anjlok 3,0% dalam sehari",
+   "body": "Harga terakhir 3.687. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
+   "url": "https://gabfx09.github.io/prakiraan-dunia/#gold"
+  },
   {
    "id": "px-btc-20261211-down",
    "time": "2026-12-11T00:03:34Z",
@@ -590,16 +600,6 @@
    "title": "🌍 Penerbangan/transportasi: Ratusan penerbangan Delta tertunda di AS karena kegagalan teknis",
    "body": "Diberitakan 8 media (Latest news from Azerbaijan). Biasanya berdampak ke: Saham maskapai & pariwisata, minyak. Judul asli: Hundreds of Delta flights delayed in US due to technical failure. Berita lain: Delta Mengatasi Gangguan Otomatisasi yang Menyebabkan Lebih dari 1.000 Penundaan Penerbangan (WSJ); Penerbangan Delta Tertunda Secara Nasional karena Gangguan Teknis Menghantam Atlanta Hub (Rus Tourism News)",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVWdFS3BHUGtXbWUzd19IUnRmOXJXNkQzemVkZHQ1WGlxN3Ixa3VyRnU1MXBSeTVmQkR0M3oyWlYyOXctTmh1NXZ3RTlEVXhnQ1BnS1psaE1NcEtOQVhORllMQW55S2NNZ19rRzU4ZUIxbDNUeEhFc2EyZUNZNVVZZ25iRHdwS01RUXVWUUNR?oc=5"
-  },
-  {
-   "id": "px-spx-20261122-down",
-   "time": "2026-11-22T00:11:21Z",
-   "level": "penting",
-   "kind": "harga",
-   "key": "spx",
-   "title": "S&P 500 anjlok 3,7% dalam sehari",
-   "body": "Harga terakhir 6.910. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
-   "url": "https://gabfx09.github.io/prakiraan-dunia/#spx"
   }
  ],
  "sent": [
@@ -657,8 +657,8 @@
   "px-gold-20261129-up",
   "px-gold-20261203-up",
   "px-gold-20261204-down",
+  "px-gold-20261211-down",
   "px-ihsg-20261124-up",
-  "px-spx-20261122-down",
   "px-spx-20261123-down",
   "px-spx-20261123-up",
   "px-spx-20261124-up",
