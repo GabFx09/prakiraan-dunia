@@ -185,17 +185,6 @@
   ],
   "history": [
     {
-      "t": "2026-11-17T21:59:00Z",
-      "risk": 82,
-      "btc": 64282.17,
-      "gold": 3857.5,
-      "brent": 92.91,
-      "spx": 7340.53,
-      "ihsg": 5304.755,
-      "usdidr": 18240.0,
-      "ust10": 5.103
-    },
-    {
       "t": "2026-11-18T00:57:26Z",
       "risk": 81,
       "btc": 64712.44,
@@ -2031,6 +2020,17 @@
       "ihsg": 5213.484,
       "usdidr": 18415.0,
       "ust10": 4.929
+    },
+    {
+      "t": "2026-12-11T06:58:00Z",
+      "risk": 84,
+      "btc": 46859.31,
+      "gold": 3677.1,
+      "brent": 87.44,
+      "spx": 7046.57,
+      "ihsg": 5219.973,
+      "usdidr": 18425.0,
+      "ust10": 4.929
     }
   ],
   "horizons": [
@@ -2595,24 +2595,24 @@
     },
     {
       "c": "neu",
-      "d": "-2,03% hari ini",
+      "d": "-3,04% hari ini",
       "h": "brent",
       "k": "Minyak Brent",
-      "v": "$88,35"
+      "v": "$87,44"
     },
     {
       "c": "neg",
-      "d": "-1,91% hari ini",
+      "d": "-1,83% hari ini",
       "h": "gold",
       "k": "Emas / oz",
-      "v": "$3.674"
+      "v": "$3.677"
     },
     {
       "c": "neg",
-      "d": "-7,42% hari ini",
+      "d": "-7,06% hari ini",
       "h": "btc",
       "k": "Bitcoin",
-      "v": "$46.680"
+      "v": "$46.859"
     },
     {
       "c": "neg",
@@ -2623,17 +2623,17 @@
     },
     {
       "c": "neg",
-      "d": "-1,86% hari ini",
+      "d": "-1,74% hari ini",
       "h": "ihsg",
       "k": "IHSG",
-      "v": "5.213"
+      "v": "5.220"
     },
     {
       "c": "neu",
-      "d": "+0,28% hari ini",
+      "d": "+0,33% hari ini",
       "h": "usdidr",
       "k": "USD/IDR",
-      "v": "18.415"
+      "v": "18.425"
     },
     {
       "c": "neu",
@@ -2646,7 +2646,7 @@
   "regimeTitle": "Aksi jual tajam Wall Street; bunga tinggi, AI, Hormuz dan rupiah jadi sorotan",
   "risk": 84,
   "riskNote": "Risiko tetap tinggi di 83: aksi jual saham AS, kripto dan emas berlanjut, bunga tinggi, Hormuz rapuh.",
-  "updatedAt": "2026-12-11T03:57:30Z",
+  "updatedAt": "2026-12-11T06:58:00Z",
   "cycles": [
     {
       "id": "ekonomi",
@@ -2942,22 +2942,22 @@
     {
       "k": "Likuiditas & dolar",
       "v": 82,
-      "note": "BTC -6%, emas -3%; UST10 ~4,93%"
+      "note": "BTC -7%, emas -2%; UST10 ~4,93%"
     },
     {
       "k": "Indonesia",
       "v": 82,
-      "note": "IHSG -1,9%, rupiah ~18.415; BI diuji"
+      "note": "IHSG -1,7%, rupiah ~18.425; BI diuji"
     }
   ],
   "alerts": [],
   "brief": {
     "date": "2026-12-11",
     "points": [
-      "Wall Street ambruk ~2,9% (S&P 500 ~7.047) karena kekhawatiran bunga tinggi dan pembiayaan AI; bursa Asia ikut tertekan.",
-      "IHSG dibuka melemah dan kini turun sekitar 1,9% ke ~5.213; rupiah melemah tipis ke ~Rp18.415 per dolar.",
-      "Bitcoin turun sekitar 7% ke ~$46.700, emas ~$3.674, Brent ~$88; imbal hasil UST 10 tahun ~4,93%.",
-      "MPR memilih Wakil Presiden baru hari ini (11/12); Hormuz tetap rapuh setelah serangan tanker di lepas Fujairah.",
+      "Wall Street ambruk ~2,9% (S&P 500 ~7.047) karena kekhawatiran bunga tinggi dan pembiayaan AI; saham teknologi Asia ikut tertekan.",
+      "IHSG sesi pertama turun ~1,7% ke ~5.220 dengan modal asing keluar sekitar Rp2,4 triliun; rupiah melemah ke ~Rp18.425 per dolar.",
+      "Bitcoin turun ~7% ke ~$46.900, emas ~$3.677 (-1,8%), Brent ~$87 (-3%); imbal hasil UST 10 tahun ~4,93%.",
+      "Hormuz tetap rapuh: Iran melaporkan tanker terkena ranjau di timur selat; MPR memilih Wakil Presiden baru hari ini (11/12).",
       "Pantau: RDG BI 15-16 Desember (ekonom memperkirakan kenaikan 25-50 bps), ECB 17 Desember, BoJ 18 Desember."
     ]
   },
