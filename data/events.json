@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T21:03:48Z",
+ "updatedAt": "2026-12-12T21:18:30Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -11,8 +11,8 @@
    "src": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOU0zTVBhRFMyajNFSl9SbDRSNjNWMjlaR0JVVF9ES3F2b0h5b2ozbk9RaWFqbFU4eG9XU1lfRzVMeHFhUzFxWEdSSVpKRm1xR0sweVpyVy1odlpqbjVJcUdlWXZKNk9admpzcUdhSXNrbmZ2YUZ6dHhJeFliVkY1eFduek1Lby0zbmstT0xwSlRnUlhKNjFyVUVvaDkxRVZGdmQ2eQ?oc=5",
    "sources": 7,
-   "recent6h": 6,
-   "score": 10.0,
+   "recent6h": 4,
+   "score": 9.0,
    "level": "besar",
    "first": "2026-12-12T14:20:16Z",
    "last": "2026-12-12T20:24:10Z",
@@ -130,8 +130,8 @@
    "src": "The Frederick News-Post",
    "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOYi1GMzJPOC04NWlwUHA2cGducGFhRUVTYVl5Z21FWDFxeGRNUTRvTThIeW5TeE01OUtya29KbUFFZGVzZXdKQlp1NnpHZzk2c3hJRHVTa1FKVGlRY19rUU9JbXIwaUFXa3BLc2F3VEpDVTdYZXpabUdfdF9NM1NHcldpckhZSHlHWXVNajk0ZEdyOTRuaU5OUERGQkhybHBaUG9HcGR0Sm9VMU1wSFJ5TTNCdnBidS1jQzlCTDUxNmtEOFUzenJSWmxEUXdtTWhjTm1QdWkxa3l6aFN4VW1GbWhyVXE0dUx0cmpQOEVITUxWX29aOFNLYnZFdHlHVHhBOUFKQmp2XzI3b3p2RE5kYWh0TDNTbkRXa2dvc2J2TUJka2tkLXptaHBRSzZrdw?oc=5",
    "sources": 4,
-   "recent6h": 2,
-   "score": 5.0,
+   "recent6h": 0,
+   "score": 4.0,
    "level": "sedang",
    "first": "2026-12-11T19:44:12Z",
    "last": "2026-12-12T15:15:00Z",
@@ -500,6 +500,12 @@
      "src": "Nacionale",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX2NMY1hWTDk2ejctNEt0THJzWWZoZTQxQXdHQWhpRzR2aWNESDVfa2I3cmhzZ3d4N3psdlJpNGotNUxCVVlxSjVacGE1WDNoWEpTZE5oRjBSR0xJTlU3TkhVTUpnYTM1d2xuZ0dnLVB6TDJjYWdrRm1wVmFIQ1dVdWpaZ2dlWE91Tk02Z0FhQl9LS1Y1eG9zOW1mdjJEbnpWNlc4aEFnUWFDVkV3?oc=5",
      "t_id": "Mengapa aplikasi bank terus down? Apa yang diungkapkan oleh pemadaman CommBank pada hari Sabtu tentang perbankan Australia"
+    },
+    {
+     "t": "Was CommBank hacked? What the bank has said about the outage, your money and scams",
+     "src": "Nacionale",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQblEzNDFOQ1F0QmdaOUV6YnVMUTVGTlJXS08zS25lVUFLemZfNlVrMi1qMVZUVW51bUpwb0lnc090VmQxc2dzYV93bFBSWld0R2JxcVFud1p3QmloY2Q2RjV3RHV0QklYQVFaSmRncWZ5LUU5Y3kzUkR1UkE3QThNSGFBYVFGN25aQ1MxeW5pMEppWXk4dy1hOVc2bjI?oc=5",
+     "t_id": "Apakah CommBank diretas? Apa yang dikatakan bank tentang pemadaman listrik, uang Anda, dan penipuan"
     },
     {
      "t": "Is Commonwealth Bank down? CommBank app and NetBank outage, but cards and ATMs still work",
