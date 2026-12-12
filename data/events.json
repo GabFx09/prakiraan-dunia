@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T22:02:30Z",
+ "updatedAt": "2026-12-12T22:17:03Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -11,8 +11,8 @@
    "src": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOU0zTVBhRFMyajNFSl9SbDRSNjNWMjlaR0JVVF9ES3F2b0h5b2ozbk9RaWFqbFU4eG9XU1lfRzVMeHFhUzFxWEdSSVpKRm1xR0sweVpyVy1odlpqbjVJcUdlWXZKNk9admpzcUdhSXNrbmZ2YUZ6dHhJeFliVkY1eFduek1Lby0zbmstT0xwSlRnUlhKNjFyVUVvaDkxRVZGdmQ2eQ?oc=5",
    "sources": 9,
-   "recent6h": 6,
-   "score": 12.0,
+   "recent6h": 5,
+   "score": 11.5,
    "level": "besar",
    "first": "2026-12-12T14:20:16Z",
    "last": "2026-12-12T20:24:10Z",
@@ -158,6 +158,37 @@
    "title_id": "Ukraina Mengatakan Mereka Menyerang Pabrik Rusia yang Digunakan untuk Rudal"
   },
   {
+   "id": "kesehatan-202612120638-c47d",
+   "cat": "kesehatan",
+   "label": "Wabah & darurat kesehatan",
+   "lang": "en",
+   "title": "Nipah Virus: Karnataka On High Alert After Telangana Outbreak; Border Districts Under Vigilance",
+   "src": "Asianet Newsable",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRGx2M3JuSTlpOUJMdzJpYW80UGhvNjh4YVFxWEhiRVgtdmRWSDJxSEgyV1JncWdyZkFuWW96dzEzczNNNmF4amNjRXAydmdCekFZTGVpWVVYVWtRWHpHTmtVbTcxbFlnWThHbW1DQ1BESTY3aXRNN1piVTk1YVBOZ2tiaEY4YTBhbXcyYjdXQmVxNEF5ckl5Yy1PNkdJdklYbTJ4Y2JnQjEtS0NHd0NwUE94NUtaNXQ5ZVZQVV9wMEJqbDlfdW9Ja0xkWlRjRTdmd3B3WjhzUDNSeDJ2cjB1ZXpkQmFwVzjSAewBQVVfeXFMTW1aS2xOVHM4UUpraDQ2U0N5MG55bFZXUHRRU2diTVloQjU0bFBMTkh2TlRrSXUzQ014cEY4NUtySTdYa3M3SmE0elduS0tCc2poemRkbmNqcUpySnlXWG5DYXE1Rm01MEFvR0ZUX21CXzV3Z0daeGVpcTI2LU5WX1JGdnh0b3hQbGJUd29ZUjhSODd1RnFGcG5rVVkwZFp1RmxFcTRxZ2ctMmZiaXU4dHRfRkhxdktuaW5IeHkza3NjeS1taDdMbk52OUpzRk5xQTRjeTRCWEFfWWdDdThiNUthS2RfT3FBbWsybng?oc=5",
+   "sources": 3,
+   "recent6h": 1,
+   "score": 3.5,
+   "level": "sedang",
+   "first": "2026-12-11T23:21:38Z",
+   "last": "2026-12-12T16:46:57Z",
+   "assets": "Saham farmasi, maskapai, pasar luas",
+   "more": [
+    {
+     "t": "5 dead, hundreds quarantined in suspected Nipah outbreak in Telangana: Indian Medical Association",
+     "src": "ANI News",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObVJ5bHk0aTU1UkZieWo4Zmd5N1R0WGJob254Q2UzUTBjOGZURzM3VWpSbm14aWtzM1c1ZzJxdGlQZVc5MmNWak42R1FzVVFtSlFNNGtlX20yeVpGbXdRcXlkRkZOb1dvSFVBV2pTOHJsaHZTdGtlYm1OQjd6VGJRY2R6eXBHcGphdzdZbkxVMXY0WXZKVnRnbTV6LUN1R09iYjQ1azdBekJIS2FpenVURkFLeWJpQnJVb29rMVNFMi1Rd1RlVDF5TFRLb2o5MWREWEp2RGtSSFFvcy1aQjMxMUVaaEJpZ2E2bERJc2hfbkJZdw?oc=5",
+     "t_id": "5 tewas, ratusan dikarantina karena dugaan wabah Nipah di Telangana: Asosiasi Medis India"
+    },
+    {
+     "t": "No new Nipah cases in Telangana; outbreak confined to Jagtial, Karimnagar",
+     "src": "thesamaja.com",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa09sY0Nwb1hxRmNiYUdFWTRUdVhRaGdndTh0Tzk0Y0lyT2kwV05UcE9uNmtFaW54WWs4emxUSnRQS3lIaF9neTM0MVdZLWJFdEdzVDNCLVhhZExFVmstQk9DTXprZVMyWWRkY1RtVFhHNEtjbXRzWmxhR01na3A5eUFrTTNQVjJIZGdhUlJNTURxb3hFd1lGU3RsblZhUUU0c1Zz?oc=5",
+     "t_id": "Tidak ada kasus Nipah baru di Telangana; wabah terbatas di Jagtial, Karimnagar"
+    }
+   ],
+   "title_id": "Virus Nipah: Karnataka Dalam Siaga Tinggi Setelah Wabah Telangana; Kabupaten Perbatasan Dalam Kewaspadaan"
+  },
+  {
    "id": "politik-202612121709-cd45",
    "cat": "politik",
    "label": "Guncangan politik",
@@ -199,12 +230,6 @@
    "assets": "Mata uang lokal, saham negara terkait, emas",
    "more": [
     {
-     "t": "State of emergency declared after cyber threat to MD unemployment info",
-     "src": "AOL.com",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPS2xzVzdvNk5JMWJvY3VabHdteWhOUnNoVXRNY1FJaDFsSGFySTdQR3Npem56MUZMcEl0enNCLTdUaVI2YkpLU1NXNXZETWMtQ1RJOExmemVlaU12OThsX0oxOEFOczVRd3FiREx6ZmRGNll6cUFseGlhemJDZEd1QnhyV19DQXVj?oc=5",
-     "t_id": "Keadaan darurat diumumkan setelah ancaman dunia maya terhadap info pengangguran MD"
-    },
-    {
      "t": "Senate passes bill to avert shutdown; Maryland under state of emergency after cyberattack",
      "src": "FOX 5 DC",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tN0dYdmxtMkVuV0thV1JoREI2cFBhbGh0Z296YjZPWnhxbGFmQXJBZ3cxeGkzSVFmXzhEVEc3ZUNzTkt1YWhRR2ZwYVQ3RzNpVkhqb2FiaV9hbk83ZlHSAWNBVV95cUxPeUZJZTUxOVZoRUhvcHVwUUZiNVN1WEx3N2tVYjFpT3pXZmFyUFF1R19UQldNZFgyX01iZmIzSEdReGk2XzUyRkotbkt4LUZ1OEhvMk1CZG1LVUV3aFYxSml6SGc?oc=5",
@@ -224,37 +249,6 @@
     }
    ],
    "title_id": "Moore mengumumkan keadaan darurat setelah serangan AI pada situs asuransi pengangguran"
-  },
-  {
-   "id": "perang-202612112355-085b",
-   "cat": "perang",
-   "label": "Perang & serangan militer",
-   "lang": "en",
-   "title": "Drones and Missiles Strike Russian Planeta Electronics and Azot Chemical Plants Overnight",
-   "src": "Kyiv Post",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxVVh6OEFBaUhkN09DQkdRS01rY2gxbDhvYUJhdUNhQV9IYmc5SVpiZlRCcVd2R0tuYy1BdzZlajFPTmdNZDRlT3RxSQ?oc=5",
-   "sources": 3,
-   "recent6h": 0,
-   "score": 3.0,
-   "level": "sedang",
-   "first": "2026-12-11T23:55:00Z",
-   "last": "2026-12-12T14:18:06Z",
-   "assets": "Minyak, emas, dolar AS, saham pertahanan",
-   "more": [
-    {
-     "t": "Russian chemical, power plants under fire in mass Ukrainian drone attack across country, locals say",
-     "src": "Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQnNDVld6VXQySFFBOHlTQUdJUFcxdTVjZjVJOWpORHNJMkthVGh3VG9KSHBzMHZjTEkwOUlCWlJFZEFNMmMxWFl1T1lDUnJSdGpUN2w2dzNPeHU0amxib1pEdklSd3NBN1R2MWJLY0xJVlVtWFc5aktsOUdlTWE0X3dXNkxxUjlBbWhLeFJvaFJQQzhjU18waVFyanFpOGZfSXc?oc=5",
-     "t_id": "Bahan kimia dan pembangkit listrik Rusia diserang dalam serangan drone massal Ukraina di seluruh negeri, kata penduduk setempat"
-    },
-    {
-     "t": "Russia under drone attack again: Defense industry plants ablaze in Novgorod, Tula, and Oryol regions",
-     "src": "RBC-Ukraine",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU3NkVWdjRGM2UVk1ZUdiMW8xRkF1QVdjWE9LVnZlM2x0MF9tUkJmaG1jME4yVWc5aHRMTDR6bHNyOWxyQmYzQ0o2N1I3Z1hIeV90VENTbDZhV1hrWExvcFVIQ1U4TWFCNE9meFNrMlFOZ3dMZUFUOG9RS0pHQ2FDYkozMEc2VldtQy0xZ19fR1Yya0dqUDdrTnFrUkE?oc=5",
-     "t_id": "Rusia kembali diserang drone: Pabrik industri pertahanan terbakar di wilayah Novgorod, Tula, dan Oryol"
-    }
-   ],
-   "title_id": "Drone dan Rudal Menyerang Pabrik Elektronik Planeta Rusia dan Pabrik Kimia Azot dalam Semalam"
   },
   {
    "id": "indonesia-202612111654-0e86",
@@ -435,31 +429,6 @@
    "title_id": "Masih terkunci dari perbankan online CommBank setelah pemadaman? Cara mendaftarkan ulang perangkat Anda"
   },
   {
-   "id": "kesehatan-202612120638-c47d",
-   "cat": "kesehatan",
-   "label": "Wabah & darurat kesehatan",
-   "lang": "en",
-   "title": "Nipah Virus: Karnataka On High Alert After Telangana Outbreak; Border Districts Under Vigilance",
-   "src": "Asianet Newsable",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRGx2M3JuSTlpOUJMdzJpYW80UGhvNjh4YVFxWEhiRVgtdmRWSDJxSEgyV1JncWdyZkFuWW96dzEzczNNNmF4amNjRXAydmdCekFZTGVpWVVYVWtRWHpHTmtVbTcxbFlnWThHbW1DQ1BESTY3aXRNN1piVTk1YVBOZ2tiaEY4YTBhbXcyYjdXQmVxNEF5ckl5Yy1PNkdJdklYbTJ4Y2JnQjEtS0NHd0NwUE94NUtaNXQ5ZVZQVV9wMEJqbDlfdW9Ja0xkWlRjRTdmd3B3WjhzUDNSeDJ2cjB1ZXpkQmFwVzjSAewBQVVfeXFMTW1aS2xOVHM4UUpraDQ2U0N5MG55bFZXUHRRU2diTVloQjU0bFBMTkh2TlRrSXUzQ014cEY4NUtySTdYa3M3SmE0elduS0tCc2poemRkbmNqcUpySnlXWG5DYXE1Rm01MEFvR0ZUX21CXzV3Z0daeGVpcTI2LU5WX1JGdnh0b3hQbGJUd29ZUjhSODd1RnFGcG5rVVkwZFp1RmxFcTRxZ2ctMmZiaXU4dHRfRkhxdktuaW5IeHkza3NjeS1taDdMbk52OUpzRk5xQTRjeTRCWEFfWWdDdThiNUthS2RfT3FBbWsybng?oc=5",
-   "sources": 2,
-   "recent6h": 1,
-   "score": 2.5,
-   "level": "kecil",
-   "first": "2026-12-11T23:21:38Z",
-   "last": "2026-12-12T16:46:57Z",
-   "assets": "Saham farmasi, maskapai, pasar luas",
-   "more": [
-    {
-     "t": "5 dead, hundreds quarantined in suspected Nipah outbreak in Telangana: Indian Medical Association",
-     "src": "ANI News",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObVJ5bHk0aTU1UkZieWo4Zmd5N1R0WGJob254Q2UzUTBjOGZURzM3VWpSbm14aWtzM1c1ZzJxdGlQZVc5MmNWak42R1FzVVFtSlFNNGtlX20yeVpGbXdRcXlkRkZOb1dvSFVBV2pTOHJsaHZTdGtlYm1OQjd6VGJRY2R6eXBHcGphdzdZbkxVMXY0WXZKVnRnbTV6LUN1R09iYjQ1azdBekJIS2FpenVURkFLeWJpQnJVb29rMVNFMi1Rd1RlVDF5TFRLb2o5MWREWEp2RGtSSFFvcy1aQjMxMUVaaEJpZ2E2bERJc2hfbkJZdw?oc=5",
-     "t_id": "5 tewas, ratusan dikarantina karena dugaan wabah Nipah di Telangana: Asosiasi Medis India"
-    }
-   ],
-   "title_id": "Virus Nipah: Karnataka Dalam Siaga Tinggi Setelah Wabah Telangana; Kabupaten Perbatasan Dalam Kewaspadaan"
-  },
-  {
    "id": "perang-202612121602-37b0",
    "cat": "perang",
    "label": "Perang & serangan militer",
@@ -579,6 +548,30 @@
     }
    ],
    "title_id": "Pemadaman Keamanan Siber Mengganggu Pendaftaran Asuransi Kesehatan di Sembilan Negara"
+  },
+  {
+   "id": "perang-202612112325-a2f0",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
+   "lang": "en",
+   "title": "DW News. . At least 25 people were killed after Russian strikes hit two buses in Zaporizhzhia, in southern Ukraine, according to Ukrainian officials.\n\nThe attack occurred just hours before US President Donald Trump and the Kremlin announced that Russian President Vladimir Putin had agreed to two temporary ceasefires along the front line over the New Year and Orthodox Christmas in early January. #dwnews\n\n#Ukraine #Zaporizhzhia #ukraineceasefire",
+   "src": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMUw4T2R3T3NHUUtUUGdzNWVGaEZ2R0hEZk1mdDk0d3pibUhsTEdBMm42SGprUVNUa2x3NDY4V0tveVVxdS1wdjNLZE1aT1VtVTlJc3FHcFFoc0FkTTIzYV9Call2V3hGeGRYdmVHbDhtZm1qUFQ0c0pycy1xVXpIMjllbG9aLVJ2VkpaWVJfeWVKZ05iVVJDUUdNRldOSUkzcG9kM1Z3ZkpDT0xFbFNfRExlSEhweDR5dmowSG5zVDJNU3JNNnJwc3hUMEpBM1pPSk84Q0hlVVpqc2ZKb0pZQlhR?oc=5",
+   "sources": 2,
+   "recent6h": 0,
+   "score": 2.0,
+   "level": "kecil",
+   "first": "2026-12-11T23:25:49Z",
+   "last": "2026-12-12T03:40:08Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "more": [
+    {
+     "t": "A deadly Russian strike hits Ukraine's Kyiv region after a 16-missile barrage, officials say",
+     "src": "Daily Sitka Sentinel",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdWlZX29tdDFFX01iZFdvUnotYmpPMFM5UVk0OTNrLXlNaDBZUnlSdTduODNFNGJOcmpyTk1zWEU1WGJON21QM1BYcFFaSWVTMXhhb2o1T2ZIN19rMVJ1eTJkZUQ3WC14VmNDN0xreXR1VTk0RlpsTGpjQndlNW5zUm1zRDBCNldHdDVJVFNtOEwtMXU3NkltYTljZkFqcjNkOUdOQm1kSUlyclAzbWJXcExBNW9qSHB1aFU4UlZPSWM2bS0tR0t5dldPanAxQjA?oc=5",
+     "t_id": "Serangan mematikan Rusia menghantam wilayah Kyiv di Ukraina setelah serangan 16 rudal, kata para pejabat"
+    }
+   ]
   },
   {
    "id": "indonesia-202612111234-414d",
