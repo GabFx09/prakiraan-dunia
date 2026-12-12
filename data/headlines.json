@@ -1,7 +1,15 @@
 {
- "updatedAt": "2026-12-12T12:00:36Z",
+ "updatedAt": "2026-12-12T12:15:13Z",
  "source": "Google News RSS",
  "items": [
+  {
+   "topic": "indonesia",
+   "lang": "id",
+   "t": "Sebulan IHSG Tanpa Saham HSC, Volatilitas Turun 65 Persen",
+   "src": "Emitennews.com",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUTB5NnJFS2syalBTVlRxVFhZeG53NUxWUU9tSGJjdzFGcGNMVjJDMnl1dnIzT2tqdW1pOGNmWmFYM0xGMTRRckIzaVF5YWFDM05aZDV3RnNTTUR2RWtMYldlbjFzeEphb2llOEwtR3hFVDVUSGMxMWNEa3lKVVVMMGU3ckRjX3VMbDg4Z3Vzc2VIQQ?oc=5",
+   "time": "2026-12-12T12:04:00Z"
+  },
   {
    "topic": "kripto",
    "lang": "en",
@@ -27,6 +35,15 @@
    "src": "Olenka",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcE5hX01rQkF5bUhaQUJRcmFEN3EzSWdycWdIbEVSY051WGxrY3o2MDN4aUh4VF9CT3ZQeHpycmkwWUhKdURmRjJXS2F3THpXUVFkUE5ndmVfUnkzQzJMZzVTZTlfeTNmUUxNcVdjYVNoNko2QV9zbGZjYkhha1lEQ0UySHZ5UGFMLXVWTWRYTDZ0N181S01QZE9lZ0pwRjYxbnQ0azJuY0tGa3plRnhv0gGvAUFVX3lxTE9wTmFfTWtCQXltSFpBQlFyYUQ3cTNJZ3JxZ0hsRVJjTnVYbGtjejYwM3hpSHhUX0JPdlB4enJyaTBZSEp1RGZGMldLYXdMeldRUWRQTmd2ZV9SeTNDMkxnNVNlOV95M2ZRTE1xV2NhU2g2SjZBX3NsZmNiSGFrWURDRTJIdnlQYUwtdVZNZFhMNnQ3XzVLTVBkT2VnSnBGNjFudDRrMm5jS0ZremVGeG8?oc=5",
    "time": "2026-12-12T11:00:00Z"
+  },
+  {
+   "topic": "kripto",
+   "lang": "en",
+   "t": "Bitcoin price falls 7.5% in a week, is $37,500 next?",
+   "src": "Crypto News",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tZnlwcldJckMwckYtcjI3eUk5ZVhXMzd1dzhIZ3lfTC1uZ0s0NjNnaFpvU1hZbVRYTV9kZ3hudVdaVUY5US1QS0EtRFdwWjZrZVRkWE1DcEc3RW10SlhKT0F0N281eGg0c1NPNFZuR29nUQ?oc=5",
+   "time": "2026-12-12T10:40:52Z",
+   "t_id": "Harga Bitcoin turun 7,5% dalam seminggu, apakah berikutnya $37,500?"
   },
   {
    "topic": "indonesia",
@@ -62,6 +79,15 @@
    "time": "2026-12-12T09:48:01Z"
   },
   {
+   "topic": "bank-sentral",
+   "lang": "en",
+   "t": "Federal Reserve raises rates again, with 2 more hikes expected in 2027",
+   "src": "ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemRqUWpIMHhHVjNBVVJ0QVViRm5qWEJKWnBCWDZGNWdNRGhHVnQ2Snp2T2hpS3ZTLWoyVS03eUNjZGM2YnV6V05lcm1icm5RZ1ZnT2hBUXVkU0tDZ1VYTVYxekFzV1N1LXZ3MU5GZnBwbU5pdnVqcVhUVXUxS1ZucjlxVFpkLXpJSzktei1Ha1pZUF9PN0prc19IOWJGVmt4QnJuU1NlY0NyOXNtQWZCSlVnNTjSAboBQVVfeXFMTmlqX2NPWnU3TlNWOUU0MlkzR2FmUzZ4eGo2VDFJSXljSnRvTFhlSnJQUUl4aVdEdjM1NEtyclVFa1dCZS1YTXFGcTNpWDZnYmFjRl9wc3Y5bU1fejNPcGpIZGhudDhTY3RGRlBEdU1ZcWRYeWh3Q2toUUNCQ0ZrM2FLRjJWcFl0a0FOUUJyN1hWM2pTcGFNUEQ5b0hXLXNFcHNUdF9LZHFuTnNqYk5NOGJoTWpmY050Tlln?oc=5",
+   "time": "2026-12-12T09:45:38Z",
+   "t_id": "Federal Reserve menaikkan suku bunga lagi, dengan 2 kenaikan lagi diperkirakan terjadi pada tahun 2027"
+  },
+  {
    "topic": "geopolitik",
    "lang": "en",
    "t": "Iran’s IRGC says two oil tankers hit naval mines in Strait of Hormuz",
@@ -78,15 +104,6 @@
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOa19rRUJiMHRWUG9jZ1M5REMySzdtd05ZY1lfSjg4dG8ycnpyenM0c2hfRGduOVBGWUt4YUpHOW1oWWc2WU93bGZZU0dTR2xRVnR2ck9RQ0s5ZGtGTTFtdUwtRUVqYTNpdjhyU2taWGUxRERBSlo1QnZtR2JnYjNzb0Q4eDR5cjgtOGRUaTlDYVNIakVRcWk2azFmakh4NlBOdmh3eXZlZXNheVZCSWo3dWFxNjdsb3kwRWxBZDJ3SnhQWHFtTFF0d19LLWJHekpZbi1R?oc=5",
    "time": "2026-12-12T09:13:00Z",
    "t_id": "Scaramucci mengatakan harga Bitcoin mungkin turun ke kisaran $30,000: Laporkan"
-  },
-  {
-   "topic": "geopolitik",
-   "lang": "en",
-   "t": "Strait of Hormuz traffic plunges 80% as Iran bans Israel-linked ships",
-   "src": "Türkiye Today",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQandEbXVtVk12SUI5ZEdZUHpZUUpHaE5UZmVJTFpxZW9fNUNieUQ4dzc3bXFoWTlUSTl1VTNOODRxOHg3Qm56bWlQMlplaC1rSjVmcjRfSGFHMWJhd1pET05NQ0JadUdJSDg1Smw3OEE1Vk9saEpQTmpqdk51dEFDTXQyNG9CdU1fbEg5ZzUyc3VFSjFfdlh5MzNiNmxJangtTEFWeEtZSjd0LWNQQ3pXZF9B?oc=5",
-   "time": "2026-12-12T08:39:24Z",
-   "t_id": "Lalu lintas Selat Hormuz anjlok 80% karena Iran melarang kapal-kapal yang berhubungan dengan Israel"
   },
   {
    "topic": "indonesia",
@@ -172,6 +189,15 @@
    "src": "Bloomberg Technoz",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZWFEZ2lMSUltbkwzYkF1QU0ydnRndzVoRzA4VWxxRTU3eURFS2xtdmhaU3drcnBBb29mTUxYMkd3MU5HYlNUYVg4YnpKSDJ3N3E1eGMwRW9yU2V6dkVCVnpwZ0hqX2xZSlV0QUZXdzRKOWdpdGtCR2dIU21JSU81V0lZS2FkUjhfaDYtUGNzZTZ2eEp1T0NIeXlDRUtwbnJXTTBsNmhVYjc0c0g4VnlIT0dn?oc=5",
    "time": "2026-12-12T01:30:00Z"
+  },
+  {
+   "topic": "geopolitik",
+   "lang": "en",
+   "t": "US blockade pushes Iran towards oil crisis, raises concerns over Strait of Hormuz: Report | World News",
+   "src": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTHYzd0JmUUVhcHp1MjJ4a1JVZnFUUGt4ajY5UGFyaDl6QjZqQTZGZzBjM09Xc0ZTR1Q4VS1INUxhQlpNTm1XV3ota3k3TnRZc2NkUXMwT3ZLMHZGZnM4YWppMjBhclJQTTAtZUMzNUROZDF6bzZISEd2R1pWSFYySkpEckJfTXZKTUdmamJyX1k3Qjl6QkFuX2lMV2gxcTE4YURHVE9GeFB4blItbzNDZXFMSjNWZk5iSmpNeHl6Vms2X0h4YUllNE5jOXNyel9iZTZaMS1BQlRQM0taX1YxaWp6ZG3SAeoBQVVfeXFMTXpDeWNEajd6VGZsdVpqOXdiU0pPNl9ES3p3U0VNYjMtTzU5T0dzSXFGbG05eDUtRS1TcVhRWVpvRllxTF9YVlVBejh5MFBiZFNnM2xSUkRFMGhXZFFtT1lONm9XcUZLWkxJaWNHWUVNbEU0ZXZCeFpRR3NSblhzMWxyZDZpY1ljc2FvUDVtLXJSYzU3cVZGQnhrZFVUXzdCNWNFcnNZb3pmcnB2Tk54cHZSMVVuLW9hT3FpY1FJcGdiYldnRF9WQ0x5VmFtbEdaS2dqejdlQnhwT0NMNnRObW1nam9KbXJjNEdn?oc=5",
+   "time": "2026-12-12T01:25:31Z",
+   "t_id": "Blokade AS mendorong Iran menuju krisis minyak, meningkatkan kekhawatiran atas Selat Hormuz: Laporan | Berita Dunia"
   },
   {
    "topic": "saham-as",
@@ -286,15 +312,6 @@
    "t_id": "“Akankah The Fed Terus Menaikkan Suku Bunga Tahun Depan Setelah Kenaikan 25 Basis Poin Lagi?”"
   },
   {
-   "topic": "bank-sentral",
-   "lang": "en",
-   "t": "Fed’s Waller says he ‘deleted’ Trump email demanding interest rate cut",
-   "src": "CFO Dive",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX2hOSDRMU2pRYkcxSTRMNlZQSXhaZDB0emVTMTl3ZFJLM3NCalo2ZHNNeWJWYVVnakI0V3VoWWJqREc5M2I4MXlQMXU1VXlSV29nbDA2dy1fcUJPVkFQbTZueUxqS2NpcmRwUlhBVV9JY1lqV2NYemJ5YkdNMksya0d0X0thUE12WmNCaFN4VHMyTl8yVk1zUnpqZTlPampfV3daSDFZcnBnN01UNktaelp6eGh5TWs?oc=5",
-   "time": "2026-12-11T21:41:58Z",
-   "t_id": "Waller dari Fed mengatakan dia 'menghapus' email Trump yang menuntut penurunan suku bunga"
-  },
-  {
    "topic": "kripto",
    "lang": "en",
    "t": "Elon Musk Issues Serious ‘Debt Crisis’ Warning That Could Trigger A Bitcoin Price Boom",
@@ -360,20 +377,20 @@
   {
    "topic": "emas",
    "lang": "en",
-   "t": "Gold Price Short-term Outlook: XAU/USD Recovery on the Line After Post-Fed Selloff",
-   "src": "FOREX.com",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYmdUbURTbldJYThkWWRFQXh6dGZQYlV6VS1IWVVHVG45dV9RSTJ4QmxTQWVMMGxLc2NWMVFUZ3dMb3E5RkFjSkRnNUVaOEsxRkFScndpc1dFZ3JFNkcwWnpHcU9vSVZTQ1k2cUxyRndoOTQzNWlqbDRTdnhoMzR4YjU1MlktSE01TWpQeGZ3bU90bkM0M2wtOFl1TE9kYkEzSFJHNk5MYnF1d0Y3dG16Tkd0Qmh1VnJRd2FOdE1XdzhxbFBmOFJxX3ZnZnlsV0JNT3ltN19R0gHiAUFVX3lxTE9RSXF4NHRtZHA5X0NRNlFKQlljNkhWaERnaFY1Y2hKWmZpbVhrbWRiRGcxLThuQUtYeVU2NTl4X1JJMGptRWZqd2tVb3ZmQ2JUSjFCSHJ0eXlrMDlFUmZhakNES1pob0pXSHloVkNYZmplaEVPZF9nRGRHZjBlYkYtZFVNNjU0a2tSZU9acm9aWjFCLWI0UWR2NVREVmxOYWl1NnljZ3NSeVd5SHh2MFpFc3lqdUxRd1gtaVFkZHF2ZWdNV1RCdXN5SHhUREp5a19KeWE5eVRDSXUxQ3Bjd01idmc?oc=5",
-   "time": "2026-12-11T19:46:16Z",
-   "t_id": "Prospek Jangka Pendek Harga Emas: Pemulihan XAU/USD Akan Segera Terjadi Setelah Aksi Jual Pasca-Fed"
-  },
-  {
-   "topic": "emas",
-   "lang": "en",
    "t": "Gold rebounds as dollar, Treasury yields retreat; on track for weekly loss",
    "src": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3J5LWhXT01JekxvZlpHNC02VkpuS1pTTXBJbXR4Q0JnbDJyaVhiMk00X3Q3UGt4R3BpVmVaY3h6a2JrWUNnTG1MeFNkdzJSV0hucFVhM3Fhd1dHaEUydHRTajlRRVBfX0lGcTJUNWdCUkUxSkRiMUQzc0M3U0pqZU03QVV0ZUo2WHZzNEt3MnBFZnlGc1dNT2dNbnRsSXJoT3ZjaWdZQnI?oc=5",
    "time": "2026-12-11T19:12:03Z",
    "t_id": "Emas Rebound Karena Dolar, Imbal Hasil Treasury Turun; berada di jalur kerugian mingguan"
+  },
+  {
+   "topic": "emas",
+   "lang": "en",
+   "t": "Gold Price Short-term Outlook: XAU/USD Recovery on the Line After Post-Fed Selloff",
+   "src": "www.stonex.com",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeGtyVEt3WmYzM0tzaHl6TUJFcEZSZHhZR1c0Q2RBcXd6ek0tOW5lRFpWYV8tcHdXbEs4RUg2UFlLZUh2MXJhRV9RLU5sVTQwS1l2T0JRR2FlT1lRck5TNndZOUxUbXlraFZKdGZTenI1aGVQckRDTHVwRjVHOFNjeFVyTFNkRTFhV2VyNl9QRk55ZFVxMVpUOFUxdjA5dE5lRnhyS2ppNnhWbktPTmc1bXBqX0ZGZEhOaEJCUzhZVVQ4LVFkU2U1aw?oc=5",
+   "time": "2026-12-11T19:07:01Z",
+   "t_id": "Prospek Jangka Pendek Harga Emas: Pemulihan XAU/USD Akan Segera Terjadi Setelah Aksi Jual Pasca-Fed"
   },
   {
    "topic": "geopolitik",
@@ -508,23 +525,6 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCZDUzWnFCQWxMemlMYXRHcEE2dFhjSmtJbU82aXN2VzNPakJBb0N3TnAwcThWa0trcGZaRk1sMnFIcF9UR05HeDU3Xzg0REdDZzhLVEtiMWRHMlpKVDhwR2pDZlpwekNFOUF1TUVR?oc=5",
    "time": "2026-12-11T11:30:54Z",
    "t_id": "Menghadapi Kejutan Tiongkok Baru"
-  },
-  {
-   "topic": "ai-teknologi",
-   "lang": "en",
-   "t": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
-   "src": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckNmRHB3c2p3YzNfdHg4Q2NWUVRXZml6MHg4dFRTMGxXYi1FQ1NNeHhWY2VLamx0ZUFua0lDalNjZGJuSFZKM1QzMXpXb2NXVWlxcktBRENrQl92N3RtQUVjM01kcGpKNF81Y0ozYUZ5d1RkRzRZRmo0cDN6TVFianNzRGZpRHJaeDRlbkNjcDJZSFRpb0o0Tzhwc0dsQTdJejkxbnJFYnNiRHJaQkNTUGphbnJVNkVjVmwtRDZfVXoySWI4Y2JjSkJjNFhTSjRtR2pjNXp5SVlsOHpM?oc=5",
-   "time": "2026-12-11T10:06:20Z",
-   "t_id": "Nvidia memimpin aksi jual pasar saham, menghapus $1,9 triliun dari Wall Street"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "Pemilihan Wapres di MPR Hari Ini: Amran Sulaiman atau Sugiono, IHSG Sesi I Turun 1,74%",
-   "src": "Ajaib",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcV9PMG5kSjFjQnFiV19JcVFHUWtram9HclZjcnJlZ1IzX1pSTzNUampKcUZpdlB5WnJpbnAyN2dzZl9sVEM3dERGZ2lBT1BPaEFsSUlBNXhiaHoySURRVUExb1B6RTFhbGJkbVFUbWdsWEVZTm9rMGtNTzNyeFNhd1F6Ty0xZHp0LUwxZTdaSkZDTm8?oc=5",
-   "time": "2026-12-11T08:37:35Z"
   }
  ],
  "errors": []

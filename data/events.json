@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T12:00:52Z",
+ "updatedAt": "2026-12-12T12:15:29Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -298,7 +298,7 @@
    "score": 2.5,
    "level": "kecil",
    "first": "2026-12-11T13:30:00Z",
-   "last": "2026-12-12T09:47:45Z",
+   "last": "2026-12-12T10:02:36Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
     {
@@ -307,31 +307,6 @@
      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONDYtUTRyZldDQ1FiRGVHZ013XzZxckNBV2N5cDNkS05FRWZ6LTRweHFEaUpKZmRRVG5HRzk3dzBNY0lvVHgxYm9QLWJjNEFTd3Y2bUlLck1MenlOZndjUGlKNXRreWlfMmJzYWY3c2xOXzdjMFpVVmZOM1U3aWppYkpZTWV5Zi1LaXhrYkVfREJWNzAxRWJycHU5Y196V2lGZzFLMVJHZGQwX2MwUmVDcjIxaHBSSEJTZ2pUVUhrVW9xYXRNNnRVd2Z1TjZkaHdaUDlWbkJtUENjSzZoR3BB0gHkAUFVX3lxTE9ZR29ER2djWnM1b21sSjBEMVRqclpIOXNkdnM4LThsanBJLWIzYkZRZWpLRGNIVjNkTXdrYmVmZU9DREN5SHkyc2Joc0JkUDB3S0o4U1ItRXFkRHZTTDctNWZ1SXFNQUpOM3hyQi1GdEFtMWVMUkQxS1poenZHRVpVcExWLTdCbFZuMDU5Y01SYTEzcXBiNEtEb0dhQklDaTdNOTRzZmVsVmFBWl9hQjJIWGp0T0prUzV2SnQwR3g4N1gzZTIwVWxjMWJXRHdmUi1IS05EUHhpcktka2poX2VuN1J3eQ?oc=5"
     }
    ]
-  },
-  {
-   "id": "kesehatan-202612111617-0cfc",
-   "cat": "kesehatan",
-   "label": "Wabah & darurat kesehatan",
-   "lang": "en",
-   "title": "5 dead, hundreds quarantined in suspected Nipah outbreak in Telangana: Indian Medical Association",
-   "src": "https://www.indiagazette.com/",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQXl4enZEMmszX1NTZnZ3OEpPbXdLeFVhRWtVOENGNnVvemdBOFpoYzgyV3FDaEgzWUttM3pfNmZVSHJkXzh3Y3FxRV93LVJ5bmVieEgzQUhIamRMOHZGSjIyZEQweDg0eDlmQ2toZEpqS3oxSHpOV2hGNWJ4UFpaMmtmY1BMalVVRnhONG1Jb1lQT0pvZVB0bWRnVWJPSXVTc0lHWVdKUmhTcjVGTWlsSkt5SElZbzRjNTRMMEhPVXlJUlVudUZfaUFnYXZXOUVKODlsd3NB?oc=5",
-   "sources": 2,
-   "recent6h": 1,
-   "score": 2.5,
-   "level": "kecil",
-   "first": "2026-12-11T16:17:49Z",
-   "last": "2026-12-12T06:38:00Z",
-   "assets": "Saham farmasi, maskapai, pasar luas",
-   "more": [
-    {
-     "t": "No new Nipah cases in Telangana; outbreak confined to Jagtial, Karimnagar",
-     "src": "The Federal",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMk9hMXA0bkZQMGZqejIyX3BkdkNGZnN4TGZFeWZhNFhOQ3oxNFEzcFNrd0FZU3RtcExqcHdZUmZGY2Y0dlB1YkdTTENGWFlaVVhxR1c3eHRNUEFNd0IxVE9TWjh3VG5MSFc0R0U4QkJoUTZIdnM0WjFSb1p5Q1JDNFd5ZGlxSlF2enc3UTR3dU1GbXE4Qkg1TFlVV0RNZ1lZdWlwZGhzRmE3TlNxNjdDelktTkZFTllSVVpiVW45cDdpS2pua3lISkNWMVg?oc=5",
-     "t_id": "Tidak ada kasus Nipah baru di Telangana; wabah terbatas di Jagtial, Karimnagar"
-    }
-   ],
-   "title_id": "5 tewas, ratusan dikarantina karena dugaan wabah Nipah di Telangana: Asosiasi Medis India"
   },
   {
    "id": "siber-202612120008-6d08",
@@ -538,7 +513,5 @@
    "title_id": "Pemadaman jaringan MTN disebabkan oleh sistem pendingin yang salah, bukan serangan siber – Sam George"
   }
  ],
- "errors": [
-  "keuangan: HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }
