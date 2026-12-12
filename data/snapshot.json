@@ -185,17 +185,6 @@
  ],
  "history": [
   {
-   "t": "2026-11-18T18:57:24Z",
-   "risk": 83,
-   "btc": 63129.24,
-   "gold": 3742.7,
-   "brent": 88.53,
-   "spx": 7350.43,
-   "ihsg": 5247.879,
-   "usdidr": 18220.0,
-   "ust10": 5.06
-  },
-  {
    "t": "2026-11-18T22:05:00Z",
    "risk": 84,
    "btc": 62272.59,
@@ -2031,6 +2020,17 @@
    "ihsg": 5194.49,
    "usdidr": 18295.0,
    "ust10": 4.883
+  },
+  {
+   "t": "2026-12-12T03:58:00Z",
+   "risk": 76,
+   "btc": 47487.55,
+   "gold": 3743.7,
+   "brent": 83.04,
+   "spx": 7066.17,
+   "ihsg": 5194.49,
+   "usdidr": 18400.0,
+   "ust10": 4.883
   }
  ],
  "horizons": [
@@ -2595,24 +2595,24 @@
   },
   {
    "c": "pos",
-   "d": "-8,25% hari ini",
+   "d": "-7,92% hari ini",
    "h": "brent",
    "k": "Minyak Brent",
-   "v": "$82,74"
+   "v": "$83,04"
   },
   {
    "c": "neu",
-   "d": "+0,20% hari ini",
+   "d": "-0,06% hari ini",
    "h": "gold",
    "k": "Emas / oz",
-   "v": "$3.753"
+   "v": "$3.744"
   },
   {
    "c": "neg",
-   "d": "+0,68% hari ini",
+   "d": "+1,30% hari ini",
    "h": "btc",
    "k": "Bitcoin",
-   "v": "$47.195"
+   "v": "$47.488"
   },
   {
    "c": "neu",
@@ -2630,10 +2630,10 @@
   },
   {
    "c": "neu",
-   "d": "-0,38% hari ini",
+   "d": "+0,14% hari ini",
    "h": "usdidr",
    "k": "USD/IDR",
-   "v": "18.295"
+   "v": "18.400"
   },
   {
    "c": "neu",
@@ -2644,9 +2644,9 @@
  ],
  "regimeText": "Kontrak berjangka dan saham chip AS rebound setelah hari terburuk Wall Street, dan minyak Brent turun tajam. Namun IHSG tertekan aksi jual asing dan RDG BI pekan depan menjadi ujian bagi rupiah.",
  "regimeTitle": "Pasar mencoba stabil setelah aksi jual tajam; bunga, AI, Hormuz dan rupiah tetap jadi sorotan",
- "risk": 77,
- "riskNote": "Minyak turun dan Wall Street berhenti turun, tetapi Fed hawkish dan tekanan asing di IHSG menahan risiko tetap tinggi.",
- "updatedAt": "2026-12-12T00:58:00Z",
+ "risk": 76,
+ "riskNote": "Minyak turun dan Wall Street stabil, tetapi Fed hawkish, rupiah lemah dan tekanan asing di IHSG menjaga risiko tinggi.",
+ "updatedAt": "2026-12-12T03:58:00Z",
  "cycles": [
   {
    "id": "ekonomi",
@@ -2926,7 +2926,7 @@
  "riskParts": [
   {
    "k": "Geopolitik",
-   "v": 72,
+   "v": 71,
    "note": "Brent ~$83; Hormuz masih rapuh"
   },
   {
@@ -2942,22 +2942,22 @@
   {
    "k": "Likuiditas & dolar",
    "v": 77,
-   "note": "BTC ~$46.700; UST10 4,88%"
+   "note": "BTC ~$47.500; UST10 4,88%"
   },
   {
    "k": "Indonesia",
-   "v": 78,
-   "note": "IHSG -2,2%, asing jual Rp2,85 T"
+   "v": 77,
+   "note": "IHSG sepekan -4%; rupiah ~Rp18.400"
   }
  ],
  "alerts": [],
  "brief": {
   "date": "2026-12-12",
   "points": [
-   "Brent anjlok ~8% ke $82,82, terendah sejak Agustus, setelah DPR AS dukung resolusi batasi perang Iran dan Eisenkot gantikan Netanyahu; arus Hormuz belum normal.",
-   "Wall Street berhenti turun: Nasdaq dan S&P 500 ditutup naik saat minyak turun dan saham AI stabil; IHSG sempat ditutup -2,22% ke 5.194 dengan jual bersih asing Rp2,85 triliun.",
-   "Rupiah ~Rp18.295 per dolar, UST 10 tahun 4,88%, emas ~$3.753, Bitcoin ~$47.195.",
-   "Pantau: RDG BI 15-16 Desember (sebagian ekonom memperkirakan kenaikan 25 bps lagi), BoE dan ECB 17 Desember, BoJ 18 Desember."
+   "Brent turun ~8% ke sekitar $83, terendah sejak Agustus, setelah DPR AS dukung resolusi batasi perang Iran; dua tanker dilaporkan kena ranjau di Selat Hormuz sehingga arus minyak belum normal.",
+   "Wall Street berhenti turun (S&P 500 +0,28% ke 7.066), tetapi IHSG sepekan turun sekitar 4% (Jumat -2,22% ke 5.194); kapitalisasi pasar BEI menguap sekitar Rp313 triliun.",
+   "Rupiah sekitar Rp18.400 per dolar, UST 10 tahun 4,88%, emas ~$3.744, Bitcoin ~$47.500.",
+   "Pantau: RDG BI 15-16 Desember, BoE dan ECB 17 Desember, BoJ 18 Desember."
   ]
  },
  "calendar": [
@@ -3038,7 +3038,7 @@
    "impact": "Selera risiko global melemah; IHSG dan aset berisiko berpotensi tertekan, sementara dolar AS cenderung kuat terhadap rupiah.",
    "assets": "Saham AS, IHSG, Bitcoin, rupiah",
    "sev": "tinggi",
-   "status": "berlangsung",
+   "status": "mereda",
    "cat": "keuangan",
    "time": "2026-12-10T14:30:00Z",
    "src": "Reuters",
@@ -3067,6 +3067,18 @@
    "time": "2026-12-10T02:42:00Z",
    "src": "Joglo News",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVlNrMDhYYU9QZS1TOVhWbll6dlk4Xy1pRTZkQm1wV2xuWnI3REhkei13OG5qOWNxYTVUV2ZmN2dpamlvUnhrQ1JGcTd6eHoxOHA0NEVEeWR0RDVnMVEyYk5Qb2NJZ1Y4NDBwRnhSUzNfR0VZRXBZa1ZWamhXYWJTbXM4WEU0ckFnSjFkRV9wLUlmeXJJTWxtblBBcVY4RGpIalJDYVpiOE9SNWJaQ3laaFVvc2k?oc=5"
+  },
+  {
+   "t": "Ukraina gempur pabrik kimia dan pembangkit listrik Rusia dengan drone massal",
+   "what": "Serangan drone Ukraina ke berbagai wilayah Rusia dilaporkan mengenai pabrik kimia dan pembangkit listrik, menurut warga setempat.",
+   "impact": "Dampak langsung ke pasar kecil, tetapi menambah risiko pasokan energi dan sentimen geopolitik.",
+   "assets": "Minyak Brent, emas",
+   "sev": "rendah",
+   "status": "berlangsung",
+   "cat": "perang",
+   "time": "2026-12-11T03:23:06Z",
+   "src": "The Kyiv Independent",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaS1CWjdJYVVrQnNXMzI3cU5EcTJqdjhFZUI5M1dqNmxmX1lqVjJwajBuT0ttSXM2aTZOQ3c1YWlwaGUxdFNZLUQ2aEFXUkR3RUJDZlBJc1dObVh4S0RSbThFa3h6VXE2SlhNMmRSS3YzNUsyTnRPTGFxbGtfZzI5V19ZTy1DLW53SUxKeDNwbmZNdFFseVNGRXlZTVlzTVg2MGdmcnVtQlMweERORlJkUklsRmJjWkhjRHZIN05ZZw?oc=5"
   },
   {
    "t": "Maryland (AS) umumkan darurat setelah serangan siber ganggu sistem pengangguran",
@@ -3163,18 +3175,6 @@
    "time": "2026-12-07T07:41:00Z",
    "src": "Berita utama",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeFR5eWNoVEl6M3NQX3I3czk0cTFoalFYaWtTLXN2SkZNcVp6cTQ1WGUyeF9sSjlGNy1YR0pZZXJ5Q1lGR2c0eGRHR1J2bWNPa1gtby1RTWlhT294aDlyTW5mMXpITmsxYkNaMmRmSFJvTWtIM1BfM0RyenR5bjJfcw?oc=5"
-  },
-  {
-   "t": "Iran sebut empat tanker terkena ranjau dan terbakar di Selat Hormuz",
-   "what": "Iran menyebut empat tanker menabrak ranjau dan terbakar di timur Selat Hormuz, sementara perundingan AS-Iran buntu dan blokade berlanjut.",
-   "impact": "Risiko pasokan minyak naik dan bisa menekan rupiah lewat harga energi, meski Brent turun karena stok AS naik.",
-   "assets": "Minyak, rupiah, emas",
-   "sev": "tinggi",
-   "status": "berlangsung",
-   "cat": "perang",
-   "time": "2026-12-05T18:59:49Z",
-   "src": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVGVHTkFsZDEzcGI4S2xNUG5IYzR3dW11blZPZGNkRHNUUWl3Mk42X010RHZXVTgyQmxsWFo1eFB5TVoyT1N4Ty10SWhLYktjR3IzVzJkc0prbUd1ODgyc1h2TGVWQVl2N0Q5SDdmNEFQR1NZNVhZLVdGSGZZeEZyOGo0WnlLaTF1YWFZZUtvUDh6TGtSN1N5VlNUdk5SeTlvelVCQzdlMkYtcDE4bW5GZl9ZMVNWbnRpay1ET0VZNjNfOWMxSXNST3d3?oc=5"
   }
  ]
 }
