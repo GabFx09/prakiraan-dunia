@@ -185,17 +185,6 @@
   ],
   "history": [
     {
-      "t": "2026-11-19T03:58:06Z",
-      "risk": 83,
-      "btc": 62908.09,
-      "gold": 3713.1,
-      "brent": 88.97,
-      "spx": 7323.63,
-      "ihsg": 5264.753,
-      "usdidr": 18263.0,
-      "ust10": 5.066
-    },
-    {
       "t": "2026-11-19T06:58:00Z",
       "risk": 83,
       "btc": 63518.02,
@@ -2031,6 +2020,17 @@
       "ihsg": 5194.49,
       "usdidr": 18400.0,
       "ust10": 4.883
+    },
+    {
+      "t": "2026-12-12T12:57:33Z",
+      "risk": 76,
+      "btc": 47623.82,
+      "gold": 3743.7,
+      "brent": 83.04,
+      "spx": 7066.17,
+      "ihsg": 5194.49,
+      "usdidr": 18400.0,
+      "ust10": 4.883
     }
   ],
   "horizons": [
@@ -2609,10 +2609,10 @@
     },
     {
       "c": "neg",
-      "d": "+1,41% hari ini",
+      "d": "+1,48% hari ini",
       "h": "btc",
       "k": "Bitcoin",
-      "v": "$47.590"
+      "v": "$47.624"
     },
     {
       "c": "neu",
@@ -2646,7 +2646,7 @@
   "regimeTitle": "Pasar mencoba stabil setelah aksi jual tajam; bunga, AI, Hormuz dan rupiah tetap jadi sorotan",
   "risk": 76,
   "riskNote": "Minyak turun dan Wall Street stabil, tetapi Fed hawkish, rupiah lemah dan tekanan asing di IHSG menjaga risiko tinggi.",
-  "updatedAt": "2026-12-12T10:00:00Z",
+  "updatedAt": "2026-12-12T12:57:33Z",
   "cycles": [
     {
       "id": "ekonomi",
@@ -2956,7 +2956,7 @@
     "points": [
       "Akhir pekan: pasar saham tutup. Brent ditutup ~$83 (turun ~8% Jumat), terendah sejak Agustus, karena risiko eskalasi Iran mereda setelah pemerintahan baru Israel dan resolusi DPR AS.",
       "Risiko Selat Hormuz belum hilang: satu tanker dilaporkan terkena proyektil tak dikenal dekat pintu masuk selat (UKMTO).",
-      "IHSG turun sekitar 4% sepekan (Jumat -2,22% ke 5.194), kapitalisasi BEI menguap sekitar Rp313 triliun; rupiah ~Rp18.400 per dolar, Bitcoin ~$47.600.",
+      "IHSG turun sekitar 4% sepekan (Jumat -2,22% ke 5.194), kapitalisasi BEI menguap sekitar Rp313 triliun; rupiah ~Rp18.400 per dolar, Bitcoin ~$47.600 (+1,5%).",
       "Pantau: RDG BI 15-16 Desember, BoE dan ECB 17 Desember, BoJ 18 Desember."
     ]
   },
