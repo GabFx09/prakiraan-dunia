@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T15:41:31Z",
+ "updatedAt": "2026-12-12T15:56:11Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -10,9 +10,9 @@
    "title": "Belgian government collapses, Premier De Wever quits amid budget spat",
    "src": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOU0zTVBhRFMyajNFSl9SbDRSNjNWMjlaR0JVVF9ES3F2b0h5b2ozbk9RaWFqbFU4eG9XU1lfRzVMeHFhUzFxWEdSSVpKRm1xR0sweVpyVy1odlpqbjVJcUdlWXZKNk9admpzcUdhSXNrbmZ2YUZ6dHhJeFliVkY1eFduek1Lby0zbmstT0xwSlRnUlhKNjFyVUVvaDkxRVZGdmQ2eQ?oc=5",
-   "sources": 6,
-   "recent6h": 6,
-   "score": 9.0,
+   "sources": 7,
+   "recent6h": 7,
+   "score": 10.5,
    "level": "besar",
    "first": "2026-12-12T14:13:34Z",
    "last": "2026-12-12T15:17:38Z",
@@ -54,8 +54,8 @@
    "src": "Salam Papua",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQam9kaGR4MzZKTkZMdXNqcFdCcElKN01tRWt6Nng4REdNRzlGaDNOZGxrb00tSjhmemtlVzA5Z2gwemlRLVJoOGY0YXRjczZsNlNvTWVLa2N4bGJ3UkNXeUotTjlzQ25Qc0ZCZFJZM3pqZWh2bnFOV19TVjhhdVhaMm1ENlI3QlVnNHpvLWlNTVhLdVh4SldqZE1maWJEV21kNzlweE10WmFVMndrdDgyZDRENkZMY3kxdkRucEtOMm1vcVJLUVFJRnJmTzNqNzRIZHBRa2lZbnVfQUJEeUVnZExR?oc=5",
    "sources": 8,
-   "recent6h": 2,
-   "score": 9.0,
+   "recent6h": 1,
+   "score": 8.5,
    "level": "besar",
    "first": "2026-12-11T16:54:03Z",
    "last": "2026-12-12T13:07:23Z",
@@ -129,14 +129,19 @@
    "title": "Peduli Korban Kerusuhan Nabire, ISN Salurkan Bantuan Rp.18,5 Juta",
    "src": "MataPapua",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOHVFX2VkaHpmN24waGlubmR4NXNvQk93VGJOWnNDOGtrWUVJVGxyam9iN2wzUlJ6MUJuUkoyVDRqMTZ1eFdXUFhOOFJONzlEczA3c21PNEptZlpfS1JHQ25adVV0SzZla3FnXzczSlZtbHR3RjJvdExsamZNaXFCaGlzY19maW1ITkxIeA?oc=5",
-   "sources": 4,
-   "recent6h": 1,
-   "score": 4.5,
+   "sources": 5,
+   "recent6h": 2,
+   "score": 6.0,
    "level": "sedang",
    "first": "2026-12-11T14:00:56Z",
    "last": "2026-12-12T13:13:00Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
+    {
+     "t": "Kisah Pilu Wayani Korban Kerusuhan Sorong dan Asa Damai Papua Jelang Natal",
+     "src": "iNews.ID",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc1VqYXB4TUVWZVh4eU5mTVBncmdhblcwX2pOT0wyZktXV3NGV25hN3IwMHFLUXlzMlVITHRQR1hKSVFjYTY2SnJ3eEVDdkJQMTlVZWlzT2RjMkd3LWUxcW9HOUhmeldnSnp3TVlRaDRSZ2Znd1l0QWRVVEItVVMyTFdHOEF4Vm4tRFVuV29aTXBzWjFrcFktdFJaVkdXTGJ2NlY3Q0RQYTBIVlJHOUlSVDg2V3HSAbMBQVVfeXFMTnROWkVzWnlqcXpXZzI5cHF0VEp1SEEzTXMwOXFleUpxRXBSb1ZGbGxWWm5jcDRhTVg1NXFsZGZzWkl1TkVLNkdCNU5RZGhHbG44V2p4V0lQcVhPUWpzV2lpWmc1SktnUlBESngzcy1TUThObHQzTWNGN05zOUJITzRyaDN5el9QVE1oUDJJY0RHbzdmYnJqTTI4UVFqM3BaVGNVWVVXSkxVNllzbGVMS2hyY0k?oc=5"
+    },
     {
      "t": "Korban Kerusuhan Nabire Asal Banyuwangi Tiba di RSUD Genteng Banyuwangi - Bintang Tenggara",
      "src": "Bintang Tenggara",
@@ -150,9 +155,46 @@
     {
      "t": "Kerusuhan Papua, Dua Warga Banyuwangi Tertembak dan Terkena Anak Panah",
      "src": "tvOneNews",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPU3NvTWYwVzRrMWo4V1ZPZ1FmSHJkSmdoRTNwaHhReER5QlJuTXMzRDIzUkFWamxqZWtoby1XTEstbjJ0eEFycDBma0x0WThxazRkdERVR2czZ0ItYU8zX3VkVTRQcEd2RUdHMTFNWnpvTnZiSmRCVlRvS2Y1VHNRYk5kMDRDdU1KdDJuajlmSEEyX3FQNm5BcEJLVXRwazhaaVVtSmJneDAwOW9tOHlGSXQzWnJLQdIBuwFBVV95cUxNbFpQYUlsdzBpLWE0bzUwOXF2a3VYYUVBQ1Q4aWtKeGdjUXRqTTIzNVlva1BDS01lUktUV3ZSeC1EcUdFOXJ5clRjVnZoU2xKTzVCbjdRdng4QnhhNUprYjRwZWJOZTROTzVRMGhDRHN1bGEwbU5FMmtRMFl6VDJKQjFiai1HdmRSNVlhdEdvSC1Gem9OYnZMa0tQTGRlTHo1dnBJakZ2V09PZ0oyQTJ0V3h1Z2hZS3ZRZ05N?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOFowRExENUZpbVZzMnliMWsxVnk1aDM0UlBfYmJkNjlkWWJWMDNVbmJreXhHaktsWlQ2cGdGZ3MxMHIwOXBQV3Rla0VxTmpJcVJ6bXVrOFU2dHdkblY3UXpjWVZJUGVGTnkwRk4teld1ZjBhSWdacVliWGJaeGVUMkdmMEtQN3RMU0NLeDBYWUNUWndXeW10N21SdlhUWjM1MlJiZHlObjN6UjF5T2JKbzZvNUFOYzlBMTN4QlRUa9IBuwFBVV95cUxNbFpQYUlsdzBpLWE0bzUwOXF2a3VYYUVBQ1Q4aWtKeGdjUXRqTTIzNVlva1BDS01lUktUV3ZSeC1EcUdFOXJ5clRjVnZoU2xKTzVCbjdRdng4QnhhNUprYjRwZWJOZTROTzVRMGhDRHN1bGEwbU5FMmtRMFl6VDJKQjFiai1HdmRSNVlhdEdvSC1Gem9OYnZMa0tQTGRlTHo1dnBJakZ2V09PZ0oyQTJ0V3h1Z2hZS3ZRZ05N?oc=5"
     }
    ]
+  },
+  {
+   "id": "kerusuhan-202612111944-03c1",
+   "cat": "kerusuhan",
+   "label": "Kerusuhan & protes besar",
+   "lang": "en",
+   "title": "Moore declares state of emergency following AI attack on unemployment insurance site",
+   "src": "The Frederick News-Post",
+   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOYi1GMzJPOC04NWlwUHA2cGducGFhRUVTYVl5Z21FWDFxeGRNUTRvTThIeW5TeE01OUtya29KbUFFZGVzZXdKQlp1NnpHZzk2c3hJRHVTa1FKVGlRY19rUU9JbXIwaUFXa3BLc2F3VEpDVTdYZXpabUdfdF9NM1NHcldpckhZSHlHWXVNajk0ZEdyOTRuaU5OUERGQkhybHBaUG9HcGR0Sm9VMU1wSFJ5TTNCdnBidS1jQzlCTDUxNmtEOFUzenJSWmxEUXdtTWhjTm1QdWkxa3l6aFN4VW1GbWhyVXE0dUx0cmpQOEVITUxWX29aOFNLYnZFdHlHVHhBOUFKQmp2XzI3b3p2RE5kYWh0TDNTbkRXa2dvc2J2TUJka2tkLXptaHBRSzZrdw?oc=5",
+   "sources": 3,
+   "recent6h": 2,
+   "score": 4.0,
+   "level": "sedang",
+   "first": "2026-12-11T19:44:12Z",
+   "last": "2026-12-12T15:15:00Z",
+   "assets": "Mata uang lokal, saham negara terkait, emas",
+   "more": [
+    {
+     "t": "Senate passes bill to avert shutdown; Maryland under state of emergency after cyberattack",
+     "src": "FOX 5 DC",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tN0dYdmxtMkVuV0thV1JoREI2cFBhbGh0Z296YjZPWnhxbGFmQXJBZ3cxeGkzSVFmXzhEVEc3ZUNzTkt1YWhRR2ZwYVQ3RzNpVkhqb2FiaV9hbk83ZlHSAWNBVV95cUxPeUZJZTUxOVZoRUhvcHVwUUZiNVN1WEx3N2tVYjFpT3pXZmFyUFF1R19UQldNZFgyX01iZmIzSEdReGk2XzUyRkotbkt4LUZ1OEhvMk1CZG1LVUV3aFYxSml6SGc?oc=5",
+     "t_id": "Senat meloloskan rancangan undang-undang untuk mencegah penutupan; Maryland dalam keadaan darurat setelah serangan siber"
+    },
+    {
+     "t": "State of emergency declared in Maryland over cyber attack",
+     "src": "FOX 5 DC",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lcmFCYTFxbXVrd3hYa1F5V3JDNjNyMENIOXJPbHZJYTdrT0NhQVRncUw4REpWVm1PVS1QaG5ST09DQ0duYzZSeHNkUmxQUDBVUHV1YVNqQU15LU5OY2fSAWNBVV95cUxOVzdLdEpaam9WTkNIWkR0UF82UHR6ZFg4NzAzRVVpM1dZY29RMG1uNENlLUhEOWFPbnQzSWNBck5oU2xoODNjcTdScnMtaVcxVzNPQ2dkSUQ4Z2FxN2hQNnZLd1k?oc=5",
+     "t_id": "Keadaan darurat diumumkan di Maryland karena serangan dunia maya"
+    },
+    {
+     "t": "Maryland declares state of emergency over cyberattacks targeting unemployment portals",
+     "src": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTkM2THhnN0NBNkdMa1VIUGtFZ0xUdFNVeW9WSFNJSUpwSGdTbVIzdTFqMmJpU0FaR1hydkQwaEtKT0J1RENXNEliQW5mWUJBUEd6U0F6NzBNcFdSM1hkd3FpMlhxRE9CZmZBVkxabU5XazB3emNrVDZ5SEt3NWJPeVRGb2x3ZjcwWGt1cVc1VjFMU1BnWWtj?oc=5",
+     "t_id": "Maryland mengumumkan keadaan darurat atas serangan siber yang menargetkan portal pengangguran"
+    }
+   ],
+   "title_id": "Moore mengumumkan keadaan darurat setelah serangan AI pada situs asuransi pengangguran"
   },
   {
    "id": "indonesia-202612111253-4977",
@@ -336,6 +378,31 @@
     }
    ],
    "title_id": "Pemadaman Keamanan Siber Mengganggu Pendaftaran Asuransi Kesehatan di Sembilan Negara"
+  },
+  {
+   "id": "perang-202612112318-da68",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
+   "lang": "en",
+   "title": "Iran strikes Fujairah oil zone as UAE intercepts missiles and shifts schools online",
+   "src": "News On AIR",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbm9JZlhHcW03Nk9GZE9XREFTczdLT2FUVlc4WlRyQVlKOTktaEtEQ09WMkVMcGhETE1qTk5jaV9ic2c2U3JvNDVGUW1YQmpyMzQ0ZXJHc1FrMWdXbHpDOWVEZ2l5Y0xXSGpELUx5MlVUX2M0LU1PTmxadTVUTHMzOWNvQlJENkFPWWtzSnhJMjQzbFhLdHY1cjlhWTdVd09Za01GeWlhN0RSM3JheEE?oc=5",
+   "sources": 2,
+   "recent6h": 0,
+   "score": 2.0,
+   "level": "kecil",
+   "first": "2026-12-11T23:18:25Z",
+   "last": "2026-12-12T01:58:30Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "more": [
+    {
+     "t": "Fujairah Oil Zone Hit by Fire After Drone Attack as UAE Says it Intercepted Iran Missiles",
+     "src": "EnergyNow.com",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUmRjOW5iTlYxTE5NSkNHZlRTZXJRWXBZTEJMZ0FyNFItWWtPV3pmWUdnVTF0M2JzMmxOTmMyMU5MMG1nM3VJcnk2OS1OMXBrS3IxbTBvVVZVb1N0S2F6M1ZSS09kT18yOWZvZUh1MEdWSzlhTWw2TlAxWmpHcGZOZEN0U0haVUNBWHBPeS1ZNzVzYmlBZkMxTmFkb25vbERIeUx1eDBSeHNoUkVSUjVkc1dZeG8yYUZRbFJoTA?oc=5",
+     "t_id": "Zona Minyak Fujairah Terkena Kebakaran Setelah Serangan Drone saat UEA Mengatakan Mereka Mencegat Rudal Iran"
+    }
+   ],
+   "title_id": "Iran menyerang zona minyak Fujairah ketika UEA mencegat rudal dan memindahkan sekolah secara online"
   },
   {
    "id": "indonesia-202612111234-414d",
