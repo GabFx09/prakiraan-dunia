@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T01:16:16Z",
+ "updatedAt": "2026-12-12T01:30:51Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -173,6 +173,31 @@
    "title_id": "Moore mengumumkan keadaan darurat karena serangan siber mengganggu sistem pengangguran Maryland"
   },
   {
+   "id": "siber-202612111928-39c4",
+   "cat": "siber",
+   "label": "Serangan siber & gangguan sistem",
+   "lang": "en",
+   "title": "Logitech Harmony cloud service outage disrupts global device connectivity",
+   "src": "SC Media",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQmo1YUxNZ281aVd4T3psRnF3ZGxrR2tiVlo2djJ3WEk1UnNLU1R5cGwzN19Sb0tCZThyZTNIUGp0aS1pSDRrUkFpZzI2NVlKV2gtclNmZkc0STJ4RE9CeTZqYVZVQkZnTHNIbTB4SE1TUEZzRUdkbXZFUmtIc211X0IteUV5cFg0Z1hhZURiVXpIUXVVNm52TC1LMUhQU19IMHR2WGt3?oc=5",
+   "sources": 2,
+   "recent6h": 1,
+   "score": 2.5,
+   "level": "kecil",
+   "first": "2026-12-11T19:28:28Z",
+   "last": "2026-12-11T23:19:21Z",
+   "assets": "Saham teknologi & perusahaan terdampak",
+   "more": [
+    {
+     "t": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+     "src": "BleepingComputer",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYThJSEJjWHp5V3NFZ25Na3haS21kR05WaWxpdk80X25qY2M2NE43VjE1MlNWNGI2bVlMRkxiMFNjcEhzRlFVUC16Z1kySVV6UE9vWXNxTzJwYUZKbzYyWkNiTkx2Q3FLXzhXMWRIMFJ2LUZsMC1sMHJnV0VaWTk4eTJnSnNidHBiMDY3ZmVCSTROcVdkcHpEdEoxYXc0aEhwUUduRnhSemhtaGVaT0l3TXF1ZmRhUQ?oc=5",
+     "t_id": "Pemadaman cloud Logitech Harmony membuat remote TV tidak dapat digunakan selama berhari-hari"
+    }
+   ],
+   "title_id": "Pemadaman layanan cloud Logitech Harmony mengganggu konektivitas perangkat global"
+  },
+  {
    "id": "indonesia-202612111303-014c",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
@@ -226,6 +251,31 @@
    "title_id": "Pemadaman Grup Keuangan Utama: gangguan akses 401(k)."
   },
   {
+   "id": "perang-202612110810-726b",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
+   "lang": "en",
+   "title": "Russia Launches Multiple Waves of Ballistic Missile Strikes on Kyiv: Damage and Casualties",
+   "src": "EMPR.media",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUEZiUmU5c0Rxa0IzUWdtTGYyRGVkdTBPVF9VY3JNaWRSVXNNQmV4enczWFFaSW9TdE5vdllrN0VSaUdhcDVVTHl5SmtKZEsxYzFWNnVuTm9qTWU3ZUdaeGpoQ2F1V1h3alFzdmlvaUhIZTBkUTdUT29vZzJIcDNsa2tuMXRDc04xa0FxMlR2cWZOdDJaeW5zZElVZy1xS05VV1VkRjZiT1gxSGVRdDVHbGFfUWtvMnZCV3c?oc=5",
+   "sources": 2,
+   "recent6h": 0,
+   "score": 2.0,
+   "level": "kecil",
+   "first": "2026-12-11T08:10:00Z",
+   "last": "2026-12-11T19:11:48Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "more": [
+    {
+     "t": "Russia massively strikes Ukraine with drones, ballistic, and cruise missiles",
+     "src": "RBC-Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ19xQjM4dzBncFRkbFE1cXBtSlBSVG9XS2dhUEJpSm1KdFRlV2MxblNhY1YtOHVMU0VzcUpfR2lha28tcW0yd0ZUVUxZSjFqeG1XSm5wdDhYRHpqNjhhVDMwaTY3ODU5ejh3VnV2Y1JEZE83X1djMWtyU3NxRDlHTlVFMHYwem9BcllKNFRsVE9NMGRZVDg4?oc=5",
+     "t_id": "Rusia secara besar-besaran menyerang Ukraina dengan drone, balistik, dan rudal jelajah"
+    }
+   ],
+   "title_id": "Rusia Meluncurkan Berbagai Gelombang Serangan Rudal Balistik ke Kyiv: Kerusakan dan Korban Jiwa"
+  },
+  {
    "id": "siber-202612111334-6ad3",
    "cat": "siber",
    "label": "Serangan siber & gangguan sistem",
@@ -274,31 +324,6 @@
     }
    ],
    "title_id": "Pemadaman jaringan MTN disebabkan oleh sistem pendingin yang salah, bukan serangan siber – Sam George"
-  },
-  {
-   "id": "kesehatan-202612110518-906f",
-   "cat": "kesehatan",
-   "label": "Wabah & darurat kesehatan",
-   "lang": "en",
-   "title": "No new Nipah cases in Telangana; outbreak confined to Jagtial, Karimnagar",
-   "src": "The Federal",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMk9hMXA0bkZQMGZqejIyX3BkdkNGZnN4TGZFeWZhNFhOQ3oxNFEzcFNrd0FZU3RtcExqcHdZUmZGY2Y0dlB1YkdTTENGWFlaVVhxR1c3eHRNUEFNd0IxVE9TWjh3VG5MSFc0R0U4QkJoUTZIdnM0WjFSb1p5Q1JDNFd5ZGlxSlF2enc3UTR3dU1GbXE4Qkg1TFlVV0RNZ1lZdWlwZGhzRmE3TlNxNjdDelktTkZFTllSVVpiVW45cDdpS2pua3lISkNWMVg?oc=5",
-   "sources": 2,
-   "recent6h": 0,
-   "score": 2.0,
-   "level": "kecil",
-   "first": "2026-12-11T05:18:05Z",
-   "last": "2026-12-11T16:17:49Z",
-   "assets": "Saham farmasi, maskapai, pasar luas",
-   "more": [
-    {
-     "t": "Nipah Outbreak In Telangana: 7 Updates You Should Know Instead Of Panicking",
-     "src": "NDTV",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVkh6RnZ2OGxKN3NmU0FISWR5N1B2ZGxDSXVnaDF1TGllSXVCeHNuRFM5dVpodDVsSURfWWFNRVg4UWxFX0oxYS1qWlNEVEJ4cmxZV3NiVnRaZUlCMUlqaHNScjEwc19FRFMwWmhmdmJka0JiSEszZ1hQMDhBREUzTTloT0EwY3JzcFRrNUR1Qm5RUmpSejNNRHByeVBCTmVfSW9JQmljZEt5V3JWQm0zTA?oc=5",
-     "t_id": "Wabah Nipah Di Telangana: 7 Update Yang Harus Anda Ketahui Daripada Panik"
-    }
-   ],
-   "title_id": "Tidak ada kasus Nipah baru di Telangana; wabah terbatas di Jagtial, Karimnagar"
   },
   {
    "id": "indonesia-202612111234-a967",
@@ -473,5 +498,8 @@
    ]
   }
  ],
- "errors": []
+ "errors": [
+  "keuangan: HTTP Error 429: Too Many Requests",
+  "kesehatan: HTTP Error 429: Too Many Requests"
+ ]
 }
