@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T07:37:01Z",
+ "updatedAt": "2026-12-12T07:51:38Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -291,6 +291,29 @@
    "title_id": "Bahan kimia dan pembangkit listrik Rusia diserang dalam serangan drone massal Ukraina di seluruh negeri, kata penduduk setempat"
   },
   {
+   "id": "indonesia-202612111700-3557",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Prabowo Ungkit Banyak Demo saat Efisiensi Anggaran, Curiga Dibiayai Penikmat Kebocoran",
+   "src": "iNews.ID",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQ19sVFg4Mmx6M0hxemVEUUw0aWFQUGx3VFhSWFRaTldaSnNJZjR2aW5md2Vqb3FwZ2NDdTBlQWxDbHBuczQ4UVZ3elpodjBNY2dzN0xTdUtDaVlMcE1sMThIdGhfSElQeWp0YkxNejQwTEZjenowUFV6ZmdGTS1HZmN5eVY3UjJsVjhVNUcxRDEwWFZ5WGJ4dkMta2twLWpUekxGVFZ4R0Q3U0xkN2o0Z2VyTm05aDVjSHY5UNIBwgFBVV95cUxQUHBjRXZJcmI0U29peHZHZHBkVF9pVE9OUXdCWi0xaHFWZmx5TGt1bktFZnJfblpveGJMWmN1OXh4T2pRTVdvcVdNSkdNWS1nZmVnbVVuUVNGd3lUaVRNMjJNeUZyN0hTT1pNOWZsS0ZtTG43cW9GbWVNbHZPRHlicm1zMFNpYklVRzJ3S1ZBT2ZuTGlDTE5jVWVzV1hNVGdVa05UbDR4MjBBdDJLZXRmNVlZYnloalR6cERvbFozNk1YZw?oc=5",
+   "sources": 2,
+   "recent6h": 0,
+   "score": 2.0,
+   "level": "kecil",
+   "first": "2026-12-11T17:00:00Z",
+   "last": "2026-12-12T00:00:00Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Ungkit Demo Penolakan Efisiensi di Awal Pemerintahannya, Prabowo: Mungkin Dibiayai yang Nikmati Kebocoran Anggaran",
+     "src": "VIVA.co.id",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbWFDNG12YjFjb0FSZXRRa2hCUWV0X2Q2RVhaaktiZS1LcU1xNTlNQ3I0WF9aVk03Qi1fT1hFOE5UTE9pejJRcGw1bnF5QnFGSDVuRVlrSXFfOHlldlZRWVpIcWhfSVIzU0RPVURpbmpXMkJSYnhWeEc0OGJPbVZuZDFXOFdfZFhaTzkwejlLaDJjT3NuaDJTZmprUVl1eHVlT2o4bXJEak5IYXItaDdNd2luWFFtbWVlcTl0b2ZweHhCQnpEdzdVVG9XR2FKNmRtOWlKaDFMYmpyeGxQeno0TWxQbVpmNGN4OFQwbmlyOTTSAfYBQVVfeXFMT255cTlHeEVrY0ctaHZSUFB0X1RON09hcDlueFpsRjA4TlVPamctdHdPSVFJSGNzd1BqUUN6MV9pbko5cFI5S1FiVzR0VnNFNzRYek5TTFZXRTFoNklGeG13LTd6STYtME5JTzdnaFFlaHJzTEJKcnp5dm5oVjluVzlmakxHMF9Wa01TMU8zUlVSTlRLcmQxMW9mNW5ERWxaOXpaRlJIajBxcHFNTVV1X0EzSWp4al9STmZLX3NqMW5rblRpVWx1QTNnaFR2QndMZzV5Sks0TU5zTC1hMXRIUXJZdFRlbmZKczlPOFNvUEkydWFORmRB?oc=5"
+    }
+   ]
+  },
+  {
    "id": "indonesia-202612111303-014c",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
@@ -439,8 +462,5 @@
    "title_id": "IEA: Pasokan minyak global turun 2,3 juta barel per hari di bulan November di tengah meningkatnya serangan"
   }
  ],
- "errors": [
-  "transportasi: HTTP Error 429: Too Many Requests",
-  "keuangan: HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }
