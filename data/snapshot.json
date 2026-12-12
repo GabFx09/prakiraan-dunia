@@ -185,17 +185,6 @@
  ],
  "history": [
   {
-   "t": "2026-11-18T22:05:00Z",
-   "risk": 84,
-   "btc": 62272.59,
-   "gold": 3725.8,
-   "brent": 88.82,
-   "spx": 7323.63,
-   "ihsg": 5247.879,
-   "usdidr": 18158.0,
-   "ust10": 5.066
-  },
-  {
    "t": "2026-11-19T00:58:00Z",
    "risk": 84,
    "btc": 63111.02,
@@ -2031,6 +2020,17 @@
    "ihsg": 5194.49,
    "usdidr": 18400.0,
    "ust10": 4.883
+  },
+  {
+   "t": "2026-12-12T07:05:00Z",
+   "risk": 76,
+   "btc": 47601.2,
+   "gold": 3743.7,
+   "brent": 83.04,
+   "spx": 7066.17,
+   "ihsg": 5194.49,
+   "usdidr": 18400.0,
+   "ust10": 4.883
   }
  ],
  "horizons": [
@@ -2477,6 +2477,14 @@
  },
  "news": [
   {
+   "t": "Tanker minyak dilaporkan terkena proyektil tak dikenal dekat pintu masuk Selat Hormuz, kata UKMTO",
+   "src": "The Jerusalem Post",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE90M3JxeTFnOHBITERwaDFTcS1CUkxoclQtakVSMVpWTlJJSkh1Mi0yM1lSQ0tCUS1sWVJsR2JPX0Qwbk5lYUVDNzhSSFBaWVFGdmJaZ1dWbTdUNjl3?oc=5",
+   "time": "2026-12-12T06:16:08Z",
+   "impact": "naik",
+   "assets": "Minyak Brent, rupiah, IHSG"
+  },
+  {
    "t": "Wall Street berhenti turun: Nasdaq dan S&P 500 naik saat minyak turun dan penjualan saham teknologi mereda",
    "src": "Yahoo Finance",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQTdXLXlQbGl0dWY1YTNpVW93M0J0UDhmQjBjNEwwMV81ZU9JR1REd2tpYmxOY0dCQm56YV9lcWg5MnYyaGpHOVFqRFdhQ3ZUTFhzVnVLT3F1b3pOTGdCZ0RIQVBnOVZJeWxLVFZwRXV4dUcyU1FBRURmbGY4cDRjQkNMd2Ytb1U4dEU1ZmRrZXR5OHVXSDdj?oc=5",
@@ -2563,14 +2571,6 @@
    "time": "2026-12-10T07:42:30Z",
    "impact": "turun",
    "assets": "Rupiah, obligasi"
-  },
-  {
-   "t": "Fed menaikkan bunga 25 bps ke 4,00–4,25% dan memberi sinyal kenaikan lagi, meski ditekan Trump",
-   "src": "AP News",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5",
-   "time": "2026-12-09T21:28:00Z",
-   "impact": "turun",
-   "assets": "Saham, obligasi, rupiah"
   }
  ],
  "readings": [
@@ -2609,10 +2609,10 @@
   },
   {
    "c": "neg",
-   "d": "+1,30% hari ini",
+   "d": "+1,55% hari ini",
    "h": "btc",
    "k": "Bitcoin",
-   "v": "$47.488"
+   "v": "$47.601"
   },
   {
    "c": "neu",
@@ -2646,7 +2646,7 @@
  "regimeTitle": "Pasar mencoba stabil setelah aksi jual tajam; bunga, AI, Hormuz dan rupiah tetap jadi sorotan",
  "risk": 76,
  "riskNote": "Minyak turun dan Wall Street stabil, tetapi Fed hawkish, rupiah lemah dan tekanan asing di IHSG menjaga risiko tinggi.",
- "updatedAt": "2026-12-12T03:58:00Z",
+ "updatedAt": "2026-12-12T07:05:00Z",
  "cycles": [
   {
    "id": "ekonomi",
@@ -2954,9 +2954,9 @@
  "brief": {
   "date": "2026-12-12",
   "points": [
-   "Brent turun ~8% ke sekitar $83, terendah sejak Agustus, setelah DPR AS dukung resolusi batasi perang Iran; dua tanker dilaporkan kena ranjau di Selat Hormuz sehingga arus minyak belum normal.",
+   "Brent turun ~8% ke sekitar $83, terendah sejak Agustus, setelah DPR AS dukung resolusi batasi perang Iran; satu tanker lagi dilaporkan terkena proyektil dekat Selat Hormuz (UKMTO), arus minyak belum normal.",
    "Wall Street berhenti turun (S&P 500 +0,28% ke 7.066), tetapi IHSG sepekan turun sekitar 4% (Jumat -2,22% ke 5.194); kapitalisasi pasar BEI menguap sekitar Rp313 triliun.",
-   "Rupiah sekitar Rp18.400 per dolar, UST 10 tahun 4,88%, emas ~$3.744, Bitcoin ~$47.500.",
+   "Rupiah sekitar Rp18.400 per dolar, UST 10 tahun 4,88%, emas ~$3.744, Bitcoin ~$47.600. Pasar saham tutup akhir pekan.",
    "Pantau: RDG BI 15-16 Desember, BoE dan ECB 17 Desember, BoJ 18 Desember."
   ]
  },
