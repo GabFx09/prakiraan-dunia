@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T01:30:51Z",
+ "updatedAt": "2026-12-12T01:45:27Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -326,6 +326,31 @@
    "title_id": "Pemadaman jaringan MTN disebabkan oleh sistem pendingin yang salah, bukan serangan siber – Sam George"
   },
   {
+   "id": "kesehatan-202612110518-906f",
+   "cat": "kesehatan",
+   "label": "Wabah & darurat kesehatan",
+   "lang": "en",
+   "title": "No new Nipah cases in Telangana; outbreak confined to Jagtial, Karimnagar",
+   "src": "The Federal",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMk9hMXA0bkZQMGZqejIyX3BkdkNGZnN4TGZFeWZhNFhOQ3oxNFEzcFNrd0FZU3RtcExqcHdZUmZGY2Y0dlB1YkdTTENGWFlaVVhxR1c3eHRNUEFNd0IxVE9TWjh3VG5MSFc0R0U4QkJoUTZIdnM0WjFSb1p5Q1JDNFd5ZGlxSlF2enc3UTR3dU1GbXE4Qkg1TFlVV0RNZ1lZdWlwZGhzRmE3TlNxNjdDelktTkZFTllSVVpiVW45cDdpS2pua3lISkNWMVg?oc=5",
+   "sources": 2,
+   "recent6h": 0,
+   "score": 2.0,
+   "level": "kecil",
+   "first": "2026-12-11T05:18:05Z",
+   "last": "2026-12-11T16:17:49Z",
+   "assets": "Saham farmasi, maskapai, pasar luas",
+   "more": [
+    {
+     "t": "Nipah Outbreak In Telangana: 7 Updates You Should Know Instead Of Panicking",
+     "src": "NDTV",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVkh6RnZ2OGxKN3NmU0FISWR5N1B2ZGxDSXVnaDF1TGllSXVCeHNuRFM5dVpodDVsSURfWWFNRVg4UWxFX0oxYS1qWlNEVEJ4cmxZV3NiVnRaZUlCMUlqaHNScjEwc19FRFMwWmhmdmJka0JiSEszZ1hQMDhBREUzTTloT0EwY3JzcFRrNUR1Qm5RUmpSejNNRHByeVBCTmVfSW9JQmljZEt5V3JWQm0zTA?oc=5",
+     "t_id": "Wabah Nipah Di Telangana: 7 Update Yang Harus Anda Ketahui Daripada Panik"
+    }
+   ],
+   "title_id": "Tidak ada kasus Nipah baru di Telangana; wabah terbatas di Jagtial, Karimnagar"
+  },
+  {
    "id": "indonesia-202612111234-a967",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
@@ -498,8 +523,5 @@
    ]
   }
  ],
- "errors": [
-  "keuangan: HTTP Error 429: Too Many Requests",
-  "kesehatan: HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }
