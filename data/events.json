@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T07:22:18Z",
+ "updatedAt": "2026-12-12T07:37:01Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -439,5 +439,8 @@
    "title_id": "IEA: Pasokan minyak global turun 2,3 juta barel per hari di bulan November di tengah meningkatnya serangan"
   }
  ],
- "errors": []
+ "errors": [
+  "transportasi: HTTP Error 429: Too Many Requests",
+  "keuangan: HTTP Error 429: Too Many Requests"
+ ]
 }
