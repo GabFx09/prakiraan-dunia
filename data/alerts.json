@@ -1,7 +1,17 @@
 {
- "updatedAt": "2026-12-11T15:41:26Z",
+ "updatedAt": "2026-12-12T00:03:29Z",
  "channel": "Prakiraan Dunia",
  "items": [
+  {
+   "id": "px-brent-20261212-down",
+   "time": "2026-12-12T00:03:29Z",
+   "level": "penting",
+   "kind": "harga",
+   "key": "brent",
+   "title": "Minyak Brent anjlok 8,2% dalam sehari",
+   "body": "Harga terakhir 82,74. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
+   "url": "https://gabfx09.github.io/prakiraan-dunia/#brent"
+  },
   {
    "id": "ev-kesehatan-202612111215-89a9",
    "time": "2026-12-11T15:41:26Z",
@@ -590,16 +600,6 @@
    "title": "Jensen Huang kembali jadi CEO Nvidia; saham AS rebound tajam",
    "body": "Nvidia melonjak sekitar 30% dan kontrak berjangka Nasdaq-100 naik tajam setelah Huang diangkat kembali. Bitcoin, IHSG dan emas ikut rebound; risiko tetap tinggi.",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55SjFMdklaSk1tSmJJeFlFQ21MX1k0SFVfVXhCVk5hOEl0MzBFSW5JOV84RnVaMkxGNDBLYTBuV0tKRU05S3d0ckhCdE9nZ2M2NTgzMDVEUHpRN3lyUFBUajFCQVdIbXhXcUtEb1FB?oc=5"
-  },
-  {
-   "id": "px-gold-20261123-up",
-   "time": "2026-11-23T05:51:55Z",
-   "level": "penting",
-   "kind": "harga",
-   "key": "gold",
-   "title": "Emas melonjak 3,1% dalam sehari",
-   "body": "Harga terakhir 3.624. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
-   "url": "https://gabfx09.github.io/prakiraan-dunia/#gold"
   }
  ],
  "sent": [
@@ -644,13 +644,13 @@
   "px-brent-20261203-down",
   "px-brent-20261204-down",
   "px-brent-20261211-down",
+  "px-brent-20261212-down",
   "px-btc-20261203-down",
   "px-btc-20261204-down",
   "px-btc-20261205-down",
   "px-btc-20261206-down",
   "px-btc-20261209-up",
   "px-btc-20261211-down",
-  "px-gold-20261123-up",
   "px-gold-20261124-up",
   "px-gold-20261125-down",
   "px-gold-20261127-up",
