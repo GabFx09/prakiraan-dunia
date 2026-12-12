@@ -185,17 +185,6 @@
  ],
  "history": [
   {
-   "t": "2026-11-19T09:57:55Z",
-   "risk": 84,
-   "btc": 63755.17,
-   "gold": 3735.9,
-   "brent": 89.17,
-   "spx": 7323.63,
-   "ihsg": 5194.141,
-   "usdidr": 18240.0,
-   "ust10": 5.066
-  },
-  {
    "t": "2026-11-19T12:58:00Z",
    "risk": 84,
    "btc": 63827.43,
@@ -2031,6 +2020,17 @@
    "ihsg": 5194.49,
    "usdidr": 18400.0,
    "ust10": 4.883
+  },
+  {
+   "t": "2026-12-12T21:57:44Z",
+   "risk": 76,
+   "btc": 48017.49,
+   "gold": 3743.7,
+   "brent": 83.04,
+   "spx": 7066.17,
+   "ihsg": 5194.49,
+   "usdidr": 18400.0,
+   "ust10": 4.883
   }
  ],
  "horizons": [
@@ -2609,10 +2609,10 @@
   },
   {
    "c": "neg",
-   "d": "+1,70% hari ini",
+   "d": "+2,32% hari ini",
    "h": "btc",
    "k": "Bitcoin",
-   "v": "$47.726"
+   "v": "$48.017"
   },
   {
    "c": "neu",
@@ -2646,7 +2646,7 @@
  "regimeTitle": "Pasar mencoba stabil setelah aksi jual tajam; bunga, AI, Hormuz dan rupiah tetap jadi sorotan",
  "risk": 76,
  "riskNote": "Minyak turun dan Wall Street stabil, tetapi Fed hawkish, rupiah lemah dan tekanan asing di IHSG menjaga risiko tinggi.",
- "updatedAt": "2026-12-12T18:58:00Z",
+ "updatedAt": "2026-12-12T21:57:44Z",
  "cycles": [
   {
    "id": "ekonomi",
@@ -2956,8 +2956,8 @@
   "points": [
    "Akhir pekan: pasar saham tutup. Brent ditutup ~$83 (turun ~8% Jumat), terendah sejak Agustus, karena risiko eskalasi Iran mereda setelah pemerintahan baru Israel dan resolusi DPR AS.",
    "Risiko Selat Hormuz belum hilang: tanker berawak 19 warga India dilaporkan menjadi sasaran (12 Des), setelah insiden tanker kena ranjau dan proyektil sebelumnya.",
-   "IHSG turun sekitar 4% sepekan (Jumat -2,22% ke 5.194), kapitalisasi BEI menguap sekitar Rp313 triliun; rupiah ~Rp18.400 per dolar, Bitcoin ~$47.600 (+1,5%).",
-   "Pantau: RDG BI 15-16 Desember, BoE dan ECB 17 Desember, BoJ 18 Desember."
+   "IHSG turun sekitar 4% sepekan (Jumat -2,22% ke 5.194); rupiah ~Rp18.400 per dolar; Bitcoin ~$48.000 (+2,3%) setelah sempat tertekan kekhawatiran komputasi kuantum.",
+   "Pantau: RDG BI 15-16 Desember, BoE dan ECB 17 Desember, BoJ 18 Desember; krisis pemerintahan Belgia juga jadi sorotan Eropa."
   ]
  },
  "calendar": [
