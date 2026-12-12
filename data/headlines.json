@@ -1,7 +1,15 @@
 {
- "updatedAt": "2026-12-12T14:12:34Z",
+ "updatedAt": "2026-12-12T14:27:15Z",
  "source": "Google News RSS",
  "items": [
+  {
+   "topic": "bank-sentral",
+   "lang": "en",
+   "t": "Fed rate hike could benefit savers but raise credit card costs",
+   "src": "WTOP News",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVHlKR3NKSmNFNEJEUjVORVZWbTFac0ZQeTRjQnd5Vmc1aFdLNTNHUnBETDFZRENaNHE3WVJrSm5ST0pWci1fX195S2J4dlk1aDFpZjE3SEc3Nk1rSDZ1YVBEZmY0R2FCa0dkcEpfNHJCRFctNUNTX29KcXFhM1NqOHE4b3EyYjBkcVZPNmJjamtpQ3NqQ0JzR1RXbkZETDNxZmVKSURuQ1F4MDdZOUgwOEgtbkR6QlFnc1E?oc=5",
+   "time": "2026-12-12T14:12:25Z"
+  },
   {
    "topic": "indonesia",
    "lang": "id",
@@ -54,29 +62,12 @@
    "time": "2026-12-12T11:00:00Z"
   },
   {
-   "topic": "kripto",
-   "lang": "en",
-   "t": "Bitcoin price falls 7.5% in a week, is $37,500 next?",
-   "src": "Crypto News",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tZnlwcldJckMwckYtcjI3eUk5ZVhXMzd1dzhIZ3lfTC1uZ0s0NjNnaFpvU1hZbVRYTV9kZ3hudVdaVUY5US1QS0EtRFdwWjZrZVRkWE1DcEc3RW10SlhKT0F0N281eGg0c1NPNFZuR29nUQ?oc=5",
-   "time": "2026-12-12T10:40:52Z",
-   "t_id": "Harga Bitcoin turun 7,5% dalam seminggu, apakah berikutnya $37,500?"
-  },
-  {
    "topic": "indonesia",
    "lang": "id",
    "t": "Transaksi Harian Bursa Anjlok 38% Sepekan saat IHSG Longsor 4%",
    "src": "CNBC Indonesia",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZHpUU0dJR3V2SXp5VjlfdU9BbnVyX09wS2FKS0xUQ0N1Mml5STJaSWFmNUJpVWhVbVpPc2RsZ0NsMEVaS0VUZmpRdVdmZFhTNGxuSW5fZEo4NVVlVVYxSHNuUS1NV09KMGNFREEzV09lQzBnVFp0Nm9XYklCeW1JVzRDQjVPUks2OXlraDY0ZFhCc2lvMVlFWGg2QmR3eVNIRjBNX1RMc0paa2N2M2pVSFF1amNXMmw3TF8xUzNDQdIBxAFBVV95cUxNZU5LWjg3TmV2OGt3TGFOQlBDYTlTN3A0NWI5ZGl3ZXQtWVFuZWI0OGFlWWhqSHdNLTZtNmxBR1JEVVByODJaVXUwQWZQaTBkejNKUlVER0x6R3VxU1RfT240UXVPc2Z4TG9qRDYyR3lQeFgxdEp3c0plWmJMdWFsbFFNNm1mbjJpb2tBcmZqSkNnS3p5XzNiREt1YW4wWHZFV0hfR01LQjBwOWJnRUpWZ2JVb1BaOFNSWUtCZW5ncWpVV19i?oc=5",
    "time": "2026-12-12T10:30:46Z"
-  },
-  {
-   "topic": "indonesia",
-   "lang": "id",
-   "t": "Bursa Sepekan: IHSG Turun 4% ke 5.194, Nilai Transaksi Susut 38,01%",
-   "src": "Validnews.id",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTFc1cEMyeTB4NVBSVWpiZkcxclJ3Q3pwY3hiVVZLSTRRNDVzbXphMlpVN05KUFVlUVhQbWFMTC04Z08zdmNzdkZQbFR6ZGpoOW9EYVVjU2VwOC1rQUFKdk9sWTM2R0cxc1JXOFBMRzA3bEdud2JJTExndmJwaEhxdTQwWTJjbWswbzFQV211OGttc1RqZW9Ud1lpMnhVRFRHZU5FUURmeWJGODZiUUNSYnQ5bkNuQQ?oc=5",
-   "time": "2026-12-12T09:58:00Z"
   },
   {
    "topic": "indonesia",
@@ -94,6 +85,14 @@
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemRqUWpIMHhHVjNBVVJ0QVViRm5qWEJKWnBCWDZGNWdNRGhHVnQ2Snp2T2hpS3ZTLWoyVS03eUNjZGM2YnV6V05lcm1icm5RZ1ZnT2hBUXVkU0tDZ1VYTVYxekFzV1N1LXZ3MU5GZnBwbU5pdnVqcVhUVXUxS1ZucjlxVFpkLXpJSzktei1Ha1pZUF9PN0prc19IOWJGVmt4QnJuU1NlY0NyOXNtQWZCSlVnNTjSAboBQVVfeXFMTmlqX2NPWnU3TlNWOUU0MlkzR2FmUzZ4eGo2VDFJSXljSnRvTFhlSnJQUUl4aVdEdjM1NEtyclVFa1dCZS1YTXFGcTNpWDZnYmFjRl9wc3Y5bU1fejNPcGpIZGhudDhTY3RGRlBEdU1ZcWRYeWh3Q2toUUNCQ0ZrM2FLRjJWcFl0a0FOUUJyN1hWM2pTcGFNUEQ5b0hXLXNFcHNUdF9LZHFuTnNqYk5NOGJoTWpmY050Tlln?oc=5",
    "time": "2026-12-12T09:45:38Z",
    "t_id": "Federal Reserve menaikkan suku bunga lagi, dengan 2 kenaikan lagi diperkirakan terjadi pada tahun 2027"
+  },
+  {
+   "topic": "indonesia",
+   "lang": "id",
+   "t": "Bursa Sepekan: IHSG Turun 4% ke 5.194, Nilai Transaksi Susut 38,01%",
+   "src": "Validnews.id",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMlJCbFVuNUx6YnFLX2F2dDVQdVA5dFYyZU9ZaWRGTHJhaWZQNWJ2aWt5WUZ3QzhIUlltZ2pLNlVKV1lpY3VaelRRNzVydDZPb0dQT2ZSUzZWN1hWdFJqb0dibGotU2JGdEdIMkVUQ0JUTUZCZFE5VHh0TkRGbHJNa3AzYVJVR2N3MVhNRkFfb3ZlcmlUV1MwZENsSzdQWTNhSHhyeWRZTE9fWm95b3VLQQ?oc=5",
+   "time": "2026-12-12T09:39:35Z"
   },
   {
    "topic": "geopolitik",
@@ -157,6 +156,15 @@
    "t_id": "Kapal tanker minyak terkena proyektil tak dikenal di dekat pintu masuk Selat Hormuz, kata UKMTO"
   },
   {
+   "topic": "kripto",
+   "lang": "en",
+   "t": "Bitcoin Price Prediction: Can BTC Recover After Its 2026 Crash?",
+   "src": "CryptoRank",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSFBGRVBGQkF1WnczUnNtWjlHTV9iRkJWdGRwM2VZMVY2bDFZNVJ1dk1PaWI1ZTd3cjNIZl9mTE1DMzJ4bzdldkVlaUp5eFZVM1JodlBVZ2JJc0tRQ3JJcm1TZWpVOTlpaDVNeEY1UEFVVTZwdTJpM1ZLSGt5d1Byd0xyZFNXNElNbERNbjZfNjJoQmp4MU5DSXpPa0tYejhl?oc=5",
+   "time": "2026-12-12T03:49:23Z",
+   "t_id": "Prediksi Harga Bitcoin: Bisakah BTC Pulih Setelah Keruntuhannya di Tahun 2026?"
+  },
+  {
    "topic": "saham-as",
    "lang": "en",
    "t": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now",
@@ -190,15 +198,6 @@
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTWQzalk2YXBmV1dxcGtnNlNHRkpMOVRBNXBmTDN6QnRaREFSdU03SUgtOUJ4ZGVFV3Q5M2UtM25YTGE3TWZ0aFRHUk81Uko3aVFEQm4yN0dpNmtheHdrWDcwZmc1X0ZBMnVIdU5hSGxtMG45blQ2Um9malNrdnl5TGhpLU9uV1N0aG1WSEdKNHd6WVBocENmc21KaXh3VEtNZkhzTDZCSTY1ZmhLeU83WWRPUUlmTG5zd2t0X2ZrRGxZblRYX3c?oc=5",
    "time": "2026-12-12T02:25:00Z",
    "t_id": "Perkiraan Harga Emas: Apakah Harga Dasar $3,400? Sinyal yang Dapat Mengonfirmasi Titik Bawah"
-  },
-  {
-   "topic": "ai-teknologi",
-   "lang": "en",
-   "t": "Asia stocks slip as Nvidia turmoil clouds AI trade; China chipmakers rally",
-   "src": "Investing.com India",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObkhRRWxYR0ZtcTF0bEQ0RnFWSEhmaXhzbTVFQ0pHQU1iUHFaUlNkS1VNTHg3YjVwVE1KakMxV1hsaUUwbVZuWUJMOHNpT0lwYmFHek52OW9JTWFZc05TTGdwOWRiSVNZS21heUM5aWlYLWJPR0VXdDJJSUhMbldyR0MzN3lWMFZNeXZ4Yno3MllJNXhxeGdON1EzZkhGTnhrWEtGMzlhaURTQnFlSVJDaUxWYlVXeHpKQktN?oc=5",
-   "time": "2026-12-12T02:04:44Z",
-   "t_id": "Saham Asia tergelincir karena gejolak Nvidia membayangi perdagangan AI; Produsen chip Tiongkok menguat"
   },
   {
    "topic": "indonesia",
@@ -269,6 +268,15 @@
    "t_id": "Tarif Trump Merongrong Posisi AS di Dunia Selatan"
   },
   {
+   "topic": "kripto",
+   "lang": "en",
+   "t": "Bitcoin Price Drops Below $46K as Analysts Warn of Another Move Lower",
+   "src": "Bitcoin News",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbDhfWTZDV1FwQjVTLV92ZVFQMTFLb0hCSXd5YXlvV0lhUVdHLXFmTkdUYVk1MC1OQlJkZExhbC1rT0xDNGZCWE5DM0RqNzZVMGVEU0QyLVAtYVNEODN5OTdYOXJLd3k3UFQyQUdaQXQ4eTBaVzNEQkh0RHd1RktQelZEaXJxR1l1Y2ZFdzZfalZGMzd4UzVlWTcwLWFRcEwxaC1pMDd3?oc=5",
+   "time": "2026-12-11T22:57:27Z",
+   "t_id": "Harga Bitcoin Turun Di Bawah $46K karena Analis Memperingatkan akan Penurunan Lainnya"
+  },
+  {
    "topic": "ai-teknologi",
    "lang": "en",
    "t": "Nvidia Stock Gains Fade: Huang Return Rally Disappears",
@@ -320,15 +328,6 @@
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYldJNkFYM2djUzl4Nllpa3NfMUdnbkxYZExGdmZ6REZxUWFBT2ZxYTBjbDRpMHRkQXdwQVRTRFJzNGV2NjdscFg0ZlJwbDRzTFprRmxBaUJIeWNPTUxZQ3hKUDFKMDFIY1M4Y1JYeU1hQzN6cng0ZWZwYWgyMlF2ZjdKRk5sQXdlU3BtbFBZZW1wUVhLaEI4bEZteWdodW96V1UzaGxiRlJoWEo3eUpJVFZRbmxSSmgzVWZr?oc=5",
    "time": "2026-12-11T21:55:03Z",
    "t_id": "“Akankah The Fed Terus Menaikkan Suku Bunga Tahun Depan Setelah Kenaikan 25 Basis Poin Lagi?”"
-  },
-  {
-   "topic": "bank-sentral",
-   "lang": "en",
-   "t": "Fed’s Waller says he ‘deleted’ Trump email demanding interest rate cut",
-   "src": "CFO Dive",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX2hOSDRMU2pRYkcxSTRMNlZQSXhaZDB0emVTMTl3ZFJLM3NCalo2ZHNNeWJWYVVnakI0V3VoWWJqREc5M2I4MXlQMXU1VXlSV29nbDA2dy1fcUJPVkFQbTZueUxqS2NpcmRwUlhBVV9JY1lqV2NYemJ5YkdNMksya0d0X0thUE12WmNCaFN4VHMyTl8yVk1zUnpqZTlPampfV3daSDFZcnBnN01UNktaelp6eGh5TWs?oc=5",
-   "time": "2026-12-11T21:41:58Z",
-   "t_id": "Waller dari Fed mengatakan dia 'menghapus' email Trump yang menuntut penurunan suku bunga"
   },
   {
    "topic": "bank-sentral",
@@ -432,6 +431,15 @@
   {
    "topic": "ai-teknologi",
    "lang": "en",
+   "t": "Nvidia, Chip Stocks Rebound Before Open After AI Selloff",
+   "src": "Dawan Africa",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcWxDV2gwNURMNzNkTHNHNmZaNE42ZVoxV1RfRGhISkVUTXI3YVVTX1dCSEJ6X25PbDNVSFdBeGRFbVl4aU5OUFk4NGJFbG93SWUxTkNMdFZPM25HM2Y4VDBJOVdkY1hPTm1vRWlFVml6THVBWG9zWnFIZGMxWGhiRHRtMnl3UXgzdk1QSzV3?oc=5",
+   "time": "2026-12-11T15:51:33Z",
+   "t_id": "Nvidia, Saham Chip Rebound Sebelum Dibuka Setelah Penjualan AI"
+  },
+  {
+   "topic": "ai-teknologi",
+   "lang": "en",
    "t": "Oil Prices, Energy Stocks, Nvidia | December 11 Barron’s Daily",
    "src": "Barron's",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNS1NNjJQNWNnR19uSjlST2stcUF3QzFvTklKVzZUYXBoS1RYRzNFYzdZVDAwR1Y0bXIydFl3dWxKdGVReDl3NTBUdTV0R1gzWDhBRHM4MjlqUU5wR2lweE1KNUNVZE5xMjBReHpNdGczNE5NVlhkX2ZyNlFuVWlwVQ?oc=5",
@@ -446,15 +454,6 @@
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42dUVDaS1GMTVFZFRJY014QlI4QVdRdnMyM3ZvSlF0SEUybXF0OHRZNFVCV0hoZ0ZibURzeFJ4UGN0Y1h0N2xlNjBfM3VyWXJ0VkhGWkRISnZITXN6UUpsSFduc2pUaE1MUHhlUWxWeFUzNVRaMnhNRmpR?oc=5",
    "time": "2026-12-11T14:46:45Z",
    "t_id": "Perangkat pembalasan Tiongkok yang kian berkembang"
-  },
-  {
-   "topic": "kripto",
-   "lang": "en",
-   "t": "Bitcoin Price Slides Below $47,000 Overnight After Wall Street’s Worst Day Since November",
-   "src": "Bitcoin Magazine",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xcXJWNTNGVnVvZVNnZGtZRnJVOHhIMFBKZl9ndjcxaWpxc2pBMHMzUXU2ak0ta0cxVFk1M1o1Q1cxMnlVNnN5OFJoa3AzeTJNVnJ4eFdjSks5cExDY1VvbGhIM3F3N3RsNF9lVmlycE1nWjlHZnpJ?oc=5",
-   "time": "2026-12-11T14:01:22Z",
-   "t_id": "Harga Bitcoin Turun Di Bawah $47,000 Semalam Setelah Hari Terburuk Wall Street Sejak November"
   },
   {
    "topic": "saham-as",
