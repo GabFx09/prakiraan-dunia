@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T10:32:58Z",
+ "updatedAt": "2026-12-12T10:47:35Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -11,8 +11,8 @@
    "src": "Bintang Tenggara",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOUZZMS1MOXdDN2FUYVppaTNhV19pNlhjM1dzY3JYenJlcUMybFF6MTFpUGRPT1Jsb09LS19uNG5iTmtEcEhIS1BKWDd4Q1FuZjBZRUVnRVdtNHlBdnBpaE5PSFdIT0d5V2xRTGlyeGZCWktUTF9iUDkxTWlZczFCUmxiSWk5OWV4LU0tYThYdDZfa1BDdEN1cjNVNzNQZHNYVUJQa3ZiYmVhTkk2NVFqeUFfS2NnaXROR2hub3dmb3YyV0nSAcgBQVVfeXFMT01IejB1by1jQzBKaldnSE5ZeHE5eFpKdVpUYlpRWFhnVUF0cS1lMjlTMl81SkRXWHJFbl9iSEYyX1Y0NGJXcVo1SThaLTFsR2pXV00yS1UybDNweGJSZXhVbVJFOUwyLTZ2bDJldFo2LVRrM0dHLWVIUUIwbG43ZXdoemI3X2ZTSnE2NEdUU1lHSXA0T2NQRC13OXJMdVc3a0pMNGRuSzVmMXlDQlJrbXl1bnI2WFFhc094R3RmMXRUNkl2a3NjT1I?oc=5",
    "sources": 7,
-   "recent6h": 1,
-   "score": 7.5,
+   "recent6h": 0,
+   "score": 7.0,
    "level": "besar",
    "first": "2026-12-11T12:53:00Z",
    "last": "2026-12-12T04:43:29Z",
@@ -41,19 +41,19 @@
    ]
   },
   {
-   "id": "indonesia-202612111338-b3fd",
+   "id": "indonesia-202612111405-7728",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
    "lang": "id",
    "title": "8 Tahun Merantau di Papua, Warga Pandeglang Pulang Cuma Bawa Baju Usai Kerusuhan - Esn Banten",
    "src": "ESN Banten",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWVBYNUhUeWdxdXNMdW8wR2NLNXVjUGVyRmExM0d1UDBib0p5aDl5cUdKdEhRZjZvSmtTMloxWGt1a0NvdC00VFBGLVpMUEk5NXJfR1VyeDVPU1Jybm1SYmk3ZlJZSE5sVGpMOEs5eVptakFNdjl1cjNuZC0tUGNuNVhkb2hPaXNvd0NlVDl4dXpycU04OXN3ejUxeUZGeDk2Q19XMlZHaXBtdWR6UGd6OTBaNnlOMXFPVFl2Q295a2lybUFuN0HSAcYBQVVfeXFMT1lQWDVIVHlncXVzTHVvMEdjSzV1Y1BlckZhMTNHdVAwYm9KeWg5eXFHSnRIUWY2b0prUzJaMVhrdWtDb3QtNFRQRi1aTFBJOTVyX0dVcng1T1NScm5tUmJpN2ZSWUhObFRqTDhLOXlabWpBTXY5dXIzbmQtLVBjbjVYZG9oT2lzb3dDZVQ5eHV6cnFNODlzd3o1MXlGRng5NkNfVzJWR2lwbXVkelBnejkwWjZ5TjFxT1RZdkNveWtpcm1BbjdB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZHVGbG1VV1ZkRml4VGxhRnBmcXhXdjNDWEJGRHlZT2doVVI3a1BGWGx1Y19Ca3V4RWtObENWV2NuUnZVTE80SlZ5M09BSkJRV09uelI5RS0wMzE0X0V4bG1ZMHNZRWY2ODBjX2J4TlR0UkFaQkhJTWQ0N1drRVdwRV9wNm1hYkxvX0JXNXhqZi1qajgxUjNfd0xQazNJQmc5Vk5jX1QwYzFNcHk5cnRnT3doMjBLNEtrelU3RGhHNm_SAcYBQVVfeXFMT1lQWDVIVHlncXVzTHVvMEdjSzV1Y1BlckZhMTNHdVAwYm9KeWg5eXFHSnRIUWY2b0prUzJaMVhrdWtDb3QtNFRQRi1aTFBJOTVyX0dVcng1T1NScm5tUmJpN2ZSWUhObFRqTDhLOXlabWpBTXY5dXIzbmQtLVBjbjVYZG9oT2lzb3dDZVQ5eHV6cnFNODlzd3o1MXlGRng5NkNfVzJWR2lwbXVkelBnejkwWjZ5TjFxT1RZdkNveWtpcm1BbjdB?oc=5",
    "sources": 4,
    "recent6h": 3,
    "score": 5.5,
    "level": "sedang",
-   "first": "2026-12-11T13:38:32Z",
-   "last": "2026-12-12T09:04:00Z",
+   "first": "2026-12-11T14:05:06Z",
+   "last": "2026-12-12T09:04:40Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
     {
@@ -141,6 +141,29 @@
      "t": "Pemprov Papua Tengah perpanjang status tanggap darurat 10-16 Desember",
      "src": "ANTARA News",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR24xWG4tRFdxVjNId0dKYWN2QzJkWlNrdlVEaVBRdDU5bUw3YnotZWpzc2p0Vk5xakdTSlpXUGp6VnJUU1FLTnEwYUpQNWdHR2xSc0R0b1A0Y2FCdXh4M0xHUExSSzJSYmN1cy1OQ3laUXlKQl9jeDY1OFpPZEZtNXNlSEt6RWxZdXppUXpFYm1JZ0FFYk05YlYzYWJiSHFlVGhfbWxDa1kzTlF1bG1KUdIBswFBVV95cUxOQTU0SnhVSDVaUEVFdDlNYUhJMUM3NFRHdGlndjJXekRDWDZsckhZMlVjWjNLYmZ0OFozdkZ5aGJUQjBBRkN6c3NWYUxEeWZTVWJhYnJlMlJVNUNSaXVnN2dtdEs2TVZtOTVtUUhuTFpUcFVaZ1lHdjRlZWJ5MlBxaG1CTENjTWQtRUFjSzNabVd5OVJCNkNpNDc5QUJfYnNVdVUxYW5aMk1HYnFJTVp6dEoyUQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "indonesia-202612120625-03f1",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Data Bertambah, Total Sebelas Warga Tuban Terdampak Kerusuhan Papua Dipulangkan",
+   "src": "Radar Tuban",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZUdmazFoTE5xRkdpZGk1NWlTTUxKMXM4UFRYUjJsWHlYWThKZHZ6REpUbTFmV1VabmY3bk5QbThLSmJDVnRaSGY5TURVMnBiTXZGeUswMXAzem1Oem5ua2c5XzNXWHVSWjlRbnd5YS05eXJLajJKQldxU1NYbG9oSTRQNGpsMkZYODc4ckNubzlic21uTU1EVWZMYnB2RkhCX2lKRWNZMkQwT2lhLXdvR1cyUnN2M0ZWX0tFTXc2Z245eFNUYnfSAcsBQVVfeXFMTlhGZGJDeldxQ184a3VSQ29IbkVwd3BVM0l4NWl5WnFZRzNRMFp2SjdYWW9INXU2VkptXzZEWkhLb3hvTGF6REV5VXNwT0RnQkFmOWJFTjYtLVl0ZU12TGdKQUV5dHdEdDBxSEJHMml6R0d0ZW85YU1zeFgtREtVcTFROUdyajlNWlhxTlVKZmw4ckV1S2taNTZxVXVKUXlnakpHTnhoSHJMSFFYU2FRdFVOZ0RDaGwyQ1hFRmUxb3lQTnVqRWdXWEtWMlE?oc=5",
+   "sources": 2,
+   "recent6h": 2,
+   "score": 3.0,
+   "level": "kecil",
+   "first": "2026-12-12T06:25:26Z",
+   "last": "2026-12-12T08:58:20Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Sebanyak 268 Warga Sultra Terdampak Kerusuhan Papua Dipulangkan",
+     "src": "SultraKini.com",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZFdlTXVMR1RsQmYzTHNfOGFFblBodG9WUXcyeGxOakFJMEdydmF4bF9fSzFXU1o0SnZtMVFKZUZpM1BRM2FacW1XQ0RWdUVCbU1tZkVYQ19RZkFOTmZMYUIwbGR5NmFiZEt3SzhTSjBqemlZRzFOYWJmUjlBVVlQejlvTUlpNk5nTjFhdm5Oc0U?oc=5"
     }
    ]
   },
