@@ -1,33 +1,66 @@
 {
- "updatedAt": "2026-12-12T01:01:33Z",
+ "updatedAt": "2026-12-12T01:16:16Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
-   "id": "indonesia-202612110001-7f6c",
+   "id": "perang-202612110323-f543",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
+   "lang": "en",
+   "title": "Three killed in Kherson region: Russian missile strikes a farmstead",
+   "src": "Корабелов.ІНФО",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSXZDX2pob2N5a2FwTVEtNzZBc3h5UTFrUm1fN05YSVRXZlQtamRrNkRZNzh1a2dPRDhnOUlrNE1iWXVmRkpJUmQyWjRDcGNLV19BMUx6TWNvbnExbEJhX09RUkJGWFVrd2RsbjRxV3c3TmVYYXE2bFhZTFpEaFBCUnNPTUh5YWVBYm9VM1ZqWXpUdE82cHFEaDJFRW5FXzhsN1lqQ2o1bTJLQVVq?oc=5",
+   "sources": 7,
+   "recent6h": 0,
+   "score": 7.0,
+   "level": "besar",
+   "first": "2026-12-11T03:23:06Z",
+   "last": "2026-12-11T16:37:35Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "more": [
+    {
+     "t": "LIVE: Ukraine war updates: Russian attack injures three, damages buildings in Odesa",
+     "src": "Latest news from Azerbaijan",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVkpaR1A2djI1cmFNc2Fuc3RiRm9FS2xHR2dRU3JSbWJuQ1ViLVNnMW0xSFBwdEQ1bFRfN2JBRHdZQi0wZVN6cEItTmR5YVc0N0ZrMC1uVHlVTlR5RVV1VlVheDFJYWpQOExXdUt0UWczT3VNb08xTmxBTGRfaWFIM0d2TlhhR3NrZmpFZUwtN29TVlpjMFdSRG0yWEt3cV94MGo4?oc=5",
+     "t_id": "LANGSUNG: Pembaruan perang Ukraina: Serangan Rusia melukai tiga orang, merusak bangunan di Odessa"
+    },
+    {
+     "t": "Ukraine strikes Russian plant supplying Iskander, Kinzhal missile components, General Staff says",
+     "src": "The Kyiv Independent",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdV9XWXlYVU93ajlCLVBRd0FfYUlYTDZOb1RDa2MwMDRTWXFKV3NQZENHVEtQVm5XZGxYQ0NQZWY1eEZhX1Nnc25wTGZFWkFoZjJ3TVNCNm96V0RUNnJ0dncyeGxHSjBPd0E5TWlkWmlreHFacGRPckxkWWF1NU5WaGNEdHFZSS1tRzVqekZNTU9UZDBrakZQbUExb1hnRUE1VkZvSW9DSllDOXFja1JwRGg4V0pzR0U3WEJ0UmtPNzc?oc=5",
+     "t_id": "Ukraina menyerang pabrik Rusia yang memasok komponen rudal Iskander dan Kinzhal, kata Staf Umum"
+    },
+    {
+     "t": "A Deadly Russian Strike Hits Ukraine's Kyiv Region After A 16-Missile Barrage, Officials Say",
+     "src": "ETV Bharat",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMjhIV0FUQXIxa0Y4X0ktNVJqODdHLVJ5WXpwSjF1c1dXTHFqLU0ta2VrWGQzaFdEd2dBVWFTOElZdjM5MkhpTDBvOE54ejlEQ29UVHM4N0ZFR1ZwakVJNWE5c2NPMEZuN1cydjh5NWNRZjg0QVEydTlPbXBkWjZmb2JLVWRQM3d1dzlMd2hId1NUWUdNUE5jclBsdVp3MDZGeWtZbnp3enBZWEZ1bjZvYi05WDBPWTQ3RGlWendmRnR4MWlseFRxWEtQdw?oc=5",
+     "t_id": "Serangan Mematikan Rusia Menghantam Wilayah Kyiv di Ukraina Setelah Rentetan 16 Rudal, Kata Para Pejabat"
+    },
+    {
+     "t": "Power outages in Ukraine after December 11 missile attack",
+     "src": "UkrMedia News",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44QV9weU5aemdRNmlJR1FiN21tck5iU2VEMzhmSGFaSFFFeTZLbHlQcGEtTFRRNVZkZ1JUeEoxVU5kRlJ3Y0dXSGNwclktUHRQdmJibGhkY19nZWZtYkVVbldlWU9WTHhvYlp3XzhrTlJwdFlsVEROTmtB?oc=5",
+     "t_id": "Pemadaman listrik di Ukraina setelah serangan rudal 11 Desember"
+    }
+   ],
+   "title_id": "Tiga orang tewas di wilayah Kherson: rudal Rusia menyerang lahan pertanian"
+  },
+  {
+   "id": "indonesia-202612110500-9629",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
    "lang": "id",
-   "title": "Pemkab Lumajang sambut kepulangan warga penyintas kerusuhan Wamena",
-   "src": "ANTARA News",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQc3VHNWpNZFgtSjlQQ1JXZ3dBSWxrRDRBUzJ6Nm1LT2YtVXRfR0FzSFoza2QtSGJEVmVGWDJLemZnNFhyUm4yQW1OcnNDV3ZsNlpzVkg5TEVqdTlaNDhkTTA1M3hqcjI2NkljUS1RZk9jbDZDX2gzbHdfRm56S09YZUVFbmdUeHVsbElOREw4WGgzWDhjR3F6ME1aa2hxMWViQWNtWVBaT2RKRUVudXVNY3BXVVQyNmNxU3UwQVJCa2dLNGdyZDdVSmxjLVBpRHFhQV9mdW5RNEsxZmd3Q21tMU5MS1VOdEZqX3czM21HdVNFUm9DMFNFa3NFdzk1XzQwS25kLXpn?oc=5",
-   "sources": 7,
+   "title": "Kerusuhan Papua, Dua Warga Banyuwangi Tertembak dan Terkena Anak Panah",
+   "src": "tvOneNews",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPU3NvTWYwVzRrMWo4V1ZPZ1FmSHJkSmdoRTNwaHhReER5QlJuTXMzRDIzUkFWamxqZWtoby1XTEstbjJ0eEFycDBma0x0WThxazRkdERVR2czZ0ItYU8zX3VkVTRQcEd2RUdHMTFNWnpvTnZiSmRCVlRvS2Y1VHNRYk5kMDRDdU1KdDJuajlmSEEyX3FQNm5BcEJLVXRwazhaaVVtSmJneDAwOW9tOHlGSXQzWnJLQdIBuwFBVV95cUxNbFpQYUlsdzBpLWE0bzUwOXF2a3VYYUVBQ1Q4aWtKeGdjUXRqTTIzNVlva1BDS01lUktUV3ZSeC1EcUdFOXJ5clRjVnZoU2xKTzVCbjdRdng4QnhhNUprYjRwZWJOZTROTzVRMGhDRHN1bGEwbU5FMmtRMFl6VDJKQjFiai1HdmRSNVlhdEdvSC1Gem9OYnZMa0tQTGRlTHo1dnBJakZ2V09PZ0oyQTJ0V3h1Z2hZS3ZRZ05N?oc=5",
+   "sources": 4,
    "recent6h": 1,
-   "score": 7.5,
-   "level": "besar",
-   "first": "2026-12-11T00:01:00Z",
+   "score": 4.5,
+   "level": "sedang",
+   "first": "2026-12-11T05:00:04Z",
    "last": "2026-12-11T23:01:00Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
-    {
-     "t": "Kerusuhan Papua, Dua Warga Banyuwangi Tertembak dan Terkena Anak Panah",
-     "src": "tvOneNews",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPU3NvTWYwVzRrMWo4V1ZPZ1FmSHJkSmdoRTNwaHhReER5QlJuTXMzRDIzUkFWamxqZWtoby1XTEstbjJ0eEFycDBma0x0WThxazRkdERVR2czZ0ItYU8zX3VkVTRQcEd2RUdHMTFNWnpvTnZiSmRCVlRvS2Y1VHNRYk5kMDRDdU1KdDJuajlmSEEyX3FQNm5BcEJLVXRwazhaaVVtSmJneDAwOW9tOHlGSXQzWnJLQdIBuwFBVV95cUxNbFpQYUlsdzBpLWE0bzUwOXF2a3VYYUVBQ1Q4aWtKeGdjUXRqTTIzNVlva1BDS01lUktUV3ZSeC1EcUdFOXJ5clRjVnZoU2xKTzVCbjdRdng4QnhhNUprYjRwZWJOZTROTzVRMGhDRHN1bGEwbU5FMmtRMFl6VDJKQjFiai1HdmRSNVlhdEdvSC1Gem9OYnZMa0tQTGRlTHo1dnBJakZ2V09PZ0oyQTJ0V3h1Z2hZS3ZRZ05N?oc=5"
-    },
-    {
-     "t": "Bupati Malang Serahkan Bantuan Tujuh Warga Penyintas Kerusuhan Wamena",
-     "src": "TIMES Network AI",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPejRpQ1ZMSXItSXdjdGZNcjBROGpRTHBCSDltazZ4R1BQQjAwTWhnbTRQdVdGV1RpSFBaa2s5bTFVQnhfRUFnUUZzLVZfVWJzbXA4SFBOYlgtNEV1VXo5MDY5eDhLaVFwREJUMmJuaWUtaThDWVctM3RIWURCcFVCNUpFbFZsVVFLVkxZOFJaeGJxTWM?oc=5"
-    },
     {
      "t": "Kerusuhan di Papua, Dua Warga Banyuwangi Jadi Korban: Satu Tewas, Satu Luka",
      "src": "suara indonesia",
@@ -37,6 +70,49 @@
      "t": "62 Perantau Minangkabau Korban Kerusuhan Wamena Dipulangkan ke Sumatra Barat",
      "src": "Media Indonesia",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVUdQd1lPMzNuYmtkTnpuNFo0TFJpdUZOYkoyNzd6TVc0aGQwc1N2LTBNcG9maXRmRUYtX0h3U3ZxMUdHNml6bUdlS3RDR0l3R2V2RWhLOVQteTRyYjRheWVHNGdISlNjN2JmNHBXZ0lnT1dpOEdmV3l2OUNSMGlLeTJNRFY3cmJsS2pYX0VKX25UOTNLRmJBWkROQnA4dS1KU05PWV90dzNzOEZBbXdYcm5vNm1wN09LV1hCMA?oc=5"
+    },
+    {
+     "t": "Warga Jambewangi Banyuwangi Jadi Korban Kerusuhan Papua Dipulangkan",
+     "src": "TIMES Network AI",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdzF1a0lJb2hEZ0tqdFpUMWNFWm9sM0lpUllKZklBcERRNXNCcFk5NjhkUmN0QjJLd1NROVMxSVNxZnBPekM0WHZkNFNyRVkwRlNRZjBrWThFN1JjYmczQkJJSnJGYXhlQXZuNWFSeDJtLThuQXFpUWF6TnpwUUFjb09MWmY5QXBLMHl1Unh6Nks?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "indonesia-202612110001-7f6c",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Bupati Malang Serahkan Bantuan Tujuh Warga Penyintas Kerusuhan Wamena",
+   "src": "TIMES Network AI",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPejRpQ1ZMSXItSXdjdGZNcjBROGpRTHBCSDltazZ4R1BQQjAwTWhnbTRQdVdGV1RpSFBaa2s5bTFVQnhfRUFnUUZzLVZfVWJzbXA4SFBOYlgtNEV1VXo5MDY5eDhLaVFwREJUMmJuaWUtaThDWVctM3RIWURCcFVCNUpFbFZsVVFLVkxZOFJaeGJxTWM?oc=5",
+   "sources": 4,
+   "recent6h": 0,
+   "score": 4.0,
+   "level": "sedang",
+   "first": "2026-12-11T00:01:00Z",
+   "last": "2026-12-11T14:30:03Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "13 Tahun Merintis Usaha Hingga Memiliki Showroom Motor Bekas di Wamena, Kini Ludes Pasca Kerusuhan, Pemilik Selamat dan Kembali ke Kota Probolinggo",
+     "src": "beritajatim.com",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPVmJhVXBiSHNMd2MybEs5QXhtbHFTeGNRdVRZWThaYUlaRHo5VkZjRGl2S0Q0cmstZ2Jvc3o2bkhCd2dkTWloMzJqR25tMFRtUGpvS0Via1NSZDFFU0U0UC1QczA2amlfQWZ6VGNYMkl1UjFqNUIzR3N4MldyM0tKWm9TNGdmenMtWFhSMEJ5RUwzY3J4S0FYbllsS0JjbFN3TjJQcDBOdTJSTnJKSXc2czlna2U0RGJIQm1RNFFUaWtXNE0zeGwzeDhTNTBkSUQ4MVhDdXFnSHlVR3ZhRUo1ejJ2a2ZMSXBxUm42a0p6N3RETHV0UEZvdEcxSmk2QQ?oc=5"
+    },
+    {
+     "t": "Dispendukcapil Jombang Layani Administrasi Kependudukan Penyintas Kerusuhan Wamena",
+     "src": "beritajatim.com",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcXpuNU5LN0xIVXluRWVSNUtlWkZ5ODIwYlJiT0x3YzVLYlNXdXQtR1BCWUt6WGlYc04wWEsxcjF5eG5PcFJKM3JzcVZrcVh0SmJmSzhhTVJkMWx1dDRmenZ3Q2hqSXFsOUhROF84WEN4QzZqLW5fVjZHRG8zN09VQ0ZMR01xWUVpc0Flb2hnTVlEVkxIQklwLThaRllsdFZqRU42UmpRcXExZw?oc=5"
+    },
+    {
+     "t": "Penyintas Kerusuhan Wamena Pilih Tak Kembali ke Papua",
+     "src": "MediaKompeten",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iVXcweElSNmxsZUJEM29LRjNHTG5GaG9CazBCSW1abXcta3NuQUhIRzB1MXUwUXh1d3E3QWtWYS1BandJLU1HTFE2TUVvckY4SnN5cmpTcEVlQ3lKaDcwcVREZXNpSG5hMHJpU01oSFY4Zmc?oc=5"
+    },
+    {
+     "t": "Dua Kali Alami Kerusuhan di Wamena, Muammar Enggan Balik ke Papua",
+     "src": "Tirasonline.com",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNEZzVlRUOGhrX1JIV1JjZ1RGOG5jaGxtMTVPTEJ5NERiZG4xWWJBVnNxUnRkNXBTVmtxVDNGZklJSkZndzJwRm02NmQ1djJJbFZBU0tyZnR2SEtUSUlOVGp1N1dQdENSeEtKZm1DOWlFMGt3VlVJTFBfWWgyVkxuYjFYYk52aXV4b1VPcEdwRUp1bFRKZnd6MU9ZOWJuRnl3RVBR0gGjAUFVX3lxTE80RnNWVFQ4aGtfUkhXUmNnVEY4bmNobG0xNU9MQnk0RGJkbjFZYkFWc3FSdGQ1cFNWa3FUM0ZmSUlKRmd3MnBGbTY2ZDV2MklsVkFTS3JmdHZIS1RJSU5UanU3V1B0Q1J4S0pmbUM5aUUwa3dWVUlMUF9ZaDJWTG5iMVhiTnZpdXhvVU9wR3BFSnVsVEpmd3oxT1k5Ym5GeXdFUFE?oc=5"
     }
    ]
   },
@@ -70,31 +146,6 @@
     }
    ],
    "title_id": "Maryland mengumumkan Keadaan Darurat atas ancaman dunia maya"
-  },
-  {
-   "id": "siber-202612111928-39c4",
-   "cat": "siber",
-   "label": "Serangan siber & gangguan sistem",
-   "lang": "en",
-   "title": "Logitech Harmony cloud service outage disrupts global device connectivity",
-   "src": "SC Media",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQmo1YUxNZ281aVd4T3psRnF3ZGxrR2tiVlo2djJ3WEk1UnNLU1R5cGwzN19Sb0tCZThyZTNIUGp0aS1pSDRrUkFpZzI2NVlKV2gtclNmZkc0STJ4RE9CeTZqYVZVQkZnTHNIbTB4SE1TUEZzRUdkbXZFUmtIc211X0IteUV5cFg0Z1hhZURiVXpIUXVVNm52TC1LMUhQU19IMHR2WGt3?oc=5",
-   "sources": 2,
-   "recent6h": 2,
-   "score": 3.0,
-   "level": "kecil",
-   "first": "2026-12-11T19:28:28Z",
-   "last": "2026-12-11T23:19:21Z",
-   "assets": "Saham teknologi & perusahaan terdampak",
-   "more": [
-    {
-     "t": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-     "src": "BleepingComputer",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYThJSEJjWHp5V3NFZ25Na3haS21kR05WaWxpdk80X25qY2M2NE43VjE1MlNWNGI2bVlMRkxiMFNjcEhzRlFVUC16Z1kySVV6UE9vWXNxTzJwYUZKbzYyWkNiTkx2Q3FLXzhXMWRIMFJ2LUZsMC1sMHJnV0VaWTk4eTJnSnNidHBiMDY3ZmVCSTROcVdkcHpEdEoxYXc0aEhwUUduRnhSemhtaGVaT0l3TXF1ZmRhUQ?oc=5",
-     "t_id": "Pemadaman cloud Logitech Harmony membuat remote TV tidak dapat digunakan selama berhari-hari"
-    }
-   ],
-   "title_id": "Pemadaman layanan cloud Logitech Harmony mengganggu konektivitas perangkat global"
   },
   {
    "id": "siber-202612112238-2922",
@@ -158,8 +209,8 @@
    "src": "KarloBag.eu",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYjMydUplYnpRUmRNQ0swY2tmYzN4Q3o2cjlOQ1pxR1JyNU1WYUVMUGFsRWUzZFVtU0lIVElHMTh0NzAxQV9jMU1haXBSUmVuTXpHSy0zSEQtTlZHRkh4YVdiTVBXUGRjVDh4c19rSE55MGJ2OFpVM1dUYzBYdlIwWFFJSmxEZjg2NEVZOFA1MFdHM1diYXdyMnJmbnUtUV9HU3REZlE0ZEllUXdGYktFY2V1MEhFNEtBSzh2VF9B?oc=5",
    "sources": 2,
-   "recent6h": 1,
-   "score": 2.5,
+   "recent6h": 0,
+   "score": 2.0,
    "level": "kecil",
    "first": "2026-12-11T13:34:46Z",
    "last": "2026-12-11T19:15:33Z",
@@ -346,6 +397,31 @@
    "title_id": "IEA: Pasokan minyak global turun 2,3 juta barel per hari di bulan November di tengah meningkatnya serangan"
   },
   {
+   "id": "perang-202612110810-726b",
+   "cat": "perang",
+   "label": "Perang & serangan militer",
+   "lang": "en",
+   "title": "Russian ballistic missiles rock Kyiv, damage critical water infrastructure",
+   "src": "The Kyiv Independent",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVW9ZdndZUXIxX2taUVVpdl9Jek83Qjg5NUJkX0E1eGZuaVlYMXpxSkhCb1N1SE5ZcWlMSnJDZVlCYWVHOWNCYVA5R3JqNzFfNWNvNWhrUUJ3OW1RcUUzSDhsNWtKZnY1RHFGRkNuYWFjTV9LWnA5dlNvRGlsWDZZMXB0YXJCYTVKMXhzTVVPMEJ0OFdpVjRDU2hPZG5ibXQwY1F0UzdlTQ?oc=5",
+   "sources": 2,
+   "recent6h": 0,
+   "score": 2.0,
+   "level": "kecil",
+   "first": "2026-12-11T08:10:00Z",
+   "last": "2026-12-11T10:00:11Z",
+   "assets": "Minyak, emas, dolar AS, saham pertahanan",
+   "more": [
+    {
+     "t": "Russian missiles strike Kyiv overnight, injuring multiple people and damaging water utility",
+     "src": "The New Voice of Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ2tyaDVVNjFzUFprNzFNdDhQZ1hYbEl1Y3RfdU0xVXpXOXUtek5CWTQ1M1BaZTZmb0J6dVNCRnF6SThxM3Nhbm9uYndtZ19DSVhjTFFnb2JISmRvY1FwRDN2UnV5SmduNEtxMGg5WDMyY1hGc2xRbkJKWnFzaUFMQTdQbllBMnRleVJ5M2NNS1JsSjBSSjVtTTVpOWhlWkdNUWt5TENTZUNsQWVNQjhQV2xEd0R6aGNhcjE1NWdqd0I4VGJUSXNxRlJXSdIBxwFBVV95cUxPZDV3RWhCNGVGaEp2MFNwSGl3RXhWOS13TDJpT2hLUmEweTE2aUNGMUxnWWpCdnVRaWx2X1lNVzBEeUtMQUpiR3VBM2FnM1hXVWkyMGpYRXQ5RGZNMXppV0Q0dW1fZ2c3andla2doNFh0elhRYjRIZTNKdzVMdDR1eGlZUlJlbTdIWkFha3pLdWN1M29iVGdwTV94djduMlNON0tVTjRlbEVuUFFBRW0waG9xWGJIUFU0QUxqRVRHaDZ6NldVejZz?oc=5",
+     "t_id": "Rudal Rusia menyerang Kyiv semalaman, melukai banyak orang dan merusak fasilitas air"
+    }
+   ],
+   "title_id": "Rudal balistik Rusia mengguncang Kyiv dan merusak infrastruktur air yang penting"
+  },
+  {
    "id": "indonesia-202612110557-bce4",
    "cat": "indonesia",
    "label": "Peristiwa besar Indonesia",
@@ -397,7 +473,5 @@
    ]
   }
  ],
- "errors": [
-  "perang: HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }
