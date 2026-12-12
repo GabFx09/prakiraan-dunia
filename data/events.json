@@ -1,7 +1,50 @@
 {
- "updatedAt": "2026-12-12T15:12:18Z",
+ "updatedAt": "2026-12-12T15:26:52Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
+  {
+   "id": "politik-202612121413-313c",
+   "cat": "politik",
+   "label": "Guncangan politik",
+   "lang": "en",
+   "title": "Belgian government collapses, Premier De Wever quits amid budget spat",
+   "src": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOU0zTVBhRFMyajNFSl9SbDRSNjNWMjlaR0JVVF9ES3F2b0h5b2ozbk9RaWFqbFU4eG9XU1lfRzVMeHFhUzFxWEdSSVpKRm1xR0sweVpyVy1odlpqbjVJcUdlWXZKNk9admpzcUdhSXNrbmZ2YUZ6dHhJeFliVkY1eFduek1Lby0zbmstT0xwSlRnUlhKNjFyVUVvaDkxRVZGdmQ2eQ?oc=5",
+   "sources": 6,
+   "recent6h": 6,
+   "score": 9.0,
+   "level": "besar",
+   "first": "2026-12-12T14:13:34Z",
+   "last": "2026-12-12T15:17:42Z",
+   "assets": "Mata uang & obligasi negara terkait",
+   "more": [
+    {
+     "t": "Belgian PM De Wever resigns as king accepts after budget talks collapse",
+     "src": "MLQ.ai",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORTBtZmpYWDhlVFNTalFsZGxMUkpMWGZIeG01LW0xM0I5QkF3bmVNS21vN1lUcjFYWlZLNXZMcl9hQ0lkbXdDR2xGTFVISm40Q2VTU2FHcGtvUUtyanhfYm40TmZSd1FLR0VuU3VLc01XX3JZNGxhakhsNnVadXlkU1pwQ3pBeHdISlJjTFRWOWR0SnI3ZHdn?oc=5",
+     "t_id": "PM Belgia De Wever mengundurkan diri sebagai raja menerima setelah pembicaraan anggaran gagal"
+    },
+    {
+     "t": "Belgium government collapses, PM resigns after budget talks fail",
+     "src": "France 24",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaDhRM1N4OTFzTFN5Z1E5eWJmeVpMeUw4ZURlbVk1eUtsTURocnVJQ21reHVCTkUtNnRLVHM2U0pHMmd6Z3hRTmxLYkNib1FDV2RfV1J3NW96bjJtS2dDbE5nb0w5aWVMUUo5QjlyeEhTdEY0QVdSRVRtYUh0Y095aGZRM3VySkNBSFRNaUgyTV8tbWU1LU9rSTQ2UWMyNGI4RkJ3cWRlOWR2YlE?oc=5",
+     "t_id": "Pemerintahan Belgia runtuh, PM mengundurkan diri setelah pembicaraan anggaran gagal"
+    },
+    {
+     "t": "Belgium government collapses, PM resigns after budget talks fail",
+     "src": "Big News Network.com",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRzdHVXJfZEFsR1dpR0FLcWlhaUExRDZVYm1HbDVDb2dtanlsMXQzOVdnTjdzWkJ0X3YwOHJXX1ZXeHJqSktSS0Q0bXByR0sySkpRS1dYUlpqNGVkM1dFeE1xYU5rSndlV1NtdXlnZ052bllyVnotc3FhTjZVb3RsWHBFQTFaVU5uTl9wclR6QV9valYzRk4tVDlpeDA5VGlEcFpMell4bFhpX25FOVE?oc=5",
+     "t_id": "Pemerintahan Belgia runtuh, PM mengundurkan diri setelah pembicaraan anggaran gagal"
+    },
+    {
+     "t": "Belgian government collapses as king accepts PM De Wever's resignation",
+     "src": "Euronews.com",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd3AxTHpUTUxCOTJsamJ5MzktZnZ0X3VzOFRzTnpLQ0k4akgtcGFLQjBkajBIZ2oxN09iVEdmamZYaXNMUW4ycmtqQW93eEFVb3V1T0JXbVBMU1ExN0FTalh3ekVOeUEwZGNDMTdIRW5xeVlZTE1yXzUzSzJhR1NyR2s3WmJ5eFJ4U01wUTh4NTNoWDJMN01FNUUzZEU2WXVNUi1LZWJKeW5oREhsZW8w?oc=5",
+     "t_id": "Pemerintahan Belgia runtuh ketika raja menerima pengunduran diri PM De Wever"
+    }
+   ],
+   "title_id": "Pemerintahan Belgia runtuh, Perdana Menteri De Wever mundur di tengah perselisihan anggaran"
+  },
   {
    "id": "indonesia-202612111654-0e86",
    "cat": "indonesia",
@@ -39,49 +82,6 @@
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRUNKYWMwVjgzVUJMWHpNM1MyTVBIYTRYUnpsdWZINVNHWlNvWW5lbU54cmM3RnN3U0lWdndfUV82VXZrTHVjTlNqbzZDbUpKcGluYlhDNFNhMndjNXM2eFpwdjREWXpGWTJsQlk0RUttYTR1SWFTc0o4Z2RKbXdWUlZWTy16UnJ6azh2MmFBZkMtaUQ3Y2M4dEhiOURLZ3BsazBuMm83c2U0X2JxWW5TRw?oc=5"
     }
    ]
-  },
-  {
-   "id": "politik-202612121413-313c",
-   "cat": "politik",
-   "label": "Guncangan politik",
-   "lang": "en",
-   "title": "Belgian government collapses, Premier De Wever quits amid budget spat",
-   "src": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOU0zTVBhRFMyajNFSl9SbDRSNjNWMjlaR0JVVF9ES3F2b0h5b2ozbk9RaWFqbFU4eG9XU1lfRzVMeHFhUzFxWEdSSVpKRm1xR0sweVpyVy1odlpqbjVJcUdlWXZKNk9admpzcUdhSXNrbmZ2YUZ6dHhJeFliVkY1eFduek1Lby0zbmstT0xwSlRnUlhKNjFyVUVvaDkxRVZGdmQ2eQ?oc=5",
-   "sources": 5,
-   "recent6h": 5,
-   "score": 7.5,
-   "level": "sedang",
-   "first": "2026-12-12T14:13:34Z",
-   "last": "2026-12-12T15:04:37Z",
-   "assets": "Mata uang & obligasi negara terkait",
-   "more": [
-    {
-     "t": "Belgium government collapses, PM resigns after budget talks fail",
-     "src": "France 24",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaDhRM1N4OTFzTFN5Z1E5eWJmeVpMeUw4ZURlbVk1eUtsTURocnVJQ21reHVCTkUtNnRLVHM2U0pHMmd6Z3hRTmxLYkNib1FDV2RfV1J3NW96bjJtS2dDbE5nb0w5aWVMUUo5QjlyeEhTdEY0QVdSRVRtYUh0Y095aGZRM3VySkNBSFRNaUgyTV8tbWU1LU9rSTQ2UWMyNGI4RkJ3cWRlOWR2YlE?oc=5",
-     "t_id": "Pemerintahan Belgia runtuh, PM mengundurkan diri setelah pembicaraan anggaran gagal"
-    },
-    {
-     "t": "Belgium government collapses, PM resigns after budget talks fail",
-     "src": "Big News Network.com",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRzdHVXJfZEFsR1dpR0FLcWlhaUExRDZVYm1HbDVDb2dtanlsMXQzOVdnTjdzWkJ0X3YwOHJXX1ZXeHJqSktSS0Q0bXByR0sySkpRS1dYUlpqNGVkM1dFeE1xYU5rSndlV1NtdXlnZ052bllyVnotc3FhTjZVb3RsWHBFQTFaVU5uTl9wclR6QV9valYzRk4tVDlpeDA5VGlEcFpMell4bFhpX25FOVE?oc=5",
-     "t_id": "Pemerintahan Belgia runtuh, PM mengundurkan diri setelah pembicaraan anggaran gagal"
-    },
-    {
-     "t": "Belgian government collapses as king accepts PM De Wever's resignation",
-     "src": "Euronews.com",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd3AxTHpUTUxCOTJsamJ5MzktZnZ0X3VzOFRzTnpLQ0k4akgtcGFLQjBkajBIZ2oxN09iVEdmamZYaXNMUW4ycmtqQW93eEFVb3V1T0JXbVBMU1ExN0FTalh3ekVOeUEwZGNDMTdIRW5xeVlZTE1yXzUzSzJhR1NyR2s3WmJ5eFJ4U01wUTh4NTNoWDJMN01FNUUzZEU2WXVNUi1LZWJKeW5oREhsZW8w?oc=5",
-     "t_id": "Pemerintahan Belgia runtuh ketika raja menerima pengunduran diri PM De Wever"
-    },
-    {
-     "t": "Belgian government collapses, Premier De Wever resigns",
-     "src": "Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQam01eFBMVE02QkFJaDNCdTd3S1RsT0ZpY2NERVItSkNnSjRSSE9HSWVtSFdZa0VZT2ZPTU1XYTR0aGkxeE5FTHpYU2syNWtqNGFza1dBN3l4VUtpZEgzRDNiTmNSQ0ZCM1Y1YjhFOVRrcGtOT0dzNkFJS25zMTN0MUFTWk5rNkZ5QVg5ZTlETXZEVHc1VXRtMUFxZkMwN2tlNjQ4Uw?oc=5",
-     "t_id": "Pemerintahan Belgia runtuh, Perdana Menteri De Wever mengundurkan diri"
-    }
-   ],
-   "title_id": "Pemerintahan Belgia runtuh, Perdana Menteri De Wever mundur di tengah perselisihan anggaran"
   },
   {
    "id": "indonesia-202612111338-b3fd",
@@ -129,14 +129,19 @@
    "title": "Peduli Korban Kerusuhan Nabire, ISN Salurkan Bantuan Rp.18,5 Juta",
    "src": "MataPapua",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOHVFX2VkaHpmN24waGlubmR4NXNvQk93VGJOWnNDOGtrWUVJVGxyam9iN2wzUlJ6MUJuUkoyVDRqMTZ1eFdXUFhOOFJONzlEczA3c21PNEptZlpfS1JHQ25adVV0SzZla3FnXzczSlZtbHR3RjJvdExsamZNaXFCaGlzY19maW1ITkxIeA?oc=5",
-   "sources": 4,
-   "recent6h": 1,
-   "score": 4.5,
+   "sources": 5,
+   "recent6h": 2,
+   "score": 6.0,
    "level": "sedang",
    "first": "2026-12-11T14:00:56Z",
    "last": "2026-12-12T13:13:00Z",
    "assets": "IHSG, rupiah, SBN",
    "more": [
+    {
+     "t": "174 Penyintas Kerusuhan Papua Tiba di Juanda!",
+     "src": "detikcom",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQTFvajRiSEpPYUxHT3VKRW9XQnRkaWxLOHZtclNlMV9CNWZyLWVPbFNLY1BNbnoxR3hIODQ1WVBHY2RCNEJMcVdQVzB2d2JldFU3V0haTF84cXBVRktzdk9xZjN6TUVJMW1YSzFyMjFsbkpLNzRKalZhbUxVYjJCdW5WdF9GOWxTWXVtRURaS1dTUmfSAZgBQVVfeXFMT1c0VTk5T0E2MFRMMkloR0xnaU91OEVsNEZPRFhRVUdoLWZHMjBCZTEtcVRlbThheURaczhOdXVZd3VNVFppTWljd0EteVI1TXJkZWFMSjNHZWk0RUNEZnU1N0Y4ekE2VWt1MnBQbjRjMzRwNXhBWjJuX0Nlem96Sm1OMHc5UXdLdU5YcTdSYk5aNWg0dW9nUXA?oc=5"
+    },
     {
      "t": "Korban Kerusuhan Nabire Asal Banyuwangi Tiba di RSUD Genteng Banyuwangi - Bintang Tenggara",
      "src": "Bintang Tenggara",
@@ -150,35 +155,7 @@
     {
      "t": "Kerusuhan Papua, Dua Warga Banyuwangi Tertembak dan Terkena Anak Panah",
      "src": "tvOneNews",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPU3NvTWYwVzRrMWo4V1ZPZ1FmSHJkSmdoRTNwaHhReER5QlJuTXMzRDIzUkFWamxqZWtoby1XTEstbjJ0eEFycDBma0x0WThxazRkdERVR2czZ0ItYU8zX3VkVTRQcEd2RUdHMTFNWnpvTnZiSmRCVlRvS2Y1VHNRYk5kMDRDdU1KdDJuajlmSEEyX3FQNm5BcEJLVXRwazhaaVVtSmJneDAwOW9tOHlGSXQzWnJLQdIBuwFBVV95cUxNbFpQYUlsdzBpLWE0bzUwOXF2a3VYYUVBQ1Q4aWtKeGdjUXRqTTIzNVlva1BDS01lUktUV3ZSeC1EcUdFOXJ5clRjVnZoU2xKTzVCbjdRdng4QnhhNUprYjRwZWJOZTROTzVRMGhDRHN1bGEwbU5FMmtRMFl6VDJKQjFiai1HdmRSNVlhdEdvSC1Gem9OYnZMa0tQTGRlTHo1dnBJakZ2V09PZ0oyQTJ0V3h1Z2hZS3ZRZ05N?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "indonesia-202612111253-4977",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
-   "title": "Jayawijaya Tetapkan Tanggap Darurat Pemulihan Wamena Pascakerusuhan",
-   "src": "BeritaSatu.com",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYmZLbWJDUmNaa3FfbnFmSWlrYnQxUTlmZHJSYnNKYXZudGRPM1VIMlpNT0p6VWhSbW1WYUZpZjVHT3VqSnlSLTdtVUctSGRoOTZjRnVYYmFZRmxzRUtOZVNNY3NzU2o4WERydkJwdGJUWVVSMnFqZkhxT0pqdjU2LUEwaFJHNlcxX2p5T1J1bXFpTkJkdEg0Wm5kSHhGb3UySzJCaDlpazBHVWxmTVRyRmJB?oc=5",
-   "sources": 3,
-   "recent6h": 1,
-   "score": 3.5,
-   "level": "sedang",
-   "first": "2026-12-11T12:53:26Z",
-   "last": "2026-12-12T10:05:10Z",
-   "assets": "IHSG, rupiah, SBN",
-   "more": [
-    {
-     "t": "Pemkab Jayawijaya Tetapkan Tanggap Darurat di Wamena",
-     "src": "borneonews",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRDlTVjFZdjU4Q0p5LWtZVW90N0J3V0ZDd05Ebl9VMDZuNEY0eGxsLU9pTmM1MTlfSUpNWnF1WXU4bnJ1MTJUWjg0NFBuUHZEWHNOYkE3RG5uUEVIYXkxVHhZWXZ4TmhNdFUzY0FYbDFGblBBRUF6NkQ4SHRwam1rbFkxLW5VcDVEb2t6djJBQXo5N1Y4QzJYRQ?oc=5"
-    },
-    {
-     "t": "Jayawijaya Tanggap Darurat Pasca-Kerusuhan",
-     "src": "Validnews.id",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdnlRYng4UnZhY1dfRVJ0RVN3dTd6SS1mXzNwZjBRb05tZS1jZlhYV2JfcE1qYXlOa3pVN2hRYl9mYzlUR19IWFZnZDVmNkJGQlhzaURBQXdneEM3anVHZ243LVk2X0JYT1J1SXNTTFNkdHY2dnRNY2NtWEFleHJDX2JHSFV4QVBob1NnaWNsa2RWMjd4SW16OQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOFowRExENUZpbVZzMnliMWsxVnk1aDM0UlBfYmJkNjlkWWJWMDNVbmJreXhHaktsWlQ2cGdGZ3MxMHIwOXBQV3Rla0VxTmpJcVJ6bXVrOFU2dHdkblY3UXpjWVZJUGVGTnkwRk4teld1ZjBhSWdacVliWGJaeGVUMkdmMEtQN3RMU0NLeDBYWUNUWndXeW10N21SdlhUWjM1MlJiZHlObjN6UjF5T2JKbzZvNUFOYzlBMTN4QlRUa9IBuwFBVV95cUxNbFpQYUlsdzBpLWE0bzUwOXF2a3VYYUVBQ1Q4aWtKeGdjUXRqTTIzNVlva1BDS01lUktUV3ZSeC1EcUdFOXJ5clRjVnZoU2xKTzVCbjdRdng4QnhhNUprYjRwZWJOZTROTzVRMGhDRHN1bGEwbU5FMmtRMFl6VDJKQjFiai1HdmRSNVlhdEdvSC1Gem9OYnZMa0tQTGRlTHo1dnBJakZ2V09PZ0oyQTJ0V3h1Z2hZS3ZRZ05N?oc=5"
     }
    ]
   },
@@ -325,6 +302,29 @@
    ]
   },
   {
+   "id": "indonesia-202612111253-4977",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Jayawijaya Tetapkan Tanggap Darurat Pemulihan Wamena Pascakerusuhan",
+   "src": "BeritaSatu.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYmZLbWJDUmNaa3FfbnFmSWlrYnQxUTlmZHJSYnNKYXZudGRPM1VIMlpNT0p6VWhSbW1WYUZpZjVHT3VqSnlSLTdtVUctSGRoOTZjRnVYYmFZRmxzRUtOZVNNY3NzU2o4WERydkJwdGJUWVVSMnFqZkhxT0pqdjU2LUEwaFJHNlcxX2p5T1J1bXFpTkJkdEg0Wm5kSHhGb3UySzJCaDlpazBHVWxmTVRyRmJB?oc=5",
+   "sources": 2,
+   "recent6h": 1,
+   "score": 2.5,
+   "level": "kecil",
+   "first": "2026-12-11T12:53:26Z",
+   "last": "2026-12-12T10:05:10Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Jayawijaya Tanggap Darurat Pasca-Kerusuhan",
+     "src": "Validnews.id",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdnlRYng4UnZhY1dfRVJ0RVN3dTd6SS1mXzNwZjBRb05tZS1jZlhYV2JfcE1qYXlOa3pVN2hRYl9mYzlUR19IWFZnZDVmNkJGQlhzaURBQXdneEM3anVHZ243LVk2X0JYT1J1SXNTTFNkdHY2dnRNY2NtWEFleHJDX2JHSFV4QVBob1NnaWNsa2RWMjd4SW16OQ?oc=5"
+    }
+   ]
+  },
+  {
    "id": "kesehatan-202612111617-0cfc",
    "cat": "kesehatan",
    "label": "Wabah & darurat kesehatan",
@@ -373,31 +373,6 @@
     }
    ],
    "title_id": "Pemadaman Keamanan Siber Mengganggu Pendaftaran Asuransi Kesehatan di Sembilan Negara"
-  },
-  {
-   "id": "perang-202612112318-da68",
-   "cat": "perang",
-   "label": "Perang & serangan militer",
-   "lang": "en",
-   "title": "Iran strikes Fujairah oil zone as UAE intercepts missiles and shifts schools online",
-   "src": "News On AIR",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbm9JZlhHcW03Nk9GZE9XREFTczdLT2FUVlc4WlRyQVlKOTktaEtEQ09WMkVMcGhETE1qTk5jaV9ic2c2U3JvNDVGUW1YQmpyMzQ0ZXJHc1FrMWdXbHpDOWVEZ2l5Y0xXSGpELUx5MlVUX2M0LU1PTmxadTVUTHMzOWNvQlJENkFPWWtzSnhJMjQzbFhLdHY1cjlhWTdVd09Za01GeWlhN0RSM3JheEE?oc=5",
-   "sources": 2,
-   "recent6h": 0,
-   "score": 2.0,
-   "level": "kecil",
-   "first": "2026-12-11T23:18:25Z",
-   "last": "2026-12-12T01:58:30Z",
-   "assets": "Minyak, emas, dolar AS, saham pertahanan",
-   "more": [
-    {
-     "t": "Fujairah Oil Zone Hit by Fire After Drone Attack as UAE Says it Intercepted Iran Missiles",
-     "src": "EnergyNow.com",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUmRjOW5iTlYxTE5NSkNHZlRTZXJRWXBZTEJMZ0FyNFItWWtPV3pmWUdnVTF0M2JzMmxOTmMyMU5MMG1nM3VJcnk2OS1OMXBrS3IxbTBvVVZVb1N0S2F6M1ZSS09kT18yOWZvZUh1MEdWSzlhTWw2TlAxWmpHcGZOZEN0U0haVUNBWHBPeS1ZNzVzYmlBZkMxTmFkb25vbERIeUx1eDBSeHNoUkVSUjVkc1dZeG8yYUZRbFJoTA?oc=5",
-     "t_id": "Zona Minyak Fujairah Terkena Kebakaran Setelah Serangan Drone saat UEA Mengatakan Mereka Mencegat Rudal Iran"
-    }
-   ],
-   "title_id": "Iran menyerang zona minyak Fujairah ketika UEA mencegat rudal dan memindahkan sekolah secara online"
   },
   {
    "id": "indonesia-202612111234-414d",
