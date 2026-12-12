@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T17:38:50Z",
+ "updatedAt": "2026-12-12T17:53:28Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -15,9 +15,15 @@
    "score": 15.0,
    "level": "besar",
    "first": "2026-12-12T14:13:34Z",
-   "last": "2026-12-12T17:04:53Z",
+   "last": "2026-12-12T17:40:00Z",
    "assets": "Mata uang & obligasi negara terkait",
    "more": [
+    {
+     "t": "Belgian government collapses: King accepts PM's resignation after budget talks fail",
+     "src": "Modern Ghana",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54ZGpUdC1TR1dNTFR6c25JcElnc1E1MzNxUXJMUEh3ZFFGYzV3SkZ0OHRvMm1zVnoyZzV6b1BpZnptRHJyLTVUUTFMdGxFLTVmQ0hZNkJJem5pQTVCbWs5OElCMjZrZ9IBXEFVX3lxTE0wS0UwNERKeUVxeVpQc3lfUWQ3cUVqSzBZUkZqYmQ3b0xwcUkwT2phWGJrV1NhUTBlQVFoM3paWDJkZi1sWUM3NWotV0RKOWhaeUE0eEdQU3hOdVlQ?oc=5",
+     "t_id": "Pemerintahan Belgia runtuh: Raja menerima pengunduran diri PM setelah pembicaraan anggaran gagal"
+    },
     {
      "t": "Belgium Government collapses: what changes for the country and for Europe",
      "src": "Demócrata",
@@ -35,12 +41,6 @@
      "src": "MLQ.ai",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORTBtZmpYWDhlVFNTalFsZGxMUkpMWGZIeG01LW0xM0I5QkF3bmVNS21vN1lUcjFYWlZLNXZMcl9hQ0lkbXdDR2xGTFVISm40Q2VTU2FHcGtvUUtyanhfYm40TmZSd1FLR0VuU3VLc01XX3JZNGxhakhsNnVadXlkU1pwQ3pBeHdISlJjTFRWOWR0SnI3ZHdn?oc=5",
      "t_id": "PM Belgia De Wever mengundurkan diri sebagai raja menerima setelah pembicaraan anggaran gagal"
-    },
-    {
-     "t": "Belgian government collapses, Premier De Wever quits amid budget spat",
-     "src": "NBC News",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNDFwczRMTmJzWURFdnRSRkRrXzVGcVVNT0JIb1hvX3luMTJqU3ZWdkNFbW1UdzFJSkxvT1M1ZG5adjJwVWhsNXVQN1dwNUNZNmRXUXp0R0hBaG9RdHhMRzFMY0w1alJjYURwN25tcTk4Zl94U2IzbFlpVjRsMnJyQUpNM3p2N3lhal9VTERRbzNjTm5YSGhMRXBPN0MyZWRiWTZTTA?oc=5",
-     "t_id": "Pemerintahan Belgia runtuh, Perdana Menteri De Wever mundur di tengah perselisihan anggaran"
     }
    ],
    "title_id": "Pemerintahan Belgia runtuh di tengah perselisihan anggaran selama berbulan-bulan"
@@ -290,6 +290,29 @@
    "title_id": "Pemadaman layanan cloud Logitech Harmony mengganggu konektivitas perangkat global"
   },
   {
+   "id": "indonesia-202612120000-93e1",
+   "cat": "indonesia",
+   "label": "Peristiwa besar Indonesia",
+   "lang": "id",
+   "title": "Prabowo Sebut Demo Penolakan Efisiensi Anggaran Dibiayai Pihak Penikmat Kebocoran",
+   "src": "Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9JMEYtRlVlRk1pb05mbGJUY1BjQ1djX0RtTjhIZHVmZjFDMUN4bmZUalNNbTVhWUljZS13?oc=5",
+   "sources": 2,
+   "recent6h": 1,
+   "score": 2.5,
+   "level": "kecil",
+   "first": "2026-12-12T00:00:00Z",
+   "last": "2026-12-12T17:45:36Z",
+   "assets": "IHSG, rupiah, SBN",
+   "more": [
+    {
+     "t": "Prabowo Ungkit Banyak Demo saat Efisiensi Anggaran, Curiga Dibiayai Penikmat Kebocoran",
+     "src": "iNews.ID",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQ19sVFg4Mmx6M0hxemVEUUw0aWFQUGx3VFhSWFRaTldaSnNJZjR2aW5md2Vqb3FwZ2NDdTBlQWxDbHBuczQ4UVZ3elpodjBNY2dzN0xTdUtDaVlMcE1sMThIdGhfSElQeWp0YkxNejQwTEZjenowUFV6ZmdGTS1HZmN5eVY3UjJsVjhVNUcxRDEwWFZ5WGJ4dkMta2twLWpUekxGVFZ4R0Q3U0xkN2o0Z2VyTm05aDVjSHY5UNIBwgFBVV95cUxQUHBjRXZJcmI0U29peHZHZHBkVF9pVE9OUXdCWi0xaHFWZmx5TGt1bktFZnJfblpveGJMWmN1OXh4T2pRTVdvcVdNSkdNWS1nZmVnbVVuUVNGd3lUaVRNMjJNeUZyN0hTT1pNOWZsS0ZtTG43cW9GbWVNbHZPRHlicm1zMFNpYklVRzJ3S1ZBT2ZuTGlDTE5jVWVzV1hNVGdVa05UbDR4MjBBdDJLZXRmNVlZYnloalR6cERvbFozNk1YZw?oc=5"
+    }
+   ]
+  },
+  {
    "id": "kesehatan-202612120638-c47d",
    "cat": "kesehatan",
    "label": "Wabah & darurat kesehatan",
@@ -313,29 +336,6 @@
     }
    ],
    "title_id": "Virus Nipah: Karnataka Dalam Siaga Tinggi Setelah Wabah Telangana; Kabupaten Perbatasan Dalam Kewaspadaan"
-  },
-  {
-   "id": "indonesia-202612111400-3d6e",
-   "cat": "indonesia",
-   "label": "Peristiwa besar Indonesia",
-   "lang": "id",
-   "title": "Pemkab Jayawijaya Salurkan 985 Ton Beras untuk Korban Kerusuhan",
-   "src": "www.ujaran.co.id",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9rSFdLT1prZUxRTnRpYVlVVE1HM0ZnVDBQZWV4RUlrRUN2S3RreFVKaW15VldSb0YzeGdjdWt1LVhkeWk2WnBpZDVoU2tMTFRrTWdTRHNSam5YdDlKcnhJSkxmTEpXSHRXR2RDTnhUSEZ5TXhubHdvZjdVQ1I?oc=5",
-   "sources": 2,
-   "recent6h": 1,
-   "score": 2.5,
-   "level": "kecil",
-   "first": "2026-12-11T14:00:56Z",
-   "last": "2026-12-12T15:38:00Z",
-   "assets": "IHSG, rupiah, SBN",
-   "more": [
-    {
-     "t": "Pemkab Jayawijaya salurkan 985 ton CPP ke warga terdampak kerusuhan",
-     "src": "ANTARA News Papua",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbFQ0Y3lUWHk1LUp5UjZyeWJiaEt0NTh0dGV0NWM4LTlfT29wM0xaVFd1dFhOQl9mR3RoSjdGby1NYWJPQjk3d2M3OHdUa1A0NzJvRFBBS0kwcXM3RDVGQVk5X2RhbU5fYThZQi0xWU9vS0ZmNVJlMGIzX29nQ3dTQlB2dUFPZUFSSWRuWnRVdGFUV3h1U3pfVFZYdjBVWDRLRjVhcXVQSGo0ZnU3TnBZ?oc=5"
-    }
-   ]
   },
   {
    "id": "perang-202612110805-f543",
