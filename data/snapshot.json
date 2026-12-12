@@ -185,17 +185,6 @@
  ],
  "history": [
   {
-   "t": "2026-11-18T15:58:00Z",
-   "risk": 82,
-   "btc": 62980.9,
-   "gold": 3756.2,
-   "brent": 89.03,
-   "spx": 7304.3,
-   "ihsg": 5247.879,
-   "usdidr": 18158.0,
-   "ust10": 5.072
-  },
-  {
    "t": "2026-11-18T18:57:24Z",
    "risk": 83,
    "btc": 63129.24,
@@ -2031,6 +2020,17 @@
    "ihsg": 5194.49,
    "usdidr": 18295.0,
    "ust10": 4.883
+  },
+  {
+   "t": "2026-12-12T00:58:00Z",
+   "risk": 77,
+   "btc": 47194.77,
+   "gold": 3753.4,
+   "brent": 82.74,
+   "spx": 7066.17,
+   "ihsg": 5194.49,
+   "usdidr": 18295.0,
+   "ust10": 4.883
   }
  ],
  "horizons": [
@@ -2087,28 +2087,28 @@
    "targets": [
     {
      "key": "ihsg",
-     "low": 5048.0,
-     "high": 5591.0
+     "low": 4962.0,
+     "high": 5438.0
     },
     {
      "key": "usdidr",
-     "low": 17620.0,
-     "high": 19004.0
+     "low": 17617.0,
+     "high": 18999.0
     },
     {
      "key": "gold",
-     "low": 3470.0,
-     "high": 3994.0
+     "low": 3491.0,
+     "high": 4013.0
     },
     {
      "key": "btc",
-     "low": 39522.0,
-     "high": 57296.0
+     "low": 38600.0,
+     "high": 56148.0
     },
     {
      "key": "spx",
-     "low": 6657.0,
-     "high": 7518.0
+     "low": 6653.0,
+     "high": 7526.0
     }
    ]
   },
@@ -2164,28 +2164,28 @@
    "targets": [
     {
      "key": "brent",
-     "low": 73.46,
-     "high": 109.98
+     "low": 66.62,
+     "high": 103.11
     },
     {
      "key": "gold",
-     "low": 3296.0,
-     "high": 4204.0
+     "low": 3317.0,
+     "high": 4223.0
     },
     {
      "key": "usdidr",
-     "low": 17139.0,
-     "high": 19537.0
+     "low": 17136.0,
+     "high": 19532.0
     },
     {
      "key": "ihsg",
-     "low": 4862.0,
-     "high": 5804.0
+     "low": 4798.0,
+     "high": 5624.0
     },
     {
      "key": "spx",
-     "low": 6367.0,
-     "high": 7861.0
+     "low": 6360.0,
+     "high": 7873.0
     }
    ]
   },
@@ -2595,24 +2595,24 @@
   },
   {
    "c": "pos",
-   "d": "-8,16% hari ini",
+   "d": "-8,25% hari ini",
    "h": "brent",
    "k": "Minyak Brent",
-   "v": "$82,82"
+   "v": "$82,74"
   },
   {
    "c": "neu",
-   "d": "+0,16% hari ini",
+   "d": "+0,20% hari ini",
    "h": "gold",
    "k": "Emas / oz",
-   "v": "$3.752"
+   "v": "$3.753"
   },
   {
    "c": "neg",
-   "d": "-0,37% hari ini",
+   "d": "+0,68% hari ini",
    "h": "btc",
    "k": "Bitcoin",
-   "v": "$46.704"
+   "v": "$47.195"
   },
   {
    "c": "neu",
@@ -2644,9 +2644,9 @@
  ],
  "regimeText": "Kontrak berjangka dan saham chip AS rebound setelah hari terburuk Wall Street, dan minyak Brent turun tajam. Namun IHSG tertekan aksi jual asing dan RDG BI pekan depan menjadi ujian bagi rupiah.",
  "regimeTitle": "Pasar mencoba stabil setelah aksi jual tajam; bunga, AI, Hormuz dan rupiah tetap jadi sorotan",
- "risk": 78,
+ "risk": 77,
  "riskNote": "Minyak turun dan Wall Street berhenti turun, tetapi Fed hawkish dan tekanan asing di IHSG menahan risiko tetap tinggi.",
- "updatedAt": "2026-12-11T21:58:00Z",
+ "updatedAt": "2026-12-12T00:58:00Z",
  "cycles": [
   {
    "id": "ekonomi",
@@ -2936,17 +2936,17 @@
   },
   {
    "k": "Valuasi saham",
-   "v": 87,
+   "v": 86,
    "note": "S&P tahan usai jatuh ~2,9%"
   },
   {
    "k": "Likuiditas & dolar",
-   "v": 78,
+   "v": 77,
    "note": "BTC ~$46.700; UST10 4,88%"
   },
   {
    "k": "Indonesia",
-   "v": 80,
+   "v": 78,
    "note": "IHSG -2,2%, asing jual Rp2,85 T"
   }
  ],
@@ -2956,8 +2956,8 @@
   "points": [
    "Brent anjlok ~8% ke $82,82, terendah sejak Agustus, setelah DPR AS dukung resolusi batasi perang Iran dan Eisenkot gantikan Netanyahu; arus Hormuz belum normal.",
    "Wall Street berhenti turun: Nasdaq dan S&P 500 ditutup naik saat minyak turun dan saham AI stabil; IHSG sempat ditutup -2,22% ke 5.194 dengan jual bersih asing Rp2,85 triliun.",
-   "Rupiah ~Rp18.295 per dolar, UST 10 tahun 4,88%, emas ~$3.752, Bitcoin ~$46.704.",
-   "Pantau: RDG BI 15-16 Desember, ECB 17 Desember, BoJ 18 Desember."
+   "Rupiah ~Rp18.295 per dolar, UST 10 tahun 4,88%, emas ~$3.753, Bitcoin ~$47.195.",
+   "Pantau: RDG BI 15-16 Desember (sebagian ekonom memperkirakan kenaikan 25 bps lagi), BoE dan ECB 17 Desember, BoJ 18 Desember."
   ]
  },
  "calendar": [
@@ -3069,6 +3069,18 @@
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVlNrMDhYYU9QZS1TOVhWbll6dlk4Xy1pRTZkQm1wV2xuWnI3REhkei13OG5qOWNxYTVUV2ZmN2dpamlvUnhrQ1JGcTd6eHoxOHA0NEVEeWR0RDVnMVEyYk5Qb2NJZ1Y4NDBwRnhSUzNfR0VZRXBZa1ZWamhXYWJTbXM4WEU0ckFnSjFkRV9wLUlmeXJJTWxtblBBcVY4RGpIalJDYVpiOE9SNWJaQ3laaFVvc2k?oc=5"
   },
   {
+   "t": "Maryland (AS) umumkan darurat setelah serangan siber ganggu sistem pengangguran",
+   "what": "Gubernur Moore menyatakan keadaan darurat karena serangan siber mengganggu sistem tunjangan pengangguran negara bagian Maryland.",
+   "impact": "Dampak pasar kecil; menambah sorotan risiko siber terhadap layanan publik.",
+   "assets": "Saham AS (siber)",
+   "sev": "rendah",
+   "status": "berlangsung",
+   "cat": "siber",
+   "time": "2026-12-11T20:21:17Z",
+   "src": "FOX 5 DC",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lZGllMkVhTVFOLXpaTzkxbWktN2F3ckRySHFSMGd2emVVNC1ZcW5FeGt2SGVUeTVLWnFYZG1NTEQ0alBXUzhYWWRsb0NIYU9NZFlOeHI3eGFsb0ZLcWfSAWNBVV95cUxQOUhZWm51RmZ6S291WWM0N1RXUl80R2tfM3YzM1d1dFNaWVBvNE5wd3plSFI1cnI4Mjd4dk41cUlQZXBKTlVhekhCdjZnNTIteGNIdkk1LXpITXgyMG5ncUZXd0E?oc=5"
+  },
+  {
    "t": "MPR memilih Andi Amran Sulaiman sebagai Wapres pengganti Gibran",
    "what": "MPR menggelar sidang paripurna 11 Desember; menurut IDNFinancials, Andi Amran Sulaiman terpilih sebagai Wakil Presiden setelah Gibran mundur pada 12 November.",
    "impact": "IHSG tetap turun 2,22% dan rupiah melemah pada hari yang sama; faktor global dan bunga tampaknya lebih dominan, dengan politik tetap dipantau investor asing.",
@@ -3163,18 +3175,6 @@
    "time": "2026-12-05T18:59:49Z",
    "src": "Anadolu Ajansı",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVGVHTkFsZDEzcGI4S2xNUG5IYzR3dW11blZPZGNkRHNUUWl3Mk42X010RHZXVTgyQmxsWFo1eFB5TVoyT1N4Ty10SWhLYktjR3IzVzJkc0prbUd1ODgyc1h2TGVWQVl2N0Q5SDdmNEFQR1NZNVhZLVdGSGZZeEZyOGo0WnlLaTF1YWFZZUtvUDh6TGtSN1N5VlNUdk5SeTlvelVCQzdlMkYtcDE4bW5GZl9ZMVNWbnRpay1ET0VZNjNfOWMxSXNST3d3?oc=5"
-  },
-  {
-   "t": "Rusia hantam Kyiv lima hari berturut-turut; sedikitnya empat tewas",
-   "what": "Serangan rudal Rusia ke Ukraina kembali menewaskan sedikitnya empat orang, dan Kyiv dilaporkan diserang rudal hari kelima berturut-turut, menurut laporan media.",
-   "impact": "Menjaga premi risiko geopolitik; dampak langsung ke pasar Indonesia kecil, energi dan emas bisa terdorong.",
-   "assets": "Minyak, emas, dolar AS",
-   "sev": "sedang",
-   "status": "berlangsung",
-   "cat": "perang",
-   "time": "2026-12-04T21:42:33Z",
-   "src": "Il Sole 24 ORE",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdHR0STU0V3VCQzlhcnN0WlRROUR5S1lpZEd2TGIwLU9VdzJveU9pV1pnQTVLYXYzN3Y0TXE0M0o2M1FENUs3Q0dTU0l4MHNNdjZzQ1Z5a1lRdVZfYlFabTFxdGtNOTZZMUY2UnBTS2lvRUc3WUlQSWxWN21YdHRBcU0ya3B2RGRPTEVleUctZmVhX0VXZU9Va1k2UjdZd1lhRGdxVHhUU0g4SDNnUFJWbmNsa0d5UQ?oc=5"
   }
  ]
 }
