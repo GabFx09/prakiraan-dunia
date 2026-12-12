@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T22:31:43Z",
+ "updatedAt": "2026-12-12T22:46:21Z",
  "source": "Google News RSS (deteksi otomatis)",
  "items": [
   {
@@ -129,14 +129,20 @@
    "title": "Ukraine Says It Attacked Russian Plant Used for Missiles",
    "src": "Bloomberg",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQemQ2NHM3aUNDY3JKU1Q4NmVwWktpbm1OU0FtQks4MlcxYVFqSjY1LWZMa1gyN1MyUXUxQ0FUM0ZsSHR0N2RZOG9GVjhPaVZEd1ppQnlQbzNLN0FVUVZralBNOC1lbm95cElrdEotTm5tQ3c3ZE8tMjZ6UkNJbnAwNmZ4V0gyQUZsdVgzZjM3OHB5N3Y1ZW00QnozRE9HSWpZRWZVZWQ3NXlUQWFxT0J2dmVBVzY?oc=5",
-   "sources": 4,
-   "recent6h": 0,
-   "score": 4.0,
+   "sources": 5,
+   "recent6h": 1,
+   "score": 5.5,
    "level": "sedang",
    "first": "2026-12-11T08:05:45Z",
-   "last": "2026-12-12T15:02:56Z",
+   "last": "2026-12-12T20:05:00Z",
    "assets": "Minyak, emas, dolar AS, saham pertahanan",
    "more": [
+    {
+     "t": "Ukrainian troops shoot down Russian cruise missile with machine gun",
+     "src": "RBC-Ukraine",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeHlHX0tkT25fU09KUUhlRVloajl6cVYwNUtCSkVXUDJRUkY3V2RHaDlVTmYyTWJ1VzhRVnV3T0hqcnpkUVQ2QVdod0J6SlVQUWtCcno2c20tb1pCaTZFYlhUbUtaLS15c1NXYzZ6T0tWOW51aE42VTA1UTBBQlBRRVl0Y0RBVDJoT1o4Rzg5dy1jc2Jy?oc=5",
+     "t_id": "Pasukan Ukraina menembak jatuh rudal jelajah Rusia dengan senapan mesin"
+    },
     {
      "t": "Ukraine warns of possible Kh-22 and Kh-32 missile strikes by Russian Tu-22M3 bombers",
      "src": "Военное дело",
@@ -190,31 +196,6 @@
    "title_id": "Virus Nipah: Karnataka Dalam Siaga Tinggi Setelah Wabah Telangana; Kabupaten Perbatasan Dalam Kewaspadaan"
   },
   {
-   "id": "politik-202612121709-cd45",
-   "cat": "politik",
-   "label": "Guncangan politik",
-   "lang": "en",
-   "title": "Belgian prime minister resigns after failure to agree cost-cutting budget",
-   "src": "The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVEhRTWUzNTEtZ1BkNkJkR1FxX3JVYzNPamlyY1R1dkEyamRlN1BrRWNUd1F5OExTVkdUMDJ4YURKS0FTOG02T0dsdE1uVURyb3Y1MVd3UTJZcDk3di1GaVN3V003c0s0aXFnRUE3MU5EU2NQZURPM0ZlTTN3Y2NwU2pBcDJhc0FjVWZXOWY4ZUJUanIxLUJCcE9SUUp0VFMyWGVNaC1STEVsQQ?oc=5",
-   "sources": 2,
-   "recent6h": 2,
-   "score": 3.0,
-   "level": "kecil",
-   "first": "2026-12-12T17:09:00Z",
-   "last": "2026-12-12T18:23:13Z",
-   "assets": "Mata uang & obligasi negara terkait",
-   "more": [
-    {
-     "t": "Belgian government resigns after coalition fails to agree on cost-cutting budget after months of talks",
-     "src": "Daily Mail",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLWtRQmZHeVB3Q3dabUd5bENyS2Nta3JfU0wtbVdSTXdPa2pPc2pqb0loWDZFeGZTX0luMVNpMGVvQU4takRBQWdTQTBGVm1rcE5JYkVETl9lNTQzTWViMWlXdXQ2WmNoY0FXMDV3RXBZWmpkX19TN0g3OXRXVEpORDB1OGEwbFJHTHZjTFQ3T241dVM0Ul9EdXZKeW5lT21YWXlQMjRrSVpqYlNMNkJ1Y2tsWDJRM3gtOENkdXZpYjFBbTJWcENKY2k4NXRQY0k?oc=5",
-     "t_id": "Pemerintah Belgia mengundurkan diri setelah koalisi gagal menyepakati pemotongan anggaran setelah pembicaraan berbulan-bulan"
-    }
-   ],
-   "title_id": "Perdana Menteri Belgia mengundurkan diri setelah gagal menyetujui anggaran pemotongan biaya"
-  },
-  {
    "id": "kerusuhan-202612111944-03c1",
    "cat": "kerusuhan",
    "label": "Kerusuhan & protes besar",
@@ -241,12 +222,6 @@
      "src": "AOL.com",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSnNDekdqaUdpbk13d0VjOE9weWtYMmJLV3FrMjhoQUFmQzhIQ21JS3pJOWNBSl9IMVptTDhzV2daR0s5R3ZUazN0SEduUFJLU0hQRzJONWFlTy1qbG13RXpjcE5CY0xFZURNMDBBZHBPVFdUMWpLUkd6TWFkODBCNlIxMzFRcU9pQVE?oc=5",
      "t_id": "Maryland mengumumkan keadaan darurat atas serangan siber yang menargetkan portal pengangguran"
-    },
-    {
-     "t": "Maryland declares State of Emergency over cyber threats",
-     "src": "FOX 5 DC",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lZGllMkVhTVFOLXpaTzkxbWktN2F3ckRySHFSMGd2emVVNC1ZcW5FeGt2SGVUeTVLWnFYZG1NTEQ0alBXUzhYWWRsb0NIYU9NZFlOeHI3eGFsb0ZLcWfSAWNBVV95cUxQOUhZWm51RmZ6S291WWM0N1RXUl80R2tfM3YzM1d1dFNaWVBvNE5wd3plSFI1cnI4Mjd4dk41cUlQZXBKTlVhekhCdjZnNTIteGNIdkk1LXpITXgyMG5ncUZXd0E?oc=5",
-     "t_id": "Maryland mengumumkan Keadaan Darurat atas ancaman dunia maya"
     }
    ],
    "title_id": "Moore mengumumkan keadaan darurat setelah serangan AI pada situs asuransi pengangguran"
@@ -599,5 +574,8 @@
    ]
   }
  ],
- "errors": []
+ "errors": [
+  "korporat: HTTP Error 429: Too Many Requests",
+  "transportasi: HTTP Error 429: Too Many Requests"
+ ]
 }
