@@ -1,7 +1,17 @@
 {
- "updatedAt": "2026-12-12T15:27:25Z",
+ "updatedAt": "2026-12-13T00:00:27Z",
  "channel": "Prakiraan Dunia",
  "items": [
+  {
+   "id": "px-brent-20261213-down",
+   "time": "2026-12-13T00:00:27Z",
+   "level": "penting",
+   "kind": "harga",
+   "key": "brent",
+   "title": "Minyak Brent anjlok 7,9% dalam sehari",
+   "body": "Harga terakhir 83,04. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
+   "url": "https://gabfx09.github.io/prakiraan-dunia/#brent"
+  },
   {
    "id": "ev-politik-202612121413-313c",
    "time": "2026-12-12T15:27:25Z",
@@ -591,16 +601,6 @@
    "title": "S&P 500 melonjak 3,9% dalam sehari",
    "body": "Harga terakhir 7.182. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
    "url": "https://gabfx09.github.io/prakiraan-dunia/#spx"
-  },
-  {
-   "id": "px-brent-20261123-down",
-   "time": "2026-11-23T13:58:23Z",
-   "level": "penting",
-   "kind": "harga",
-   "key": "brent",
-   "title": "Minyak Brent anjlok 5,1% dalam sehari",
-   "body": "Harga terakhir 87,89. Pergerakan sebesar ini jarang terjadi; cek panel sinyal dan prakiraan sebelum mengambil keputusan.",
-   "url": "https://gabfx09.github.io/prakiraan-dunia/#brent"
   }
  ],
  "sent": [
@@ -636,7 +636,6 @@
   "ev-siber-202612090258-a53d",
   "ev-siber-202612100502-d4fa",
   "ev-transportasi-202612011027-8301",
-  "px-brent-20261123-down",
   "px-brent-20261124-down",
   "px-brent-20261126-down",
   "px-brent-20261129-down",
@@ -646,6 +645,7 @@
   "px-brent-20261204-down",
   "px-brent-20261211-down",
   "px-brent-20261212-down",
+  "px-brent-20261213-down",
   "px-btc-20261203-down",
   "px-btc-20261204-down",
   "px-btc-20261205-down",
