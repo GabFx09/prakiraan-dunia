@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T00:03:21Z",
+ "updatedAt": "2026-12-13T00:00:00Z",
  "note": "Setiap prakiraan adalah rentang skenario dasar. Dicek otomatis saat jatuh tempo memakai harga penutupan dari data/market.json.",
  "items": [
   {
@@ -10,8 +10,9 @@
    "key": "brent",
    "low": 85,
    "high": 100,
-   "status": "open",
-   "actual": null
+   "status": "miss",
+   "actual": 84.77,
+   "checked": "2026-12-13"
   },
   {
    "id": "2026-11-13-1b-btc",
@@ -21,8 +22,9 @@
    "key": "btc",
    "low": 68000,
    "high": 80000,
-   "status": "open",
-   "actual": null
+   "status": "miss",
+   "actual": 47606.2383,
+   "checked": "2026-12-13"
   },
   {
    "id": "2026-11-13-1b-gold",
@@ -32,8 +34,9 @@
    "key": "gold",
    "low": 3800,
    "high": 4100,
-   "status": "open",
-   "actual": null
+   "status": "miss",
+   "actual": 3743.7,
+   "checked": "2026-12-13"
   },
   {
    "id": "2026-11-13-1b-ihsg",
@@ -43,8 +46,9 @@
    "key": "ihsg",
    "low": 4900,
    "high": 5400,
-   "status": "open",
-   "actual": null
+   "status": "hit",
+   "actual": 5194.4902,
+   "checked": "2026-12-13"
   },
   {
    "id": "2026-11-13-1b-usdidr",
@@ -54,8 +58,9 @@
    "key": "usdidr",
    "low": 17900,
    "high": 18500,
-   "status": "open",
-   "actual": null
+   "status": "hit",
+   "actual": 18400.0,
+   "checked": "2026-12-13"
   },
   {
    "id": "2026-11-13-3b-brent",
